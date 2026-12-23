@@ -1,3 +1,8 @@
+# REFRESH COMING JANUARY 2027!
+New site for easy reading = https://chimeragaming.github.io/ez-flash/
+
+Source will still stay here.
+
 # Chimera EZ-Guide (All EZ-Flash Models)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
