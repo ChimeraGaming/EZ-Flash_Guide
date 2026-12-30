@@ -1,0 +1,4 @@
+.guide-tools/
+.site-build/
+__pycache__/
+*.pyc
