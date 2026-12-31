@@ -1,116 +1,45 @@
-# ROM Dumping & Patching Guide
+<a id="0910"></a>
+# [0910] Dumping, checking, and patching programs
 
-Bad ROMs and pre-patched files are the number one cause of crashes, freezes, and save issues on EZ-Flash Omega and Omega DE. This guide ensures you're using clean, compatible ROMs and applying patches properly.
+[Return to Index](../README.md) | [Previous Section](Cheats.md) | [Next Section](../Docs/Theme_Files.md)
 
----
+Applicable models: game files must match the target system and loader. Related: [tools](../Docs/Recommended_Tools.md), [homebrew](../Docs/Homebrew.md). General review 2026-12-29; transfer-branch follow-up 2026-12-30.
 
-## Start with a Clean ROM
+<a id="0911"></a>
+## [0911] Preserve original cartridge data
 
-A clean ROM is an unmodified game dump that exactly matches the original cartridge.
+Use software and hardware that explicitly support the cartridge. [FlashGBX by Lesserkuma](https://github.com/lesserkuma/FlashGBX) supports listed GB/GBC/GBA readers, ROM backup, save backup, and RTC operations where implemented. [GBxCart RW](https://www.gbxcart.com/) is one supported reader. [Epilogue Playback](https://www.epilogue.co/software/playback) is the original software source for GB Operator.
 
-### Best Practices
+1. Read the reader's instructions, confirm cartridge type, and select **backup/read**.
+2. Dump ROM and save separately, plus RTC metadata where supported.
+3. Repeat the read and compare results. Consistent reads are useful evidence, not a guarantee that a pre-existing damaged cartridge contains correct data.
+4. Keep originals read-only in a dated folder. Never select write/erase while attempting a backup.
+5. Compare to the patch author's required checksum if applying a patch.
 
-- Use No-Intro verified ROMs when possible
-- File extensions: `.gba`, `.gb`, `.gbc`, `.nes`
-- Avoid downloading "pre-patched" or "ROM hack included" files
+This guide does not describe cryptographic bypass or DS/3DS extraction procedures. Do not treat a GB/GBA reader as a universal DS dumper. It also does not establish that every multi-game flashcart can be dumped or rewritten like an original single-game cartridge.
 
-> Tip: Use [Hashtab](https://implbits.com/products/hashtab/) to verify your ROM hash matches known good dumps.
+<a id="0912"></a>
+## [0912] Apply a patch to a copy
 
----
+1. Read the patch author's required base game, region, revision, and checksum.
+2. Copy the original dump to a working folder. Keep its original save separate.
+3. Use [Floating IPS](https://github.com/Sir-Walrus/Flips) for its supported IPS/BPS formats or [RomPatcher.js](https://github.com/marcrobledo/RomPatcher.js) for its documented formats.
+4. Select input and patch, then write a new output. Do not suppress a checksum mismatch without an explicit explanation from the patch author.
+5. Record patch version and resulting filename. Test in an appropriate emulator.
+6. Transfer the output through the [target model's preparation and installation workflow](#0913), then test without optional cheats or addons where supported.
+7. Use the hack's own save instructions; old saves may not be compatible with a new build.
 
-## Patching a ROM Hack
+Browser patching can work on a phone if its browser and file access support the tool. A desktop computer is convenient, not an inherent requirement. Compressed ZIP/7z files generally need extraction unless the selected loader explicitly handles them.
 
-Most ROM hacks come as a patch file (.IPS, .UPS, or .BPS) and must be applied to a clean ROM.
+<a id="0913"></a>
+## [0913] Loader patching is a different task
 
-### Required Tools
+I/II fixed cartridges use the matching external writer and PC client; III uses its matching manager. Their client save patching and transfer preparation are separate from applying an IPS/BPS game modification. Use the model's documented transfer process rather than treating a fixed cartridge as an SD folder. See [the legacy workflow](../Docs/Save.md#0703) and [model-specific setup](../Docs/Setup.md).
 
-| Patch Type | Tool | Notes |
-|------------|------|-------|
-| IPS        | [Lunar IPS](https://www.romhacking.net/utilities/240/) | Simple tool for `.ips` patches |
-| UPS        | [NUPS](https://www.romhacking.net/utilities/606/), [Tsukuyomi](https://www.romhacking.net/utilities/519/) | `.ups` patches are common for FireRed hacks |
-| BPS        | [Flips](https://www.romhacking.net/utilities/1040/) | Used in newer ROM hacks |
-| Online     | [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) | Browser-based patcher for all formats |
+For a historical EZ4Client workflow, transfer both the prepared game and the client's generated matching `saver/<game-basename>.sav`. Preserve any existing progress before preparing the same game again. The documented old loader needs that save file for backup/loading; copying only the patched program is incomplete. This requirement belongs to that old client/loader workflow. [Original EZ4 family manual, section 2.2 item 6 and section 3.3](http://web.archive.org/web/20110605040217/http://www.ezflash.cn/zip/EZ4_20070521.zip).
 
-### How to Patch (Example for NUPS)
+Removable-card loaders documented to accept clean files use their own card-copy and installation steps, including any required NOR installation. Current Omega loaders perform their own save detection and do not need EZClient SRAM patching. Applying a legacy patch to a modern clean game can interfere with detection.
 
-1. Open NUPS  
-2. Select "Apply an UPS Patch to a File"  
-3. Load the clean ROM  
-4. Load the `.ups` patch file  
-5. Save as a new `.gba` file  
+[GBATA](https://gbatemp.net/download/gbata-gba-tool-advance-0-7a.223/) remains a historical header/patch utility by CoolHJ. Use it only for a documented task on a copy. A generic “fix header” or “trim” option is not a universal cure for a white screen.
 
-> Always test the patched ROM on a PC emulator (e.g. mGBA or VBA-M) before using on EZ-Flash
-
----
-
-## How to Verify a Clean ROM
-
-You can verify a clean ROM by comparing it against a No-Intro database.
-
-- Use [Hashtab](https://implbits.com/products/hashtab/) or [QuickHash](https://sourceforge.net/projects/quickhash/)
-- Match the CRC32, SHA1, or MD5 to known dumps from No-Intro  
-- FireRed v1.0 CRC32: `84EE4776`
-
----
-
-## Organizing Patched ROMs
-
-After patching, you can:
-
-- Place `.gba` files in `/GBA/`
-- Rename the file for clarity (e.g. `Pokemon Odyssey v4.gba`)  
-  (Make it simpler if save issues occur)
-- Avoid symbols and long names
-- Delete leftover `.ips` or `.ups` files from your microSD
-
-> Do not rename `.sav` or `.cht` files manually - let the kernel handle them or use [Online Converter](https://savefileconverter.com/#/mister)
-
----
-
-## Dumping Your Own ROMs (Optional but Recommended)
-
-Want guaranteed clean ROMs for patching or preservation? Dump them yourself using trusted hardware.
-
-### Tools for Dumping GBA/GB/GBC ROMs
-
-| Method | Tool | Notes |
-|--------|------|-------|
-| Flash Boy Cyclone | Hardware USB dumper | Works for GBA and older GB carts |
-| GBxCart RW | Multi-system cart reader | Reliable and open-source |
-| Epilogue GB Operator | USB-based GBA reader with native UI | Great for backups, works on Windows/Mac/Linux |
-| Retrode 2 | Cartridge reader with plugins | Works for GBA, SNES, and more |
-
-> These tools dump unencrypted ROMs - good for patching. Commercial DS/3DS games are encrypted and require different tools (not supported here).
-
----
-
-### Best Practices When Dumping
-
-- Use the tool's raw backup mode (not .sav-only)
-- Dump multiple times and compare file hashes
-- Use [Hashtab](https://implbits.com/products/hashtab/) to verify consistent CRC32 between dumps
-- Rename the file for clarity (e.g. `FireRed_v1.0_clean.gba`)
-- Store original dumps separately from patched or modified files
-
-> Bonus: These tools can also extract `.sav` files to be edited or backed up.
-
----
-
-## Avoid These Mistakes
-
-- Using v1.1 FireRed for v1.0 hacks
-- Applying patches to already-patched ROMs
-- Using zipped or 7z ROM files (must be extracted)
-- Trying to patch inside a mobile file manager app
-
----
-
-## Final Tips
-
-- Always backup your original ROM before patching
-- Test ROMs on emulators before using them on hardware
-- Reapply patches if you're unsure - it's safer than guessing
-
----
-
-Return to: [Troubleshooting Guide](https://github.com/ChimeraGaming/GBA-EZ-Flash-2025-Guide/tree/main/Troubleshooting)
+Sources: linked original projects, [devkitPro gba-tools](https://github.com/devkitPro/gba-tools), and individual cartridge setup pages. No game downloads or firmware mirrors are provided.

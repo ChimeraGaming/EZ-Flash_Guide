@@ -1,0 +1,229 @@
+{
+  "models": [
+    {
+      "model_id": 20100,
+      "sram": "2 Mbit (256 KiB) for the original manual's 128/256 Mbit cartridges; 4 Mbit (512 KiB) for the maker-documented I 512 Mbit model. One photographed 128 Mbit unit corroborates 2 Mbit; not a complete fitted-board inventory.",
+      "fram": "Unknown; FRAM is not separately documented for this product.",
+      "save_backup_requirements": "Finish the game save and export through the matched client/writer before changing games, battery or software. Preserve original .ezf/.sav files and save allocation. Early Client bulk backup can rewrite an existing matching .ezf; copy the configured ROM directory first and retain untouched exports.",
+      "sources": [
+        {"url": "Models/GBA/2002_EZ-Flash_I.md#20111", "locator": "Memory specifications: original V1.05 manual, later I 512 maker specification and inspected SRAM sample"},
+        {"url": "Models/GBA/2002_EZ-Flash_I.md#20126", "locator": "Battery-backed save management and client export"},
+        {"url": "Models/GBA/2002_EZ-Flash_I.md#20128", "locator": "Original manual bulk .ezf backup/restore hazards and external-copy requirements"},
+        {"url": "http://web.archive.org/web/20021208052856id_/http://www.ezflash.com.cn:80/help_eng.htm", "locator": "Original manual: 128/256 Mbit cartridge saver specifications; Update and Backup sections"}
+      ]
+    },
+    {
+      "model_id": 20200,
+      "sram": "128/256 Mbit cartridges: 2 Mbit (256 KiB); 512 Mbit: 4 Mbit (512 KiB), per reproduced manual. The maker's 1 Gbit announcement specifies 8 Mbit (1 MiB). SRAM for the third-party-advertised 768 Mbit variant remains Unknown; fitted parts are not mapped for every board.",
+      "fram": "Unknown; FRAM is not separately documented for this product.",
+      "save_backup_requirements": "Finish the in-game save, then export through the correct client/writer before changing the game list, battery or software. Keep untouched per-game exports, match the game's emulated save type/allocation, and verify a restored copy before replacing another backup. There is no automatic microSD backup.",
+      "sources": [
+        {"url": "Models/GBA/2003_EZ-Flash_II.md#20211", "locator": "Capacity-specific saver specifications and unresolved 768 Mbit hardware"},
+        {"url": "Models/GBA/2003_EZ-Flash_II.md#20226", "locator": "Battery-backed save storage and client export"},
+        {"url": "Models/GBA/2003_EZ-Flash_II.md#20228", "locator": "External backup and checked restoration"},
+        {"url": "http://web.archive.org/web/20040710063416/http://www.ezflash.cn:80/shownewse.asp?id=14", "locator": "Original June 24, 2004 1 Gbit announcement: 8 Mbit saver specification"}
+      ]
+    },
+    {
+      "model_id": 20300,
+      "sram": "2 Mbit (256 KiB), explicitly documented by the 2005 manufacturer FAQ and captured GBA-loader help. Battery-backed staging memory; this does not qualify every later fitted chip or capacity revision.",
+      "fram": "Unknown; FRAM is not separately documented for this product.",
+      "save_backup_requirements": "Finish the in-game save, restart the working EZPDA and let pending SRAM backup complete without holding L. Then export the readable EZ-Disk, including Saver, numbered normal-save slots and any root-level .inv states. Preserve external copies before game, manager or battery changes; save-slot shortcuts vary by loader.",
+      "sources": [
+        {"url": "Models/GBA/2005_EZ-Flash_III.md#20311", "locator": "Manufacturer FAQ and loader-help 2 Mbit SRAM evidence"},
+        {"url": "Models/GBA/2005_EZ-Flash_III.md#20326", "locator": "Pending backup at EZPDA startup and version-specific numbered-save controls"},
+        {"url": "Models/GBA/2005_EZ-Flash_III.md#20328", "locator": "Full EZ-Disk export, numbered saves and root-level state-file example"},
+        {"url": "http://web.archive.org/web/20060113153042/http://www.ezflash.cn:80/zip/ez3manager205.zip", "locator": "Original English/Chinese usage manuals: Console usage and EZ-Disk screenshots"}
+      ]
+    },
+    {
+      "model_id": 20400,
+      "sram": "4 Mbit (512 KiB) in the original 2007 shared IV-family manual. Exact fitted capacity and component substitutions across every IV board remain unverified.",
+      "fram": "Unknown; FRAM is not separately documented for this product.",
+      "save_backup_requirements": "Finish saving, start the loader without skipping pending backup, then copy SAVER externally. Historical EZ4Client workflows require the matching client-generated saver/<basename>.sav. The May 24, 2006 NDS loader requires its pending NDS backup before a GBA-mode transition; keep that warning scoped to the historical release.",
+      "sources": [
+        {"url": "Models/GBA/2005_EZ-Flash_IV.md#20411", "locator": "Shared 2007 manual's SRAM specification and per-board limits"},
+        {"url": "Models/GBA/2005_EZ-Flash_IV.md#20426", "locator": "Pending save backup and May 24/25 historical mode boundary"},
+        {"url": "Models/GBA/2005_EZ-Flash_IV.md#20424", "locator": "Historical client-prepared matching save versus supported clean 2.x workflow"},
+        {"url": "http://web.archive.org/web/20110605040217/http://www.ezflash.cn/zip/EZ4_20070521.zip", "locator": "Original manual, section 3.3: 4 Mbit SRAM, matching client-created file and backup behavior"}
+      ]
+    },
+    {
+      "model_id": 20500,
+      "sram": "Battery-backed save-staging SRAM; exact Reform SRAM density and complete per-revision fitted-part inventory remain Unknown.",
+      "fram": "Unknown; FRAM is not separately documented for this product.",
+      "save_backup_requirements": "Finish the in-game save, re-enter the working loader and allow the pending SRAM-to-SAVER backup before removing the card, changing files or replacing the battery. Copy the actual generated saves externally; the newest unbacked data still depends on the cell.",
+      "sources": [
+        {"url": "Models/GBA/2017_EZ-Flash_Reform.md#20511", "locator": "Memory specification explicitly leaves exact SRAM/loader density Unknown"},
+        {"url": "Models/GBA/2017_EZ-Flash_Reform.md#20526", "locator": "IV-family pending SRAM backup workflow used by Reform"},
+        {"url": "Models/GBA/2017_EZ-Flash_Reform.md#20528", "locator": "External backup before storage, software and battery changes"}
+      ]
+    },
+    {
+      "model_id": 20600,
+      "sram": "8 Mbit (1 MiB) working SRAM in the official photographed S71GL064A08 sample. It includes working/save-state buffers; density does not make ordinary direct-SD saves battery-dependent or establish every production board.",
+      "fram": "Unknown; FRAM is not separately documented. The official sample and stock save workflow document working SRAM and direct SD saves.",
+      "save_backup_requirements": "Native GBA: finish saving, wait at least 2-3 seconds (the manual suggests counting five), then power off and copy SAVER and RTS separately. Stock 1.10 embedded emulators: L+R, wait, then power off rather than EXIT. Custom kernel/emulator procedures are separate; preserve originals before restoration.",
+      "sources": [
+        {"url": "Models/GBA/2018_EZ-Flash_Omega.md#20611", "locator": "Official sample working SRAM versus game PSRAM/NOR"},
+        {"url": "Models/GBA/2018_EZ-Flash_Omega.md#20626", "locator": "Native direct-save delay and stock embedded-emulator sequence"},
+        {"url": "Models/GBA/2018_EZ-Flash_Omega.md#20628", "locator": "SAVER/RTS external copies and restore naming"},
+        {"url": "https://github.com/ez-flash/omega-kernel/blob/ea5cc4efd23fb03d7bc718dbbc471b85b50ca457/docs/EZ-FLASH%20OMEGA%20DOCUMENT.pdf", "locator": "Pages 1-3: documented sample components and memory roles"}
+      ]
+    },
+    {
+      "model_id": 20700,
+      "sram": "Official Rev.A sample: 8 Mbit (1 MiB) working SRAM, separate from FRAM. A no-photo LX16/Rev.B sample report names a replacement MCP with 16 Mbit pSRAM instead; this does not qualify a universal Rev.B working-memory BOM.",
+      "fram": "Official Rev.A FM28V100: 1 Mbit (128 KiB) nonvolatile FRAM. The original-DE save path uses two 64 KiB banks, not a save-twice requirement. Complete fitted Rev.B part/batch inventories remain unverified.",
+      "save_backup_requirements": "Mode A: finish pending FRAM-to-SD backup before copying/restoring SAVER. For Mode B LINK, preserve Mode A first; use the first NOR entry's LOAD SAV FILE before Mode B and the same entry's SAVE SAV FILE afterward, before another game. FRAM retention does not make SD current; do not assume failed/declined backup remains queued.",
+      "sources": [
+        {"url": "Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition.md#20711", "locator": "Official Rev.A SRAM/FRAM and qualified no-photo Rev.B replacement-MCP report"},
+        {"url": "Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition.md#20726", "locator": "Pending backup freshness and source-level declined/failed-backup limit"},
+        {"url": "Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition.md#20728", "locator": "Separate Mode A and first-NOR-entry Mode B LOAD/SAVE procedure"},
+        {"url": "https://github.com/ez-flash/omega-de-kernel/blob/12cb68be1d24152f7b6a68ed2abfca0725337207/EZ-FLASH%20OMEGA%20DE%20DOCUMENT.pdf", "locator": "Pages 1-2: documented original Rev.A sample"}
+      ]
+    },
+    {
+      "model_id": 20800,
+      "sram": "HY62U8100B family in the official FAQ photograph: 128K x 8 = 1 Mbit (128 KiB) SRAM. It is battery-backed active-save storage; fitted parts across all batches are not independently mapped.",
+      "fram": "Unknown; FRAM is not separately documented. The documented active-save medium is battery-backed SRAM.",
+      "save_backup_requirements": "Commit pending Mode A SRAM to SD before copying/restoring SAVER; the cell retains unbacked data. Mode B LINK uses the first NOR entry's LOAD before and SAVE after play. Preserve saves and NOR-program copies before the documented FW4/K1.05 or FW5/K1.06 NOR erase/rewrite migration. Do not assume a declined backup remains queued.",
+      "sources": [
+        {"url": "Models/GBA/2025_EZ-Flash_Air.md#20811", "locator": "Physical SRAM capacity and its active-save role"},
+        {"url": "Models/GBA/2025_EZ-Flash_Air.md#20826", "locator": "Pending SRAM backup and declined/failed-prompt qualification"},
+        {"url": "Models/GBA/2025_EZ-Flash_Air.md#20828", "locator": "Mode-transition backup and first-entry LOAD/SAVE"},
+        {"url": "Models/GBA/2025_EZ-Flash_Air.md#20821", "locator": "Backup before distinct FW4/K1.05 and FW5/K1.06 NOR migration requirements"},
+        {"url": "http://web.archive.org/web/20250721150540id_/https://www.ezflash.cn/air.pdf", "locator": "Pages 1-3 and 7: save/Mode B workflow; page 6: photographed SRAM family"}
+      ]
+    },
+    {
+      "model_id": 20900,
+      "sram": "Unknown: no separately qualified BLUE working-SRAM capacity or complete fitted-memory inventory. The original-DE Rev.A 8 Mbit SRAM value must not be copied to this separate product.",
+      "fram": "Official BLUE save path supports 128 KiB in two 64 KiB FRAM banks. FM28V100-TG is named in one written sample report and visible in a separate author-reported BLUE repair photo; that face lacks the opposite EZODE-B marking. These are not a paired, production-wide BOM.",
+      "save_backup_requirements": "Finish Mode A pending FRAM-to-SD backup before copying/restoring SAVER. For Mode B LINK, preserve Mode A first, LOAD the matching first-NOR-entry save before switching, then SAVE that same entry after returning to Mode A. Match actual BLUE menu labels; do not assume a failed/declined backup remains queued.",
+      "sources": [
+        {"url": "Models/GBA/2026_EZ-Flash_Omega_Definitive_Edition_B.md#20911", "locator": "Banked save path, written sample report and separately attributed unpaired repair photograph"},
+        {"url": "Models/GBA/2026_EZ-Flash_Omega_Definitive_Edition_B.md#20926", "locator": "Pending FRAM backup and source-level prompt limitation"},
+        {"url": "Models/GBA/2026_EZ-Flash_Omega_Definitive_Edition_B.md#20928", "locator": "BLUE-qualified Mode A/Mode B backup procedure"},
+        {"url": "https://github.com/ezflash-team/ezbluekernel/blob/109f1a050d9c35008379ce61ae40d05dc528c614/source/ezbluekernel.c#L1197-L1258", "locator": "Previously reviewed ordinary save-copy routine: two 64 KiB banks"}
+      ]
+    },
+    {
+      "model_id": 21000,
+      "sram": "Reported board parts contain 512 KB or 1 MB SRAM/pSRAM. The reviewed kernel map exposes 256 KB for saves/settings, with at most 128 KB per game. Physical die size and kernel-accessible save capacity are different; substitutions are not a manufacturer revision register.",
+      "fram": "Not the documented save medium: the reviewed Junior architecture uses battery-backed SRAM/pSRAM. No FRAM substitution is qualified.",
+      "save_backup_requirements": "Finish the in-game save, cartridge-reset to the kernel and let pending RAM backup complete. Power off and copy the complete SAVER directory. Resolve pending RAM before restoring an SD file, keep the cell intact while unbacked data matters, and do not rely on a declined backup prompt remaining queued.",
+      "sources": [
+        {"url": "Models/GB/2019_EZ-Flash_Junior.md#21004", "locator": "Attributed physical SRAM/pSRAM component substitutions"},
+        {"url": "Models/GB/2019_EZ-Flash_Junior.md#21011", "locator": "256 KB accessible map versus larger physical devices; 128 KB game-save region"},
+        {"url": "Models/GB/2019_EZ-Flash_Junior.md#21026", "locator": "Kernel-entry backup, battery retention and prompt order"},
+        {"url": "Models/GB/2019_EZ-Flash_Junior.md#21028", "locator": "Current-copy ordering before SD restoration"},
+        {"url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/psram-map.md", "locator": "Reviewed accessible page map; physical package density is not the mapped byte capacity"}
+      ]
+    },
+    {
+      "model_id": 21100,
+      "sram": "Unknown physical SRAM capacity. The inspected 32 Mbit serial boot flash is not SRAM or an ordinary game-save allocation; DS save files on microSD do not identify a physical SRAM inventory.",
+      "fram": "Unknown; FRAM is not separately documented. Direct microSD save behavior does not establish FRAM presence or absence.",
+      "save_backup_requirements": "Finish the game's save operation, power off and copy all save-slot files beside the game plus settings controlling slot/extension. Stock 1.06 commonly uses .nds.sav; follow the actual configuration. A separate 3in1 needs its manager's SRAM backup independently; no universal extra delay is established.",
+      "sources": [
+        {"url": "Models/All_DS/2023_EZ-Flash_Parallel.md#21111", "locator": "Boot-flash identification versus unknown working-memory mapping"},
+        {"url": "Models/All_DS/2023_EZ-Flash_Parallel.md#21126", "locator": "Direct DS save behavior and separate 3in1 backup"},
+        {"url": "Models/All_DS/2023_EZ-Flash_Parallel.md#21128", "locator": "Slot/extension-aware external backup and restoration"}
+      ]
+    },
+    {
+      "model_id": 21200,
+      "sram": "Launch maker specification: 2 Mbit (256 KiB); December 2008 Plus-era maker specification: 4 Mbit (512 KiB). One EZ5C3 03/2008 board's S4 package corroborates 4 Mbit. ExpLoader's 512 KB layout does not resolve every board; a complete per-PCB capacity map remains Unknown.",
+      "fram": "Unknown; FRAM is not separately documented. The documented pending-save medium is battery-backed SRAM.",
+      "save_backup_requirements": "Use the same compatible manager to commit pending SRAM before changing games, managers, battery or host files. Copy every save slot, INI and management data. ExpLoader SRAM.BIN is a whole-SRAM image including manager metadata/bank data, not one game save. Standalone NOR play still needs a later manager export.",
+      "sources": [
+        {"url": "Models/GBA_NDS/2007_EZ-Flash_3in1.md#21211", "locator": "2/4 Mbit chronology, software allocation and identified physical S4 sample"},
+        {"url": "Models/GBA_NDS/2007_EZ-Flash_3in1.md#21226", "locator": "Same-manager pending-save and metadata compatibility requirement"},
+        {"url": "Models/GBA_NDS/2007_EZ-Flash_3in1.md#21228", "locator": "Whole-SRAM backup versus per-game files and mode-specific controls"},
+        {"url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/GBA_ExpLoader/Readme_EN_UTF-16.txt", "locator": "Rudolph original 0.57 readme: bank layout, different prior manager method and backup/import ordering"}
+      ]
+    },
+    {
+      "model_id": 21300,
+      "sram": "Unknown physical Slot-1 SRAM capacity. DS microSD save behavior and the early V save-buffer workflow do not identify its complete fitted SRAM inventory. Any 3in1 SRAM belongs to a separate expansion.",
+      "fram": "Unknown; FRAM is not separately documented for the Slot-1 V.",
+      "save_backup_requirements": "Early original V: finish its documented next-boot save-buffer backup before copying files or making changes. Later direct-save kernels: finish the game save, power off and copy actual generated saves/settings. Do not use historical skip controls as a shutdown recipe. Commit an attached 3in1 through its manager separately.",
+      "sources": [
+        {"url": "Models/GBA_NDS/2006_EZ-Flash_V.md#21311", "locator": "Unknown internal Slot-1 memory versus separate 3in1 SRAM"},
+        {"url": "Models/GBA_NDS/2006_EZ-Flash_V.md#21326", "locator": "Early hardware buffer versus later direct-SD saving"},
+        {"url": "Models/GBA_NDS/2006_EZ-Flash_V.md#21328", "locator": "Version-specific pending-save and external-copy ordering"},
+        {"url": "http://web.archive.org/web/20070111133615/http://www.ezflash.cn:80/en/article.asp?id=43", "locator": "Original January 2007 V backup and selected-save loading instructions"}
+      ]
+    },
+    {
+      "model_id": 21400,
+      "sram": "Unknown physical Slot-1 SRAM capacity. Documented direct DS saves on microSD do not identify fitted SRAM; a connected 3in1's save SRAM is separate hardware.",
+      "fram": "Unknown; FRAM is not separately documented for V Plus.",
+      "save_backup_requirements": "For the documented direct-saving Plus kernels, finish the game save, power off and copy every generated DS save plus settings using that kernel's actual paths. An attached 3in1 must commit its separate pending SRAM through its manager before game or software changes. Do not assume DS saving backed up the expansion.",
+      "sources": [
+        {"url": "Models/GBA_NDS/2008_EZ-Flash_V_Plus.md#21411", "locator": "Unknown Slot-1 memory inventory versus expansion SRAM"},
+        {"url": "Models/GBA_NDS/2008_EZ-Flash_V_Plus.md#21426", "locator": "Documented direct-saving Plus kernels and independent expansion backup"},
+        {"url": "Models/GBA_NDS/2008_EZ-Flash_V_Plus.md#21428", "locator": "External copies using the installed kernel's actual save/settings files"}
+      ]
+    },
+    {
+      "model_id": 21500,
+      "sram": "Unknown physical Slot-1 SRAM capacity. Documented DS microSD save files do not identify SRAM; the attached 3in1's SRAM is a separate component, not Vi internal memory.",
+      "fram": "Unknown; FRAM is not separately documented for Vi.",
+      "save_backup_requirements": "Finish saving under the documented direct-save Vi kernel, power off and copy its actual DS save-slot files and settings. Follow the installed kernel's path/format rather than predecessor assumptions. Back up an attached 3in1's pending SRAM independently through the same compatible manager before changing games, software or host saves.",
+      "sources": [
+        {"url": "Models/GBA_NDS/2009_EZ-Flash_Vi.md#21511", "locator": "Unknown internal memory inventory and distinction from 3in1"},
+        {"url": "Models/GBA_NDS/2009_EZ-Flash_Vi.md#21526", "locator": "Later direct DS saving versus separate expansion backup"},
+        {"url": "Models/GBA_NDS/2009_EZ-Flash_Vi.md#21528", "locator": "Kernel-specific external save/settings copies"}
+      ]
+    },
+    {
+      "model_id": 22000,
+      "sram": "4 Mbit (512 KiB) in the original 2007 shared IV-family manual; not a verified chip/capacity map for every Lite revision.",
+      "fram": "Unknown; FRAM is not separately documented for IV Lite.",
+      "save_backup_requirements": "Finish the game save and let the installed loader commit pending battery-backed SRAM before copying SAVER or changing files/battery. Do not skip backup. Historical EZ4Client workflows require the matching client-generated saver/<basename>.sav; keep that prepared-file branch distinct from supported later clean-file loading.",
+      "sources": [
+        {"url": "Models/GBA/2006_EZ-Flash_IV_Lite.md#22011", "locator": "Shared 2007 SRAM specification and per-revision limits"},
+        {"url": "Models/GBA/2006_EZ-Flash_IV_Lite.md#22026", "locator": "Pending SRAM backup at loader entry"},
+        {"url": "Models/GBA/2006_EZ-Flash_IV_Lite.md#22024", "locator": "Historical client-created matching save and later clean-file distinction"},
+        {"url": "http://web.archive.org/web/20110605040217/http://www.ezflash.cn/zip/EZ4_20070521.zip", "locator": "Original shared manual section 3.3"}
+      ]
+    },
+    {
+      "model_id": 22100,
+      "sram": "Battery-backed save-staging SRAM is documented, but the exact fitted Compact SRAM capacity and complete revision inventory remain Unknown.",
+      "fram": "Unknown; FRAM is not separately documented for IV Lite Compact.",
+      "save_backup_requirements": "Finish the historical DS loader's pending backup before copying its matching saver file. Automatic backup can be skipped by a key/touch, while forced backup cannot; leave controls alone until it finishes. Retain the client-created saver/<basename>.sav and external copies. Do not substitute the later GBA loader's L shortcut.",
+      "sources": [
+        {"url": "Models/GBA/2006_EZ-Flash_IV_Lite_Compact.md#22111", "locator": "Exact Compact save-SRAM density remains Unknown"},
+        {"url": "Models/GBA/2006_EZ-Flash_IV_Lite_Compact.md#22126", "locator": "DS automatic/forced backup and required matching client-created save"},
+        {"url": "Models/GBA/2006_EZ-Flash_IV_Lite_Compact.md#22128", "locator": "External preservation before changes"},
+        {"url": "http://web.archive.org/web/20110605040217/http://www.ezflash.cn/zip/EZ4_20070521.zip", "locator": "Original family manual section 3.3: DS backup behavior"}
+      ]
+    },
+    {
+      "model_id": 22200,
+      "sram": "The Deluxe-specific 2006 maker announcement specifies 8 Mbit (1 MiB) saver SRAM; the generic 2007 family manual says 4 Mbit (512 KiB). Preserve this source conflict: actual fitted capacity by Deluxe PCB remains unverified.",
+      "fram": "Unknown; FRAM is not separately documented for IV Lite Deluxe.",
+      "save_backup_requirements": "Finish saving and allow the installed loader's pending SRAM backup before copying SAVER, restoring files or changing the battery. Keep external copies and do not skip backup. Historical EZ4Client workflows require the matching client-generated saver/<basename>.sav, distinct from supported later clean-file operation.",
+      "sources": [
+        {"url": "Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md#22211", "locator": "Model-specific 8 Mbit versus shared-manual 4 Mbit conflict; fitted chip unresolved"},
+        {"url": "Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md#22226", "locator": "Pending SRAM backup and battery dependence"},
+        {"url": "Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md#22224", "locator": "Historical matching client-created save branch"},
+        {"url": "http://web.archive.org/web/20061109073954id_/http://www.ezflash.cn:80/en/article.asp?id=39", "locator": "Original August 31, 2006 Deluxe-specific 8 Mbit saver SRAM specification"}
+      ]
+    },
+    {
+      "model_id": 22300,
+      "sram": "Unknown; no Redux-specific internal SRAM inventory or accessible-memory map is verified.",
+      "fram": "Unknown; no Redux-specific FRAM inventory is verified. A direct microSD save claim does not identify a physical memory type.",
+      "save_backup_requirements": "Finish visible save activity, power off normally and preserve dated full copies of both console SD and cartridge microSD, identifying which device each came from. Exact flush timing, save paths and cross-version/console interchangeability remain unverified; do not import Omega's delay or another model's format.",
+      "sources": [
+        {"url": "Models/3DS/2016_EZ-Flash_Redux.md#22311", "locator": "No verified Redux-specific SRAM/FRAM inventory"},
+        {"url": "Models/3DS/2016_EZ-Flash_Redux.md#22326", "locator": "Attributed direct-saving description with unverified flush timing"},
+        {"url": "Models/3DS/2016_EZ-Flash_Redux.md#22328", "locator": "Separate complete console/card backups and unverified interchangeability"}
+      ]
+    }
+  ]
+}

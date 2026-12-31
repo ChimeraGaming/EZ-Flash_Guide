@@ -1,0 +1,671 @@
+{
+  "generated_at_utc": "2026-12-30T21:42:51+00:00",
+  "status": "passed",
+  "scope": "Writer-source and firmware follow-up. Structural checks, source-asset preservation, bounded documentary review and selected local-browser observations remain separate from physical hardware testing.",
+  "guide": {
+    "generated_at_utc": "2026-12-30T21:36:30+00:00",
+    "status": "passed",
+    "scope": "Active repository Markdown and model/firmware datasets; no technical source verification or hardware testing",
+    "counts": {
+      "markdown_files": 176,
+      "parsed_links": 13888,
+      "tables": 252,
+      "numbered_headings": 2104,
+      "models": 19,
+      "model_categories_evaluated": 893,
+      "model_datasets": {
+        "legacy": 8,
+        "modern": 4,
+        "ds_gb": 6,
+        "additional": 1
+      },
+      "firmware_datasets": {
+        "legacy": 8,
+        "modern": 4,
+        "ds_gb": 6,
+        "additional": 1
+      },
+      "errors": 0,
+      "warnings": 0
+    },
+    "model_coverage": [
+      {
+        "name": "EZ-Flash I",
+        "path": "Models/GBA/2002_EZ-Flash_I.md",
+        "id": 20100,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 35
+      },
+      {
+        "name": "EZ-Flash II",
+        "path": "Models/GBA/2003_EZ-Flash_II.md",
+        "id": 20200,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 32
+      },
+      {
+        "name": "EZ-Flash III",
+        "path": "Models/GBA/2005_EZ-Flash_III.md",
+        "id": 20300,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 28
+      },
+      {
+        "name": "EZ-Flash IV",
+        "path": "Models/GBA/2005_EZ-Flash_IV.md",
+        "id": 20400,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 21
+      },
+      {
+        "name": "EZ-Flash Reform",
+        "path": "Models/GBA/2017_EZ-Flash_Reform.md",
+        "id": 20500,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 15
+      },
+      {
+        "name": "EZ-Flash IV Lite",
+        "path": "Models/GBA/2006_EZ-Flash_IV_Lite.md",
+        "id": 22000,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 21
+      },
+      {
+        "name": "EZ-Flash IV Lite Compact",
+        "path": "Models/GBA/2006_EZ-Flash_IV_Lite_Compact.md",
+        "id": 22100,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 15
+      },
+      {
+        "name": "EZ-Flash IV Lite Deluxe",
+        "path": "Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md",
+        "id": 22200,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 18
+      },
+      {
+        "name": "EZ-FLASH OMEGA",
+        "path": "Models/GBA/2018_EZ-Flash_Omega.md",
+        "id": 20600,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 17
+      },
+      {
+        "name": "EZ-FLASH OMEGA Definitive Edition",
+        "path": "Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition.md",
+        "id": 20700,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 28
+      },
+      {
+        "name": "EZ-FLASH Air",
+        "path": "Models/GBA/2025_EZ-Flash_Air.md",
+        "id": 20800,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 19
+      },
+      {
+        "name": "EZ-FLASH OMEGA Definitive Edition B",
+        "path": "Models/GBA/2026_EZ-Flash_Omega_Definitive_Edition_B.md",
+        "id": 20900,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 23
+      },
+      {
+        "name": "EZ-FLASH Junior",
+        "path": "Models/GB/2019_EZ-Flash_Junior.md",
+        "id": 21000,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 45
+      },
+      {
+        "name": "EZ-FLASH Parallel",
+        "path": "Models/All_DS/2023_EZ-Flash_Parallel.md",
+        "id": 21100,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 16
+      },
+      {
+        "name": "EZ-FLASH 3in1 Expansion Pack",
+        "path": "Models/GBA_NDS/2007_EZ-Flash_3in1.md",
+        "id": 21200,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 22
+      },
+      {
+        "name": "EZ-FLASH V",
+        "path": "Models/GBA_NDS/2006_EZ-Flash_V.md",
+        "id": 21300,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 39
+      },
+      {
+        "name": "EZ-FLASH V Plus",
+        "path": "Models/GBA_NDS/2008_EZ-Flash_V_Plus.md",
+        "id": 21400,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 34
+      },
+      {
+        "name": "EZ-FLASH Vi",
+        "path": "Models/GBA_NDS/2009_EZ-Flash_Vi.md",
+        "id": 21500,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 50
+      },
+      {
+        "name": "EZ-FLASH Redux",
+        "path": "Models/3DS/2016_EZ-Flash_Redux.md",
+        "id": 22300,
+        "categories": 47,
+        "contents_ids_present": 47,
+        "source_urls_in_dataset": 5
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "parser_limitations": [
+      "Parses ordinary inline links, images, reference links/definitions, autolinks, and quoted HTML href/src attributes; it is not a full CommonMark renderer.",
+      "Fenced code and inline code are ignored for links. Indented code blocks, HTML block parsing, Liquid templates, and dynamically generated links are not fully interpreted.",
+      "Fragments are checked for Markdown files using explicit HTML anchors and permissive GitHub/Python-Markdown heading slugs; PDF/image fragment semantics are not checked.",
+      "Tables are checked structurally; escaped pipes and pipes inside code spans are treated as cell content. Renderer-specific handling can differ.",
+      "Reachable links, a populated model category, and a reviewed date do not establish technical accuracy or completed hardware testing."
+    ]
+  },
+  "claims": {
+    "generated_at_utc": "2026-12-30T21:36:25+00:00",
+    "scope": "Claim JSON structure, unique IDs, standard evidence labels, source locators, dates and explicit access status",
+    "meaning": "A pass confirms record structure only. It does not verify a source, claim, hardware test, payload, licensing or completeness.",
+    "files": {
+      "community_and_visuals.json": 74,
+      "ds_gb.json": 174,
+      "legacy.json": 305,
+      "modern.json": 185,
+      "torii.json": 19
+    },
+    "claim_count": 757,
+    "classifications": {
+      "Officially Documented": 557,
+      "Independently Verified": 68,
+      "Community Reported": 117,
+      "Unknown": 12,
+      "Unverified": 3
+    },
+    "source_access": {
+      "accessed": 757
+    },
+    "index_only_records": [],
+    "errors": [],
+    "passed": true
+  },
+  "hardware": {
+    "generated_at_utc": "2026-12-30T21:36:28+00:00",
+    "scope": "Catalog inputs, canonical-summary preservation, generated relationships/paths, recorded source/grant metadata, local original identities and navigation thumbnails. No network, source-authenticity or hardware test.",
+    "status": "passed",
+    "passed": true,
+    "source_inputs_passed": true,
+    "generated_outputs_checked": true,
+    "counts": {
+      "family_inputs": {
+        "legacy": {
+          "models": 8,
+          "variants": 22,
+          "accessories": 3,
+          "timeline_events": 8
+        },
+        "modern": {
+          "models": 4,
+          "variants": 2,
+          "accessories": 3,
+          "timeline_events": 5
+        },
+        "ds_gb": {
+          "models": 6,
+          "variants": 18,
+          "accessories": 3,
+          "timeline_events": 4
+        },
+        "additional": {
+          "models": 1,
+          "variants": 0,
+          "accessories": 0,
+          "timeline_events": 0
+        }
+      },
+      "parent_products": 19,
+      "parent_accessories": 1,
+      "typed_entries": 42,
+      "typed_classes": {
+        "hardware_revision": 12,
+        "capacity_variant": 12,
+        "marketed_variant": 9,
+        "pcb_revision": 5,
+        "component_variant": 4
+      },
+      "additional_accessories": 9,
+      "source_image_records": 211,
+      "local_original_records": 38,
+      "package_acquisition_observations": 87,
+      "runtime_image_records_including_aliases": 51,
+      "runtime_json_bytes": 550877,
+      "hardware_markdown_files": 82,
+      "hardware_numeric_anchors": 454,
+      "consolidated_image_records": 249,
+      "timeline_entries": 36,
+      "generated_parent_accessories": 1
+    },
+    "filter_metadata_matrix": {
+      "native": {
+        "gb": [
+          21000
+        ],
+        "gba": [
+          20100,
+          20200,
+          20300,
+          20400,
+          22000,
+          22200,
+          20500,
+          20600,
+          20700,
+          20800,
+          20900,
+          21200
+        ],
+        "gbc": [
+          21000
+        ],
+        "n3ds": [
+          22300
+        ],
+        "nds": [
+          22100,
+          21100,
+          21300,
+          21400,
+          21500
+        ],
+        "ndsi": []
+      },
+      "host": {
+        "gb": [
+          {
+            "model_id": 21000,
+            "relations": [
+              "native"
+            ]
+          }
+        ],
+        "gba": [
+          {
+            "model_id": 20100,
+            "relations": [
+              "native"
+            ]
+          },
+          {
+            "model_id": 20200,
+            "relations": [
+              "native"
+            ]
+          },
+          {
+            "model_id": 20300,
+            "relations": [
+              "native"
+            ]
+          },
+          {
+            "model_id": 20400,
+            "relations": [
+              "native"
+            ]
+          },
+          {
+            "model_id": 20500,
+            "relations": [
+              "native"
+            ]
+          },
+          {
+            "model_id": 20600,
+            "relations": [
+              "native"
+            ]
+          },
+          {
+            "model_id": 20700,
+            "relations": [
+              "native"
+            ]
+          },
+          {
+            "model_id": 20800,
+            "relations": [
+              "native"
+            ]
+          },
+          {
+            "model_id": 20900,
+            "relations": [
+              "native"
+            ]
+          },
+          {
+            "model_id": 21000,
+            "relations": [
+              "backward"
+            ]
+          },
+          {
+            "model_id": 21200,
+            "relations": [
+              "conditional"
+            ]
+          }
+        ],
+        "gbc": [
+          {
+            "model_id": 21000,
+            "relations": [
+              "native"
+            ]
+          }
+        ],
+        "n3ds": [
+          {
+            "model_id": 21100,
+            "relations": [
+              "conditional"
+            ]
+          },
+          {
+            "model_id": 21500,
+            "relations": [
+              "conditional"
+            ]
+          },
+          {
+            "model_id": 22300,
+            "relations": [
+              "conditional"
+            ]
+          }
+        ],
+        "nds": [
+          {
+            "model_id": 20100,
+            "relations": [
+              "slot2"
+            ]
+          },
+          {
+            "model_id": 20200,
+            "relations": [
+              "slot2"
+            ]
+          },
+          {
+            "model_id": 20300,
+            "relations": [
+              "slot2"
+            ]
+          },
+          {
+            "model_id": 20400,
+            "relations": [
+              "slot2"
+            ]
+          },
+          {
+            "model_id": 22000,
+            "relations": [
+              "slot2"
+            ]
+          },
+          {
+            "model_id": 22100,
+            "relations": [
+              "conditional"
+            ]
+          },
+          {
+            "model_id": 22200,
+            "relations": [
+              "slot2"
+            ]
+          },
+          {
+            "model_id": 20500,
+            "relations": [
+              "slot2"
+            ]
+          },
+          {
+            "model_id": 20600,
+            "relations": [
+              "slot2"
+            ]
+          },
+          {
+            "model_id": 20700,
+            "relations": [
+              "slot2"
+            ]
+          },
+          {
+            "model_id": 20800,
+            "relations": [
+              "slot2"
+            ]
+          },
+          {
+            "model_id": 20900,
+            "relations": [
+              "slot2"
+            ]
+          },
+          {
+            "model_id": 21100,
+            "relations": [
+              "native"
+            ]
+          },
+          {
+            "model_id": 21200,
+            "relations": [
+              "slot2"
+            ]
+          },
+          {
+            "model_id": 21300,
+            "relations": [
+              "native"
+            ]
+          },
+          {
+            "model_id": 21400,
+            "relations": [
+              "native"
+            ]
+          },
+          {
+            "model_id": 21500,
+            "relations": [
+              "native"
+            ]
+          }
+        ],
+        "ndsi": [
+          {
+            "model_id": 21100,
+            "relations": [
+              "conditional"
+            ]
+          },
+          {
+            "model_id": 21500,
+            "relations": [
+              "conditional"
+            ]
+          }
+        ]
+      }
+    },
+    "source_checks": {
+      "explicit_local_fragments": 131,
+      "external_references_syntax_only": 1915,
+      "local_references": 64,
+      "local_json_named_locators": 1
+    },
+    "asset_checks": {
+      "pillow_decoded_unique_assets": 114,
+      "header_checked_unique_assets": 114
+    },
+    "pillow_decoder_available": true,
+    "thumbnail_byte_budget": 524288,
+    "unassigned_source_or_context_image_ids": [
+      "LEG-IMG-GBASP-19",
+      "image_de_original_1",
+      "image_de_original_2",
+      "image_de_original_3",
+      "COMM-IMG-SATORU-BUILD",
+      "COMM-IMG-SATORU-FOLDER",
+      "COMM-IMG-SATORU-PATCH",
+      "COMM-IMG-SATORU-SAVES",
+      "COMM-IMG-SATORU-DISPLAY",
+      "COMM-IMG-SATORU-DESIGNS",
+      "COMM-IMG-SATORU-LANGUAGES",
+      "REF-001",
+      "CATIMG-DSGB-EZPASS2-OWNER"
+    ],
+    "errors": [],
+    "warnings": [],
+    "limitations": [
+      "A valid source URL/locator is not proof of the claim or an authenticated historical publication. External references are not requested.",
+      "Local Markdown fragments use explicit anchors/simple heading slugs, not a complete CommonMark/MkDocs parser; remote anchors and PDF page fragments are not verified.",
+      "Recorded permissions are checked for explicit grant/source/date metadata, not legal ownership or continuing authorization.",
+      "Dimensions/aspect ratio and hashes cannot establish photographic identity, chip markings, physical behavior or absence of content cropping; captions still need human review.",
+      "Without optional Pillow, decoder/ICC and GIF frame-count checks are unavailable; actual format/dimensions and file identities still use standard-library headers.",
+      "Typed entries can overlap on one unit and include capacities, components, bundles and cosmetics. Counts are not exhaustive electrical-revision totals.",
+      "This report does not test browser filtering, keyboard behavior, responsive layout, search, deployment, firmware writes or recovery."
+    ]
+  },
+  "asset_preservation": {
+    "prior_assets_checked": 114,
+    "originals": 38,
+    "thumbnails": 76,
+    "changed": 0,
+    "registry_files_changed": 0,
+    "method": "Read-only SHA256 and byte-length comparison. No generator, decoder, image transformation or site build run."
+  },
+  "new_documentary_evidence": {
+    "original_V_1_33": "Actual maker-linked one-loader ZIP; separate shell resource unrecovered. Original ZIP/member hashes independently matched; no implementation or execution.",
+    "retailer_Manager_2_0": "Winsunx ZIP manifest and two selected members CRC/hash checked; compiled client 2.0 versus stale PE 1.0.0.1. Retailer provenance is not untouched manufacturer first-release bytes.",
+    "Oxygen_for_Air": "Original developer release/README/changelog/NOTICE; beta firmware lanes, pending-save and Prepare requirements. No asset, prep tool, source build or physical test.",
+    "Junior_late_source_check": "21:18 UTC public branches/releases collections returned the same inspected main commit and no release entries; not universal source absence."
+  },
+  "local_reference_preview": {
+    "additional_source_photo_copies": 2,
+    "new_permission_backed_originals": 0,
+    "scope": "Requested local generated preview only; normal canonical image grants remain unchanged.",
+    "photos": [
+      {
+        "image_id": "LEG-IMG-DSDB-1242",
+        "meaning": "Reviewer-attributed Writer II, without readable underside/type proof.",
+        "upstream_reuse": "Unknown"
+      },
+      {
+        "image_id": "LEG-IMG-OPIUM-WRITER",
+        "meaning": "III-era writer-family context; exact Writer3 identification unresolved.",
+        "upstream_reuse": "Unknown"
+      }
+    ],
+    "original_pixels_unchanged": true,
+    "surfaces": [
+      "Homepage and hardware cards",
+      "Both accessory introductions and galleries",
+      "Enlargement/source metadata",
+      "Two-writer comparison"
+    ]
+  },
+  "rendered_review": {
+    "checked_on": "2026-12-30",
+    "environment": "Existing local 127.0.0.1:8000 site, ordinary in-app browser",
+    "desktop_viewport_width": 1281,
+    "desktop_client_width": 1266,
+    "phone_viewport_width": 390,
+    "phone_client_width": 375,
+    "search_queries": [
+      "Oxygen",
+      "ez5kernel070111.zip",
+      "ez3manager20.zip"
+    ],
+    "first_results_reached": [
+      "Resources/Community/Oxygen/#section-17100-oxygen-for-ez-flash-air",
+      "Docs/Firmware_Packages/#ez5kernel070111zip-observation-53bba918aae7",
+      "Docs/Firmware_Packages/#ez3manager20zip-observation-c6608ba67ea5"
+    ],
+    "screenshots_reviewed": [
+      "Oxygen desktop dark and phone dark/light",
+      "Oxygen installed firmware lanes and source filenames on phone",
+      "Oxygen settled section and save/stock handoff on phone",
+      "Both new package observation entries on phone",
+      "Writer2 reference introduction on desktop; prior phone check retained separately",
+      "Writer3 reference introduction and enlargement metadata on phone",
+      "Two distinct unchanged writer photographs in desktop comparison"
+    ],
+    "new_profile_table_widths_phone": [
+      351,
+      351
+    ],
+    "observed_document_overflow": false,
+    "observed_console_errors": 0,
+    "shortcut_observation": "Normal numbered shortcut and contents link reach their headings after native smooth scrolling settles. An immediate subsequent header interaction interrupted the initial observation; no navigation code change was required.",
+    "dark_mode_restored": true,
+    "viewport_override_reset": true,
+    "scope": "Selected-page source/readability/navigation observations; not full-site re-reading, printing, accessibility certification or physical device testing."
+  },
+  "website_build": {
+    "command": "python -B scripts/build_site.py",
+    "exit_code": 0,
+    "strict": true,
+    "built_html_files": 175,
+    "local_only": true,
+    "post_build_reference_helper": "Private local reference overlay; two unchanged source images and five generated HTML pages."
+  },
+  "independent_review": {
+    "actionable_issue": "Two Oxygen link labels called Air installation steps a version-check procedure. Both now explicitly say installation precautions.",
+    "other_findings": "No other actionable contradiction within reviewed V1.33/Oxygen/writer associations; separate asset check passed.",
+    "limits": "Retained original-source bodies/metadata and pixels reviewed; no new physical test or universal source review."
+  },
+  "limitations": [
+    "757 claim records are not 757 newly repeated source reviews in this pass.",
+    "87 manufacturer/history package acquisition observations are not 87 unique releases; the separate DSSMM ledger is excluded.",
+    "Exact Writer3 identity and freely reusable imagery remain unresolved; distinct local references do not establish distinct writer generations.",
+    "Physical update/recovery/downgrade matrices, Deluxe fitted SRAM and readable paired original-DE LX16 board views remain open.",
+    "No firmware write, historical application/driver execution, electrical measurement, commit, push or public deployment.",
+    "Earlier machine reports retain their historical counts and scope."
+  ]
+}

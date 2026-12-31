@@ -1,0 +1,24 @@
+{
+  "meaning": "Applicability of cartridge comparison fields to photographed passive shell accessories. Parent-cartridge capabilities are not properties of a plastic cover.",
+  "not_applicable_fields": ["native", "consoles", "cartridge_slot", "storage", "capacity", "filesystem", "psram", "nor", "sram", "fram", "save_memory", "rtc", "battery", "save_behavior", "save_backup_requirements", "save_location", "save_format", "states", "reset", "cheats", "rumble", "link", "expansion", "kernel", "firmware", "update_file", "repair"],
+  "accessories": [
+    {
+      "id": "omega-interchangeable-shells",
+      "type": "Passive replacement covers",
+      "fit": "Original OMEGA full-height GBA and short DS Lite-size shell configurations. This does not qualify original DE, BLUE, Air or every third-party shell.",
+      "sources": [{"url": "Resources/Data/Catalog/modern.json", "locator": "omega-interchangeable-shells: original manual and photographed full/short-cover source references"}]
+    },
+    {
+      "id": "omega-colored-shells",
+      "type": "Passive cosmetic covers",
+      "fit": "The photographed replacement-cover collection is identified for original OMEGA. Colors are cosmetic; they are not additional PCB revisions or a complete SKU inventory.",
+      "sources": [{"url": "Resources/Data/Catalog/modern.json", "locator": "omega-colored-shells: publisher's developer-supplied cover collection and original photo"}]
+    },
+    {
+      "id": "air-optional-colored-shells",
+      "type": "Passive cosmetic covers",
+      "fit": "The photographed red, blue and green replacement covers are for Air. Do not assume original OMEGA, original DE or BLUE fit from their similar appearance.",
+      "sources": [{"url": "Resources/Data/Catalog/modern.json", "locator": "air-optional-colored-shells: Air review's exact cartridge/box/optional-cover photograph"}]
+    }
+  ]
+}

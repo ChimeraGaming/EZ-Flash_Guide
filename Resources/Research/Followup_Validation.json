@@ -1,0 +1,189 @@
+{
+  "generated_at_utc": "2026-12-30T20:53:11+00:00",
+  "status": "passed",
+  "scope": "Further writer/firmware/hardware research checkpoint. Structural checks only; source support and original-browser observations are recorded separately in the linked research logs.",
+  "guide": {
+    "generated_at_utc": "2026-12-30T20:53:43+00:00",
+    "scope": "Active repository Markdown and model/firmware datasets; no technical source verification or hardware testing",
+    "counts": {
+      "markdown_files": 175,
+      "parsed_links": 13777,
+      "tables": 250,
+      "numbered_headings": 2094,
+      "models": 19,
+      "model_categories_evaluated": 893,
+      "model_datasets": {
+        "legacy": 8,
+        "modern": 4,
+        "ds_gb": 6,
+        "additional": 1
+      },
+      "firmware_datasets": {
+        "legacy": 8,
+        "modern": 4,
+        "ds_gb": 6,
+        "additional": 1
+      },
+      "errors": 0,
+      "warnings": 0
+    },
+    "errors": [],
+    "warnings": [],
+    "parser_limitations": [
+      "Parses ordinary inline links, images, reference links/definitions, autolinks, and quoted HTML href/src attributes; it is not a full CommonMark renderer.",
+      "Fenced code and inline code are ignored for links. Indented code blocks, HTML block parsing, Liquid templates, and dynamically generated links are not fully interpreted.",
+      "Fragments are checked for Markdown files using explicit HTML anchors and permissive GitHub/Python-Markdown heading slugs; PDF/image fragment semantics are not checked.",
+      "Tables are checked structurally; escaped pipes and pipes inside code spans are treated as cell content. Renderer-specific handling can differ.",
+      "Reachable links, a populated model category, and a reviewed date do not establish technical accuracy or completed hardware testing."
+    ]
+  },
+  "claims": {
+    "generated_at_utc": "2026-12-30T20:46:37+00:00",
+    "scope": "Claim JSON structure, unique IDs, standard evidence labels, source locators, dates and explicit access status",
+    "meaning": "A pass confirms record structure only. It does not verify a source, claim, hardware test, payload, licensing or completeness.",
+    "files": {
+      "community_and_visuals.json": 71,
+      "ds_gb.json": 173,
+      "legacy.json": 302,
+      "modern.json": 185,
+      "torii.json": 19
+    },
+    "claim_count": 750,
+    "classifications": {
+      "Officially Documented": 553,
+      "Independently Verified": 68,
+      "Community Reported": 114,
+      "Unknown": 12,
+      "Unverified": 3
+    },
+    "source_access": {
+      "accessed": 750
+    },
+    "index_only_records": [],
+    "errors": [],
+    "passed": true
+  },
+  "hardware": {
+    "generated_at_utc": "2026-12-30T20:46:40+00:00",
+    "scope": "Catalog inputs, canonical-summary preservation, generated relationships/paths, recorded source/grant metadata, local original identities and navigation thumbnails. No network, source-authenticity or hardware test.",
+    "counts": {
+      "family_inputs": {
+        "legacy": {
+          "models": 8,
+          "variants": 22,
+          "accessories": 3,
+          "timeline_events": 8
+        },
+        "modern": {
+          "models": 4,
+          "variants": 2,
+          "accessories": 3,
+          "timeline_events": 5
+        },
+        "ds_gb": {
+          "models": 6,
+          "variants": 18,
+          "accessories": 3,
+          "timeline_events": 4
+        },
+        "additional": {
+          "models": 1,
+          "variants": 0,
+          "accessories": 0,
+          "timeline_events": 0
+        }
+      },
+      "parent_products": 19,
+      "parent_accessories": 1,
+      "typed_entries": 42,
+      "typed_classes": {
+        "hardware_revision": 12,
+        "capacity_variant": 12,
+        "marketed_variant": 9,
+        "pcb_revision": 5,
+        "component_variant": 4
+      },
+      "additional_accessories": 9,
+      "source_image_records": 210,
+      "local_original_records": 38,
+      "package_acquisition_observations": 85,
+      "runtime_image_records_including_aliases": 51,
+      "runtime_json_bytes": 549864,
+      "hardware_markdown_files": 82,
+      "hardware_numeric_anchors": 454,
+      "consolidated_image_records": 248,
+      "timeline_entries": 36,
+      "generated_parent_accessories": 1
+    },
+    "pillow_decoder_available": true,
+    "generated_outputs_checked": true,
+    "errors": [],
+    "warnings": [],
+    "limitations": [
+      "A valid source URL/locator is not proof of the claim or an authenticated historical publication. External references are not requested.",
+      "Local Markdown fragments use explicit anchors/simple heading slugs, not a complete CommonMark/MkDocs parser; remote anchors and PDF page fragments are not verified.",
+      "Recorded permissions are checked for explicit grant/source/date metadata, not legal ownership or continuing authorization.",
+      "Dimensions/aspect ratio and hashes cannot establish photographic identity, chip markings, physical behavior or absence of content cropping; captions still need human review.",
+      "Without optional Pillow, decoder/ICC and GIF frame-count checks are unavailable; actual format/dimensions and file identities still use standard-library headers.",
+      "Typed entries can overlap on one unit and include capacities, components, bundles and cosmetics. Counts are not exhaustive electrical-revision totals.",
+      "This report does not test browser filtering, keyboard behavior, responsive layout, search, deployment, firmware writes or recovery."
+    ]
+  },
+  "limitations": [
+    "No physical hardware, electrical, firmware-transition, historical application or driver test.",
+    "750 source-access labels are record metadata, not 750 newly repeated source reviews in this pass.",
+    "38 existing local original-photo records remain unchanged; separate exact Writer2/Writer3 photographs are unresolved.",
+    "85 manufacturer/history acquisition observations are not 85 unique releases. Separate community package ledgers are not silently merged into this count.",
+    "Earlier machine reports retain their historical checkpoint counts."
+  ],
+  "rendered_review": {
+    "checked_on": "2026-12-30",
+    "environment": "Existing local site at 127.0.0.1:8000 via ordinary in-app browser",
+    "desktop_viewport_width": 1281,
+    "phone_viewport_width": 390,
+    "phone_client_width": 375,
+    "observed_search_queries": [
+      "YoshKoz",
+      "ez5190ob11.zip"
+    ],
+    "search_destinations_reached": [
+      "Resources/Community/EZFlash_II_USB_Flasher/#section-17000-ez-flash-ii-usb-flasher-by-yoshkoz",
+      "Docs/Firmware_Packages/#ez5190ob11zip-observation-e695ac7faec0"
+    ],
+    "screenshots_reviewed": [
+      "Homepage and writer cards",
+      "New USB Flasher profile, desktop dark and phone dark/light",
+      "DS Style BLUE qualifications on phone",
+      "IV component note on phone",
+      "New package fingerprint entry on phone",
+      "Firmware overview on desktop"
+    ],
+    "additional_phone_geometry_checks": [
+      "I/II current download note",
+      "V firmware history",
+      "Firmware overview"
+    ],
+    "new_profile_table_widths": [
+      351,
+      351
+    ],
+    "observed_document_overflow": false,
+    "observed_console_errors": 0,
+    "viewport_override_reset": true,
+    "dark_mode_restored": true,
+    "scope": "Selected rendered/readability and search-navigation observations. No claim of full-site re-reading, accessibility certification, printing review, all-browser coverage or physical firmware/hardware testing."
+  },
+  "asset_preservation": {
+    "compared_to": "Prior expanded-photo checkpoint",
+    "fingerprints_compared": 114,
+    "changed": 0,
+    "new_assets": 0,
+    "meaning": "38 unchanged original images plus their prior navigation renditions. Exact-generation Writer2/Writer3 replacements remain unresolved."
+  },
+  "website_build": {
+    "command": "python -B scripts/build_site.py",
+    "exit_code": 0,
+    "strict": true,
+    "local_only": true
+  }
+}

@@ -1,49 +1,23 @@
-# EZ-Flash Docs Index 
+<a id="0410"></a>
+# [0410] Core documentation directory
 
-This folder contains technical documentation, setup instructions, file system details, and support references used across all EZ-Flash models.
+[Return to Index](../README.md) | [Previous Section](../Models/README.md) | [Next Section](Setup.md)
 
-Use these pages to understand how to configure, manage, and customize your flashcart experience.
+Applicable models: each linked guide states its scope. Sources: linked canonical guides and their model-specific references. Reviewed 2026-12-29.
 
----
+| Topic | Canonical guide |
+| --- | --- |
+| First use and verification | [0400 Setup](Setup.md) |
+| Firmware/kernel/version directory | [0500 Firmware](Firmware.md) |
+| Recorded packages, filenames and fingerprints | [0530 Package index](Firmware_Packages.md) |
+| Filesystems, cards, directories | [0600 Storage](Directory_Structure.md) |
+| Save timing, formats, backup/restore | [0700 Saves](Save.md) |
+| Native games, emulation, links, addons | [0800 Gameplay](Gameplay.md) |
+| Homebrew | [0810 Homebrew](Homebrew.md) |
+| Themes and thumbnails | [1000 Appearance](Theme_Files.md) |
+| Tools and utilities | [1100 Software](Recommended_Tools.md) |
+| Technical terminology | [1400 Glossary](Glossary.md) |
+| Junior development resources | [0830 Junior resources](EZ_Flash_Jr_Resources/README.md) |
+| Comparative charts | [0300 Comparisons](Comparisons.md) |
 
-## General Setup & Structure
-
-- [Setup Guide](https://github.com/ChimeraGaming/EZ-Flash_Guide/blob/main/Docs/Setup.md)  
-  Step-by-step instructions for preparing your microSD, loading firmware, and installing ROMs.
-
-- [Directory Structure](https://github.com/ChimeraGaming/EZ-Flash_Guide/blob/main/Docs/Directory_Structure.md)  
-  Learn where to place saves, themes, cheats, and how the folders should be organized.
-
----
-
-## Save Types & Themes
-
-- [Save Types & Behavior](https://github.com/ChimeraGaming/EZ-Flash_Guide/blob/main/Docs/Save.md)  
-  Explains FRAM, SRAM, 128K Flash saves, auto-backup behavior, and potential risks.
-
-- [Theme File Guide](https://github.com/ChimeraGaming/EZ-Flash_Guide/blob/main/Docs/Theme_Files.md)  
-  Customize your flashcart appearance using `.skn` theme files and color sets.
-
----
-
-## Homebrew & Tools
-
-- [Recommended Tools](https://github.com/ChimeraGaming/EZ-Flash_Guide/blob/main/Docs/Recommended_Tools.md)  
-  A curated list of community-recommended apps and utilities for patching, converting, and flashing.
-
-- [Homebrew Guide](https://github.com/ChimeraGaming/EZ-Flash_Guide/blob/main/Docs/Homebrew.md)  
-  How to run homebrew software on GBA, DS, and hybrid carts like Parallel.
-
----
-
-## EZ-Flash Jr Resources
-
-- [EZ-Flash Jr: Resource Directory](https://github.com/ChimeraGaming/EZ-Flash_Guide/tree/main/Docs/EZ_Flash_Jr_Resources)  
-  Includes special tools, patchers, and save managers specific to the **EZ-Flash Junior**.
-
----
-
-## Return to:
-
-- [Main Guide README](https://github.com/ChimeraGaming/EZ-Flash_Guide/blob/main/README.md)  
-- [EZ-Flash Models Overview](https://github.com/ChimeraGaming/EZ-Flash_Guide/tree/main/Models)
+Related: [tutorials](../Tutorials/README.md), [community projects](../Resources/Community/README.md), [research coverage](../Resources/Research/Coverage.md).

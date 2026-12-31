@@ -1,943 +1,142 @@
-# EZ-Flash III Software, OS, and Loader History
+<a id="51100"></a>
+# [51100] EZ-Flash III manager, OS and DS loader
 
-## Current Preserved Version
+Applicable Models: identified EZ-Flash III capacity/PCB revisions. The 3-in-1 expansion is different hardware.
 
-- PC software: EZ3Manager 2.22
-- Update method: EZ3Manager with the EZ-Writer II
-- Standalone kernel file: None
-- Standalone firmware installer: None
-- GBA operating system: Written to the cartridge through EZ3Manager
-- Nintendo DS loader: `ndsloader.bin`
-- Operating system requirement: Legacy 32-bit Windows
+[Return to Index](../../../README.md#0000) | [Previous Section: I/II Software](2001_EZ-Flash_Advance.md) | [Next Section: IV Software](2005_EZ-Flash_IV.md) | [Related Guides: Model Reference](../2005_EZ-Flash_III.md)
 
-[Official EZ3Manager Download](https://www.ezflash.cn/download/)
+EZ3Manager runs on the PC. EZ3 OS runs on the cartridge. The USB driver communicates with the writer, while package-specific DS loader files such as `sysbin/loader_NDS.bin` supply historical DS-mode code. These are separately versioned components. A PC manager version is not a firmware version.
 
-[Official EZ3Manager Source Code](https://github.com/ez-flash/ez3manage)
+<a id="51101"></a>
+## [51101] Version and download directory
 
-EZ3Manager 2.22 is the final version currently distributed through the official EZ-FLASH legacy download page.
+The original histories are being rebuilt from manufacturer-host package captures, their internal documents, original source, separately identified retailer distributions and dated independent reports. Dates below are explicitly **capture/availability bounds** unless stated otherwise. Repeated or stale version fields inside binaries do not establish an original release date.
 
-The EZ-Flash III does not use a removable-storage kernel file such as `ezfla_up.bin` or `ezkernel.bin`. Its software, operating system, loaders, patches, and cartridge data are managed through EZ3Manager and the EZ-Writer II.
+The [original manufacturer news index captured 2005-11-06](http://web.archive.org/web/20051106005603id_/http://www.ezflash.cn:80/newse.asp) explicitly prints announcement dates for 2.01 through 2.08. Those dates are now distinguished from later community posts. Individual article text and original payloads are still missing for several entries; a dated index supplies chronology, not a complete changelog.
 
----
+For 2.06, the [Chinese index captured 2005-09-01](http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp) prints **2005-08-23 16:30:40** beside the actual `shownewsc.asp?id=83` link. The English index separately prints **2005-08-23 16:28:39** for article 82. These are localized index timestamps, with no timezone assigned. The Chinese link also appears in the [manufacturer download-page sidebar captured 2005-08-28](http://web.archive.org/web/20050828162531id_/http://www.ezflash.cn:80/downloadc.asp); that page supplies no direct 2.06 package href. Full English/Chinese notices and original container bytes remain unrecovered. [Source and access limits](../../../Resources/Research/Legacy_Research_Log.md#16349).
 
-## Terminology
-
-The EZ-Flash III software is divided into several components.
-
-### EZ3Manager
-
-The Windows application used to:
-
-- Detect the EZ-Writer II
-- Detect the EZ-Flash III cartridge
-- Format cartridge storage
-- Write games to NAND and NOR
-- Manage save files
-- Apply game patches
-- Install or repair the cartridge operating system
-- Configure GBA and Nintendo DS functions
-- Update XCODE compatibility data
-- Install skins and system resources
-
-### EZ3 OS
-
-The menu and operating system stored in a dedicated area of the cartridge.
-
-It provides:
-
-- GBA game browsing
-- NAND library management
-- NAND-to-PSRAM loading
-- NAND-to-NOR copying
-- Save management
-- Real-time save functions
-- Cheat functions
-- Settings
-- Text and utility tools
-- Skin support
-- Cartridge maintenance functions
-
-The EZ3 OS version is separate from the EZ3Manager version.
-
-### `ndsloader.bin`
-
-The Nintendo DS-mode loader used by compatible Nintendo DS configurations.
-
-It is separate from the standard GBA menu and is included in later EZ3Manager packages.
-
-### USB Driver
-
-The Windows USB driver used to communicate with the EZ-Writer II.
-
-The USB driver version is separate from:
-
-- The EZ3Manager version
-- The EZ3 OS version
-- The Nintendo DS loader version
-
----
-
-## Confirmed Version History
-
-Only releases confirmed through an official download, preserved package, contemporary report, archived release discussion, or historical publication are included.
-
-| EZ3Manager | Status | Confirmed Information |
+| Manager/package | Evidence | Components, changes and remaining qualification |
 | --- | --- | --- |
-| 2.02 | Historical | Confirmed through contemporary EZ-Flash III support discussions. A complete changelog has not been preserved. |
-| 2.03 | Historical | Added full backup of the cartridge's save directory to the computer and updated the XCODE and ROM-name databases. |
-| 2.06 | Historical | Confirmed release from September 2005. A complete changelog has not been preserved. |
-| 2.08 | Preserved GBA-focused release | Final confirmed release before Nintendo DS mode was introduced. Commonly recommended when only GBA functionality is required. |
-| 2.09 Beta 1 | Historical beta | Early Nintendo DS compatibility release distributed through the official EZ-FLASH website. Included drivers for multiple EZ-Writer revisions. |
-| 2.10 | Historical | Confirmed release distributed with EZ-Writer II and EZ-Flash III driver files. A complete changelog has not been preserved. |
-| 2.20 | Historical late release | Included Nintendo DS functions, USB drivers, NAND and NOR management, and support for writing the Nintendo DS loader. |
-| 2.21 | Historical late release | Documented with EZ3 OS 1.68 and USB Driver 1.54. |
-| 2.22 | Final official preserved release | Final official release. Distributed with an updated `ndsloader.bin`. |
-
-### Unconfirmed Version Numbers
-
-Additional releases may have existed, but sufficiently reliable evidence has not been located for:
-
-- Versions before 2.02
-- Versions 2.04 and 2.05
-- Version 2.07
-- Versions 2.11 through 2.19
-
-A missing version number does not prove that the release never existed.
-
-Do not add undocumented versions or assign changes to a specific release unless an original package, release announcement, screenshot, or reliable contemporary reference is found.
-
----
-
-## EZ3Manager 2.02
-
-EZ3Manager 2.02 is the earliest currently confirmed release in this guide.
-
-It is documented through contemporary EZ-Flash III troubleshooting and support discussions.
-
-A complete release package or official changelog has not been preserved in a verifiable public archive.
-
-Do not assign specific new features to EZ3Manager 2.02 without additional documentation.
-
----
-
-## EZ3Manager 2.03
-
-EZ3Manager 2.03 was released during the active development period of the EZ-Flash III.
-
-### Documented Changes
-
-- Added the ability to back up the entire cartridge save directory
-- Stored the backup in the EZ3Manager installation's `Saver` directory
-- Updated the XCODE compatibility database
-- Updated the ROM-name database
-
-The save-directory backup feature made it easier to preserve all cartridge saves before formatting, repairing, or reorganizing the EZ-Flash III.
-
-The surviving changelog does not identify the exact XCODE or ROM-name database revisions included with the release.
-
----
-
-## EZ3Manager 2.06
-
-EZ3Manager 2.06 is a confirmed release from September 2005.
-
-A complete official changelog has not been preserved.
-
-The release belongs to the later GBA-focused development period before Nintendo DS mode became a standard part of EZ3Manager.
-
-Specific compatibility fixes should not be attributed to 2.06 without an original release note or package documentation.
-
----
-
-## EZ3Manager 2.08
-
-EZ3Manager 2.08 is the final confirmed version before Nintendo DS mode was added.
-
-It remains useful for owners who only need GBA functionality.
-
-### Community-Reported Advantages
-
-Compared with the later Nintendo DS-enabled releases, EZ3Manager 2.08 is commonly described as:
-
-- Faster during some cartridge operations
-- More reliable for GBA-only use
-- Less complicated to configure
-- Free from the later Nintendo DS loader functions
-
-These are community observations rather than an official EZ-FLASH changelog.
-
-Use EZ3Manager 2.08 when:
-
-- Only GBA games are required
-- Nintendo DS loading is not needed
-- EZ3Manager 2.22 repeatedly freezes
-- Later loader files cause problems
-- A simpler GBA-focused installation is preferred
-
-EZ3Manager 2.08 remains preserved through community archives.
-
----
-
-## EZ3Manager 2.09 Beta 1
-
-EZ3Manager 2.09 Beta 1 was distributed through the official EZ-FLASH website in late 2005 and early 2006.
-
-It was an experimental release associated with early Nintendo DS compatibility.
-
-### Confirmed Package Behavior
-
-The package included drivers for multiple writer revisions, including files associated with:
-
-- EZ-Writer
-- EZ-Writer II
-- EZ-Writer III
-- EZ-Flash II
-- EZ-Flash III
-
-Some users had to remove the EZ-Writer II-specific driver files before Windows would correctly install the EZ-Flash III writer driver.
-
-### Driver Warning
-
-Do not randomly delete driver files from an archived package.
-
-Different writer revisions require different files, and advice written for one specific setup may not apply to another.
-
-Use a clean driver package and select the correct cartridge mode through `EZ_Mode.exe`.
-
-Because 2.09 was a beta:
-
-- Nintendo DS compatibility was incomplete
-- Driver installation could be confusing
-- Some games required additional patches
-- Save support was incomplete for some Nintendo DS titles
-- Loader behavior could vary between console revisions
-
-EZ3Manager 2.08 is generally the safer choice for GBA-only use.
-
----
-
-## EZ3Manager 2.10
-
-EZ3Manager 2.10 is confirmed through contemporary use with EZ-Flash II and EZ-Flash III writer hardware.
-
-The package contained multiple driver files, including:
-
-`ezwinit2.sys`
-
-This file was associated with EZ-Writer II operation.
-
-A complete official changelog has not been preserved.
-
-### Driver Compatibility
-
-EZ3Manager packages sometimes supported more than one EZ-Flash product or writer revision.
-
-Installing the wrong driver could cause:
-
-- Writer not detected
-- Cartridge not detected
-- Repeated USB reconnection
-- Incorrect cartridge capacity
-- EZ3Manager remaining on initialization
-- Writer indicator continuously flashing
-- Windows repeatedly requesting another driver file
-
-Use `EZ_Mode.exe` to select the correct device mode before starting EZ3Manager.
-
----
-
-## EZ3Manager 2.20
-
-EZ3Manager 2.20 is a confirmed late release from 2006.
-
-It was widely distributed with the EZ-Writer USB drivers and included Nintendo DS-mode functionality.
-
-### Confirmed Functions
-
-- GBA game management
-- Nintendo DS loader installation
-- NAND library management
-- 256Mbit NOR management
-- Save management
-- Cartridge formatting
-- USB writer drivers
-- EZ3 OS installation and repair
-- PassMe and PassMe 2 configuration
-- Loader replacement through the `SYSBIN` directory
-
-### Memory Tabs
-
-EZ3Manager 2.20 displays separate cartridge areas.
-
-| Area | Purpose |
-| --- | --- |
-| 256 NOR | Persistent NOR storage, loaders, and directly executable games |
-| NAND | Main long-term game and file library |
-
-Nintendo DS configurations sometimes required writing a modified loader to the firmware area and storing the normal Nintendo DS loader in NOR.
-
-These procedures were configuration-specific and should not be followed unless the required loader files and boot hardware are available.
-
----
-
-## EZ3Manager 2.21
-
-EZ3Manager 2.21 is documented with the following component versions:
-
-- EZ3Manager: 2.21
-- EZ3 OS: 1.68
-- USB Driver: 1.54
-
-These are separate version numbers.
-
-Do not combine them into a single version such as `2.21.1.68`.
-
-A complete EZ3Manager 2.21 changelog has not been preserved.
-
-The version is useful as evidence that EZ3Manager, the cartridge OS, and the USB driver were updated independently.
-
----
-
-## EZ3Manager 2.22
-
-EZ3Manager 2.22 is the final official version currently available from EZ-FLASH.
-
-### Confirmed Release Information
-
-The original release archive contained:
-
-- EZ3Manager 2.22
-- An updated `ndsloader.bin`
-
-The developer noted that a more complete manager update would be prepared later, but no later official version is currently preserved.
-
-### Included Components
-
-The surviving EZ3Manager source and package structure include:
-
-- GBA and Nintendo DS loading resources
-- USB communication code
-- NAND and NOR management
-- Save reading and writing tools
-- Cheat data
-- XCODE patching data
-- Skin resources
-- Language resources
-- EZ3 OS installation files
-- Nintendo DS loader files
-- Cartridge erase, verify, and recovery functions
-
-### Recommended Use
-
-Use EZ3Manager 2.22 when:
-
-- Nintendo DS loader support is required
-- The latest preserved compatibility resources are wanted
-- A cartridge requires the final official manager
-- Earlier versions cannot identify the cartridge correctly
-
-Use EZ3Manager 2.08 when:
-
-- Only GBA games are needed
-- The later Nintendo DS functionality is unnecessary
-- 2.22 repeatedly freezes or performs poorly
-
----
-
-## Version Relationships
-
-EZ3Manager releases can contain several independently versioned components.
-
-| Component | Example Version | Purpose |
+| Early beta 1, datecode 0916 | [Manufacturer announcement, 2004-09-20](http://web.archive.org/web/20041012100639/http://www.ezflash.cn:80/shownewse.asp?id=33) | First recovered named beta announcement; manual still being written. 0916 is the source's datecode, not an inferred announcement day |
+| Early beta 2, datecode 0930 | [Manufacturer announcement, 2004-09-30](http://web.archive.org/web/20041012101522/http://www.ezflash.cn:80/shownewse.asp?id=35) | Loader rewrite required; adds multi-save through L in the then-current shell and text-reader bookmarks. These beta controls are historical, distinct from later manual instructions |
+| Early beta 3 | [Manufacturer announcement, 2004-10-20](http://web.archive.org/web/20041021105542/http://www.ezflash.cn:80/shownewse.asp?id=37) | File/name/delete/reset/cheat/text-viewer fixes; driver 1.02; loader rewrite; original filename `EZ3b3_1020.rar` observed. Payload not retrieved |
+| 1.0 | [Manufacturer announcement, 2004-11-09](http://web.archive.org/web/20041116113621/http://www.ezflash.cn:80/shownewse.asp?id=43) | Driver 1.020 Win 98 fresh-install fix, revised loader, QuickStart and translation corrections; note says beta 3 users need not reinstall the driver |
+| v1-labeled package | [Original archive](http://web.archive.org/web/20060108201143/http://www.ezflash.cn:80/zip/ez3managerv1.zip) | `EZ3Manager.exe`, `Sysbin/loader.bin`, writer2 driver, QuickStart material; exact original version/day unresolved |
+| 1.01 | [Manufacturer announcement, 2004-11-23](http://web.archive.org/web/20041124173806/http://www.ezflash.cn:80/shownewse.asp?id=47) | ROM compatibility, warning for games over 128 Mbit in EZ-DISK, A/L+A reset choices, text/HTML and viewer fixes; loader rewrite. Do not interpret the warning as 32 MiB PSRAM |
+| 1.02 | [Manufacturer announcement, 2004-12-17](http://web.archive.org/web/20050204083041id_/http://www.ezflash.cn:80/shownewse.asp?id=51); [original archive](http://web.archive.org/web/20051226183244/http://www.ezflash.cn:80/zip/ez3managerv102.zip) | Announcement and package readme agree on cheat display/input, online update, game 0432 display and PC time-display fixes |
+| 1.10 | [Archived community distribution index](http://web.archive.org/web/20070501191229/http://ezflash.sosuke.com:80/about13.html) | Separately named older package; exact original day and complete changes not recovered |
+| 2.0 | [Manufacturer announcement, 2005-02-04](http://web.archive.org/web/20050204153610id_/http://www.ezflash.cn:80/shownewse.asp?id=57); [retailer ZIP captured 2005-11-08](http://web.archive.org/web/20051108220803id_/http://www.winsunx.com:80/GBABACKUP/ez3manager20.zip) | Introduces optional Instant Save; L+R+Select+B saves, L+R+Select+A loads. Manufacturer explicitly says compatibility is incomplete and depends on XCODE. Separate retailer archive has compiled 2.0 labels and stale PE 1.0.0.1; it does not authenticate untouched first-release bytes |
+| 2.01 | [Original Chinese article, 2005-02-28](http://web.archive.org/web/20050305233122id_/http://www.ezflash.cn:80/shownewsc.asp?id=58); independent same-day reports | Manufacturer explicitly fixes skin-related problems; original package link `ez3manager201.zip` observed, payload not yet retrieved |
+| 2.02 | [Original Chinese article, 2005-03-02](http://web.archive.org/web/20050305234616id_/http://www.ezflash.cn:80/shownewsc.asp?id=60); independent same-day reports | Manufacturer explicitly fixes 2.01 cheats not working; original `ez3manager202.zip` link observed. Stale About-resource fields alone would not establish this release |
+| 2.03 | [Original Chinese article, 2005-04-01](http://web.archive.org/web/20050404125322id_/http://www.ezflash.cn:80/shownewsc.asp?id=64); [same-day community reports](http://web.archive.org/web/20071012222353/http://ezflash.sosuke.com/about13-0-asc-15.html) | Automatic loader detection/update, whole Saver-folder backup into PC EZManager/Saver, XCODE/ROM-name updates and EZPDA filesystem fix. Slade separately reports backup crashing; manufacturer feature description is not a guaranteed successful export |
+| 2.04 | Manufacturer index: 2005-07-14; [same-day discussion](http://web.archive.org/web/20071011131805/http://ezflash.sosuke.com/about235.html) | NAND-to-256 Mbit NOR transfer and Explorer batch-writing reported; community archive includes edited English.ini. Original manufacturer changelog/payload still missing |
+| 2.05 | Manufacturer index: 2005-07-18; [original-host ZIP captured 2006-01-13](http://web.archive.org/web/20060113153042/http://www.ezflash.cn:80/zip/ez3manager205.zip) | English manual, manager, `sysbin/loader.bin` and writer2 drivers; window caption 2.05, stale PE 2.0.0.2. Original change list still missing |
+| 2.06 | Manufacturer indices: 2005-08-23, English 16:28:39 / Chinese 16:30:40; [independent same-day announcement](http://web.archive.org/web/20071012222353/http://ezflash.sosuke.com/about13-0-asc-15.html) | Reported NAND-access fixes and matching skin base. Baseline September date is superseded by dated manufacturer indices; full English article 82 / Chinese article 83 and original payload remain unrecovered |
+| 2.07 | Manufacturer index: 2005-10-08; [community post 2005-10-14](http://web.archive.org/web/20071012221743/http://ezflash.sosuke.com/about13-0-asc-30.html) | New October 2005 hardware support reported; explicitly not the anticipated commercial DS-loading branch. Exact original package changes unresolved |
+| 2.08 | Manufacturer index: 2005-10-28; [same-day community post](http://web.archive.org/web/20071012221743/http://ezflash.sosuke.com/about13-0-asc-30.html); [original-host RAR](http://web.archive.org/web/20060623102354/http://www.ezflash.cn:80/zip/ez3manager208.rar) | Integrated writer drivers/EZ_MODE reported; actual manifest `sysbin/loader.bin`, `loader.sav`, mode tool/drivers. Individual announcement content and universal writer qualification remain unresolved |
+| 2.09 evaluation/Test | [Manufacturer article, 2005-11-23](http://web.archive.org/web/20060222131446id_/http://www.ezflash.cn:80/en/article.asp?id=17) | Adds DS loading; explicitly warns incomplete SMS will lose the current save when changing games. Do not use this evaluation release for important data |
+| 2.09 Beta 2 | [Archived community distribution index](http://web.archive.org/web/20070501191229/http://ezflash.sosuke.com:80/about13.html) | Separately named package; original day, binary and complete changes not recovered |
+| 2.09 Beta 1 | [Manufacturer article, 2005-11-25](http://web.archive.org/web/20060222131449id_/http://www.ezflash.cn:80/en/article.asp?id=18) | Adds basic one-save backup to EZ-DISK, addressing evaluation's incomplete save handling; historical DS compatibility warnings remain package-specific |
+| 2.09 Beta 3 | [Manufacturer article, 2005-12-31](http://web.archive.org/web/20060222131531id_/http://www.ezflash.cn:80/en/article.asp?id=24); [original-host ZIP](http://web.archive.org/web/20060116050846/http://www.ezflash.cn:80/zip/ez3manager209beta3.zip) | Additional DS compatibility; actual manifest separates `loader_GBA.bin` and `loader_NDS.bin` |
+| 2.09 Beta 4 | [Manufacturer article, 2006-01-24](http://web.archive.org/web/20060222131541id_/http://www.ezflash.cn:80/en/article.asp?id=26); [original-host RAR](http://web.archive.org/web/20060209001557/http://www.ezflash.cn:80/zip/ez3manager209beta4.rar); [community English patch](http://web.archive.org/web/20071011110021/http://ezflash.sosuke.com/about523.html) | Stability/compatibility and writer-mode instructions. Slade's later display-string patch is a community correction, not a new stock kernel |
+| 2.09 fix | [Original-host RAR captured 2006-03-09](http://web.archive.org/web/20060309224916/http://www.ezflash.cn:80/zip/ez3manager209fix.rar) | Manifest contains only `EZManager.exe`; do not present it as a complete driver/loader package |
+| 2.09 final | [Manufacturer article, 2006-02-20](http://web.archive.org/web/20060616130037id_/http://www.ezflash.cn:80/en/article.asp?id=27) | DS homebrew in 256 Mbit NOR and corrupted-SRAM black-screen fix. Original recovery utility linked, but revision safety/destructiveness still unqualified |
+| 2.09 revised | [Manufacturer article, 2006-03-14](http://web.archive.org/web/20060616130122id_/http://www.ezflash.cn:80/en/article.asp?id=29); [retrieved ZIP captured 2006-05-14](http://web.archive.org/web/20060514204957/http://www.ezflash.cn:80/zip/ez3manager209.zip) | 4/8 Gbit issue fixed; loader rewrite required. Both February final and March revision use the same mutable `ez3manager209.zip` URL, so May capture cannot authenticate untouched February bytes |
+| 2.09 New / AA | [Community index](http://web.archive.org/web/20070501191229/http://ezflash.sosuke.com:80/about13.html); [March 2006 loader reports](http://web.archive.org/web/20071012221743/http://ezflash.sosuke.com/about13-0-asc-30.html) | Named variants exist; reports disagree about GBA loader 1.28/1.26 pairing. Do not infer a universal pairing or install one solely by an AA filename |
+| 2.10 | [Manufacturer article, 2006-04-06](http://web.archive.org/web/20060709072546/http://www.ezflash.cn:80/en/article.asp?id=32); [original-host ZIP](http://web.archive.org/web/20060424124817/http://www.ezflash.cn:80/zip/ez3manager210.zip) | Hynix flash fix, DS-mode GBA border/flicker change, EZ-DISK stability and updated writer-driver requirements. Actual UI 2.10/NDS OS 1.04; stale PE 2.0.9.0 |
+| 2.20 | [Manufacturer article, 2006-05-09](http://web.archive.org/web/20060709072622id_/http://www.ezflash.cn:80/en/article.asp?id=37); [original-host RAR](http://web.archive.org/web/20060615194703/http://www.ezflash.cn:80/zip/ez3manager220.rar) | Adds sector scanning/bad-sector marking during format. This is a destructive-format feature, not permission to format before exporting saves |
+| 2.21 | [Directly recovered March 4, 2008 report](http://web.archive.org/web/20140917172605/http://gbatemp.net/threads/ez-flash-3-my-first-24-hours.77208/) | Marco 75 identifies a 4 Gbit EZ395 2005.12 board and retailer package `ez3manager221_fix.rar`, reporting title bar OS 1.68 / driver 1.54; this is an exact attributed configuration, not every 2.21 package |
+| 2.22 | [Contemporary October 25, 2006 announcement](http://web.archive.org/web/20140917124039/http://gbatemp.net/threads/ez3-manager-2-22.38498/); [original discussion](http://web.archive.org/web/20071015022445/http://ezflash.sosuke.com:80/about2675.html); [manufacturer 2008 directory](http://web.archive.org/web/20080829064611/http://www.ezflash.cn:80/software.htm), [2016 directory](http://web.archive.org/web/20161106144955/http://www.ezflash.cn:80/download/), [retrieved original-host package](http://web.archive.org/web/20110605040242/http://www.ezflash.cn/zip/ez3manager222.rar) | Availability by October 25 and official later entry verified. Manufacturer update and community-complete repacks with translated resources/XCODE must be distinguished; original release day/full changelog remain unqualified |
+
+A separate [Arthur van Dijk community reply, May 21, 2008](http://web.archive.org/web/20080625144935id_/http://ezflash.sosuke.com:80/viewtopic.php?f=7&t=12386) links `EZMan221.rar` and describes EZ-Manager 2.21 with loader 1.68 for a 4 Gbit context, including his Windows-XP-skinned loader, updated language files and Dutch support. This is an author-described community repack, not a recovered manufacturer release or an authenticated copy of Marco75's retailer `ez3manager221_fix.rar`. Only the post and actual href were inspected; archive bytes, members, embedded versions and equivalence to other 2.21 packages remain unverified. The source does not establish a safe recovery/update procedure or universal 4 Gbit pairing. Documentary follow-up checked **2026-12-31**.
+
+The [Winsunx download listing captured **2005-08-31**](http://web.archive.org/web/20050831080954id_/http://www.winsunx.com:80/indexgbabackuptools.php?mod=download) exposes the actual `GBABACKUP/ez3manager20.zip` href. The [retailer ZIP captured **2005-11-08**](http://web.archive.org/web/20051108220803id_/http://www.winsunx.com:80/GBABACKUP/ez3manager20.zip) is **3,914,023 bytes**, SHA256 `a2df05f8bebaf3591188ce62bfa9903f63be096765daceea711c6b826cd922bf`; its received-body SHA1 matches the returned archive-index digest. Its 1,778 entries comprise 1,773 files and five directories, including 1,752 `.cht` files, `driver_writr2`, `EZManager.exe` and `sysbin/loader.bin`; no README/MHT member is listed. Only the EXE and loader were read and ZIP-CRC checked, not the remaining payload.
+
+The **593,920-byte** EXE contains compiled `EZManager 2.0` labels, while its static PE file/product version resources remain **1.0.0.1**. The **4,066,400-byte** loader's public OS version was not established. Their ZIP DOS timestamps are **2005-02-05 09:48:50** and **2005-02-03 13:19:42**, respectively, with timezone Unknown. These are not release dates; the separate manufacturer announcement is dated February 4. This is a retailer distribution, not authenticated untouched maker bytes, a running-software test or universal hardware qualification. It adds one later acquisition observation without changing the earlier 31-package audit's historical scope. It does not recover 2.06 or 2.21. [Full hashes, source route and inspection limits](../../../Resources/Research/Legacy_Research_Log.md#16353).
+
+The recovered 2.22 archive is `ez3manager222.rar`, SHA-256 `c3cc900dd9d65fc60b0aa84d4146d528af9320fc77c2f859f8dc7b8195398daa`. Its main program is `New_EZManage.exe`; loaders are `sysbin/loader_GBA.bin` and `sysbin/loader_NDS.bin`. The earlier generic `ndsloader.bin` filename must not replace actual package names. No operation should rename/load one model's binary solely to match an old guide.
+
+The [package ledger](../../../Resources/Research/Claims/legacy_packages.json) records original URLs, actual capture timestamps, hashes, selected members and static version observations. The earlier Windows tar filter limit was resolved with installed 7-Zip on December 30. The initial extraction audit rechecked all **31** archive records and successfully extracted selected documents, PE resources and loader metadata from **30**; the remaining PDA archive was initially listed without selected metadata extraction. CRC validation covers extracted selected members, not every unselected file. No version/day is inferred solely from a numeric filename.
+
+A later manifest and narrow header review classifies [the captured EZPDA archive](http://web.archive.org/web/20180905201054/http://www.ezflash.cn/zip/ez3pda_src.zip) as a **source/project bundle containing cached build artifacts**, including 25 object files and one AXF member. Its leading `main.cpp` comments identify Source of EZ3Loader and credit USTC Inc. Only identification comments and narrow version labels were inspected in that follow-up; compiled-artifact contents and implementation were not analyzed. This does not authenticate SDK 1.1 or establish a mapping to a particular retail OS.
+
+Actual extracted members now supply a **captured-package component comparison**. The second column is client text; the third is a literal string in `sysbin/loader_NDS.bin`. Neither is a booted runtime observation. Captured files may differ from untouched first releases, especially at the mutable 2.09 URL.
+
+| Captured package | Client's compiled version text | Actual bundled NDS-loader label |
 | --- | --- | --- |
-| EZ3Manager | 2.21 | Windows cartridge-management application |
-| EZ3 OS | 1.68 | GBA menu and operating system stored on the cartridge |
-| USB Driver | 1.54 | Windows communication driver for the EZ-Writer II |
-| `ndsloader.bin` | Not normally shown | Nintendo DS-mode loader |
-| XCODE | Date or game-number revision | Game patching and compatibility database |
-| ROM-name list | Date or game-number revision | Game identification database |
+| [2.09 Beta3](http://web.archive.org/web/20060116050846/http://www.ezflash.cn:80/zip/ez3manager209beta3.zip) | Beta3 / NDS OS 0.95 | `V0.95` |
+| [2.09 Beta4](http://web.archive.org/web/20060209001557/http://www.ezflash.cn:80/zip/ez3manager209beta4.rar) | Beta4 / NDS OS 1.0; About still Beta3 | `V1.00` |
+| [2.09 ZIP captured May 2006](http://web.archive.org/web/20060514204957/http://www.ezflash.cn:80/zip/ez3manager209.zip) | 2.09 / NDS OS 1.02 | `V1.03` |
+| [2.10](http://web.archive.org/web/20060424124817/http://www.ezflash.cn:80/zip/ez3manager210.zip) | 2.10 / NDS OS 1.04 | `V1.04` |
+| [2.20](http://web.archive.org/web/20060615194703/http://www.ezflash.cn:80/zip/ez3manager220.rar) | 2.20 / NDS OS 1.04 | `V1.04` |
+| [2.22](http://web.archive.org/web/20110605040242/http://www.ezflash.cn/zip/ez3manager222.rar) | 2.22 / NDS OS 1.04; About 2.02 | `V1.72` |
 
-Installing a newer EZ3Manager does not guarantee that every included component received a new version.
+The 2.22 client also retains stale PE version `2, 0, 9, Beta1` / numeric `2.0.9.0`. Its NDS loader is **930496 bytes**, SHA-256 `91311fde80f4a59d411dabdfb0dabd83b3e8874365f72a190fc21fc5fe57b1bd`, with the V1.72 label at byte 409372. The GBA loader is **1036370 bytes**, SHA-256 `40d6e31caa17e5f19c5d0a422df101c2842724fe9c06e320b37fecbd01626cda`, identical to the captured 2.10/2.20 GBA members. Its numbered public GBA-OS version remains unestablished. [Package/member evidence](../../../Resources/Research/Claims/legacy_packages.json).
 
-A release may update only:
+The executable-only [2.09 fix RAR](http://web.archive.org/web/20060309224916/http://www.ezflash.cn:80/zip/ez3manager209fix.rar) contains the same EXE bytes as the later May-captured 2.09 ZIP. That identity does not make the one-file fix a complete distribution or authenticate the February final package. The 2.22 package has **no readme/MHT manual**. Earlier English and Chinese manuals are each byte-identical across the captured 2.05, 2.08, Beta3, Beta4, later 2.09 and 2.10 packages, so a manual's inclusion in a newer package does not prove its instructions were refreshed.
 
-- The Windows manager
-- EZ3 OS
-- USB driver
-- `ndsloader.bin`
-- XCODE data
-- ROM-name data
-- Cheat files
-- Language files
-- Skins
-- Individual game patches
+<a id="51102"></a>
+## [51102] Setup and OS installation
 
----
+1. Identify NAND capacity, PCB markings and writer revision. Keep the existing compilation intact until its saves can be exported.
+2. Use a complete compatible manager/driver package. The original manual in [the 2.05 archive](http://web.archive.org/web/20060113153042/http://www.ezflash.cn:80/zip/ez3manager205.zip) calls its driver folder `driver_writr2`; later manifests use `USB_Drivers`. Those are package-specific names.
+3. Select EZ3 mode if the exact writer/package provides `EZ_Mode.exe`. Confirm stable correct-capacity detection before any write or format.
+4. Complete the pending on-cart save backup, then export normal saves, numbered manual saves, Instant Save files and important NAND contents externally.
+5. To update the GBA OS where needed, use the manager's **Write EZ3 Loader** command with that package's GBA loader. **Write EZ3 NDS Loader** is a separate operation.
+6. Keep USB and power stable until the transfer finishes. Reattach the writer's changed USB identity to the VM if necessary.
+7. Boot the correct GBA menu, verify the version and test one expendable program plus a complete save/export/restore cycle before rebuilding the library.
 
-## Installation and Setup
+The primary manual distinguishes queueing NOR games from writing them: adding to the queue does not write until **Write ROM**. It says NOR deletion proceeds from the last item. NAND drag/drop writes files using a separate manager pane. **Format EZ-DISK deletes the Saver folder as well as games.** Treat unexplained format prompts as a diagnostic issue, not permission to erase.
 
-1. Back up all accessible saves and cartridge data.
-2. Use Windows XP 32-bit or a compatible legacy Windows environment.
-3. Extract the complete EZ3Manager package.
-4. Do not separate the executable from its folders.
-5. Run `EZ_Mode.exe`.
-6. Select `EZ3`.
-7. Close the mode-selection utility.
-8. Connect the EZ-Writer II directly to a powered USB port.
-9. Avoid unpowered USB hubs.
-10. Install the USB driver from the selected EZ3Manager package.
-11. Insert the EZ-Flash III cartridge into the writer.
-12. Start EZ3Manager.
-13. Wait for the writer and cartridge to be detected.
-14. Confirm that the displayed cartridge capacity is correct.
-15. Do not format or write the cartridge if the capacity is incorrect.
-16. Allow initialization to finish before selecting another function.
+The [manufacturer writer FAQ, 2005-11-15](http://web.archive.org/web/20060222131415id_/http://www.ezflash.cn:80/en/article.asp?id=11), distinguishes original EZ-Writer for I/II, EZ-Writer2 for III, and EZ-Writer3 for both through mode selection. This is the USB writer family, unrelated to the later 3-in-1 expansion cartridge. The original 2.10 article also requires updated Writer2 drivers; its old Windows system-file replacement recipe is not a universal modern-driver procedure.
 
-The EZ-Writer II may disconnect and reconnect during initialization.
+The [2006 format-prompt report](https://gbatemp.net/threads/big-problem-with-ezflash-iii.34797/) was resolved by selecting EZIII mode in EZMode. That is one attributed example, not proof every format prompt has that cause. Modern driver compatibility and safe downgrade behavior for every early/large board remain unqualified.
 
-Windows or virtualization software may treat the reconnected writer as a new USB device.
+<a id="51103"></a>
+## [51103] Save backup before updates or repair
 
----
+The recovered [original English operating manual](http://web.archive.org/web/20060113153042/http://www.ezflash.cn:80/zip/ez3manager205.zip), Console usage, directly documents SRAM being backed up into on-cart storage on the next EZPDA start, with `L` skipping the operation. This strengthens the earlier community-only evidence. Save in-game, let the operation finish, restart normally and wait for backup before launching another game or exporting. Do not hold `L` when trying to flush the current save.
 
-## Updating or Repairing the EZ3 OS
+The manual distinguishes automatic `.sav` files from additional numbered `.s01` through `.s99` normal-save copies. It describes **L+R** inside the EZ-Disk/save view, then choosing a position and confirming with **A**, to store the current RAM save. Selecting a save file and pressing **A** loads it into RAM. These are multiple normal-save slots, not Instant Save snapshots. Exact screen wording varies by loader version; preserve all numbered files during backup.
 
-The EZ3 OS is installed through EZ3Manager.
+Instant Save is a separate patched feature. The original manual gives **L+R+Select+B** to save and **L+R+Select+A** to load. Community records identify `.inv` as Instant Save data. Do not substitute `.inv`/numbered saves for a normal game `.sav`, and do not promise arbitrary snapshots will survive changing loader, game revision or optional patches.
 
-There is no removable-storage update file equivalent to:
+Manufacturer-origin [EZPDA source](http://web.archive.org/web/20180905201054/http://www.ezflash.cn/zip/ez3pda_src.zip), `savermanage.cpp`, implements save output under `\Saver`; the archive also contains shared SD/NAND code. This is implementation evidence, not a complete tested map from that source snapshot to every historical retail OS. The manual and source agree on the need to finish pending backup.
 
-- `ezfla_up.bin`
-- `ezkernel.bin`
-- `ezkernelnew.bin`
-- `ezbluekernel.bin`
-- `ezairkernel.bin`
+Export through the manager to a separate external folder and retain a second untouched copy. Do not erase NAND or install a different OS as the first response to one broken save.
 
-### OS Installation Procedure
+A version-specific instruction conflict remains visible: the older English manual uses **L+R** to store a numbered normal save, while the 2.22 GBA loader's embedded help describes **START** in the Saver view. The latter also describes 2 Mbit SRAM, corroborating the original FAQ, but keeps old 1 Gbit example text. Follow the installed menu's prompts after exporting data rather than treating reused documentation as a universal shortcut. [Actual captured loader/help](http://web.archive.org/web/20110605040242/http://www.ezflash.cn/zip/ez3manager222.rar).
 
-1. Export all accessible saves.
-2. Back up important NAND files.
-3. Connect the cartridge through the EZ-Writer II.
-4. Run `EZ_Mode.exe`.
-5. Select `EZ3`.
-6. Start EZ3Manager.
-7. Confirm that the cartridge and its correct capacity are detected.
-8. Open the appropriate system or operating-system function.
-9. Install or repair the EZ3 OS.
-10. Do not disconnect the writer during the operation.
-11. Restart the cartridge and confirm that the GBA menu loads.
-12. Restore games and saves only after the menu is working.
+The original Chinese manual's EZ-Disk screenshot additionally shows a root-level `fftadvan.inv` sample alongside `Saver`, reported as 512 KBytes. Preserve root-level state files where present, or export the entire readable EZ-Disk, rather than backing up only `Saver`. This one example does not define a universal state size/location. [Original manual figure](http://web.archive.org/web/20060113153042/http://www.ezflash.cn:80/zip/ez3manager205.zip).
 
-Formatting or reinstalling the OS can erase cartridge data.
+<a id="51104"></a>
+## [51104] Recovery, downgrade and known issues
 
-Do not use OS reinstallation as the first troubleshooting step unless backups have already been created.
+Use stable matched hardware, mode, drivers and contacts before diagnosing an OS failure. Wrong capacity, repeated format prompts or intermittent reads are reasons to stop writing. The on-cart Saver directory can be destroyed by NAND formatting; the original manual explicitly warns of that loss.
 
----
+Optional reset, cheats and Instant Save depend on XCODE/patch support. The original manual says enabling cheats or Instant Save also enables reset, and grayed-out options can indicate missing compatibility data. Test without these optional patches when a game fails. Its old online updater is not guaranteed to remain operational.
 
-## GBA XCODE Compatibility Updates
+The manual's A launch uses hard reset; L+A uses faster software reset with lower compatibility. Those are III controls and must not be copied from modern IV/GSS instructions. It documents compression only for NAND/EZ-Disk games, with loading/decompression overhead; the advertised 50–60% size is a historical estimate, not guaranteed for each file. Large games that exceed the 16 MiB PSRAM need the 32 MiB NOR region.
 
-GBA compatibility definitions were sometimes distributed separately from EZ3Manager.
+`EZ3check`/`EZ3recovery` preservation exists, but original utility behavior, revision compatibility and nondestructive recovery guarantees have not been independently qualified here. No IV/Omega updater can repair III. A safe universal downgrade/rollback procedure remains Unknown.
 
-A preserved update identified as:
+The [April 2006 support record](http://web.archive.org/web/20071012222107/http://ezflash.sosuke.com/about13-0-asc-45.html) reports that 2.09AA drag-and-drop could remove the original host-side games and saves after transfer. Treat those historical versions as potentially destructive to the input files: use expendable copies in a separate working folder and retain untouched backups. This is an attributed defect report, not a reproduced test of every package.
 
-```text
-GBA XCODE 2805
-2008-08-28
-```
+Skin origin matters: `SoftCrystal.ssk`/SkinPlusPlus belong to the Windows manager. A separate [Sosuke EZPDA skin guide](http://web.archive.org/web/20070217035026/http://ezflash.sosuke.com:80/about11.html) documents cartridge skins compiled into the GBA loader: resources under `Res/.shell/bmp`, a matching `RomBuildPro.rom`, EZPDABuilder output renamed `loader_GBA.bin` (`loader.bin` for 2.08 and earlier), then Write EZ3 Loader. This changes OS code, so export saves and retain the original matched loader first. Its first-post 2004 date does not date later edited instructions or qualify every board/revision.
 
-was intended for:
+The earlier [manufacturer ROMBuilder instructions, 2004-11-23](http://web.archive.org/web/20041124174336/http://www.ezflash.cn:80/shownewse.asp?id=46), independently confirm 24-bit BMP resources with unchanged names/dimensions, matching OS base, original-loader backup and a maximum 4 MiB output. Unrelated files under `res` can enlarge the image past that limit. The builder is a loader modification tool, not an interchangeable modern theme folder.
 
-- EZ-Flash I
-- EZ-Flash II
-- EZ-Flash III
-- EZ-Flash IV
-- EZ-Flash V with 3-in-1
 
-### Installing XCODE Data
+Current manufacturer-source account: [ezflash-team/ez3manage](https://github.com/ezflash-team/ez3manage) and [ezflash-team/ez3pda](https://github.com/ezflash-team/ez3pda), forks of the older ez-flash repositories. Reviewed III source blobs match and latest observed commits remain 2018-04-10; this account move is not a new cartridge software release.
 
-1. Close EZ3Manager.
-2. Back up the current `sysbin` folder.
-3. Extract the XCODE package.
-4. Copy the updated files into the EZ3Manager `sysbin` folder.
-5. Replace the older files with the same names.
-6. Restart EZ3Manager.
-7. Rewrite affected games when required.
+<a id="51105"></a>
+## [51105] Sources and review date
 
-XCODE contains game-patching and compatibility information.
+Original manufacturer evidence: [2008 software directory](http://web.archive.org/web/20080829064611/http://www.ezflash.cn:80/software.htm), [2016 directory](http://web.archive.org/web/20161106144955/http://www.ezflash.cn:80/download/), [Chinese news index captured 2005-09-01](http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp), [2.05 package/manual](http://web.archive.org/web/20060113153042/http://www.ezflash.cn:80/zip/ez3manager205.zip), [2.22 package](http://web.archive.org/web/20110605040242/http://www.ezflash.cn/zip/ez3manager222.rar), [EZ3Manager source](https://github.com/ez-flash/ez3manage) and [EZPDA source archive](http://web.archive.org/web/20180905201054/http://www.ezflash.cn/zip/ez3pda_src.zip).
 
-It is not:
+Independent dated context: [Opium 1 Gbit review](https://gbatemp.net/threads/ez-flash-iii-1gbit-review.24569/), [DS Database 8 Gbit review](https://dsdatabase.org/ezflashiii.html), [2.03 contemporary news](https://mixi.jp/view_bbs.pl?comm_id=114425&id=733168), [2.09beta discussion](https://www.elotrolado.net/hilo_software-ez3_497259), [2.20 tutorial](https://www.elotrolado.net/hilo_tutorial-como-cargar-homebrew-y-backups-con-el-max-media-launcher-y-ezflash-iii_565608) and [WikiTemp board/save notes](https://wiki.gbatemp.net/wiki/EZ-Flash_III).
 
-- A new EZ3Manager release
-- A new EZ3 OS
-- Cartridge firmware
-- A USB driver
-- A Nintendo DS loader
+General review 2026-12-29; targeted selected-member extraction and component comparison 2026-12-30. Archives/manifests and selected text/source resources were actually read; no executable, driver, firmware or physical cartridge was run. Exact manufacturer release days, 2.06 original payload, independent reproduction of the reported 2.21 component pairing, complete change lists, source-to-retail-OS mapping and revision-specific recovery remain open in [the research log](../../../Resources/Research/Legacy_Research_Log.md).
 
-Translated games, ROM hacks, and modified ROMs may not match the official XCODE database.
-
----
-
-## Cartridge Memory Areas
-
-EZ3Manager controls several types of memory inside the EZ-Flash III.
-
-| Memory Area | Typical Purpose |
-| --- | --- |
-| NAND | Long-term game and file library |
-| PSRAM | Temporary fast-loading memory |
-| 256Mbit NOR | Persistent directly executable game storage |
-| Firmware NOR | Stores the EZ3 OS or selected loader |
-| SRAM | Active game-save storage |
-| Real-time save area | Stores instant-save data |
-
-The exact NAND capacity depends on the cartridge model.
-
-Common EZ-Flash III capacities were marketed as:
-
-- 1G
-- 2G
-- 4G
-- 8G
-
-These capacities are measured in gigabits rather than gigabytes.
-
----
-
-## Game Management
-
-EZ3Manager displays separate areas for the NAND library and NOR storage.
-
-### NAND Library
-
-- Stores the main game library
-- Can contain many GBA games
-- Files are added and removed through EZ3Manager
-- Selected games are transferred to PSRAM or NOR before execution
-- Transfer speed is slow compared with modern flashcarts
-- File names may be shortened by the cartridge menu
-
-### PSRAM
-
-- Used for temporary game loading
-- Loses its contents when power is removed
-- Faster to rewrite than NOR
-- Intended for games that fit within the supported PSRAM capacity
-
-### NOR
-
-- Stores frequently played games
-- Retains data without power
-- Supports direct execution
-- Required for some large GBA games
-- Can contain loaders and other persistent files
-- Takes longer to write than PSRAM
-
-Do not interrupt a NAND-to-NOR operation.
-
-Large games may take several minutes to transfer.
-
----
-
-## Save Management
-
-The EZ-Flash III uses cartridge SRAM and NAND storage for save handling.
-
-Depending on the selected mode:
-
-- Active save data is held in SRAM
-- EZ3 OS backs the save up to NAND
-- EZ3Manager can import and export save files
-- Real-time save data is stored separately
-- Save-type patches may be applied when a game is written
-
-### Before Formatting or Repairing
-
-1. Open EZ3Manager.
-2. Export every accessible normal save.
-3. Export important real-time save data.
-4. Use the full save-directory backup when available.
-5. Confirm that the files were created on the computer.
-6. Keep a second copy outside the EZ3Manager installation directory.
-7. Confirm which game belongs to each save.
-
-A weak or failed cartridge battery may affect save retention.
-
-Do not format the cartridge until save backups have been verified.
-
----
-
-## Nintendo DS Loader
-
-Later EZ3Manager releases support:
-
-`ndsloader.bin`
-
-This file provides Nintendo DS-mode loading.
-
-Nintendo DS operation may also require:
-
-- Original Nintendo DS or Nintendo DS Lite
-- PassMe
-- PassMe 2
-- EZ-Pass
-- FlashMe
-- A compatible loader configuration
-- Correct Nintendo DS patches
-- A supported game
-- A compatible save type
-
-### PassMe and PassMe 2
-
-Earlier silver Nintendo DS systems could use the original PassMe design.
-
-Later Nintendo DS firmware revisions generally required:
-
-- PassMe 2
-- Another compatible boot device
-- FlashMe
-- A later no-pass device
-
-EZ3Manager includes options associated with:
-
-- Writing the EZ3 Nintendo DS loader
-- PassMe compatibility
-- PassMe 2 compatibility
-- Nintendo DS ROM patching
-- Nintendo DS save handling
-
-Nintendo DS support should be considered secondary and experimental compared with the cartridge's GBA functions.
-
----
-
-## Nintendo DS Compatibility Limits
-
-Nintendo DS compatibility can be affected by:
-
-- Console firmware revision
-- PassMe or PassMe 2 type
-- FlashMe version
-- `ndsloader.bin` revision
-- EZ3Manager version
-- Game size
-- Save type
-- Anti-piracy protection
-- Download Play
-- Nintendo Wi-Fi functions
-- Sleep mode
-- Later Nintendo DS hardware
-- Modified or translated ROMs
-
-A Nintendo DS game failing to load does not automatically indicate defective EZ-Flash III hardware.
-
-Test normal GBA operation separately.
-
-EZ3Manager 2.08 does not include the later Nintendo DS-mode functions.
-
----
-
-## Themes and Skins
-
-The EZ3 GBA operating system supports skins.
-
-Skin resources are stored and managed through EZ3Manager and its included directories.
-
-The official source tree contains several `.ssk` skin files.
-
-Before installing a custom skin:
-
-- Confirm that it was designed for EZ-Flash III
-- Confirm which EZ3 OS version it supports
-- Back up the original system files
-- Back up all saves
-- Keep a clean EZ3Manager package
-- Test the official OS before diagnosing menu problems
-
-An incompatible skin can cause:
-
-- Missing menu graphics
-- Corrupted text
-- Incorrect language files
-- Freezing
-- Blank screens
-- Failed OS installation
-- Missing cartridge functions
-
----
-
-## Modern Windows Compatibility
-
-EZ3Manager and the EZ-Writer II driver were designed for legacy Windows.
-
-The most reliable environments are:
-
-- Windows XP 32-bit
-- A physical legacy Windows computer
-- A Windows XP 32-bit virtual machine with USB passthrough
-
-Modern 64-bit Windows may reject the unsigned USB driver.
-
-### Virtual Machine Setup
-
-1. Create a Windows XP 32-bit virtual machine.
-2. Enable USB passthrough.
-3. Install EZ3Manager inside the virtual machine.
-4. Run `EZ_Mode.exe` and select `EZ3`.
-5. Connect the EZ-Writer II to the host computer.
-6. Attach the writer to the Windows XP guest.
-7. Install the matching USB driver.
-8. Watch for the writer to disconnect and reconnect.
-9. Attach the reconnected device to the guest again when required.
-10. Start EZ3Manager only after the writer appears inside Windows XP.
-
-Avoid the original online update function.
-
-Its remote services are no longer reliable.
-
-Use locally preserved manager, driver, loader, and XCODE files.
-
----
-
-## Known Problems
-
-### Writer Not Detected
-
-Possible causes include:
-
-- Missing USB driver
-- Wrong driver for the writer revision
-- Incorrect selection in `EZ_Mode.exe`
-- Unsupported 64-bit Windows environment
-- USB passthrough not enabled
-- Writer connected through a USB hub
-- Writer reconnecting under another USB identifier
-- Damaged USB cable
-- Failed EZ-Writer II hardware
-
-Connect the writer directly and test it under Windows XP 32-bit.
-
----
-
-### Cartridge Not Detected
-
-- Clean the cartridge contacts
-- Reinsert the cartridge firmly
-- Restart EZ3Manager
-- Reconnect the writer
-- Run `EZ_Mode.exe`
-- Confirm that `EZ3` is selected
-- Test another direct USB port
-- Reinstall the matching driver
-- Test another confirmed EZ3Manager release
-
----
-
-### Cartridge Repeatedly Requests Formatting
-
-Do not immediately approve formatting.
-
-A repeated format request can be caused by:
-
-- Incorrect mode selected in `EZ_Mode.exe`
-- Incompatible EZ3Manager version
-- USB driver communication failure
-- Corrupted NAND filesystem
-- Damaged EZ3 OS
-- Failing NAND memory
-- Poor cartridge contact
-- Incorrect cartridge-capacity detection
-
-Attempt to export saves before formatting.
-
----
-
-### Incorrect Cartridge Capacity
-
-Do not write or format the cartridge when EZ3Manager reports the wrong capacity.
-
-Possible causes include:
-
-- Incorrect writer driver
-- Failed USB communication
-- Incorrect mode selection
-- Poor cartridge contact
-- Unsupported writer revision
-- Failing NAND memory
-- Damaged cartridge hardware
-
-Reconnect the writer and correct the detection problem before continuing.
-
----
-
-### EZ3Manager Freezing
-
-EZ3Manager can appear frozen during:
-
-- Large NAND transfers
-- Formatting
-- File deletion
-- NAND-to-NOR copying
-- Driver reconnection
-- Corrupted-file handling
-- Nintendo DS patching
-- Cartridge verification
-
-Wait for USB and storage activity to stop before ending the process.
-
-Interrupting the program during a write can corrupt cartridge data.
-
-EZ3Manager 2.08 may be preferable when only GBA functions are needed.
-
----
-
-### Eight-Character Filenames
-
-The EZ-Flash III menu may shorten game names to an eight-character format.
-
-Large libraries can contain several similarly named entries.
-
-Use short, unique names before transferring games.
-
----
-
-### Corrupted NAND Files
-
-A failed transfer can leave a damaged game entry in NAND.
-
-1. Attempt to delete the affected entry through EZ3Manager.
-2. Restart the manager.
-3. Transfer the file again.
-4. Test another source ROM.
-5. Back up saves before formatting NAND.
-
-Do not format the full cartridge unless other recovery methods fail.
-
----
-
-### Nintendo DS Loader Problems
-
-Possible symptoms include:
-
-- White screen
-- Black screen
-- Loader menu not appearing
-- Corrupted game names
-- Save failure
-- Game loading only after opening the NOR area first
-- Game requiring PassMe 2 mode
-- Game working with one loader and failing with another
-
-Confirm:
-
-- Correct `ndsloader.bin`
-- Correct boot hardware
-- Correct console firmware support
-- Correct EZ3Manager version
-- Correct save patch
-- Correct loader installation
-
-Do not replace `ndsloader.bin` with a loader intended for another EZ-Flash product.
-
----
-
-### Save Loss
-
-Possible causes include:
-
-- Failed cartridge battery
-- Save not copied from SRAM
-- Cartridge formatted before saves were exported
-- Incorrect save type
-- Damaged NAND filesystem
-- Wrong save restored
-- Real-time save conflict
-- Interrupted write
-- Game patched with incorrect XCODE data
-
-Keep external backups of every important save.
-
----
-
-### USB Reconnection
-
-The writer may disconnect and reconnect during initialization or cartridge operations.
-
-In a virtual machine, the reconnected writer may appear as a new USB device.
-
-Attach it to the Windows XP guest again before restarting EZ3Manager.
-
----
-
-## Recovery Utilities
-
-Some archived EZ-Flash III packages include:
-
-`EZ3Check.exe`
-
-This utility can erase or repair cartridge data when EZ3Manager repeatedly requests formatting or cannot initialize the cartridge.
-
-Using EZ3Check can erase the cartridge completely.
-
-Before using it:
-
-1. Export all accessible saves.
-2. Confirm that EZ3Manager cannot repair the problem normally.
-3. Confirm that the correct cartridge is connected.
-4. Use a stable USB connection.
-5. Do not interrupt the erase or repair operation.
-6. Reinstall the EZ3 OS after the utility finishes.
-
-Use EZ3Check only as a recovery tool.
-
----
-
-## Upgrade and Usage Warnings
-
-- EZ3Manager 2.22 is the final official preserved release.
-- EZ3Manager 2.08 is the final confirmed GBA-focused release before DS mode.
-- There is no standalone kernel update file.
-- Back up saves before formatting or reinstalling the EZ3 OS.
-- Do not interrupt NAND, NOR, OS, save, or loader operations.
-- Confirm that EZ3Manager detects the correct cartridge capacity.
-- Use `EZ_Mode.exe` to select the correct hardware.
-- Connect the EZ-Writer II directly to the computer.
-- Avoid the original online updater.
-- Do not install EZ-Flash IV or Omega-family kernels.
-- Do not mix `ndsloader.bin` files from unrelated products.
-- Do not mix random USB drivers from different packages.
-- Keep archived copies of the complete manager, driver, `sysbin`, skins, and loader files.
-- Scan third-party archives before running preserved executables.
-
----
-
-## Notes
-
-- EZ3Manager 2.02 is the earliest currently confirmed release.
-- EZ3Manager 2.03 added full save-directory backup.
-- EZ3Manager 2.06 is a confirmed September 2005 release.
-- EZ3Manager 2.08 is the final confirmed GBA-focused version.
-- EZ3Manager 2.09 Beta 1 introduced experimental Nintendo DS-era functions.
-- EZ3Manager 2.10 is a confirmed driver and manager release.
-- EZ3Manager 2.20 is a confirmed late Nintendo DS-enabled release.
-- EZ3Manager 2.21 is documented with EZ3 OS 1.68 and Driver 1.54.
-- EZ3Manager 2.22 is the final official version.
-- EZ3Manager is the PC client, not the cartridge kernel.
-- The EZ3 OS is stored in dedicated cartridge memory.
-- `ndsloader.bin` is separate from the GBA operating system.
-- GBA support is more complete than Nintendo DS support.
-- Legacy Windows and the original EZ-Writer II are normally required.
-- Keep external backups of saves and working software.
-
----
-
-## Sources
-
-- [Official EZ-FLASH Download Page](https://www.ezflash.cn/download/)
-- [Official EZ3Manager Source Code](https://github.com/ez-flash/ez3manage)
-- [EZ3Manager 2.22 Release Discussion](https://gbatemp.net/threads/ez3-manager-2-22.38498/)
-- [EZ3Manager 2.08 Archive](https://gbatemp.net/download/ez3manager-2-08.38265/)
-- [EZ3Manager 2.09 Beta Discussion](https://www.elotrolado.net/hilo_software-ez3_497259)
-- [EZ3Manager 2.10 Driver Discussion](https://www.elotrolado.net/hilo_carga-de-flashme-gba_654701)
-- [EZ3Manager 2.20 Setup Tutorial](https://www.elotrolado.net/hilo_tutorial-como-cargar-homebrew-y-backups-con-el-max-media-launcher-y-ezflash-iii_565608)
-- [EZ3Manager 2.21 Component Versions](https://gbatemp.net/threads/ez-flash-3-my-first-24-hours.77208/)
-- [EZ-Flash III Wiki](https://wiki.gbatemp.net/wiki/EZ-Flash_III)
-- [EZ-Flash III Review](https://dsdatabase.org/ezflashiii.html)
-- [EZ-Flash Cartridge History](https://gbasp.ru/ezflashhistory1-en.html)
-- [Preserved GBA XCODE Information](https://bbs.newwise.com/thread-232523-1-1.html)
+Retailer-origin follow-up, checked **2026-12-30**: [Winsunx product advertisement](http://web.archive.org/web/20040916094550id_/http://www.winsunx.com:80/index.php?mod=productID_72), [download listing](http://web.archive.org/web/20050831080954id_/http://www.winsunx.com:80/indexgbabackuptools.php?mod=download) and [actual Manager 2.0 ZIP](http://web.archive.org/web/20051108220803id_/http://www.winsunx.com:80/GBABACKUP/ez3manager20.zip). These sources supply advertising/retailer-distribution evidence, not a manufacturer first-release container or observed shipment.

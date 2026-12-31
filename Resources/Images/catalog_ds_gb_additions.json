@@ -1,0 +1,58 @@
+[
+  {
+    "image_id": "CAT-DSGB-EZPASS",
+    "model": "EZPASS historical example",
+    "model_ids": [
+      20100,
+      20200,
+      20300
+    ],
+    "revision": "Photographed historical exterior; PCB revision Unknown",
+    "view": "Accessory front in console context",
+    "caption": "A black projecting accessory visibly labeled EZ PASS stands beside a red DS Lite in GBASP’s original-EZPass section.",
+    "limitations": "Source context identifies original EZPASS; exterior alone does not distinguish every EZPASS/EZPASS2 board, prove host operation or show an internal revision. DS Lite is a photographic prop, not a compatibility test.",
+    "width": 2000,
+    "height": 1500,
+    "group": "ds",
+    "source_page": "https://gbasp.ru/ezflashhistory2-en.html",
+    "image_url": "https://gbasp.ru/img/ezflashhistory2/image6.webp",
+    "local_path": "Assets/Hardware/ezpass/original/cartridge-context.webp",
+    "attribution": "Game Boy Advance Encyclopedia / GBASP; individual photographer not named",
+    "official_manufacturer": false,
+    "license": "Publisher permits noncommercial photograph use with an active link to its original article; not the guide text license",
+    "license_url": "https://gbasp.ru/rules-en.html",
+    "permission_checked_on": "2026-12-30",
+    "photographed_on": "Unknown",
+    "visually_inspected_on": "2026-12-30",
+    "alterations": "None; exact original downloaded WebP bytes retained",
+    "sha256": "55d748198983dc4c6a043983c9af9e2aab7b24663abcd1b2a046eca41f994c95",
+    "bytes": 195838
+  },
+  {
+    "image_id": "CAT-DSGB-EZPASS3",
+    "model": "EZPASS3 Bundle Edition",
+    "model_ids": [
+      22200
+    ],
+    "revision": "Photographed historical exterior; PCB revision Unknown",
+    "view": "Accessory front in console context",
+    "caption": "White DS-size accessory labeled ezpass Bundle Edition photographed on a red DS Lite in the article’s EZPass3 section.",
+    "limitations": "Source context and maker bundle announcement identify EZPASS3. The label does not display numeral3, and its bundle-only appearance must not identify every standalone retail unit or internal revision. The host is a prop, not an operating test.",
+    "width": 2000,
+    "height": 1500,
+    "group": "ds",
+    "source_page": "https://gbasp.ru/ezflashhistory2-en.html",
+    "image_url": "https://gbasp.ru/img/ezflashhistory2/image21.webp",
+    "local_path": "Assets/Hardware/ezpass3/original/cartridge-context.webp",
+    "attribution": "Game Boy Advance Encyclopedia / GBASP; individual photographer not named",
+    "official_manufacturer": false,
+    "license": "Publisher permits noncommercial photograph use with an active link to its original article; not the guide text license",
+    "license_url": "https://gbasp.ru/rules-en.html",
+    "permission_checked_on": "2026-12-30",
+    "photographed_on": "Unknown",
+    "visually_inspected_on": "2026-12-30",
+    "alterations": "None; exact original downloaded WebP bytes retained",
+    "sha256": "413da6436b79a9f291e9a57683bf68170b04a07519d2967a008eb6cd01b85b8c",
+    "bytes": 289230
+  }
+]

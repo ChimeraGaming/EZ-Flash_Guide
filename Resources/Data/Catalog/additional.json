@@ -1,0 +1,92 @@
+{
+  "models": [
+    {
+      "model_id": 22300,
+      "slug": "redux",
+      "aliases": [
+        "EZ-Flash Redux",
+        "EZFlash Redux",
+        "Redux"
+      ],
+      "date": {
+        "sort": "2016-11-02",
+        "display": "2016",
+        "kind": "publication",
+        "note": "Manufacturer product page published November 2, 2016; first retail day remains unverified.",
+        "sources": [
+          "http://web.archive.org/web/20161108230353id_/http://www.ezflash.cn:80/product/ez-flash-redux/"
+        ]
+      },
+      "native_platforms": [
+        "n3ds"
+      ],
+      "hosts": [
+        {
+          "platform": "n3ds",
+          "relation": "conditional",
+          "note": "Historical 3DS/2DS software-dependent environment. Current compatibility is not established."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "3ds-slot"
+        ],
+        "form": [
+          "3ds-card"
+        ],
+        "shell": [
+          "opaque"
+        ],
+        "colors": [
+          "white"
+        ],
+        "storage": [
+          "microsd"
+        ],
+        "markings": [
+          "EZ-FLASH Redux"
+        ],
+        "switch": []
+      },
+      "card_image_ids": [
+        "CATIMG-HIST-001",
+        "REDUX-IMG-001"
+      ],
+      "availability": {
+        "status": "unknown",
+        "note": "Historical documentation; current production and a manufacturer discontinuation date are not established.",
+        "sources": []
+      },
+      "historical": true,
+      "identification_notes": "3DS-format white cartridge with black Redux label and side-inserted microSD. An exterior view does not identify its internal revision.",
+      "source_refs": [
+        {
+          "url": "http://web.archive.org/web/20161108230353id_/http://www.ezflash.cn:80/product/ez-flash-redux/",
+          "locator": "Original product identity and published date"
+        },
+        {
+          "url": "Resources/Research/Claims/redux_image_candidates.json",
+          "locator": "REDUX-IMG-001; inspected original manufacturer exterior and source-only reuse limit"
+        },
+        {
+          "url": "Models/3DS/2016_EZ-Flash_Redux.md#22305",
+          "locator": "Identification, historical compatibility and unresolved board inventory"
+        }
+      ],
+      "card_view": {
+        "image_id": "CATIMG-HIST-001",
+        "rect": [
+          610,
+          610,
+          640,
+          480
+        ],
+        "alt": "EZ-FLASH Redux cartridge, detail from the original collection photograph",
+        "label": "Redux detail from collection photograph"
+      }
+    }
+  ],
+  "variants": [],
+  "accessories": [],
+  "timeline_events": []
+}

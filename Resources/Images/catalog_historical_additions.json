@@ -1,0 +1,31 @@
+[
+  {
+    "image_id": "CATIMG-HIST-001",
+    "model": "EZ-FLASH Redux",
+    "model_ids": [
+      22300
+    ],
+    "accessory_ids": [],
+    "revision": "Redux collection sample; internal revision not visible",
+    "view": "Redux cartridge front in a multi-brand collection comparison",
+    "caption": "The white cartridge with the black EZFLASH Redux label near the center is Redux. Gateway, 3DS Link, MT Card and other cartridges surround it; the complete comparison photograph is retained.",
+    "limitations": "This is a collection composition, not an isolated Redux portrait. The literal front label identifies the pictured Redux exterior; no PCB, fitted memory, internal revision, installed software, compatibility or first-sale date is established. Other pictured cartridges must not be substituted for Redux.",
+    "width": 2000,
+    "height": 1500,
+    "group": "historical",
+    "source_page": "https://gbasp.ru/flash3ds.html",
+    "source_locator": "Original image href/src img/flash3ds/image4.webp in the 3DS flash-cartridge comparison; Redux identified from its clearly visible label in unchanged pixels",
+    "image_url": "https://gbasp.ru/img/flash3ds/image4.webp",
+    "local_path": "Assets/Hardware/redux/original/3ds-cartridge-comparison.webp",
+    "attribution": "Game Boy Advance Encyclopedia (GBASP); individual photographer not named in the original article",
+    "official_manufacturer": false,
+    "license": "Publisher permits noncommercial photo use with an active link to the original page; separate from the guide text license",
+    "license_url": "https://gbasp.ru/rules-en.html",
+    "permission_checked_on": "2026-12-30",
+    "photographed_on": "Unknown",
+    "visually_inspected_on": "2026-12-30",
+    "alterations": "None; original downloaded bytes retained with a descriptive local filename; no cropping, recoloring or hardware-mark changes",
+    "sha256": "768e2e0060e96f9b10b73effdbcc9b008ba1abc169052bcb34c9981084a26add",
+    "bytes": 545230
+  }
+]

@@ -1,0 +1,668 @@
+[
+  {
+    "model_id": 20100,
+    "native_platforms": [
+      "gba"
+    ],
+    "hosts": [
+      {
+        "platform": "gba",
+        "relation": "native",
+        "note": "Standard GBA-size fit: GBA, GBA SP and Game Boy Micro within documented physical fit."
+      },
+      {
+        "platform": "nds",
+        "relation": "slot2",
+        "note": "Original DS/DS Lite run GBA software in GBA mode. Historical DS-mode use needs a matching old loader and boot environment; not Slot-1, DSi or 3DS compatibility."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20021017101140id_/http://www.ezflash.com.cn:80/download.htm",
+        "locator": "First four client download labels"
+      },
+      {
+        "url": "http://web.archive.org/web/20021208052856id_/http://www.ezflash.com.cn:80/help_eng.htm",
+        "locator": "Hardware Feature, EZ-Cart items 1 and 2"
+      },
+      {
+        "url": "http://web.archive.org/web/20030815204834id_/http://www.ezflash.cn:80/ReadNews.asp?NewsID=253&BigClassName=%b2%fa%c6%b7%cd%c6%bc%f6&SmallClassName=EZFlash%cf%b5%c1%d0&SpecialID=0",
+        "locator": "Article title ezI 512m formally released; printed 2003-05-23 17:15:35; capacity and sales paragraphs"
+      },
+      {
+        "url": "https://gbasp.ru/img/ezflashhistory1/image13.webp",
+        "locator": "Original 2000 by 1500 photograph, lower PCB silkscreen"
+      },
+      {
+        "url": "https://gbasp.ru/ezflashhistory1-en.html",
+        "locator": "Historical reconstruction and I/II/III photographs; secondary chronology is distinct from original maker notices."
+      }
+    ]
+  },
+  {
+    "model_id": 20200,
+    "native_platforms": [
+      "gba"
+    ],
+    "hosts": [
+      {
+        "platform": "gba",
+        "relation": "native",
+        "note": "Standard GBA-size fit: GBA, GBA SP and Game Boy Micro within documented physical fit."
+      },
+      {
+        "platform": "nds",
+        "relation": "slot2",
+        "note": "Original DS/DS Lite run GBA software in GBA mode. Historical DS-mode use needs a matching old loader and boot environment; not Slot-1, DSi or 3DS compatibility."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20031001112122id_/http://www.ezflash.cn:80/ReadNews.asp?NewsID=274+&BigClassName=EZ%b6%af%cc%ac&SmallClassName=%d7%ee%d0%c2%bb%ee%b6%af&SpecialID=0",
+        "locator": "Main article heading and printed timestamp"
+      },
+      {
+        "url": "http://web.archive.org/web/20031202145929/http://www.ezflash.cn:80/english/",
+        "locator": "About EZ2 PowerStar; Published 2003-10-10; ezdriverps.zip versus ezdriver.zip"
+      },
+      {
+        "url": "http://web.archive.org/web/20050207220016id_/http://www.ezflash.cn:80/productc.asp",
+        "locator": "EZ-FLASH 2 capacity cell and family comparison header"
+      },
+      {
+        "url": "http://web.archive.org/web/20040625084303id_/http://www.ezflash.cn:80/shownewsc.asp?id=13",
+        "locator": "Launch article 13, SRAM/power paragraphs"
+      },
+      {
+        "url": "https://gbasp.ru/ezflashhistory1-en.html",
+        "locator": "Historical reconstruction and I/II/III photographs; secondary chronology is distinct from original maker notices."
+      }
+    ]
+  },
+  {
+    "model_id": 20300,
+    "native_platforms": [
+      "gba"
+    ],
+    "hosts": [
+      {
+        "platform": "gba",
+        "relation": "native",
+        "note": "Standard GBA-size fit: GBA, GBA SP and Game Boy Micro within documented physical fit."
+      },
+      {
+        "platform": "nds",
+        "relation": "slot2",
+        "note": "Original DS/DS Lite run GBA software in GBA mode. Historical DS-mode use needs a matching old loader and boot environment; not Slot-1, DSi or 3DS compatibility."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-iii-1gbit-review.24569/",
+        "locator": "Opium, March 13, 2005, reviewed 1 Gbit III architecture and GBA operation."
+      },
+      {
+        "url": "https://dsdatabase.org/ezflashiii.html",
+        "locator": "PharaohsVizier, December 25, 2007, reviewed 8 Gbit kit; packaging lists 1/2/4/8 Gbit options."
+      },
+      {
+        "url": "https://wiki.gbatemp.net/wiki/EZ-Flash_III",
+        "locator": "Community revision notes including EZ395 2005.12; not a factory revision register."
+      },
+      {
+        "url": "http://web.archive.org/web/20060222131426id_/http://www.ezflash.cn:80/en/article.asp?id=15",
+        "locator": "Using EZClient with EZPASS2; printed 2005-11-23; paragraph naming 2Mb SRAM models"
+      }
+    ]
+  },
+  {
+    "model_id": 20400,
+    "native_platforms": [
+      "gba"
+    ],
+    "hosts": [
+      {
+        "platform": "gba",
+        "relation": "native",
+        "note": "Standard GBA-size fit: GBA, GBA SP and Game Boy Micro within documented physical fit."
+      },
+      {
+        "platform": "nds",
+        "relation": "slot2",
+        "note": "Original DS/DS Lite run GBA software in GBA mode. Historical DS-mode use needs a matching old loader and boot environment; not Slot-1, DSi or 3DS compatibility."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20060615194053id_/http://www.ezflash.cn:80/cn/article.asp?id=34",
+        "locator": "Article 34 title/date and paragraph beginning EZ-FLASH4; actual CDX capture 20060615194053"
+      },
+      {
+        "url": "http://web.archive.org/web/20110605040217/http://www.ezflash.cn/zip/EZ4_20070521.zip",
+        "locator": "ZIP member EZ4-series Chinese Usage.mht; Section 3.2, GBA game bullets"
+      },
+      {
+        "url": "http://web.archive.org/web/20110605040217/http://www.ezflash.cn/zip/EZ4_20070521.zip",
+        "locator": "ZIP member EZ4-series Chinese Usage.mht; Section 3.3, first paragraph"
+      },
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-iv-review.32250/",
+        "locator": "Dirtie, May 18, 2006, updated July 13: original miniSD IV and historical GBA/DS workflow."
+      },
+      {
+        "url": "https://gbasp.ru/ezflashivomegadejunior-en.html",
+        "locator": "Image 4 shows white original IV and black full-size MICROSDHC-labelled IV; exact later PCB/launch date unresolved."
+      },
+      {
+        "url": "https://wiki.asie.pl/doku.php?id=flashcart:ezflash#ez402tf_20140814",
+        "locator": "Independent Specifications: reported IV board EZ402TF 2014.08.14 and named packages; no new paired photograph or stated per-unit measurement method."
+      },
+      {
+        "url": "http://web.archive.org/web/20150212101011id_/http://gbatemp.net:80/threads/new-ez4-sdhc-in-house-at-gbatemp.381182/",
+        "locator": "FAST6191 February 10, 2015 posts 1/6: identified maker-sent native-MicroSD IV, reported memory and transcribed part markings. Single sample, not every-board or first-sale proof."
+      },
+      {
+        "url": "http://web.archive.org/web/20150318085055id_/http://filetrip.net/gallery?FD7M498kBq",
+        "locator": "Actual source gallery; unchanged 256202/256205 blue TF component/socket pair and 256200/256201 original-miniSD comparisons. EZ402TF 2014.08.14 versus EZ402 2006.03 are literal board markings, not authenticated manufacture dates."
+      }
+    ]
+  },
+  {
+    "model_id": 20500,
+    "native_platforms": [
+      "gba"
+    ],
+    "hosts": [
+      {
+        "platform": "gba",
+        "relation": "native",
+        "note": "Standard GBA-size fit: GBA, GBA SP and Game Boy Micro within documented physical fit."
+      },
+      {
+        "platform": "nds",
+        "relation": "slot2",
+        "note": "GBA mode with appropriate full-height/short shell. Reform-specific native DS support Unknown; no DSi/3DS GBA slot."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20171021111917/http://www.ezflash.cn:80/ez-flash-reform-announced/",
+        "locator": "Article date below announcement; first CDX capture 20171021111917"
+      },
+      {
+        "url": "http://web.archive.org/web/20171021111917/http://www.ezflash.cn:80/ez-flash-reform-announced/",
+        "locator": "Main article paragraphs 2-3"
+      },
+      {
+        "url": "https://tonchikiroku.com/ez-flash-reform/",
+        "locator": "Original 570px images ezflash_reform_05.jpg and06.jpg; independently viewed unchanged local assets supplied by root"
+      },
+      {
+        "url": "https://tonchikiroku.com/ez-flash-reform/",
+        "locator": "Original images 03-06 and 09-11: shell parts, one EZ402_IF_S4 / 20170918 PCB, holder and fit context; unreadable suffixes not inferred."
+      },
+      {
+        "url": "https://blog.livedoor.jp/n3ds/archives/1907322.html",
+        "locator": "November 8, 2017 Reform specifications: GBA hosts, 128 Mbit PSRAM, 256 Mbit NOR, microSD up to 32 GB."
+      }
+    ]
+  },
+  {
+    "model_id": 22000,
+    "native_platforms": [
+      "gba"
+    ],
+    "hosts": [
+      {
+        "platform": "nds",
+        "relation": "slot2",
+        "note": "DS Lite supplied short shell; GBA mode and separately conditional historical DS-mode use. Electrical GBA capability does not guarantee fit in GBA/SP/Micro or original DS."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-iv-lite-review.36216/",
+        "locator": "shaunj66, standard Lite shell, microSD and execution-memory review."
+      },
+      {
+        "url": "https://gbatemp.net/threads/review-ez4lite-deluxe-compact-dsl.37006/",
+        "locator": "Bernie Yee, September 12, 2006, Deluxe/Compact physical and capability distinctions; Compact no-GBA message."
+      },
+      {
+        "url": "http://web.archive.org/web/20110605040217/http://www.ezflash.cn/zip/EZ4_20070521.zip",
+        "locator": "ZIP member EZ4-series Chinese Usage.mht; Section 3.2, GBA game bullets"
+      }
+    ]
+  },
+  {
+    "model_id": 22100,
+    "native_platforms": [
+      "nds"
+    ],
+    "hosts": [
+      {
+        "platform": "nds",
+        "relation": "conditional",
+        "note": "DS Lite physical Slot-2 shell and historical DS-mode loader/environment. Stock Compact rejects ordinary GBA games. No DSi/3DS Slot-2 fit."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20061109073954id_/http://www.ezflash.cn:80/en/article.asp?id=39",
+        "locator": "Main dated article opening and planned-launch paragraph"
+      },
+      {
+        "url": "https://gbatemp.net/threads/review-ez4lite-deluxe-compact-dsl.37006/",
+        "locator": "Bernie Yee, September 12, 2006, Deluxe/Compact physical and capability distinctions; Compact no-GBA message."
+      },
+      {
+        "url": "https://gbatemp.net/threads/review-ez-flash-4-deluxe-compact.37042/",
+        "locator": "yorke, September 15, 2006, Deluxe/Compact specification and hardware review; advertised capacity is not chip measurement."
+      }
+    ]
+  },
+  {
+    "model_id": 22200,
+    "native_platforms": [
+      "gba"
+    ],
+    "hosts": [
+      {
+        "platform": "nds",
+        "relation": "slot2",
+        "note": "DS Lite supplied short shell; GBA mode and separately conditional historical DS-mode use. Electrical GBA capability does not guarantee fit in GBA/SP/Micro or original DS."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20061109073954id_/http://www.ezflash.cn:80/en/article.asp?id=39",
+        "locator": "Introducing two new members; printed 2006-08-31 23:06; Deluxe feature block"
+      },
+      {
+        "url": "http://web.archive.org/web/20110605040217/http://www.ezflash.cn/zip/EZ4_20070521.zip",
+        "locator": "ZIP member EZ4-series Chinese Usage.mht; Section 3.3, first paragraph"
+      },
+      {
+        "url": "https://www.beyondconsoles.tk/2017/11/ez-flash-iv-lite-deluxe-review-ezflashcn.html",
+        "locator": "Section 3; original 1600 px j0ur2p.jpg and1jlykx.jpg; independently inspected unchanged assets supplied by root"
+      },
+      {
+        "url": "http://web.archive.org/web/20061121210344id_/http://www.ezflash.cn:80/en/article.asp?id=41",
+        "locator": "Main article; Crystal White, Enamel Navy, Noble Pink, Jet Black, Ice Blue and finalnote"
+      },
+      {
+        "url": "https://gbatemp.net/threads/review-ez-flash-4-deluxe-compact.37042/",
+        "locator": "yorke, September 15, 2006, Deluxe/Compact specification and hardware review; advertised capacity is not chip measurement."
+      },
+      {
+        "url": "https://gbatemp.net/threads/review-ez4lite-deluxe-compact-dsl.37006/",
+        "locator": "Bernie Yee, September 12, 2006, Deluxe/Compact physical and capability distinctions; Compact no-GBA message."
+      }
+    ]
+  },
+  {
+    "model_id": 20600,
+    "native_platforms": [
+      "gba"
+    ],
+    "hosts": [
+      {
+        "platform": "gba",
+        "relation": "native",
+        "note": "GBA, GBA SP and Game Boy Micro; native GBA software."
+      },
+      {
+        "platform": "nds",
+        "relation": "slot2",
+        "note": "Original DS and DS Lite in GBA mode through Slot-2. Not native DS-game loading; DSi/3DS lack this slot."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20180326063032id_/http://www.ezflash.cn:80/product/omega/",
+        "locator": "article:published_time and product gallery"
+      },
+      {
+        "url": "https://github.com/ez-flash/omega-kernel/blob/ea5cc4efd23fb03d7bc718dbbc471b85b50ca457/docs/EZ-FLASH%20OMEGA%20DOCUMENT.pdf",
+        "locator": "Page 1 annotated sample board"
+      },
+      {
+        "url": "https://gbasp.ru/ezflashomega-en.html",
+        "locator": "Opening developer-supplied colored-case statement and Package Contents"
+      }
+    ]
+  },
+  {
+    "model_id": 20700,
+    "native_platforms": [
+      "gba"
+    ],
+    "hosts": [
+      {
+        "platform": "gba",
+        "relation": "native",
+        "note": "GBA, GBA SP and Game Boy Micro; native GBA software."
+      },
+      {
+        "platform": "nds",
+        "relation": "slot2",
+        "note": "Original DS and DS Lite in GBA mode through Slot-2. Not native DS-game loading; DSi/3DS lack this slot."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20210111161856id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition/",
+        "locator": "Publication metadata and features"
+      },
+      {
+        "url": "http://web.archive.org/web/20220524153950id_/https://www.ezflash.cn/ez-flash-omega-definitive-edition-added-a-new-revision/",
+        "locator": "Rev.A/Rev.B identifiers; shared features/kernel and distinct embedded firmware"
+      },
+      {
+        "url": "https://cn.ezflash.cn/",
+        "locator": "BLUE feature block describes original EZODE as already discontinued"
+      }
+    ]
+  },
+  {
+    "model_id": 20800,
+    "native_platforms": [
+      "gba"
+    ],
+    "hosts": [
+      {
+        "platform": "gba",
+        "relation": "native",
+        "note": "GBA, GBA SP and Game Boy Micro; native GBA software."
+      },
+      {
+        "platform": "nds",
+        "relation": "slot2",
+        "note": "Original DS and DS Lite in GBA mode through Slot-2. Not native DS-game loading; DSi/3DS lack this slot."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/",
+        "locator": "datePublished and Air gallery/features"
+      },
+      {
+        "url": "http://web.archive.org/web/20250721150540id_/https://www.ezflash.cn/air.pdf",
+        "locator": "Pages 1-3 save workflow; page 6 photographed SRAM sample"
+      },
+      {
+        "url": "https://gbasp.ru/ezflashair-en.html",
+        "locator": "Package Contents and original Air/optional-shell photographs"
+      },
+      {
+        "url": "https://handheldlegend.com/en-it/products/ez-flash-air",
+        "locator": "Retailer stock statement revision B as of July 18, 2025; not a manufacturer revision register"
+      }
+    ]
+  },
+  {
+    "model_id": 20900,
+    "native_platforms": [
+      "gba"
+    ],
+    "hosts": [
+      {
+        "platform": "gba",
+        "relation": "native",
+        "note": "GBA, GBA SP and Game Boy Micro; native GBA software."
+      },
+      {
+        "platform": "nds",
+        "relation": "slot2",
+        "note": "Original DS and DS Lite in GBA mode through Slot-2. Not native DS-game loading; DSi/3DS lack this slot."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20260527164453id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition-b/",
+        "locator": "datePublished and exact EZODE-B gallery identifier"
+      },
+      {
+        "url": "https://cn.ezflash.cn/",
+        "locator": "BLUE heading, CR1025 guidance and separate-updater warning"
+      },
+      {
+        "url": "https://www.reddit.com/r/EzFlash/comments/1w4n2oi/ez_flash_omega_definitive_edition_b_ezodeb/",
+        "locator": "Identified original user board photograph; image rights unknown, source link only"
+      }
+    ]
+  },
+  {
+    "model_id": 21000,
+    "native_platforms": [
+      "gb",
+      "gbc"
+    ],
+    "hosts": [
+      {
+        "platform": "gb",
+        "relation": "native",
+        "note": "GB/Pocket, subject to monochrome game and mapper compatibility."
+      },
+      {
+        "platform": "gbc",
+        "relation": "native",
+        "note": "GB/GBC software with supported mappers."
+      },
+      {
+        "platform": "gba",
+        "relation": "backward",
+        "note": "GBA/SP run GB/GBC mode; no native GBA games and no Game Boy micro fit."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20200202090726/http://www.ezflash.cn:80/product/ezflash-junior/",
+        "locator": "Archived maker product: original targets, GB/GBC mappers and advertised capacities."
+      },
+      {
+        "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/hardware-board.md",
+        "locator": "Original developer board inventory; sample-specific parts, not a manufacturer revision register."
+      },
+      {
+        "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/battery-sram-swap.md",
+        "locator": "Original developer comparison of complete SRAM/pSRAM suffixes and physical capacities."
+      }
+    ]
+  },
+  {
+    "model_id": 21100,
+    "native_platforms": [
+      "nds"
+    ],
+    "hosts": [
+      {
+        "platform": "nds",
+        "relation": "native",
+        "note": "DS/DS Lite in DS mode."
+      },
+      {
+        "platform": "ndsi",
+        "relation": "conditional",
+        "note": "DS backward-compatible mode, not DSi-exclusive/enhanced feature support."
+      },
+      {
+        "platform": "n3ds",
+        "relation": "conditional",
+        "note": "3DS/2DS family in DS backward-compatible mode, not native 3DS software."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20240304081433/https://www.ezflash.cn/zip/EZP_E.pdf",
+        "locator": "Original maker manual: DS mode; 4–32 GB FAT32 with 32 KB allocation."
+      },
+      {
+        "url": "http://web.archive.org/web/20240306135104/https://www.ezflash.cn/product/ez-flash-parallel/",
+        "locator": "Archived maker product page; official exteriors, not complete PCB register."
+      }
+    ]
+  },
+  {
+    "model_id": 21200,
+    "native_platforms": [
+      "gba"
+    ],
+    "hosts": [
+      {
+        "platform": "nds",
+        "relation": "slot2",
+        "note": "DS Lite intended; original DS needs a fitting shell. A compatible separate Slot-1 manager supplies files and expansion control."
+      },
+      {
+        "platform": "gba",
+        "relation": "conditional",
+        "note": "GBA/SP/micro can boot an already-written NOR game only if shell fits; they cannot run the DS manager."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20070219073101/http://www.ezflash.cn:80/en/article.asp?id=45",
+        "locator": "Original maker announcement February 6, 2007; first sale unknown."
+      },
+      {
+        "url": "https://gbatemp.net/threads/how-to-tell-which-version-of-the-3in1-you-have.130659/",
+        "locator": "Photographic C10/C13/C3/C11/C5 examples and source-specific manager labels."
+      },
+      {
+        "url": "http://web.archive.org/web/20081230075738/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13482",
+        "locator": "Maker representative Plus-era 512/128/4 Mbit specification; not per-PCB physical proof."
+      },
+      {
+        "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/README.md",
+        "locator": "Maintained manager README: revision-aware access and Plus write limitations."
+      }
+    ]
+  },
+  {
+    "model_id": 21300,
+    "native_platforms": [
+      "nds"
+    ],
+    "hosts": [
+      {
+        "platform": "nds",
+        "relation": "native",
+        "note": "DS/DS Lite; native GBA needs separate Slot-2 hardware."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20070111133956/http://www.ezflash.cn:80/en/article.asp?id=42",
+        "locator": "Dated original V announcement December 11, 2006; first retail day unknown."
+      },
+      {
+        "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+        "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+      },
+      {
+        "url": "http://web.archive.org/web/20071223194741/http://www.ezflash.cn:80/en/article.asp?id=47",
+        "locator": "Maker New Year Edition announcement December 21, 2007; package/accessory changes."
+      },
+      {
+        "url": "https://www.metagames-eu.com/forums/linkers-3ds-ds-i-gba/petit-test-du-flash-ez5-80760.html",
+        "locator": "xavmax January 2007 original-V sample; two PCB views and one readable Actel part."
+      }
+    ]
+  },
+  {
+    "model_id": 21400,
+    "native_platforms": [
+      "nds"
+    ],
+    "hosts": [
+      {
+        "platform": "nds",
+        "relation": "native",
+        "note": "DS/DS Lite; not the DSi-compatible Vi product."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+        "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+      },
+      {
+        "url": "http://web.archive.org/web/20080828041642/http://www.ezflash.cn:80/news.htm",
+        "locator": "August 2008 Bundle/Standard/Express descriptions; not three PCB revisions."
+      },
+      {
+        "url": "http://web.archive.org/web/20080903105805/http://www.ezflash.cn:80/news1.htm",
+        "locator": "Maker launch names A3P250; family-name wording is not accepted uncritically."
+      }
+    ]
+  },
+  {
+    "model_id": 21500,
+    "native_platforms": [
+      "nds"
+    ],
+    "hosts": [
+      {
+        "platform": "nds",
+        "relation": "native",
+        "note": "DS/DS Lite baseline."
+      },
+      {
+        "platform": "ndsi",
+        "relation": "conditional",
+        "note": "Host-system/card-firmware dependent boot compatibility; games remain DS mode."
+      },
+      {
+        "platform": "n3ds",
+        "relation": "conditional",
+        "note": "3DS/2DS-family host-version/card-firmware dependence; no native 3DS game support."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20081231024537/http://www.ezflash.cn:80/products.htm",
+        "locator": "Actual December 31, 2008 maker capture already lists Vi; not first-sale proof."
+      },
+      {
+        "url": "http://web.archive.org/web/20100312202253/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13991",
+        "locator": "Original support: v14/705, v15/805, separate hardware ID and installed firmware."
+      },
+      {
+        "url": "http://web.archive.org/web/20111210020135/http://www.ezflash.cn/zip/EZVi_kernelV3_OB1_Firmware_V101.7z",
+        "locator": "Authentic v101 bundle: v12+ source, unified 705/805; no universal safe ladder."
+      },
+      {
+        "url": "https://gbatemp.net/threads/ez5i-long-term-review.239947/",
+        "locator": "FAST6191 credits yuye PCB photos: EZ5081/2009/04/XC3S50A, unpaired with HELP hardware ID."
+      }
+    ]
+  },
+  {
+    "model_id": 22300,
+    "native_platforms": [
+      "n3ds"
+    ],
+    "hosts": [
+      {
+        "platform": "n3ds",
+        "relation": "conditional",
+        "note": "Historical 3DS/2DS software-dependent environment. Current compatibility is not established."
+      }
+    ],
+    "source_refs": [
+      {
+        "url": "http://web.archive.org/web/20161108230353id_/http://www.ezflash.cn:80/product/ez-flash-redux/",
+        "locator": "Original product identity and published date"
+      },
+      {
+        "url": "Resources/Research/Claims/redux_image_candidates.json",
+        "locator": "REDUX-IMG-001; inspected original manufacturer exterior and source-only reuse limit"
+      },
+      {
+        "url": "Models/3DS/2016_EZ-Flash_Redux.md#22305",
+        "locator": "Identification, historical compatibility and unresolved board inventory"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2359 @@
+[
+  {
+    "file": "omegade-B-F3K102.zip",
+    "bytes": 593533,
+    "sha256": "4681b7ffffc006ed89813079c56b91a08d0efce37005e62ee0c8743f15b4cceb",
+    "members": [
+      {
+        "name": "ezbluekernel.bin",
+        "bytes": 2124252,
+        "member_timestamp": [
+          2026,
+          8,
+          10,
+          15,
+          55,
+          2
+        ],
+        "sha1": "ff66ff0413dea3715023c8f04e51faaf96b87014",
+        "sha256": "202225b285bfea4fd8310dd6cfa96352779b29f1c7793b3deade3b86793fcd96"
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/omegade-B-F3K102.zip",
+    "source_page": "https://www.ezflash.cn/download/",
+    "source_access": "accessed",
+    "checked_on": "2026-12-29",
+    "access_method": "Downloaded from the visible official link after the normal browser security check completed; no security bypass.",
+    "inspection_scope": "Static ZIP directory, member bytes, digests, version strings and published source resource-image equivalence. No execution, flashing, source build or hardware test.",
+    "timestamp_limit": "ZIP member timestamps have no timezone and do not prove first public publication.",
+    "model": "EZ-FLASH OMEGA Definitive Edition B",
+    "kernel": "1.02",
+    "firmware": "3",
+    "source_commit": "109f1a050d9c35008379ce61ae40d05dc528c614",
+    "source_image_url": "https://github.com/ezflash-team/ezbluekernel/blob/109f1a050d9c35008379ce61ae40d05dc528c614/image.bin",
+    "embedded_firmware_crc32": "22DD74FA",
+    "source_image_exact_suffix_offset": 1048576,
+    "source_image_exact_match": true
+  },
+  {
+    "file": "air20260929.zip",
+    "bytes": 561698,
+    "sha256": "d58f37a35e213293b1bfff81258f2eedb2511979e36b9264a9bcf2995aa7c32d",
+    "members": [
+      {
+        "name": "changelog.txt",
+        "bytes": 1301,
+        "member_timestamp": [
+          2026,
+          9,
+          29,
+          23,
+          3,
+          42
+        ],
+        "sha1": "d1af65c9aefb97b6b01c491333354be222b16755",
+        "sha256": "6454f2f8a3f38f275c98c46ca2a344a9572cf782ff54a23a3d8d7758563ac12c"
+      },
+      {
+        "name": "ezairkernel.bin",
+        "bytes": 2123424,
+        "member_timestamp": [
+          2026,
+          9,
+          29,
+          22,
+          58,
+          48
+        ],
+        "sha1": "facf8094914bb23bf19f4d9a45c7f81547230c61",
+        "sha256": "1c43ad27ec575fde64a8684f3b5bd95762af609c9f2d566245cbc60b72940a96"
+      },
+      {
+        "name": "更新履历.txt",
+        "bytes": 1141,
+        "member_timestamp": [
+          2026,
+          9,
+          29,
+          23,
+          2,
+          48
+        ],
+        "sha1": "9181aa92a8bacfceedadc6a3702614eb9265c68c",
+        "sha256": "e26bde312309b0f90413ea99d47b687bf7a05907a47d7848d1de7adf5c914946"
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/air20260929.zip",
+    "source_page": "https://www.ezflash.cn/download/",
+    "source_access": "accessed",
+    "checked_on": "2026-12-29",
+    "access_method": "Downloaded from the visible official link after the normal browser security check completed; no security bypass.",
+    "inspection_scope": "Static ZIP directory, member bytes, digests, version strings and published source resource-image equivalence. No execution, flashing, source build or hardware test.",
+    "timestamp_limit": "ZIP member timestamps have no timezone and do not prove first public publication.",
+    "model": "EZ-FLASH Air",
+    "kernel": "1.06",
+    "firmware": "5",
+    "source_commit": "ceab997cce40f87d99e03dd807818520c577b00a",
+    "source_image_url": "https://github.com/ezflash-team/ezairkernel/blob/ceab997cce40f87d99e03dd807818520c577b00a/image.bin",
+    "embedded_firmware_crc32": "A6AAFD98",
+    "source_image_exact_suffix_offset": 1048576,
+    "source_image_exact_match": true
+  },
+  {
+    "file": "omegakernel20240905.zip",
+    "bytes": 724511,
+    "sha256": "1e9c6e834aacbff6ef21f7892fec40efcfdf54dbdc538aae17f2877a501dcf85",
+    "members": [
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1400972,
+        "member_timestamp": [
+          2024,
+          9,
+          5,
+          10,
+          33,
+          28
+        ],
+        "sha1": "ecbcddbde9e398103b47844e6c5d3c23167afc6d",
+        "sha256": "e994bc4aff03dfebf1b5db9f7ea865eedcf524198c98d613120d815de6260af5"
+      },
+      {
+        "name": "user manual.html",
+        "bytes": 74028,
+        "member_timestamp": [
+          2024,
+          9,
+          5,
+          10,
+          42,
+          46
+        ],
+        "sha1": "3bf45eb3f358013416c5b5a33459029889fb36a4",
+        "sha256": "872ec9359dfafcde8da9ebaaadf336756282059133181462a8d4313871e6df50"
+      },
+      {
+        "name": "用户手册.html",
+        "bytes": 334435,
+        "member_timestamp": [
+          2024,
+          9,
+          5,
+          10,
+          42,
+          44
+        ],
+        "sha1": "93a84e85ee2edd8937497362db0a2de9cd682bb0",
+        "sha256": "5d064243e20d1902cf96e909a720f6f51ed5545ca76638faad675b0c5026f447"
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/omegakernel20240905.zip",
+    "archive_url": "http://web.archive.org/web/20260602225245id_/https://www.ezflash.cn/zip/omegakernel20240905.zip",
+    "source_page": "http://web.archive.org/web/20260602225210id_/https://www.ezflash.cn/download/",
+    "source_access": "accessed",
+    "first_inspected_on": "2026-12-29",
+    "checked_on": "2026-12-30",
+    "access_method": "Previously retrieved original manufacturer payload from the actual archive snapshot; cached ZIP and member bytes rehashed locally. No new payload download.",
+    "inspection_scope": "Actual ZIP bytes, member directory, member bytes/digests and relevant manual/changelog/version markers inspected. No execution, flashing, source build or hardware test.",
+    "timestamp_limit": "Archive capture, filename date, ZIP member timestamps without timezone and source commit are separate from first public package availability.",
+    "model": "EZ-FLASH OMEGA",
+    "kernel": "1.10",
+    "firmware": "9.0",
+    "source_commit": "ea5cc4efd23fb03d7bc718dbbc471b85b50ca457",
+    "notes": "Current original Omega package inspected from manufacturer archive; English and Chinese HTML manuals are included. The ezkernel.bin version marker reads 1.10. Filename and member dates do not establish first publication."
+  },
+  {
+    "file": "omegade-k1.06-fw7.zip",
+    "bytes": 1514749,
+    "sha256": "cf3668f8e4244d51531bfc6d03df4a5a46c6e09d281aa82e000f32c7465aa881",
+    "members": [
+      {
+        "name": "User Manual.pdf",
+        "bytes": 412886,
+        "member_timestamp": [
+          2021,
+          1,
+          14,
+          14,
+          30,
+          40
+        ],
+        "sha1": "84aa0dc513c08172cdf1cc0f66e7fe4ca10df6e5",
+        "sha256": "18e26da759279370946ca78f69a3e043a5cff82bc0efc70021dbce40740f4a5a"
+      },
+      {
+        "name": "ezkernelnew.bin",
+        "bytes": 2562524,
+        "member_timestamp": [
+          2025,
+          8,
+          30,
+          15,
+          37,
+          50
+        ],
+        "sha1": "939be5c5aef62c3465b99d7bdd8311db1c96ac1a",
+        "sha256": "84b1f0b0f1ae01af4283574446ac1a4d41bf2f03c7bad6d34b7a768c1e7cf65e"
+      },
+      {
+        "name": "使用说明书.pdf",
+        "bytes": 545657,
+        "member_timestamp": [
+          2021,
+          1,
+          14,
+          14,
+          30,
+          54
+        ],
+        "sha1": "474f6e07f618e29da3da86a11c5d15fd603dcf3b",
+        "sha256": "f3350cf73653c08f580af71909a6975dd86a337af1627b0da97240ba90f1c5e8"
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/omegade-k1.06-fw7.zip",
+    "archive_url": "http://web.archive.org/web/20260602225243id_/https://www.ezflash.cn/zip/omegade-k1.06-fw7.zip",
+    "source_page": "http://web.archive.org/web/20260602225210id_/https://www.ezflash.cn/download/",
+    "source_access": "accessed",
+    "first_inspected_on": "2026-12-29",
+    "checked_on": "2026-12-30",
+    "access_method": "Previously retrieved original manufacturer payload from the actual archive snapshot; cached ZIP and member bytes rehashed locally. No new payload download.",
+    "inspection_scope": "Actual ZIP bytes, member directory, member bytes/digests and relevant manual/changelog/version markers inspected. No execution, flashing, source build or hardware test.",
+    "timestamp_limit": "Archive capture, filename date, ZIP member timestamps without timezone and source commit are separate from first public package availability.",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "kernel": "1.06",
+    "firmware": "Rev.A 5 / Rev.B 7",
+    "source_commit": "12cb68be1d24152f7b6a68ed2abfca0725337207",
+    "notes": "Original DE package, not the separate blue product. Includes English and Chinese PDF manuals; ezkernelnew.bin has the 1.06 marker and matches the official repository binary at the pinned commit byte for byte. Earlier inspected retailer checksum text 7243068080de03140f07dbd01ff7520f7713531b instead matches the separately inspected official 1.05 binary at commit 3d3083548f4177941b22e9e22b051f75243aad38. The retailer first DOWNLOAD link was checked December 30, 2026 and correctly targets the manufacturer 1.06 ZIP URL; its stale checksum text does not establish an older linked payload."
+  },
+  {
+    "file": "air20250922.zip",
+    "bytes": 550817,
+    "sha256": "14a68e63f000c66dd6ecae3555faa5f0e2b44647f0477444b5aaaa45798bc5cb",
+    "members": [
+      {
+        "name": "changelog.txt",
+        "bytes": 760,
+        "member_timestamp": [
+          2025,
+          9,
+          22,
+          16,
+          37,
+          12
+        ],
+        "sha1": "1822c915632450c77656b659a17399434c19edac",
+        "sha256": "6578afc6c1e8da2396a743b152c2bc3430ce70fbf3f77f7920981c56067028a7"
+      },
+      {
+        "name": "ezairkernel.bin",
+        "bytes": 2123424,
+        "member_timestamp": [
+          2025,
+          9,
+          22,
+          16,
+          29,
+          44
+        ],
+        "sha1": "dd3c9e089d8142193d08b71555ba3cec68cbc03f",
+        "sha256": "57d5fc7eb520b927a603f80414221d1e884c52261aba22a8a06634a497486fa1"
+      },
+      {
+        "name": "更新履历.txt",
+        "bytes": 594,
+        "member_timestamp": [
+          2025,
+          9,
+          22,
+          16,
+          38,
+          12
+        ],
+        "sha1": "8ec82b596e88cc2abe80536b0c09b5e4821c9e65",
+        "sha256": "983c153a23666f08697e7295378f1c91dae5bf5b9b9e7c87d839ebc94c2bcc1c"
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/air20250922.zip",
+    "archive_url": "http://web.archive.org/web/20260602225259id_/https://www.ezflash.cn/zip/air20250922.zip",
+    "source_page": "http://web.archive.org/web/20260602225210id_/https://www.ezflash.cn/download/",
+    "source_access": "accessed",
+    "first_inspected_on": "2026-12-29",
+    "checked_on": "2026-12-30",
+    "access_method": "Previously retrieved original manufacturer payload from the actual archive snapshot; cached ZIP and member bytes rehashed locally. No new payload download.",
+    "inspection_scope": "Actual ZIP bytes, member directory, member bytes/digests and relevant manual/changelog/version markers inspected. No execution, flashing, source build or hardware test.",
+    "timestamp_limit": "Archive capture, filename date, ZIP member timestamps without timezone and source commit are separate from first public package availability.",
+    "model": "EZ-FLASH Air",
+    "kernel": "1.04",
+    "firmware": "3",
+    "source_commit": "3636dfeb28de53ac1d6752c153125fb5ba270102",
+    "notes": "Historical manufacturer Air 1.04/FW3 package, with English and Chinese changelogs. Its ezairkernel.bin SHA1 dd3c9e089d8142193d08b71555ba3cec68cbc03f must not validate a differently labeled 1.05/FW4 payload. Current 1.06/FW5 is a separate inspected record."
+  },
+  {
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "source_page": "https://cn.ezflash.cn/",
+    "access_method": "Parent followed the actual manufacturer-linked CTFile folder and visible Browser download / Save manually controls; this agent copied the resulting file unchanged into the ignored evidence cache, preserving the user Downloads original.",
+    "source_receipt": ".guide-tools/official-browser-2026-12-30/modern-historical-folder-downloads.json",
+    "inspection_receipt": ".guide-tools/ds_gb_research/modern-historical-packages/ctfile_inspection.json",
+    "inspection_scope": "Static ZIP directory, complete archive/member identities, relevant bilingual technical changelogs where present and exact printable version labels only. No execution, flashing, source build, disassembly, control-flow/protection inspection or hardware test.",
+    "timestamp_limit": "Folder display date, dated filename and ZIP member timestamps without timezone are separate metadata and do not prove first public publication. Browser-supplied signed session links are intentionally omitted rather than guessed.",
+    "file": "ezode-B-F1K1.zip",
+    "bytes": 595173,
+    "sha1": "73d40cea2f42e604b38022abfeb22e0e004fe0bd",
+    "sha256": "85e648e9bcbe615ba8e23bbf8c70a7a452f3a79b97d132a32e7ed4e336361049",
+    "private_local_cache": ".guide-tools\\ds_gb_research\\modern-historical-packages\\ezode-B-F1K1.zip",
+    "members": [
+      {
+        "name": "ezbluekernel.bin",
+        "bytes": 2124252,
+        "member_timestamp": [
+          2026,
+          6,
+          1,
+          14,
+          38,
+          14
+        ],
+        "sha1": "beafff0c9b3bbf3ba30276bc5f4a73108d3dd75e",
+        "sha256": "4932ea66e2b59c989bf5f4b0c61156517b78beb513111e66f8f5d26ca169a178",
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 668364,
+            "ascii": "K:1.00"
+          }
+        ]
+      }
+    ],
+    "model": "EZ-FLASH OMEGA Definitive Edition B",
+    "kernel": "1.00 literal; historical listing 1.0",
+    "firmware": "1, filename and manufacturer listing attribution",
+    "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=164349403&fk=304dde",
+    "related_original_url": "https://www.ezflash.cn/zip/omegade-B-F1K1.zip",
+    "related_original_url_access": "Direct HTTPS returned HTTP 403; exact CDX query returned no captures. This English ZIP was not retrieved.",
+    "supporting_source_page": "http://web.archive.org/web/20260602225210id_/https://www.ezflash.cn/download/",
+    "notes": "Only ezbluekernel.bin is included; no README/changelog. Its SHA1 beafff0c9b3bbf3ba30276bc5f4a73108d3dd75e matches the actual June 2 manufacturer page despite the Chinese ezode versus English omegade ZIP-name spelling. Exact kernel bytes include K:1.00 at zero-based offset 668364; this is not a runtime HELP check. The photographed FW1/K1.01 combination remains separately attributed and unresolved; neither a renamed identical English ZIP nor a universal firmware/kernel pairing is inferred."
+  },
+  {
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "source_page": "https://cn.ezflash.cn/",
+    "access_method": "Parent followed the actual manufacturer-linked CTFile folder and visible Browser download / Save manually controls; this agent copied the resulting file unchanged into the ignored evidence cache, preserving the user Downloads original.",
+    "source_receipt": ".guide-tools/official-browser-2026-12-30/modern-historical-folder-downloads.json",
+    "inspection_receipt": ".guide-tools/ds_gb_research/modern-historical-packages/ctfile_inspection.json",
+    "inspection_scope": "Static ZIP directory, complete archive/member identities, relevant bilingual technical changelogs where present and exact printable version labels only. No execution, flashing, source build, disassembly, control-flow/protection inspection or hardware test.",
+    "timestamp_limit": "Folder display date, dated filename and ZIP member timestamps without timezone are separate metadata and do not prove first public publication. Browser-supplied signed session links are intentionally omitted rather than guessed.",
+    "file": "omegade-B-F2K101.zip",
+    "bytes": 594120,
+    "sha1": "3eb9f39d07bb1d954f8a987c3ae20b88e3584439",
+    "sha256": "76d05c65d5e1e671136efe8eb0280029bc88907456ca190e490d5db3820f6ce8",
+    "private_local_cache": ".guide-tools\\ds_gb_research\\modern-historical-packages\\omegade-B-F2K101.zip",
+    "members": [
+      {
+        "name": "ezbluekernel.bin",
+        "bytes": 2124252,
+        "member_timestamp": [
+          2026,
+          6,
+          25,
+          10,
+          49,
+          38
+        ],
+        "sha1": "b88429c98aa28f7f0d857632c68785286aa82f76",
+        "sha256": "86d6843d1072ce56c02f6ec7859472ae4100a6bc19b804d4fe3aa443f27bb3c1",
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 667776,
+            "ascii": "K:1.01"
+          }
+        ]
+      }
+    ],
+    "model": "EZ-FLASH OMEGA Definitive Edition B",
+    "kernel": "1.01 literal and maker changelog label",
+    "firmware": "2, filename and manufacturer changelog attribution",
+    "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=164349403&fk=304dde",
+    "related_original_url": "https://www.ezflash.cn/zip/omegade-B-F2K101.zip",
+    "related_original_url_access": "Observed original manufacturer URL from the actual retailer href returned HTTP 403; exact CDX query returned no captures. The inspected archive came through the actual manufacturer-linked CTFile controls.",
+    "supporting_source_page": "https://www.ezflash.cn/download/",
+    "notes": "Only ezbluekernel.bin is included; no README/changelog or source-minimum text. Exact kernel bytes include K:1.01 at zero-based offset 667776; this is not a runtime HELP check. The maker current changelog labels K1.01/FW2, but updater prerequisites, every accepted source version, interrupted-update recovery and downgrade safety were not established from this one-member ZIP."
+  },
+  {
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "source_page": "https://cn.ezflash.cn/",
+    "access_method": "Parent followed the actual manufacturer-linked CTFile folder and visible Browser download / Save manually controls; this agent copied the resulting file unchanged into the ignored evidence cache, preserving the user Downloads original.",
+    "source_receipt": ".guide-tools/official-browser-2026-12-30/modern-historical-folder-downloads.json",
+    "inspection_receipt": ".guide-tools/ds_gb_research/modern-historical-packages/ctfile_inspection.json",
+    "inspection_scope": "Static ZIP directory, complete archive/member identities, relevant bilingual technical changelogs where present and exact printable version labels only. No execution, flashing, source build, disassembly, control-flow/protection inspection or hardware test.",
+    "timestamp_limit": "Folder display date, dated filename and ZIP member timestamps without timezone are separate metadata and do not prove first public publication. Browser-supplied signed session links are intentionally omitted rather than guessed.",
+    "file": "air20260630.zip",
+    "bytes": 552908,
+    "sha1": "e4b374d0c21ea418d56acc05062fc28dfca47ba4",
+    "sha256": "7b742e39396b8e4c31c0a90c4595a3e46afb1d949e38de1944b410354989bd5f",
+    "private_local_cache": ".guide-tools\\ds_gb_research\\modern-historical-packages\\air20260630.zip",
+    "members": [
+      {
+        "name": "changelog.txt",
+        "bytes": 1080,
+        "member_timestamp": [
+          2026,
+          6,
+          30,
+          10,
+          45,
+          26
+        ],
+        "sha1": "d974bc6b0c7f3908f9c1e6336bb046cd20245a9e",
+        "sha256": "8396341322d6f385da04431a1e77f210ae702c29769cfd4803fff3a48e8f7ed5"
+      },
+      {
+        "name": "ezairkernel.bin",
+        "bytes": 2123424,
+        "member_timestamp": [
+          2026,
+          6,
+          30,
+          10,
+          42,
+          58
+        ],
+        "sha1": "d8c0b28890958fabc7ef52af281ef919cd5599e6",
+        "sha256": "b50354ac4391382906d09c3f673036ef6d992c6d93b178e11f9378244127a0bc",
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 656636,
+            "ascii": "K:1.05"
+          }
+        ]
+      },
+      {
+        "name": "更新履历.txt",
+        "bytes": 919,
+        "member_timestamp": [
+          2026,
+          6,
+          30,
+          10,
+          44,
+          40
+        ],
+        "sha1": "678ec55ae718cd5882487fc9265e83bba43f613a",
+        "sha256": "58b7f69c77449f99cca5fe3a6f9ad5a9fecdaf669e7b5e28815093e7e9926c86"
+      }
+    ],
+    "model": "EZ-FLASH Air",
+    "kernel": "1.05",
+    "firmware": "4, bundled changelog label",
+    "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d",
+    "archive_identity_group": "air20260630-sha256-7b742e39396b8e4c31c0a90c4595a3e46afb1d949e38de1944b410354989bd5f",
+    "same_complete_archive_as": "https://www.ezflashomega.com/downloads/air20260630.zip",
+    "same_complete_archive_bytes": true,
+    "notes": "Actual manufacturer-linked CTFile ZIP is byte-identical to the separately retrieved retailer-hosted archive. It contains ezairkernel.bin plus English/Chinese changelogs, with FW4/K1.05 NOR-management and flashing/reading compatibility notes. Both changelogs require NOR FORMAT or complete ROM deletion before the first rewrite after this update. The English text gives root ezairkernel.bin and prompted R/A upgrade instructions but no explicit source-version minimum. Literal K:1.05 at zero-based offset 656636 is a static UI label. Its actual kernel SHA1 d8c0b28890958fabc7ef52af281ef919cd5599e6 differs from the retailer page's stale dd3c9e089d8142193d08b71555ba3cec68cbc03f, which belongs to the separately inspected 1.04/FW3 payload. No current 1.06/FW5 or source-build equivalence is inferred."
+  },
+  {
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "source_page": "https://www.ezflashomega.com/pages/EZ-Flash-Air-Downloads.html",
+    "access_method": "Normally retrieved the actual retailer DOWNLOAD href exposed in the independently read cached page; no guessed filename, security bypass or firmware execution.",
+    "source_receipt": ".guide-tools/ds_gb_research/modern-historical-packages/retailer_air_105_access.json",
+    "inspection_receipt": ".guide-tools/ds_gb_research/modern-historical-packages/retailer_air_105_inspection.json",
+    "inspection_scope": "Static ZIP directory, complete archive/member identities, relevant bilingual technical changelogs where present and exact printable version labels only. No execution, flashing, source build, disassembly, control-flow/protection inspection or hardware test.",
+    "timestamp_limit": "Folder display date, dated filename and ZIP member timestamps without timezone are separate metadata and do not prove first public publication. Browser-supplied signed session links are intentionally omitted rather than guessed.",
+    "file": "air20260630.zip",
+    "bytes": 552908,
+    "sha1": "e4b374d0c21ea418d56acc05062fc28dfca47ba4",
+    "sha256": "7b742e39396b8e4c31c0a90c4595a3e46afb1d949e38de1944b410354989bd5f",
+    "private_local_cache": ".guide-tools/ds_gb_research/modern-historical-packages/retailer_air20260630.zip",
+    "members": [
+      {
+        "name": "changelog.txt",
+        "bytes": 1080,
+        "member_timestamp": [
+          2026,
+          6,
+          30,
+          10,
+          45,
+          26
+        ],
+        "sha1": "d974bc6b0c7f3908f9c1e6336bb046cd20245a9e",
+        "sha256": "8396341322d6f385da04431a1e77f210ae702c29769cfd4803fff3a48e8f7ed5"
+      },
+      {
+        "name": "ezairkernel.bin",
+        "bytes": 2123424,
+        "member_timestamp": [
+          2026,
+          6,
+          30,
+          10,
+          42,
+          58
+        ],
+        "sha1": "d8c0b28890958fabc7ef52af281ef919cd5599e6",
+        "sha256": "b50354ac4391382906d09c3f673036ef6d992c6d93b178e11f9378244127a0bc",
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 656636,
+            "ascii": "K:1.05"
+          }
+        ]
+      },
+      {
+        "name": "更新履历.txt",
+        "bytes": 919,
+        "member_timestamp": [
+          2026,
+          6,
+          30,
+          10,
+          44,
+          40
+        ],
+        "sha1": "678ec55ae718cd5882487fc9265e83bba43f613a",
+        "sha256": "58b7f69c77449f99cca5fe3a6f9ad5a9fecdaf669e7b5e28815093e7e9926c86"
+      }
+    ],
+    "model": "EZ-FLASH Air",
+    "kernel": "1.05",
+    "firmware": "4, bundled changelog label",
+    "source_url": "https://www.ezflashomega.com/downloads/air20260630.zip",
+    "archive_identity_group": "air20260630-sha256-7b742e39396b8e4c31c0a90c4595a3e46afb1d949e38de1944b410354989bd5f",
+    "same_complete_archive_as": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d",
+    "same_complete_archive_bytes": true,
+    "notes": "Separate retailer acquisition of the same complete FW4/K1.05 archive as the manufacturer-linked CTFile entry; full byte comparison establishes equality, not merely equal filenames or hashes. This acquisition does not count as a distinct build. Both technical changelogs and all member hashes match. The retailer's printed dd3c9e089d8142193d08b71555ba3cec68cbc03f kernel SHA1 is stale: the actual linked payload SHA1 is d8c0b28890958fabc7ef52af281ef919cd5599e6. No updater was run or source-to-binary build reproduced."
+  },
+  {
+    "file": "omegakernel20210711.zip",
+    "bytes": 574005,
+    "sha1": "f5aaffc902ef7ec225f4ed5e5465da4355e8a10e",
+    "sha256": "70a83d45c4c9a2fded0a735a4d7cb14fae084bbd8fe1d5a7260ed3159118dd07",
+    "members": [
+      {
+        "name": "Read this before use.txt",
+        "bytes": 884,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          44
+        ],
+        "sha1": "c31686432b33373181463dc0bedfeda6cf9175ce",
+        "sha256": "0eb0f55d85c5206dcffdd0a7fda0c25411dbd7ce11692c4d2469032acd956329"
+      },
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1399380,
+        "member_timestamp": [
+          2021,
+          6,
+          18,
+          15,
+          36,
+          8
+        ],
+        "sha1": "40caf88d67c34ade3c94d4549c6f81b0fa766535",
+        "sha256": "5e990a4ca2553819ef05b54c1f5c7581ce1be2e7ec3cdd12d10a7dd60a3d4392",
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 1360927,
+            "ascii": "K:1.08"
+          }
+        ]
+      },
+      {
+        "name": "使用前必读.txt",
+        "bytes": 840,
+        "member_timestamp": [
+          2020,
+          6,
+          9,
+          14,
+          30,
+          38
+        ],
+        "sha1": "6e19170297eb39ef2f0a87726c40df7991480232",
+        "sha256": "fa7dbfc576a407132d7a489c2a950f28c25b156d9047875134f45d94a2ef5194"
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/omegakernel20210711.zip",
+    "archive_url": "http://web.archive.org/web/20231007194311id_/https://www.ezflash.cn/zip/omegakernel20210711.zip",
+    "source_page": "http://web.archive.org/web/20210715202452id_/http://www.ezflash.cn/download/",
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "private_local_cache": ".guide-tools\\ds_gb_research\\omega-de-historical-packages\\20231007194311_omegakernel20210711.zip",
+    "source_inventory": ".guide-tools/legacy-cache/cdx_www_ezflash_cn_zip__.json",
+    "inspection_receipt": ".guide-tools/ds_gb_research/omega-de-historical-packages/archive_inspection.json",
+    "access_method": "Followed actual retailer/manufacturer hrefs and a previously returned bounded original-host CDX inventory, then retrieved the exact returned timestamp/original replay by normal HTTP. No guessed filename/timestamp, TLS override, browser challenge bypass or executable execution.",
+    "inspection_scope": "Complete ZIP/member identities, technical update readmes, already inspected identical manual bytes, exact printable kernel labels and relevant historical manufacturer checksum/revision passages. No source build, flashing, disassembly, control-flow/protection implementation inspection or hardware test.",
+    "timestamp_limit": "Filename, ZIP member timestamps without timezone, source commit dates and capture times are separate observations, not proof of exact first publication.",
+    "model": "EZ-FLASH OMEGA",
+    "kernel": "1.08",
+    "firmware": "8, contemporary manufacturer listing attribution",
+    "notes": "Three members: kernel plus original English/Chinese update readmes. Actual July 15, 2021 maker page links this ZIP and publishes matching member SHA1 40caf88d67c34ade3c94d4549c6f81b0fa766535. Kernel member timestamp June 18 differs from the ZIP July 11 filename. Readmes give original-OMEGA root ezkernel.bin/R update, a further firmware stage if installed firmware is lower and a reboot, but no explicit source-version minimum or universal downgrade/recovery route. Separate historical K1.08/FW9 is not identified by this K1.08/FW8 archive."
+  },
+  {
+    "file": "omegakernel20210824.zip",
+    "bytes": 573956,
+    "sha1": "8bd2932a4aa760d50c5195cfe004ed34e42e7d5d",
+    "sha256": "d02ee4c23a9381af3bc55760f187c181bbdbd9932c466b90f88d6a1f00a78775",
+    "members": [
+      {
+        "name": "1.09 offset.txt",
+        "bytes": 1523,
+        "member_timestamp": [
+          2021,
+          8,
+          24,
+          10,
+          25,
+          6
+        ],
+        "sha1": "988cb42d2cc762c410f643c4d0964b1058dc547f",
+        "sha256": "49200dfed1ec2c7994637f94f5344bdb3202309a068e7b65098098120dfd0d3d"
+      },
+      {
+        "name": "Read this before use.txt",
+        "bytes": 884,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          44
+        ],
+        "sha1": "c31686432b33373181463dc0bedfeda6cf9175ce",
+        "sha256": "0eb0f55d85c5206dcffdd0a7fda0c25411dbd7ce11692c4d2469032acd956329"
+      },
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1399380,
+        "member_timestamp": [
+          2021,
+          8,
+          24,
+          9,
+          43,
+          44
+        ],
+        "sha1": "b3e2362ccd0d77a93f338e505fc113099a93124c",
+        "sha256": "161ebd338f79e366bf17cebfd75ee9a0bbdae7f8cc39ce80e8d35e523fdb3788",
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 1360927,
+            "ascii": "K:1.09"
+          }
+        ]
+      },
+      {
+        "name": "使用前必读.txt",
+        "bytes": 840,
+        "member_timestamp": [
+          2020,
+          6,
+          9,
+          14,
+          30,
+          38
+        ],
+        "sha1": "6e19170297eb39ef2f0a87726c40df7991480232",
+        "sha256": "fa7dbfc576a407132d7a489c2a950f28c25b156d9047875134f45d94a2ef5194"
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/omegakernel20210824.zip",
+    "archive_url": "http://web.archive.org/web/20210831130436id_/https://www.ezflash.cn/zip/omegakernel20210824.zip",
+    "source_page": "http://web.archive.org/web/20240904165004id_/https://www.ezflash.cn/download/",
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "private_local_cache": ".guide-tools\\ds_gb_research\\omega-de-historical-packages\\20210831130436_omegakernel20210824.zip",
+    "source_inventory": ".guide-tools/legacy-cache/cdx_www_ezflash_cn_zip__.json",
+    "inspection_receipt": ".guide-tools/ds_gb_research/omega-de-historical-packages/archive_inspection.json",
+    "access_method": "Followed actual retailer/manufacturer hrefs and a previously returned bounded original-host CDX inventory, then retrieved the exact returned timestamp/original replay by normal HTTP. No guessed filename/timestamp, TLS override, browser challenge bypass or executable execution.",
+    "inspection_scope": "Complete ZIP/member identities, technical update readmes, already inspected identical manual bytes, exact printable kernel labels and relevant historical manufacturer checksum/revision passages. No source build, flashing, disassembly, control-flow/protection implementation inspection or hardware test.",
+    "timestamp_limit": "Filename, ZIP member timestamps without timezone, source commit dates and capture times are separate observations, not proof of exact first publication.",
+    "model": "EZ-FLASH OMEGA",
+    "kernel": "1.09",
+    "firmware": "9, historical manufacturer listing attribution",
+    "notes": "Four members: kernel, byte-identical English/Chinese update readmes to inspected 1.08, and 1.09 offset.txt, a version-specific UI colour/resource-offset reference. Recomputed kernel SHA1 b3e2362ccd0d77a93f338e505fc113099a93124c matches the original manufacturer listing. Readme bytes do not establish identical kernels/firmware or a source-version/downgrade prerequisite. The offset reference is not assigned to current 1.10."
+  },
+  {
+    "file": "omegade k1.04-fw6.zip",
+    "bytes": 1511341,
+    "sha1": "1bbfa2ba55a8b496ef74734afa0697fa9d4a0063",
+    "sha256": "7990838848c2c3ed1d866013b1d1e3bb6f10067cf6ef3289775f74657a4e2ab6",
+    "members": [
+      {
+        "name": "User Manual.pdf",
+        "bytes": 412886,
+        "member_timestamp": [
+          2021,
+          1,
+          14,
+          14,
+          30,
+          40
+        ],
+        "sha1": "84aa0dc513c08172cdf1cc0f66e7fe4ca10df6e5",
+        "sha256": "18e26da759279370946ca78f69a3e043a5cff82bc0efc70021dbce40740f4a5a"
+      },
+      {
+        "name": "使用说明书.pdf",
+        "bytes": 545657,
+        "member_timestamp": [
+          2021,
+          1,
+          14,
+          14,
+          30,
+          54
+        ],
+        "sha1": "474f6e07f618e29da3da86a11c5d15fd603dcf3b",
+        "sha256": "f3350cf73653c08f580af71909a6975dd86a337af1627b0da97240ba90f1c5e8"
+      },
+      {
+        "name": "ezkernelnew.bin",
+        "bytes": 2562524,
+        "member_timestamp": [
+          2024,
+          4,
+          22,
+          15,
+          9,
+          4
+        ],
+        "sha1": "849b3fa8bc4c2d16029b9cd3627727d176982aec",
+        "sha256": "550034f8ce21c7c9a73a56b34c9b737e57f1c3cb88e56e15d26caf9a2cf40c44",
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 668368,
+            "ascii": "K:1.04"
+          }
+        ]
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/omegade%20k1.04-fw6.zip",
+    "archive_url": "http://web.archive.org/web/20240805151009id_/https://www.ezflash.cn/zip/omegade%20k1.04-fw6.zip",
+    "source_page": "http://web.archive.org/web/20240502132810id_/https://www.ezflash.cn/download/",
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "private_local_cache": ".guide-tools\\ds_gb_research\\omega-de-historical-packages\\20240805151009_omegade%20k1.04-fw6.zip",
+    "source_inventory": ".guide-tools/legacy-cache/cdx_www_ezflash_cn_zip__.json",
+    "inspection_receipt": ".guide-tools/ds_gb_research/omega-de-historical-packages/archive_inspection.json",
+    "access_method": "Followed actual retailer/manufacturer hrefs and a previously returned bounded original-host CDX inventory, then retrieved the exact returned timestamp/original replay by normal HTTP. No guessed filename/timestamp, TLS override, browser challenge bypass or executable execution.",
+    "inspection_scope": "Complete ZIP/member identities, technical update readmes, already inspected identical manual bytes, exact printable kernel labels and relevant historical manufacturer checksum/revision passages. No source build, flashing, disassembly, control-flow/protection implementation inspection or hardware test.",
+    "timestamp_limit": "Filename, ZIP member timestamps without timezone, source commit dates and capture times are separate observations, not proof of exact first publication.",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "kernel": "1.04",
+    "firmware": "Rev.A 5 / Rev.B 6, historical manufacturer listing attribution",
+    "notes": "Three members: kernel and original 2021 English/Chinese PDF manuals, both fully byte-identical to current 1.06 manual members. No separate version-specific readme/changelog. Kernel SHA1 849b3fa8bc4c2d16029b9cd3627727d176982aec matches actual May 2, 2024 maker page, which explicitly assigns FW5 to Rev.A and FW6 to Rev.B. Kernel member timestamp April 22 is archive metadata; no first-publication, universal source minimum, downgrade or hardware-efficacy inference."
+  },
+  {
+    "file": "omegade-k1.05-fw7.zip",
+    "bytes": 1514746,
+    "sha1": "445f1c5104c0d2af85d73a6a95982c32260de152",
+    "sha256": "39c6f274ffed3921520476518821bdf2295dd51721f4d248d6ab762fab33edd7",
+    "members": [
+      {
+        "name": "User Manual.pdf",
+        "bytes": 412886,
+        "member_timestamp": [
+          2021,
+          1,
+          14,
+          14,
+          30,
+          40
+        ],
+        "sha1": "84aa0dc513c08172cdf1cc0f66e7fe4ca10df6e5",
+        "sha256": "18e26da759279370946ca78f69a3e043a5cff82bc0efc70021dbce40740f4a5a"
+      },
+      {
+        "name": "ezkernelnew.bin",
+        "bytes": 2562524,
+        "member_timestamp": [
+          2024,
+          9,
+          2,
+          14,
+          2,
+          58
+        ],
+        "sha1": "7243068080de03140f07dbd01ff7520f7713531b",
+        "sha256": "6a22a20d19adff9d0db5a0010aed20ac2d84dfd7fcd56189b380ff8c3ada3cef",
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 668608,
+            "ascii": "K:1.05"
+          }
+        ]
+      },
+      {
+        "name": "使用说明书.pdf",
+        "bytes": 545657,
+        "member_timestamp": [
+          2021,
+          1,
+          14,
+          14,
+          30,
+          54
+        ],
+        "sha1": "474f6e07f618e29da3da86a11c5d15fd603dcf3b",
+        "sha256": "f3350cf73653c08f580af71909a6975dd86a337af1627b0da97240ba90f1c5e8"
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/omegade-k1.05-fw7.zip",
+    "archive_url": "http://web.archive.org/web/20240907060117id_/https://www.ezflash.cn/zip/omegade-k1.05-fw7.zip",
+    "source_page": "http://web.archive.org/web/20240904165004id_/https://www.ezflash.cn/download/",
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "private_local_cache": ".guide-tools\\ds_gb_research\\omega-de-historical-packages\\20240907060117_omegade-k1.05-fw7.zip",
+    "source_inventory": ".guide-tools/legacy-cache/cdx_www_ezflash_cn_zip__.json",
+    "inspection_receipt": ".guide-tools/ds_gb_research/omega-de-historical-packages/archive_inspection.json",
+    "access_method": "Followed actual retailer/manufacturer hrefs and a previously returned bounded original-host CDX inventory, then retrieved the exact returned timestamp/original replay by normal HTTP. No guessed filename/timestamp, TLS override, browser challenge bypass or executable execution.",
+    "inspection_scope": "Complete ZIP/member identities, technical update readmes, already inspected identical manual bytes, exact printable kernel labels and relevant historical manufacturer checksum/revision passages. No source build, flashing, disassembly, control-flow/protection implementation inspection or hardware test.",
+    "timestamp_limit": "Filename, ZIP member timestamps without timezone, source commit dates and capture times are separate observations, not proof of exact first publication.",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "kernel": "1.05",
+    "firmware": "Rev.A 5 / Rev.B 7, historical manufacturer listing attribution",
+    "source_commit": "3d3083548f4177941b22e9e22b051f75243aad38",
+    "notes": "Three members: kernel and original 2021 English/Chinese PDF manuals, both fully byte-identical to current 1.06 manual members. No separate version-specific readme/changelog. Actual September 4, 2024 maker page matches kernel SHA1 7243068080de03140f07dbd01ff7520f7713531b and explicitly assigns FW5/Rev.A, FW7/Rev.B with K105; its FW7 section already lists S98 020 support. Complete kernel bytes match the previously retrieved official 1.05 repository binary. This corroborates stale checksum text beside the retailer current 1.06 link without changing that link or establishing a safe downgrade/source-version range."
+  },
+  {
+    "file": "omegade1.03.zip",
+    "bytes": 1411453,
+    "sha1": "f50a30f72289c75164df77271b0685945aa58144",
+    "sha256": "9efe6c3d27eefd228ec2932b18caed1a989c376bf8a8273519f5d52094537c60",
+    "members": [
+      {
+        "name": "User Manual.pdf",
+        "bytes": 412886,
+        "member_timestamp": [
+          2021,
+          1,
+          14,
+          14,
+          30,
+          40
+        ],
+        "sha1": "84aa0dc513c08172cdf1cc0f66e7fe4ca10df6e5",
+        "sha256": "18e26da759279370946ca78f69a3e043a5cff82bc0efc70021dbce40740f4a5a"
+      },
+      {
+        "name": "ezkernelnew.bin",
+        "bytes": 2000592,
+        "member_timestamp": [
+          2021,
+          8,
+          13,
+          9,
+          43,
+          22
+        ],
+        "sha1": "c7fa2414ffef71b97596b36bdf7c15253e8526ef",
+        "sha256": "3ba0a65b7b7ca3aa6302f867f47353cbd32cde3323131d5b5d3f89dc806cd854",
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 667039,
+            "ascii": "K:1.03"
+          }
+        ]
+      },
+      {
+        "name": "使用说明书.pdf",
+        "bytes": 545657,
+        "member_timestamp": [
+          2021,
+          1,
+          14,
+          14,
+          30,
+          54
+        ],
+        "sha1": "474f6e07f618e29da3da86a11c5d15fd603dcf3b",
+        "sha256": "f3350cf73653c08f580af71909a6975dd86a337af1627b0da97240ba90f1c5e8"
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/omegade1.03.zip",
+    "archive_url": "http://web.archive.org/web/20210831130442id_/https://www.ezflash.cn/zip/omegade1.03.zip",
+    "source_page": "http://web.archive.org/web/20210831130418id_/https://www.ezflash.cn/download/",
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "private_local_cache": ".guide-tools\\ds_gb_research\\de103-generation-gap\\20210831130442_omegade1.03.zip",
+    "source_inventory": ".guide-tools/legacy-cache/cdx_www_ezflash_cn_zip__.json",
+    "inspection_receipt": ".guide-tools/ds_gb_research/de103-generation-gap/inspection.json",
+    "access_method": "Normal HTTP replay of an actual returned manufacturer-host CDX timestamp/original pair; matched to the real original maker download/checksum passage. No guessed filename/timestamp, mirror substitution, TLS override or executable execution.",
+    "inspection_scope": "Complete static ZIP/member identity, unchanged original manual comparison, exact printable K:1.03 text and relevant manufacturer release/revision wording only. No changed-region, runtime-code, implementation/control-flow/protection analysis, source build, flashing or hardware test.",
+    "timestamp_limit": "ZIP member timestamps have no timezone; those, capture dates and filenames do not establish exact first publication.",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "kernel": "1.03",
+    "firmware": "4, historical manufacturer listing attribution",
+    "notes": "The 2000592-byte kernel SHA1 c7fa2414ffef71b97596b36bdf7c15253e8526ef matches the actual August 31, 2021 manufacturer page, which labels K1.03/FW4. Literal K:1.03 occurs at offset 667039; member timestamp August 13, 2021 is not exact release proof. That page supplies no explicit Rev.B qualification; absence/timing does not establish either support or non-support. Exactly three members: kernel and original 2021 English/Chinese PDFs, both fully byte-identical to current 1.06 manual members. No separate version-specific readme/changelog or new explicit source-version minimum. Both K1.03 archive kernels differ in size and complete bytes despite the same literal version label; no cause for the size change or safe update/downgrade range is inferred."
+  },
+  {
+    "file": "omegade1.03-fw5.zip",
+    "bytes": 1513949,
+    "sha1": "02f3dde0cd75cace984aa05b9ee7c98ba385de65",
+    "sha256": "93af7164bc1c0fa0d08083ac38226523ea5eb111bb7d31fd1e555533b9b458b5",
+    "members": [
+      {
+        "name": "User Manual.pdf",
+        "bytes": 412886,
+        "member_timestamp": [
+          2021,
+          1,
+          14,
+          14,
+          30,
+          40
+        ],
+        "sha1": "84aa0dc513c08172cdf1cc0f66e7fe4ca10df6e5",
+        "sha256": "18e26da759279370946ca78f69a3e043a5cff82bc0efc70021dbce40740f4a5a"
+      },
+      {
+        "name": "ezkernelnew.bin",
+        "bytes": 2562524,
+        "member_timestamp": [
+          2022,
+          1,
+          20,
+          10,
+          11,
+          48
+        ],
+        "sha1": "d6fc838cdb373ce9ae69ecab6cf9c56029be01e9",
+        "sha256": "35e8841ae5943c56e73fcffaae3bfbd928d98d0acd334997c65e3bc70bd2a256",
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 667112,
+            "ascii": "K:1.03"
+          }
+        ]
+      },
+      {
+        "name": "使用说明书.pdf",
+        "bytes": 545657,
+        "member_timestamp": [
+          2021,
+          1,
+          14,
+          14,
+          30,
+          54
+        ],
+        "sha1": "474f6e07f618e29da3da86a11c5d15fd603dcf3b",
+        "sha256": "f3350cf73653c08f580af71909a6975dd86a337af1627b0da97240ba90f1c5e8"
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/omegade1.03-fw5.zip",
+    "archive_url": "http://web.archive.org/web/20220223045229id_/https://www.ezflash.cn/zip/omegade1.03-fw5.zip",
+    "source_page": "http://web.archive.org/web/20220123014034id_/https://www.ezflash.cn/download/",
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "private_local_cache": ".guide-tools\\ds_gb_research\\de103-generation-gap\\20220223045229_omegade1.03-fw5.zip",
+    "source_inventory": ".guide-tools/legacy-cache/cdx_www_ezflash_cn_zip__.json",
+    "inspection_receipt": ".guide-tools/ds_gb_research/de103-generation-gap/inspection.json",
+    "access_method": "Normal HTTP replay of an actual returned manufacturer-host CDX timestamp/original pair; matched to the real original maker download/checksum passage. No guessed filename/timestamp, mirror substitution, TLS override or executable execution.",
+    "inspection_scope": "Complete static ZIP/member identity, unchanged original manual comparison, exact printable K:1.03 text and relevant manufacturer release/revision wording only. No changed-region, runtime-code, implementation/control-flow/protection analysis, source build, flashing or hardware test.",
+    "timestamp_limit": "ZIP member timestamps have no timezone; those, capture dates and filenames do not establish exact first publication.",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "kernel": "1.03",
+    "firmware": "5; manufacturer explicitly lists both original Rev.A and Rev.B",
+    "notes": "The 2562524-byte kernel SHA1 d6fc838cdb373ce9ae69ecab6cf9c56029be01e9 matches the actual January 23, 2022 maker page, which labels K1.03/FW5 and explicitly qualifies both Rev.A and Rev.B. Literal K:1.03 occurs at offset 667112; member timestamp January 20, 2022 is not exact release proof. The publisher says the kernel has no change but asks existing 1.03 users to reapply it for the S71 EEPROM firmware fix; that is release/version wording, not complete updater-byte equality. Exactly three members: kernel and original 2021 English/Chinese PDFs, both fully byte-identical to current 1.06 manual members. No separate version-specific readme/changelog or new explicit source-version minimum. Both K1.03 archive kernels differ in size and complete bytes despite the same literal version label; no cause for the size change or safe update/downgrade range is inferred."
+  },
+  {
+    "file": "omegade k1.03-fw6.zip",
+    "bytes": 1510157,
+    "sha1": "49a3ad484bdebc85d23d7a1434642ee6e16d21c4",
+    "sha256": "9624607970677eff383b9b742497d1b95f9412efbe105aef00ab1fea9ca36dc5",
+    "members": [
+      {
+        "name": "User Manual.pdf",
+        "bytes": 412886,
+        "sha1": "84aa0dc513c08172cdf1cc0f66e7fe4ca10df6e5",
+        "sha256": "18e26da759279370946ca78f69a3e043a5cff82bc0efc70021dbce40740f4a5a",
+        "member_timestamp": [
+          2021,
+          1,
+          14,
+          14,
+          30,
+          40
+        ]
+      },
+      {
+        "name": "ezkernelnew.bin",
+        "bytes": 2562524,
+        "sha1": "7c60430b473dc615cb2ed1142496b8063d3ff71a",
+        "sha256": "03af069f350163099fdee085556ab6d48486f6c7d937b797d773f24851163136",
+        "member_timestamp": [
+          2022,
+          2,
+          19,
+          13,
+          49,
+          32
+        ],
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 667112,
+            "ascii": "K:1.03"
+          }
+        ]
+      },
+      {
+        "name": "使用说明书.pdf",
+        "bytes": 545657,
+        "sha1": "474f6e07f618e29da3da86a11c5d15fd603dcf3b",
+        "sha256": "f3350cf73653c08f580af71909a6975dd86a337af1627b0da97240ba90f1c5e8",
+        "member_timestamp": [
+          2021,
+          1,
+          14,
+          14,
+          30,
+          54
+        ]
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/omegade%20k1.03-fw6.zip",
+    "archive_url": "http://web.archive.org/web/20220327212519id_/https://www.ezflash.cn/zip/omegade%20k1.03-fw6.zip",
+    "source_page": "http://web.archive.org/web/20240304081419id_/https://www.ezflash.cn/download/",
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "private_local_cache": ".guide-tools/claim-review-de103/20220327212519_omegade_k1.03-fw6.zip",
+    "source_inventory": ".guide-tools/legacy-cache/cdx_www_ezflash_cn_zip__.json",
+    "inspection_receipt": ".guide-tools/claim-review-de103/FW6_inspection.json",
+    "access_method": "Exact actual CDX-listed original-host replay through normal HTTP; raw entity matches CDX. Independently retrieved copies are complete-byte-identical, represented by this one acquisition record.",
+    "inspection_scope": "Complete ZIP/member identities, CRCs, exact printable version label, original publisher revision text and full manual equality. No execution, source build, flashing, disassembly or control-flow/protection implementation analysis.",
+    "timestamp_limit": "March 27, 2022 capture, February 19 member timestamp without timezone and exact first publication are separate.",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "kernel": "1.03",
+    "firmware": "Rev.A 5 / Rev.B 6, historical manufacturer listing attribution",
+    "notes": "Third distinct complete K1.03 updater file, different from FW4/FW5-labelled members. Matches maker SHA1 7c60430b473dc615cb2ed1142496b8063d3ff71a. Same original 2021 bilingual PDFs as current 1.06; no separate release-specific readme. Already-FW5 Rev.A no-download guidance is publisher-scoped, not a safe transition/downgrade ladder. Separate from BLUE."
+  },
+  {
+    "file": "air20250729.zip",
+    "bytes": 559044,
+    "sha1": "08bec7d08114df702ae3c107ee11b59d45de88ed",
+    "sha256": "9802f19d54c4c767850ffde32fd43c470b37d97b6ecef4ddf60be2ffee64f9cb",
+    "members": [
+      {
+        "name": "changelog.txt",
+        "bytes": 214,
+        "member_timestamp": [
+          2025,
+          7,
+          29,
+          9,
+          24,
+          14
+        ],
+        "sha1": "8cc297c021a751cd2d3f19adb8fd5f37be0a45f3",
+        "sha256": "bd6ca2dc905c858725df891a64c261a1f85adda357ccf5d3ecce54a8e5ce2d42",
+        "crc32": "6C3181C6"
+      },
+      {
+        "name": "ezairkernel.bin",
+        "bytes": 2123424,
+        "member_timestamp": [
+          2025,
+          7,
+          28,
+          20,
+          34,
+          44
+        ],
+        "sha1": "a88b42c35534432f522368c69daf49318429d4d2",
+        "sha256": "c6bb4f3b8a3a2ccfa64ef209838198d3aa718806fe1154b1d66b2334afed4d1f",
+        "crc32": "A2EFE6E7",
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 655406,
+            "ascii": "K:1.01"
+          },
+          {
+            "offset_decimal": 654886,
+            "ascii": "Rev.Air"
+          }
+        ]
+      },
+      {
+        "name": "更新履历.txt",
+        "bytes": 163,
+        "member_timestamp": [
+          2025,
+          7,
+          29,
+          9,
+          22,
+          6
+        ],
+        "sha1": "d80ac967a598b0f861a06a5dd94a6a909b326a38",
+        "sha256": "ba1c17a613012cdb45ea0ad4a2b26123cc2015198b1ea00b4d4396ce2238b272",
+        "crc32": "0AAAE368"
+      }
+    ],
+    "source_url": "https://www.ezflash.cn/zip/air20250729.zip",
+    "archive_url": "http://web.archive.org/web/20250730234527id_/https://www.ezflash.cn/zip/air20250729.zip",
+    "source_page": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d",
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "private_local_cache": ".guide-tools/ds_gb_research/air-early-package-gap/air20250729_20250730234527.zip",
+    "source_inventory": ".guide-tools/ds_gb_research/air-early-package-gap/air20250729_cdx.json",
+    "inspection_receipt": ".guide-tools/ds_gb_research/air-early-package-gap/archive_acquisition.json",
+    "access_method": "Ordinary HTTP archive replay of the exact actually returned original-host CDX row; complete payload SHA1 matches its indexed digest. Current manufacturer-linked folder row was separately read by parent.",
+    "inspection_scope": "Complete ZIP and technical-member identities/CRCs, bilingual changelog text and ordinary printable version labels/UI placeholders. No execution, source build, flashing, disassembly, control-flow/protection analysis or hardware test.",
+    "timestamp_limit": "Filename July 29, updater member July 28, changelog members July 29 and actual July 30 capture are separate observations. ZIP times have no timezone and do not establish first publication/sale.",
+    "model": "EZ-FLASH Air",
+    "kernel": "1.01",
+    "firmware": "Not separately identified in the bundled technical texts or static version label",
+    "cdx_payload_digest": "BC7MPUEBCTPXAKXDYED64ENVTVC55CHN",
+    "matches_cdx_payload_digest": true,
+    "notes": "Exactly changelog.txt, ezairkernel.bin and 更新履历.txt. Both changelogs label Kernel 1.01. The English text specifies addon ESV save-type, GBC emulator usability and 256 KB automatic alignment corrections. The Chinese text describes emulator compatibility, incorrect ESV generation with addons and automatic padding of nonstandard ROMs, without naming GBC or a padding size. No manual/readme, update/migration instructions or explicit source minimum. Generic current/target firmware placeholders do not provide concrete bounds or qualify a safe update/downgrade. The separately inspected community 1.02 archive is a distinct observation; no whole-container identity or firmware pairing is inferred between them."
+  },
+  {
+    "file": "air20250802.zip",
+    "bytes": 559272,
+    "sha1": "183cbd9bbf49fecea8ab61ac8c7cd3c042030a7c",
+    "sha256": "0f35b39878952638103b450a5ba0a3bccd48e879b36ae4c341a34ea9606c6ce1",
+    "members": [
+      {
+        "name": "changelog.txt",
+        "bytes": 631,
+        "member_timestamp": [
+          2025,
+          8,
+          2,
+          15,
+          43,
+          12
+        ],
+        "sha1": "62e3ca9c6ed5fc281a2131500ed412d55f85aaac",
+        "sha256": "c9ee30e933e4e37198a4d3aa8c28df063779077d3e5b8fe76b5617c746edfbd3",
+        "crc32": "6BB1CA7C"
+      },
+      {
+        "name": "ezairkernel.bin",
+        "bytes": 2123424,
+        "member_timestamp": [
+          2025,
+          8,
+          1,
+          22,
+          57,
+          6
+        ],
+        "sha1": "04ee0f2085fe7ee45d093f5901492f446edad9e0",
+        "sha256": "2cc7ef20b0dc7b33daa8c4a6e506a77508011dd26b0fc69a5752e09233d246bc",
+        "crc32": "67254E5B",
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 655062,
+            "ascii": "K:1.02"
+          }
+        ]
+      },
+      {
+        "name": "更新履历.txt",
+        "bytes": 443,
+        "member_timestamp": [
+          2025,
+          8,
+          2,
+          15,
+          42,
+          24
+        ],
+        "sha1": "2348cf167f1e7573de9a2e6016f902d7c4aa210d",
+        "sha256": "f0e613f1e619337247930bcd0d4e1aa20928123034981a755e29112d147b62c6",
+        "crc32": "F1F868DB"
+      }
+    ],
+    "source_url": "https://gbatemp.net/attachments/air20250802-zip.566083/",
+    "source_page": "https://gbatemp.net/threads/ez-flash-air-save-problem.675309/post-10840690",
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "private_local_cache": ".guide-tools/air102-community-followup/air20250802-sam2895-post20.zip",
+    "inspection_receipt": ".guide-tools/air102-community-followup/inspection.json",
+    "access_method": "Ordinary in-app browser download of the actual visible attachment in sam2895 post 20. The source-page ordinary HTTPS request separately returned 403; the rendered browser page and attachment loaded.",
+    "inspection_scope": "Complete ZIP/member fingerprints and CRCs, bundled English and Chinese technical changelogs and literal K:1.02 label; independently reviewed. No execution, source build or hardware test.",
+    "timestamp_limit": "Post displayed April 3, 2026; ZIP kernel member August 1, 2025 and changelog members August 2, 2025 without timezone. These metadata do not establish first release, first upload or immutable archive provenance.",
+    "limitations": "Community archive provenance. Matching the kernel to the original manufacturer checksum does not establish whole-ZIP identity with the unretrieved publisher archive or immutable first-publication timing. Both changelogs give the ordinary R-at-power-on/A-prompt kernel update procedure but no explicit low-level firmware pairing, installed-source minimum, revision transition ladder or downgrade/recovery qualification. No updater execution, source build or hardware test.",
+    "model": "EZ-FLASH Air",
+    "kernel": "1.02",
+    "firmware": "Not separately identified in the bundled technical texts or literal kernel label",
+    "matches_original_maker_member_sha1": true,
+    "notes": "Exactly changelog.txt, ezairkernel.bin and 更新履历.txt; all three pass CRC. Both bundled changelogs explicitly label Kernel 1.02, state the rare ADDON-triggered bug fix, and instruct root ezairkernel.bin / hold R at power-on / follow A prompt / check last-page kernel version. Earlier Kernel 1.01 notes are cumulative and retain their language-specific detail. No new migration or source minimum appears."
+  },
+  {
+    "file": "omegakernel20180326.zip",
+    "bytes": 480199,
+    "sha1": "6567a5a7a1f13dfc1710c5f8114de8a549b951f9",
+    "sha256": "2c32ed267e1c259afea64d419946c78f06fc6d3d73bc57b179598bde5cca0211",
+    "members": [
+      {
+        "name": "Read this before use.txt",
+        "bytes": 210,
+        "member_timestamp": [
+          2018,
+          3,
+          29,
+          19,
+          32,
+          14
+        ],
+        "sha1": "8d4b2fae8e26949e1b8efe65928d8c07e98dec21",
+        "sha256": "6205d5d63ccfa8aea8c280812b53c11f0e20bfd5cc1314448b4b0bf41b8d1d67",
+        "crc32": "85F7543A",
+        "crc_read_validated": true
+      },
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1067988,
+        "member_timestamp": [
+          2018,
+          3,
+          13,
+          10,
+          38,
+          26
+        ],
+        "sha1": "72538ca2cc3d9636e33b97460f326cf87969f807",
+        "sha256": "fcf8881acdd6361080687d0014e704eaf4e7f601acc93e8c6e66c69939c65f75",
+        "crc32": "A082B929",
+        "crc_read_validated": true,
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 1032083,
+            "ascii": "K:1.00"
+          }
+        ]
+      },
+      {
+        "name": "使用前必读.txt",
+        "bytes": 194,
+        "member_timestamp": [
+          2018,
+          3,
+          29,
+          19,
+          25,
+          58
+        ],
+        "sha1": "b508b7a4092830f95beac98d9e8638d7f86dcbf2",
+        "sha256": "9fc1a319e1deafe0275c8e0c2b5aedc835e50bf40fa623804220f0c81c0042a1",
+        "crc32": "DD10B8A8",
+        "crc_read_validated": true
+      }
+    ],
+    "source_url": "http://web.archive.org/web/20180903012516id_/http://www.ezflash.cn/zip/omegakernel20180326.zip",
+    "original_url": "http://www.ezflash.cn/zip/omegakernel20180326.zip",
+    "archive_url": "http://web.archive.org/web/20180903012516id_/http://www.ezflash.cn/zip/omegakernel20180326.zip",
+    "capture": "20180903012516",
+    "observed_cdx": {
+      "urlkey": "cn,ezflash)/zip/omegakernel20180326.zip",
+      "timestamp": "20180903012516",
+      "original": "http://www.ezflash.cn/zip/omegakernel20180326.zip",
+      "mimetype": "application/zip",
+      "statuscode": "200",
+      "digest": "KAW2X7AZF3SPSKFG5CKVANWFTGWJLDJU",
+      "length": "482093"
+    },
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "checked_at_utc": "2026-12-30T21:51:02+00:00",
+    "status": "accessed_replay_digest_mismatch",
+    "observed_format": "ZIP",
+    "signature_hex": "504b0304140300000800079c7d4c3a54",
+    "private_local_cache": ".guide-tools/writer3-next/omega-early/20180903012516-omegakernel20180326.zip",
+    "inspection_receipt": ".guide-tools/writer3-next/omega-early/independent-review.json",
+    "access_method": "Ordinary historical replay of the actual original-host CDX timestamp/URL pair; retained raw entity independently hashed. No access barrier, TLS validation or challenge bypass.",
+    "inspection_scope": "Complete ZIP directory and CRC/hashes of its kernel and technical text members; bounded literal K:x.xx labels and readme scope only. No execution, implementation, firmware control-flow analysis, source build or hardware test.",
+    "timestamp_limit": "Original filename datecode, archive capture and ZIP DOS member timestamps are separate. DOS timestamps have no assigned timezone and do not prove original publication or first-release identity.",
+    "model": "EZ-FLASH OMEGA",
+    "target_scope": "Original OMEGA historical kernel distribution; not original OMEGA DE or BLUE. Exact per-board/revision accepted-source matrix remains unqualified.",
+    "kernel": "1.00",
+    "firmware": "Not separately identified from the inspected literal kernel label or bundled texts; later cumulative maker history is separate version context.",
+    "raw_http_entity_sha256": "2c32ed267e1c259afea64d419946c78f06fc6d3d73bc57b179598bde5cca0211",
+    "received_sha1_base32": "MVT2LJ5B6E67YFYQYX4BCTPIUVE3SUPZ",
+    "matches_observed_cdx": false,
+    "decoded_zip_bytes": 480199,
+    "decoded_zip_sha256": "2c32ed267e1c259afea64d419946c78f06fc6d3d73bc57b179598bde5cca0211",
+    "member_count": 3,
+    "documents": [
+      {
+        "member": "Read this before use.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese short technical texts point to the original OMEGA manuals. No update sequence, numbered firmware pairing or source-version minimum is supplied in those texts."
+      },
+      {
+        "member": "使用前必读.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese short technical texts point to the original OMEGA manuals. No update sequence, numbered firmware pairing or source-version minimum is supplied in those texts."
+      }
+    ],
+    "notes": "English/Chinese short technical texts point to the original OMEGA manuals. No update sequence, numbered firmware pairing or source-version minimum is supplied in those texts. Received raw-body SHA1 differs from the observed CDX digest; the received artifact is retained, with no explanation or untouched indexed/first-release authenticity inferred.",
+    "limitations": "Acquisition observation, not a separately authenticated release. Received raw-body SHA1 differs from the observed CDX digest; the received artifact is retained, with no explanation or untouched indexed/first-release authenticity inferred. Literal K labels do not identify embedded firmware, successful physical updating, long-run efficacy or universal revision compatibility.",
+    "memento_datetime": "Mon, 03 Sep 2018 01:25:16 GMT",
+    "publisher_history_pairing": {
+      "kernel": "1.00",
+      "firmware": "2",
+      "source_url": "https://www.ezflash.cn/download/",
+      "source_locator": "Visible original OMEGA tab, cumulative K100 FW2 through K107 FW7 changelog; read in the ordinary browser on 2026-12-30.",
+      "checked_on": "2026-12-30",
+      "scope": "Documentary version pairing only; not an independent identification of embedded firmware in the acquired archive or a validated update transition."
+    }
+  },
+  {
+    "file": "omegakernel20180404.zip",
+    "bytes": 549056,
+    "sha1": "3d8e67e2a463e6eed5740c6dc242a337625325ef",
+    "sha256": "5b8233dc2509b45f2617d8459aeed1c9debd3870755faeee9cbd9a54ed379e65",
+    "members": [
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1219788,
+        "member_timestamp": [
+          2018,
+          4,
+          4,
+          15,
+          22,
+          18
+        ],
+        "sha1": "593a84c92d762f3adf87b03b321fbbbc5b33eaa1",
+        "sha256": "4c66caf611edef51da1864bf925ba986445d56d916146e0048fb4ff772ecf7dc",
+        "crc32": "CEA9425C",
+        "crc_read_validated": true,
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 1183615,
+            "ascii": "K:1.01"
+          }
+        ]
+      }
+    ],
+    "source_url": "http://web.archive.org/web/20180906103954id_/http://www.ezflash.cn/zip/omegakernel20180404.zip",
+    "original_url": "http://www.ezflash.cn/zip/omegakernel20180404.zip",
+    "archive_url": "http://web.archive.org/web/20180906103954id_/http://www.ezflash.cn/zip/omegakernel20180404.zip",
+    "capture": "20180906103954",
+    "observed_cdx": {
+      "urlkey": "cn,ezflash)/zip/omegakernel20180404.zip",
+      "timestamp": "20180906103954",
+      "original": "http://www.ezflash.cn/zip/omegakernel20180404.zip",
+      "mimetype": "application/zip",
+      "statuscode": "200",
+      "digest": "E5UWUBP2X25AE5E57R5MGC3ZA7ZIZO6T",
+      "length": "551350"
+    },
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "checked_at_utc": "2026-12-30T21:51:02+00:00",
+    "status": "accessed_replay_digest_mismatch",
+    "observed_format": "ZIP",
+    "signature_hex": "504b0304140300000800c97a844c5c42",
+    "private_local_cache": ".guide-tools/writer3-next/omega-early/20180906103954-omegakernel20180404.zip",
+    "inspection_receipt": ".guide-tools/writer3-next/omega-early/independent-review.json",
+    "access_method": "Ordinary historical replay of the actual original-host CDX timestamp/URL pair; retained raw entity independently hashed. No access barrier, TLS validation or challenge bypass.",
+    "inspection_scope": "Complete ZIP directory and CRC/hashes of its kernel and technical text members; bounded literal K:x.xx labels and readme scope only. No execution, implementation, firmware control-flow analysis, source build or hardware test.",
+    "timestamp_limit": "Original filename datecode, archive capture and ZIP DOS member timestamps are separate. DOS timestamps have no assigned timezone and do not prove original publication or first-release identity.",
+    "model": "EZ-FLASH OMEGA",
+    "target_scope": "Original OMEGA historical kernel distribution; not original OMEGA DE or BLUE. Exact per-board/revision accepted-source matrix remains unqualified.",
+    "kernel": "1.01",
+    "firmware": "Not separately identified from the inspected literal kernel label or bundled texts; later cumulative maker history is separate version context.",
+    "raw_http_entity_sha256": "5b8233dc2509b45f2617d8459aeed1c9debd3870755faeee9cbd9a54ed379e65",
+    "received_sha1_base32": "HWHGPYVEMPTO5VLUBRW4EQVDG5RFGJPP",
+    "matches_observed_cdx": false,
+    "decoded_zip_bytes": 549056,
+    "decoded_zip_sha256": "5b8233dc2509b45f2617d8459aeed1c9debd3870755faeee9cbd9a54ed379e65",
+    "member_count": 1,
+    "documents": [],
+    "notes": "One-member kernel ZIP; no bundled readme/manual. Received raw-body SHA1 differs from the observed CDX digest; the received artifact is retained, with no explanation or untouched indexed/first-release authenticity inferred.",
+    "limitations": "Acquisition observation, not a separately authenticated release. Received raw-body SHA1 differs from the observed CDX digest; the received artifact is retained, with no explanation or untouched indexed/first-release authenticity inferred. Literal K labels do not identify embedded firmware, successful physical updating, long-run efficacy or universal revision compatibility.",
+    "memento_datetime": "Thu, 06 Sep 2018 10:39:54 GMT",
+    "publisher_history_pairing": {
+      "kernel": "1.01",
+      "firmware": "3",
+      "source_url": "https://www.ezflash.cn/download/",
+      "source_locator": "Visible original OMEGA tab, cumulative K100 FW2 through K107 FW7 changelog; read in the ordinary browser on 2026-12-30.",
+      "checked_on": "2026-12-30",
+      "scope": "Documentary version pairing only; not an independent identification of embedded firmware in the acquired archive or a validated update transition."
+    }
+  },
+  {
+    "file": "omegakernel20180404.zip",
+    "bytes": 549056,
+    "sha1": "3d8e67e2a463e6eed5740c6dc242a337625325ef",
+    "sha256": "5b8233dc2509b45f2617d8459aeed1c9debd3870755faeee9cbd9a54ed379e65",
+    "members": [
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1219788,
+        "member_timestamp": [
+          2018,
+          4,
+          4,
+          15,
+          22,
+          18
+        ],
+        "sha1": "593a84c92d762f3adf87b03b321fbbbc5b33eaa1",
+        "sha256": "4c66caf611edef51da1864bf925ba986445d56d916146e0048fb4ff772ecf7dc",
+        "crc32": "CEA9425C",
+        "crc_read_validated": true,
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 1183615,
+            "ascii": "K:1.01"
+          }
+        ]
+      }
+    ],
+    "source_url": "http://web.archive.org/web/20190425212517id_/http://www.ezflash.cn/zip/omegakernel20180404.zip",
+    "original_url": "http://www.ezflash.cn/zip/omegakernel20180404.zip",
+    "archive_url": "http://web.archive.org/web/20190425212517id_/http://www.ezflash.cn/zip/omegakernel20180404.zip",
+    "capture": "20190425212517",
+    "observed_cdx": {
+      "urlkey": "cn,ezflash)/zip/omegakernel20180404.zip",
+      "timestamp": "20190425212517",
+      "original": "http://www.ezflash.cn/zip/omegakernel20180404.zip",
+      "mimetype": "application/zip",
+      "statuscode": "200",
+      "digest": "HWHGPYVEMPTO5VLUBRW4EQVDG5RFGJPP",
+      "length": "549512"
+    },
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "checked_at_utc": "2026-12-30T21:51:03+00:00",
+    "status": "accessed",
+    "observed_format": "ZIP",
+    "signature_hex": "504b0304140300000800c97a844c5c42",
+    "private_local_cache": ".guide-tools/writer3-next/omega-early/20190425212517-omegakernel20180404.zip",
+    "inspection_receipt": ".guide-tools/writer3-next/omega-early/independent-review.json",
+    "access_method": "Ordinary historical replay of the actual original-host CDX timestamp/URL pair; retained raw entity independently hashed. No access barrier, TLS validation or challenge bypass.",
+    "inspection_scope": "Complete ZIP directory and CRC/hashes of its kernel and technical text members; bounded literal K:x.xx labels and readme scope only. No execution, implementation, firmware control-flow analysis, source build or hardware test.",
+    "timestamp_limit": "Original filename datecode, archive capture and ZIP DOS member timestamps are separate. DOS timestamps have no assigned timezone and do not prove original publication or first-release identity.",
+    "model": "EZ-FLASH OMEGA",
+    "target_scope": "Original OMEGA historical kernel distribution; not original OMEGA DE or BLUE. Exact per-board/revision accepted-source matrix remains unqualified.",
+    "kernel": "1.01",
+    "firmware": "Not separately identified from the inspected literal kernel label or bundled texts; later cumulative maker history is separate version context.",
+    "raw_http_entity_sha256": "5b8233dc2509b45f2617d8459aeed1c9debd3870755faeee9cbd9a54ed379e65",
+    "received_sha1_base32": "HWHGPYVEMPTO5VLUBRW4EQVDG5RFGJPP",
+    "matches_observed_cdx": true,
+    "decoded_zip_bytes": 549056,
+    "decoded_zip_sha256": "5b8233dc2509b45f2617d8459aeed1c9debd3870755faeee9cbd9a54ed379e65",
+    "member_count": 1,
+    "documents": [],
+    "notes": "One-member kernel ZIP; no bundled readme/manual. Received raw-body SHA1 matches the observed CDX digest.",
+    "limitations": "Acquisition observation, not a separately authenticated release. Received raw-body SHA1 matches the observed CDX digest. Literal K labels do not identify embedded firmware, successful physical updating, long-run efficacy or universal revision compatibility.",
+    "publisher_history_pairing": {
+      "kernel": "1.01",
+      "firmware": "3",
+      "source_url": "https://www.ezflash.cn/download/",
+      "source_locator": "Visible original OMEGA tab, cumulative K100 FW2 through K107 FW7 changelog; read in the ordinary browser on 2026-12-30.",
+      "checked_on": "2026-12-30",
+      "scope": "Documentary version pairing only; not an independent identification of embedded firmware in the acquired archive or a validated update transition."
+    }
+  },
+  {
+    "file": "omegakernel20180427.zip",
+    "bytes": 556462,
+    "sha1": "6527848d25015ec747b3ca326176d8b06913d8bb",
+    "sha256": "42c8877d3409705d5c41bce17c0b1dd8a3dd8d3d73bc75ddc602b0342dd135df",
+    "members": [
+      {
+        "name": "Read this before use.txt",
+        "bytes": 210,
+        "member_timestamp": [
+          2018,
+          3,
+          29,
+          19,
+          32,
+          14
+        ],
+        "sha1": "8d4b2fae8e26949e1b8efe65928d8c07e98dec21",
+        "sha256": "6205d5d63ccfa8aea8c280812b53c11f0e20bfd5cc1314448b4b0bf41b8d1d67",
+        "crc32": "85F7543A",
+        "crc_read_validated": true
+      },
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1398036,
+        "member_timestamp": [
+          2018,
+          4,
+          27,
+          9,
+          0,
+          54
+        ],
+        "sha1": "a5e4a36cc062b39fcdf1437b8eab5803544cbf1d",
+        "sha256": "4de19ac0cfbb42da380a89eedc786c0fefc9f06f72f87239c647923a43ec4c72",
+        "crc32": "3615D343",
+        "crc_read_validated": true,
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 1361642,
+            "ascii": "K:1.02"
+          }
+        ]
+      },
+      {
+        "name": "使用前必读.txt",
+        "bytes": 194,
+        "member_timestamp": [
+          2018,
+          3,
+          29,
+          19,
+          25,
+          58
+        ],
+        "sha1": "b508b7a4092830f95beac98d9e8638d7f86dcbf2",
+        "sha256": "9fc1a319e1deafe0275c8e0c2b5aedc835e50bf40fa623804220f0c81c0042a1",
+        "crc32": "DD10B8A8",
+        "crc_read_validated": true
+      }
+    ],
+    "source_url": "http://web.archive.org/web/20180903015637id_/http://www.ezflash.cn/zip/omegakernel20180427.zip",
+    "original_url": "http://www.ezflash.cn/zip/omegakernel20180427.zip",
+    "archive_url": "http://web.archive.org/web/20180903015637id_/http://www.ezflash.cn/zip/omegakernel20180427.zip",
+    "capture": "20180903015637",
+    "observed_cdx": {
+      "urlkey": "cn,ezflash)/zip/omegakernel20180427.zip",
+      "timestamp": "20180903015637",
+      "original": "http://www.ezflash.cn/zip/omegakernel20180427.zip",
+      "mimetype": "application/zip",
+      "statuscode": "200",
+      "digest": "JNSNGI4VODZK7AKXUYQH6T3CMRTG6WKZ",
+      "length": "558530"
+    },
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "checked_at_utc": "2026-12-30T21:51:03+00:00",
+    "status": "accessed_replay_digest_mismatch",
+    "observed_format": "ZIP",
+    "signature_hex": "504b0304140300000800079c7d4c3a54",
+    "private_local_cache": ".guide-tools/writer3-next/omega-early/20180903015637-omegakernel20180427.zip",
+    "inspection_receipt": ".guide-tools/writer3-next/omega-early/independent-review.json",
+    "access_method": "Ordinary historical replay of the actual original-host CDX timestamp/URL pair; retained raw entity independently hashed. No access barrier, TLS validation or challenge bypass.",
+    "inspection_scope": "Complete ZIP directory and CRC/hashes of its kernel and technical text members; bounded literal K:x.xx labels and readme scope only. No execution, implementation, firmware control-flow analysis, source build or hardware test.",
+    "timestamp_limit": "Original filename datecode, archive capture and ZIP DOS member timestamps are separate. DOS timestamps have no assigned timezone and do not prove original publication or first-release identity.",
+    "model": "EZ-FLASH OMEGA",
+    "target_scope": "Original OMEGA historical kernel distribution; not original OMEGA DE or BLUE. Exact per-board/revision accepted-source matrix remains unqualified.",
+    "kernel": "1.02",
+    "firmware": "Not separately identified from the inspected literal kernel label or bundled texts; later cumulative maker history is separate version context.",
+    "raw_http_entity_sha256": "42c8877d3409705d5c41bce17c0b1dd8a3dd8d3d73bc75ddc602b0342dd135df",
+    "received_sha1_base32": "MUTYJDJFAFPMOR5TZIZGC5WYWBURHWF3",
+    "matches_observed_cdx": false,
+    "decoded_zip_bytes": 556462,
+    "decoded_zip_sha256": "42c8877d3409705d5c41bce17c0b1dd8a3dd8d3d73bc75ddc602b0342dd135df",
+    "member_count": 3,
+    "documents": [
+      {
+        "member": "Read this before use.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese short technical texts point to the original OMEGA manuals. No update sequence, numbered firmware pairing or source-version minimum is supplied in those texts."
+      },
+      {
+        "member": "使用前必读.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese short technical texts point to the original OMEGA manuals. No update sequence, numbered firmware pairing or source-version minimum is supplied in those texts."
+      }
+    ],
+    "notes": "English/Chinese short technical texts point to the original OMEGA manuals. No update sequence, numbered firmware pairing or source-version minimum is supplied in those texts. Received raw-body SHA1 differs from the observed CDX digest; the received artifact is retained, with no explanation or untouched indexed/first-release authenticity inferred.",
+    "limitations": "Acquisition observation, not a separately authenticated release. Received raw-body SHA1 differs from the observed CDX digest; the received artifact is retained, with no explanation or untouched indexed/first-release authenticity inferred. Literal K labels do not identify embedded firmware, successful physical updating, long-run efficacy or universal revision compatibility.",
+    "memento_datetime": "Mon, 03 Sep 2018 01:56:37 GMT",
+    "publisher_history_pairing": {
+      "kernel": "1.02",
+      "firmware": "4",
+      "source_url": "https://www.ezflash.cn/download/",
+      "source_locator": "Visible original OMEGA tab, cumulative K100 FW2 through K107 FW7 changelog; read in the ordinary browser on 2026-12-30.",
+      "checked_on": "2026-12-30",
+      "scope": "Documentary version pairing only; not an independent identification of embedded firmware in the acquired archive or a validated update transition."
+    }
+  },
+  {
+    "file": "omegakernel20180627.zip",
+    "bytes": 559015,
+    "sha1": "5413fdee36998ea653e9adc2c320219cbf31480d",
+    "sha256": "dc2d4472af17e131b2231152e9cd66ef41969561bb633c61c603558f6ab176e9",
+    "members": [
+      {
+        "name": "Read this before use.txt",
+        "bytes": 884,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          46
+        ],
+        "sha1": "c31686432b33373181463dc0bedfeda6cf9175ce",
+        "sha256": "0eb0f55d85c5206dcffdd0a7fda0c25411dbd7ce11692c4d2469032acd956329",
+        "crc32": "02AAD105",
+        "crc_read_validated": true
+      },
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1399188,
+        "member_timestamp": [
+          2018,
+          6,
+          27,
+          10,
+          53,
+          36
+        ],
+        "sha1": "41fefbd494c254003a2259cf9ea077261e84ec0c",
+        "sha256": "e966bf5f4cf57e2d657c486dcbb96a2fbe18b07f2fa330fe93c9c4b4dab2bf38",
+        "crc32": "2162DC6A",
+        "crc_read_validated": true,
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 1362130,
+            "ascii": "K:1.03"
+          }
+        ]
+      },
+      {
+        "name": "使用前必读.txt",
+        "bytes": 841,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          12
+        ],
+        "sha1": "47e407e28078478fbdaa4dd997de698a1e0f2723",
+        "sha256": "a8480ee47dddc699453194a8880128b700787db181e03643af88c41df55cd444",
+        "crc32": "AAD7CC0A",
+        "crc_read_validated": true
+      }
+    ],
+    "source_url": "http://web.archive.org/web/20180705115319id_/http://www.ezflash.cn/zip/omegakernel20180627.zip",
+    "original_url": "http://www.ezflash.cn/zip/omegakernel20180627.zip",
+    "archive_url": "http://web.archive.org/web/20180705115319id_/http://www.ezflash.cn/zip/omegakernel20180627.zip",
+    "capture": "20180705115319",
+    "observed_cdx": {
+      "urlkey": "cn,ezflash)/zip/omegakernel20180627.zip",
+      "timestamp": "20180705115319",
+      "original": "http://www.ezflash.cn/zip/omegakernel20180627.zip",
+      "mimetype": "application/zip",
+      "statuscode": "200",
+      "digest": "KQJ733RWTGHKMU7JVXBMGIBBTS7TCSAN",
+      "length": "559077"
+    },
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "checked_at_utc": "2026-12-30T21:51:04+00:00",
+    "status": "accessed",
+    "observed_format": "ZIP",
+    "signature_hex": "504b03041403000008005755dd4c05d1",
+    "private_local_cache": ".guide-tools/writer3-next/omega-early/20180705115319-omegakernel20180627.zip",
+    "inspection_receipt": ".guide-tools/writer3-next/omega-early/independent-review.json",
+    "access_method": "Ordinary historical replay of the actual original-host CDX timestamp/URL pair; retained raw entity independently hashed. No access barrier, TLS validation or challenge bypass.",
+    "inspection_scope": "Complete ZIP directory and CRC/hashes of its kernel and technical text members; bounded literal K:x.xx labels and readme scope only. No execution, implementation, firmware control-flow analysis, source build or hardware test.",
+    "timestamp_limit": "Original filename datecode, archive capture and ZIP DOS member timestamps are separate. DOS timestamps have no assigned timezone and do not prove original publication or first-release identity.",
+    "model": "EZ-FLASH OMEGA",
+    "target_scope": "Original OMEGA historical kernel distribution; not original OMEGA DE or BLUE. Exact per-board/revision accepted-source matrix remains unqualified.",
+    "kernel": "1.03",
+    "firmware": "Not separately identified from the inspected literal kernel label or bundled texts; later cumulative maker history is separate version context.",
+    "raw_http_entity_sha256": "dc2d4472af17e131b2231152e9cd66ef41969561bb633c61c603558f6ab176e9",
+    "received_sha1_base32": "KQJ733RWTGHKMU7JVXBMGIBBTS7TCSAN",
+    "matches_observed_cdx": true,
+    "decoded_zip_bytes": 559015,
+    "decoded_zip_sha256": "dc2d4472af17e131b2231152e9cd66ef41969561bb633c61c603558f6ab176e9",
+    "member_count": 3,
+    "documents": [
+      {
+        "member": "Read this before use.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn."
+      },
+      {
+        "member": "使用前必读.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn."
+      }
+    ],
+    "notes": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn. Received raw-body SHA1 matches the observed CDX digest.",
+    "limitations": "Acquisition observation, not a separately authenticated release. Received raw-body SHA1 matches the observed CDX digest. Literal K labels do not identify embedded firmware, successful physical updating, long-run efficacy or universal revision compatibility.",
+    "publisher_history_pairing": {
+      "kernel": "1.03",
+      "firmware": "5",
+      "source_url": "https://www.ezflash.cn/download/",
+      "source_locator": "Visible original OMEGA tab, cumulative K100 FW2 through K107 FW7 changelog; read in the ordinary browser on 2026-12-30.",
+      "checked_on": "2026-12-30",
+      "scope": "Documentary version pairing only; not an independent identification of embedded firmware in the acquired archive or a validated update transition."
+    }
+  },
+  {
+    "file": "omegakernel20180807.zip",
+    "bytes": 560855,
+    "sha1": "abd343fcd6308ce25842a52e21c12ac4225b0b32",
+    "sha256": "71fa9ec207df0dda8e6dd512d44fa78b8cd40301d584872559e6ab30dd68e7f1",
+    "members": [
+      {
+        "name": "Read this before use.txt",
+        "bytes": 884,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          44
+        ],
+        "sha1": "c31686432b33373181463dc0bedfeda6cf9175ce",
+        "sha256": "0eb0f55d85c5206dcffdd0a7fda0c25411dbd7ce11692c4d2469032acd956329",
+        "crc32": "02AAD105",
+        "crc_read_validated": true
+      },
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1402812,
+        "member_timestamp": [
+          2018,
+          8,
+          7,
+          18,
+          40,
+          58
+        ],
+        "sha1": "cfe290c0a278f44456651d003ee3d01e425ec9e6",
+        "sha256": "43576dbe3ce0416835802c7fe23b088de4da5f36555faa8e240667fba816b1dd",
+        "crc32": "E8E60E46",
+        "crc_read_validated": true,
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 1364290,
+            "ascii": "K:1.04"
+          }
+        ]
+      },
+      {
+        "name": "使用前必读.txt",
+        "bytes": 841,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          12
+        ],
+        "sha1": "47e407e28078478fbdaa4dd997de698a1e0f2723",
+        "sha256": "a8480ee47dddc699453194a8880128b700787db181e03643af88c41df55cd444",
+        "crc32": "AAD7CC0A",
+        "crc_read_validated": true
+      }
+    ],
+    "source_url": "http://web.archive.org/web/20190129031935id_/http://www.ezflash.cn/zip/omegakernel20180807.zip",
+    "original_url": "http://www.ezflash.cn/zip/omegakernel20180807.zip",
+    "archive_url": "http://web.archive.org/web/20190129031935id_/http://www.ezflash.cn/zip/omegakernel20180807.zip",
+    "capture": "20190129031935",
+    "observed_cdx": {
+      "urlkey": "cn,ezflash)/zip/omegakernel20180807.zip",
+      "timestamp": "20190129031935",
+      "original": "http://www.ezflash.cn/zip/omegakernel20180807.zip",
+      "mimetype": "application/zip",
+      "statuscode": "200",
+      "digest": "VX7UYEUEVSXGKACBHXULT2OJOWLHWZQD",
+      "length": "562062"
+    },
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "checked_at_utc": "2026-12-30T21:51:04+00:00",
+    "status": "accessed_replay_digest_mismatch",
+    "observed_format": "ZIP",
+    "signature_hex": "504b03041403000008005655dd4c05d1",
+    "private_local_cache": ".guide-tools/writer3-next/omega-early/20190129031935-omegakernel20180807.zip",
+    "inspection_receipt": ".guide-tools/writer3-next/omega-early/independent-review.json",
+    "access_method": "Ordinary historical replay of the actual original-host CDX timestamp/URL pair; retained raw entity independently hashed. No access barrier, TLS validation or challenge bypass.",
+    "inspection_scope": "Complete ZIP directory and CRC/hashes of its kernel and technical text members; bounded literal K:x.xx labels and readme scope only. No execution, implementation, firmware control-flow analysis, source build or hardware test.",
+    "timestamp_limit": "Original filename datecode, archive capture and ZIP DOS member timestamps are separate. DOS timestamps have no assigned timezone and do not prove original publication or first-release identity.",
+    "model": "EZ-FLASH OMEGA",
+    "target_scope": "Original OMEGA historical kernel distribution; not original OMEGA DE or BLUE. Exact per-board/revision accepted-source matrix remains unqualified.",
+    "kernel": "1.04",
+    "firmware": "Not separately identified from the inspected literal kernel label or bundled texts; later cumulative maker history is separate version context.",
+    "raw_http_entity_sha256": "71fa9ec207df0dda8e6dd512d44fa78b8cd40301d584872559e6ab30dd68e7f1",
+    "received_sha1_base32": "VPJUH7GWGCGOEWCCUUXCDQJKYQRFWCZS",
+    "matches_observed_cdx": false,
+    "decoded_zip_bytes": 560855,
+    "decoded_zip_sha256": "71fa9ec207df0dda8e6dd512d44fa78b8cd40301d584872559e6ab30dd68e7f1",
+    "member_count": 3,
+    "documents": [
+      {
+        "member": "Read this before use.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn."
+      },
+      {
+        "member": "使用前必读.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn."
+      }
+    ],
+    "notes": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn. Received raw-body SHA1 differs from the observed CDX digest; the received artifact is retained, with no explanation or untouched indexed/first-release authenticity inferred.",
+    "limitations": "Acquisition observation, not a separately authenticated release. Received raw-body SHA1 differs from the observed CDX digest; the received artifact is retained, with no explanation or untouched indexed/first-release authenticity inferred. Literal K labels do not identify embedded firmware, successful physical updating, long-run efficacy or universal revision compatibility.",
+    "memento_datetime": "Tue, 29 Jan 2019 03:19:35 GMT",
+    "publisher_history_pairing": {
+      "kernel": "1.04",
+      "firmware": "6",
+      "source_url": "https://www.ezflash.cn/download/",
+      "source_locator": "Visible original OMEGA tab, cumulative K100 FW2 through K107 FW7 changelog; read in the ordinary browser on 2026-12-30.",
+      "checked_on": "2026-12-30",
+      "scope": "Documentary version pairing only; not an independent identification of embedded firmware in the acquired archive or a validated update transition."
+    }
+  },
+  {
+    "file": "omegakernel20190327.zip",
+    "bytes": 557734,
+    "sha1": "9ea53d2200a0160371a387b7852e25d0e86738b6",
+    "sha256": "b2f093213a73d38c6c49e9c83e71376f80673fe37c3b8fee4eec814a66792e9c",
+    "members": [
+      {
+        "name": "Read this before use.txt",
+        "bytes": 884,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          44
+        ],
+        "sha1": "c31686432b33373181463dc0bedfeda6cf9175ce",
+        "sha256": "0eb0f55d85c5206dcffdd0a7fda0c25411dbd7ce11692c4d2469032acd956329",
+        "crc32": "02AAD105",
+        "crc_read_validated": true
+      },
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1399240,
+        "member_timestamp": [
+          2019,
+          3,
+          27,
+          15,
+          40,
+          28
+        ],
+        "sha1": "acd5717637a77e916c0d0143013126a016f01985",
+        "sha256": "6c6037572b578f95667435208114660e11b442dc6bc0638ff0e084f807f9029a",
+        "crc32": "318B3A80",
+        "crc_read_validated": true,
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 1360770,
+            "ascii": "K:1.05"
+          }
+        ]
+      },
+      {
+        "name": "使用前必读.txt",
+        "bytes": 841,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          12
+        ],
+        "sha1": "47e407e28078478fbdaa4dd997de698a1e0f2723",
+        "sha256": "a8480ee47dddc699453194a8880128b700787db181e03643af88c41df55cd444",
+        "crc32": "AAD7CC0A",
+        "crc_read_validated": true
+      }
+    ],
+    "source_url": "http://web.archive.org/web/20220419012658id_/https://www.ezflash.cn/zip/omegakernel20190327.zip",
+    "original_url": "https://www.ezflash.cn/zip/omegakernel20190327.zip",
+    "archive_url": "http://web.archive.org/web/20220419012658id_/https://www.ezflash.cn/zip/omegakernel20190327.zip",
+    "capture": "20220419012658",
+    "observed_cdx": {
+      "urlkey": "cn,ezflash)/zip/omegakernel20190327.zip",
+      "timestamp": "20220419012658",
+      "original": "https://www.ezflash.cn/zip/omegakernel20190327.zip",
+      "mimetype": "application/zip",
+      "statuscode": "200",
+      "digest": "T2ST2IQAUALAG4NDQ63YKLRF2DUGOOFW",
+      "length": "559343"
+    },
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "checked_at_utc": "2026-12-30T21:51:07+00:00",
+    "status": "accessed",
+    "observed_format": "ZIP",
+    "signature_hex": "504b03041403000008005655dd4c05d1",
+    "private_local_cache": ".guide-tools/writer3-next/omega-early/20220419012658-omegakernel20190327.zip",
+    "inspection_receipt": ".guide-tools/writer3-next/omega-early/independent-review.json",
+    "access_method": "Ordinary historical replay of the actual original-host CDX timestamp/URL pair; retained raw entity independently hashed. No access barrier, TLS validation or challenge bypass.",
+    "inspection_scope": "Complete ZIP directory and CRC/hashes of its kernel and technical text members; bounded literal K:x.xx labels and readme scope only. No execution, implementation, firmware control-flow analysis, source build or hardware test.",
+    "timestamp_limit": "Original filename datecode, archive capture and ZIP DOS member timestamps are separate. DOS timestamps have no assigned timezone and do not prove original publication or first-release identity.",
+    "model": "EZ-FLASH OMEGA",
+    "target_scope": "Original OMEGA historical kernel distribution; not original OMEGA DE or BLUE. Exact per-board/revision accepted-source matrix remains unqualified.",
+    "kernel": "1.05",
+    "firmware": "Not separately identified from the inspected literal kernel label or bundled texts; later cumulative maker history is separate version context.",
+    "raw_http_entity_sha256": "b2f093213a73d38c6c49e9c83e71376f80673fe37c3b8fee4eec814a66792e9c",
+    "received_sha1_base32": "T2ST2IQAUALAG4NDQ63YKLRF2DUGOOFW",
+    "matches_observed_cdx": true,
+    "decoded_zip_bytes": 557734,
+    "decoded_zip_sha256": "b2f093213a73d38c6c49e9c83e71376f80673fe37c3b8fee4eec814a66792e9c",
+    "member_count": 3,
+    "documents": [
+      {
+        "member": "Read this before use.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn."
+      },
+      {
+        "member": "使用前必读.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn."
+      }
+    ],
+    "notes": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn. Received raw-body SHA1 matches the observed CDX digest.",
+    "limitations": "Acquisition observation, not a separately authenticated release. Received raw-body SHA1 matches the observed CDX digest. Literal K labels do not identify embedded firmware, successful physical updating, long-run efficacy or universal revision compatibility.",
+    "memento_datetime": "Tue, 19 Apr 2022 01:26:58 GMT",
+    "publisher_history_pairing": {
+      "kernel": "1.05",
+      "firmware": "6",
+      "source_url": "https://www.ezflash.cn/download/",
+      "source_locator": "Visible original OMEGA tab, cumulative K100 FW2 through K107 FW7 changelog; read in the ordinary browser on 2026-12-30.",
+      "checked_on": "2026-12-30",
+      "scope": "Documentary version pairing only; not an independent identification of embedded firmware in the acquired archive or a validated update transition."
+    }
+  },
+  {
+    "file": "omegakernel20190412.zip",
+    "bytes": 556778,
+    "sha1": "c1e1e42ae1ef216766cb029dd62263f333fa904f",
+    "sha256": "44f15477dd120489d9297bbe68e4e245d2fed96a82de2af8a708266305109f91",
+    "members": [
+      {
+        "name": "Read this before use.txt",
+        "bytes": 884,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          44
+        ],
+        "sha1": "c31686432b33373181463dc0bedfeda6cf9175ce",
+        "sha256": "0eb0f55d85c5206dcffdd0a7fda0c25411dbd7ce11692c4d2469032acd956329",
+        "crc32": "02AAD105",
+        "crc_read_validated": true
+      },
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1399300,
+        "member_timestamp": [
+          2019,
+          4,
+          12,
+          10,
+          36,
+          24
+        ],
+        "sha1": "7f19e1eb8017fa016538c554d0778a9ed80fe82d",
+        "sha256": "4c6a11577bba6f59941e386977bce9d6cc5c7de203da34d1acd67f1b36f4be9d",
+        "crc32": "15A3B02D",
+        "crc_read_validated": true,
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 1360835,
+            "ascii": "K:1.06"
+          }
+        ]
+      },
+      {
+        "name": "使用前必读.txt",
+        "bytes": 841,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          12
+        ],
+        "sha1": "47e407e28078478fbdaa4dd997de698a1e0f2723",
+        "sha256": "a8480ee47dddc699453194a8880128b700787db181e03643af88c41df55cd444",
+        "crc32": "AAD7CC0A",
+        "crc_read_validated": true
+      }
+    ],
+    "source_url": "http://web.archive.org/web/20190715185414id_/http://www.ezflash.cn/zip/omegakernel20190412.zip",
+    "original_url": "http://www.ezflash.cn/zip/omegakernel20190412.zip",
+    "archive_url": "http://web.archive.org/web/20190715185414id_/http://www.ezflash.cn/zip/omegakernel20190412.zip",
+    "capture": "20190715185414",
+    "observed_cdx": {
+      "urlkey": "cn,ezflash)/zip/omegakernel20190412.zip",
+      "timestamp": "20190715185414",
+      "original": "http://www.ezflash.cn/zip/omegakernel20190412.zip",
+      "mimetype": "application/zip",
+      "statuscode": "200",
+      "digest": "YHQ6IKXB54QWOZWLAKO5MITD6MZ7VECP",
+      "length": "556801"
+    },
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "checked_at_utc": "2026-12-30T21:51:08+00:00",
+    "status": "accessed",
+    "observed_format": "ZIP",
+    "signature_hex": "504b03041403000008005655dd4c05d1",
+    "private_local_cache": ".guide-tools/writer3-next/omega-early/20190715185414-omegakernel20190412.zip",
+    "inspection_receipt": ".guide-tools/writer3-next/omega-early/independent-review.json",
+    "access_method": "Ordinary historical replay of the actual original-host CDX timestamp/URL pair; retained raw entity independently hashed. No access barrier, TLS validation or challenge bypass.",
+    "inspection_scope": "Complete ZIP directory and CRC/hashes of its kernel and technical text members; bounded literal K:x.xx labels and readme scope only. No execution, implementation, firmware control-flow analysis, source build or hardware test.",
+    "timestamp_limit": "Original filename datecode, archive capture and ZIP DOS member timestamps are separate. DOS timestamps have no assigned timezone and do not prove original publication or first-release identity.",
+    "model": "EZ-FLASH OMEGA",
+    "target_scope": "Original OMEGA historical kernel distribution; not original OMEGA DE or BLUE. Exact per-board/revision accepted-source matrix remains unqualified.",
+    "kernel": "1.06",
+    "firmware": "Not separately identified from the inspected literal kernel label or bundled texts; later cumulative maker history is separate version context.",
+    "raw_http_entity_sha256": "44f15477dd120489d9297bbe68e4e245d2fed96a82de2af8a708266305109f91",
+    "received_sha1_base32": "YHQ6IKXB54QWOZWLAKO5MITD6MZ7VECP",
+    "matches_observed_cdx": true,
+    "decoded_zip_bytes": 556778,
+    "decoded_zip_sha256": "44f15477dd120489d9297bbe68e4e245d2fed96a82de2af8a708266305109f91",
+    "member_count": 3,
+    "documents": [
+      {
+        "member": "Read this before use.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn."
+      },
+      {
+        "member": "使用前必读.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn."
+      }
+    ],
+    "notes": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn. Received raw-body SHA1 matches the observed CDX digest.",
+    "limitations": "Acquisition observation, not a separately authenticated release. Received raw-body SHA1 matches the observed CDX digest. Literal K labels do not identify embedded firmware, successful physical updating, long-run efficacy or universal revision compatibility.",
+    "publisher_history_pairing": {
+      "kernel": "1.06",
+      "firmware": "7",
+      "source_url": "https://www.ezflash.cn/download/",
+      "source_locator": "Visible original OMEGA tab, cumulative K100 FW2 through K107 FW7 changelog; read in the ordinary browser on 2026-12-30.",
+      "checked_on": "2026-12-30",
+      "scope": "Documentary version pairing only; not an independent identification of embedded firmware in the acquired archive or a validated update transition."
+    }
+  },
+  {
+    "file": "omegakernel20190412.zip",
+    "bytes": 556131,
+    "sha1": "69bab367601cb050a9bb2fb01154a30c86cdf273",
+    "sha256": "496a51b992813400be7c6b8d77dad367f16aa8cd19f3a927c9b181c310d22c12",
+    "members": [
+      {
+        "name": "Read this before use.txt",
+        "bytes": 884,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          44
+        ],
+        "sha1": "c31686432b33373181463dc0bedfeda6cf9175ce",
+        "sha256": "0eb0f55d85c5206dcffdd0a7fda0c25411dbd7ce11692c4d2469032acd956329",
+        "crc32": "02AAD105",
+        "crc_read_validated": true
+      },
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1399300,
+        "member_timestamp": [
+          2019,
+          4,
+          12,
+          10,
+          36,
+          24
+        ],
+        "sha1": "7f19e1eb8017fa016538c554d0778a9ed80fe82d",
+        "sha256": "4c6a11577bba6f59941e386977bce9d6cc5c7de203da34d1acd67f1b36f4be9d",
+        "crc32": "15A3B02D",
+        "crc_read_validated": true,
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 1360835,
+            "ascii": "K:1.06"
+          }
+        ]
+      },
+      {
+        "name": "使用前必读.txt",
+        "bytes": 841,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          12
+        ],
+        "sha1": "47e407e28078478fbdaa4dd997de698a1e0f2723",
+        "sha256": "a8480ee47dddc699453194a8880128b700787db181e03643af88c41df55cd444",
+        "crc32": "AAD7CC0A",
+        "crc_read_validated": true
+      }
+    ],
+    "source_url": "http://web.archive.org/web/20200119035211id_/http://www.ezflash.cn/zip/omegakernel20190412.zip",
+    "original_url": "http://www.ezflash.cn/zip/omegakernel20190412.zip",
+    "archive_url": "http://web.archive.org/web/20200119035211id_/http://www.ezflash.cn/zip/omegakernel20190412.zip",
+    "capture": "20200119035211",
+    "observed_cdx": {
+      "urlkey": "cn,ezflash)/zip/omegakernel20190412.zip",
+      "timestamp": "20200119035211",
+      "original": "http://www.ezflash.cn/zip/omegakernel20190412.zip",
+      "mimetype": "application/zip",
+      "statuscode": "200",
+      "digest": "NG5LGZ3ADSYFBKN3F6YBCVFDBSDM34TT",
+      "length": "558704"
+    },
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "checked_at_utc": "2026-12-30T21:51:08+00:00",
+    "status": "accessed",
+    "observed_format": "GZIP-wrapped ZIP",
+    "signature_hex": "1f8b0800000000000003003c80c37f50",
+    "private_local_cache": ".guide-tools/writer3-next/omega-early/20200119035211-omegakernel20190412.zip",
+    "inspection_receipt": ".guide-tools/writer3-next/omega-early/independent-review.json",
+    "access_method": "Ordinary historical replay of the actual original-host CDX timestamp/URL pair; retained raw entity independently hashed. No access barrier, TLS validation or challenge bypass.",
+    "inspection_scope": "Complete ZIP directory and CRC/hashes of its kernel and technical text members; bounded literal K:x.xx labels and readme scope only. No execution, implementation, firmware control-flow analysis, source build or hardware test.",
+    "timestamp_limit": "Original filename datecode, archive capture and ZIP DOS member timestamps are separate. DOS timestamps have no assigned timezone and do not prove original publication or first-release identity.",
+    "model": "EZ-FLASH OMEGA",
+    "target_scope": "Original OMEGA historical kernel distribution; not original OMEGA DE or BLUE. Exact per-board/revision accepted-source matrix remains unqualified.",
+    "kernel": "1.06",
+    "firmware": "Not separately identified from the inspected literal kernel label or bundled texts; later cumulative maker history is separate version context.",
+    "raw_http_entity_sha256": "496a51b992813400be7c6b8d77dad367f16aa8cd19f3a927c9b181c310d22c12",
+    "received_sha1_base32": "NG5LGZ3ADSYFBKN3F6YBCVFDBSDM34TT",
+    "matches_observed_cdx": true,
+    "decoded_zip_bytes": 556778,
+    "decoded_zip_sha256": "44f15477dd120489d9297bbe68e4e245d2fed96a82de2af8a708266305109f91",
+    "member_count": 3,
+    "documents": [
+      {
+        "member": "Read this before use.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn."
+      },
+      {
+        "member": "使用前必读.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn."
+      }
+    ],
+    "notes": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn. Received raw-body SHA1 matches the observed CDX digest.",
+    "limitations": "Acquisition observation, not a separately authenticated release. Received raw-body SHA1 matches the observed CDX digest. Literal K labels do not identify embedded firmware, successful physical updating, long-run efficacy or universal revision compatibility.",
+    "memento_datetime": "Sun, 19 Jan 2020 03:52:11 GMT",
+    "outer_wrapper": "The received historical HTTP entity has a GZIP signature and was decoded locally in memory. This does not establish that the original publisher distributed a gzip wrapper.",
+    "publisher_history_pairing": {
+      "kernel": "1.06",
+      "firmware": "7",
+      "source_url": "https://www.ezflash.cn/download/",
+      "source_locator": "Visible original OMEGA tab, cumulative K100 FW2 through K107 FW7 changelog; read in the ordinary browser on 2026-12-30.",
+      "checked_on": "2026-12-30",
+      "scope": "Documentary version pairing only; not an independent identification of embedded firmware in the acquired archive or a validated update transition."
+    }
+  },
+  {
+    "file": "omegakernel20200609.zip",
+    "bytes": 573559,
+    "sha1": "8216385a49445cef4555f13a1e7a8a620045726a",
+    "sha256": "ec9545a10039053ea4dcbacd27864fd51edf6271b64651d80294a546d80c4c68",
+    "members": [
+      {
+        "name": "使用前必读.txt",
+        "bytes": 840,
+        "member_timestamp": [
+          2020,
+          6,
+          9,
+          14,
+          30,
+          38
+        ],
+        "sha1": "6e19170297eb39ef2f0a87726c40df7991480232",
+        "sha256": "fa7dbfc576a407132d7a489c2a950f28c25b156d9047875134f45d94a2ef5194",
+        "crc32": "4B0B7BDF",
+        "crc_read_validated": true
+      },
+      {
+        "name": "ezkernel.bin",
+        "bytes": 1399300,
+        "member_timestamp": [
+          2020,
+          5,
+          28,
+          15,
+          1,
+          42
+        ],
+        "sha1": "2c6cea96be0d8cab783d5d770b2851b8c2786e59",
+        "sha256": "dcba03888c3748a9e6cd94f9f71ae2ff9cadd7e7c961269a5948efb73582fe5b",
+        "crc32": "C22390D4",
+        "crc_read_validated": true,
+        "exact_printable_version_labels": [
+          {
+            "offset_decimal": 1360927,
+            "ascii": "K:1.07"
+          }
+        ]
+      },
+      {
+        "name": "Read this before use.txt",
+        "bytes": 884,
+        "member_timestamp": [
+          2018,
+          6,
+          29,
+          10,
+          42,
+          44
+        ],
+        "sha1": "c31686432b33373181463dc0bedfeda6cf9175ce",
+        "sha256": "0eb0f55d85c5206dcffdd0a7fda0c25411dbd7ce11692c4d2469032acd956329",
+        "crc32": "02AAD105",
+        "crc_read_validated": true
+      }
+    ],
+    "source_url": "http://web.archive.org/web/20200728053040id_/http://www.ezflash.cn/zip/omegakernel20200609.zip",
+    "original_url": "http://www.ezflash.cn/zip/omegakernel20200609.zip",
+    "archive_url": "http://web.archive.org/web/20200728053040id_/http://www.ezflash.cn/zip/omegakernel20200609.zip",
+    "capture": "20200728053040",
+    "observed_cdx": {
+      "urlkey": "cn,ezflash)/zip/omegakernel20200609.zip",
+      "timestamp": "20200728053040",
+      "original": "http://www.ezflash.cn/zip/omegakernel20200609.zip",
+      "mimetype": "application/zip",
+      "statuscode": "200",
+      "digest": "QILDQWSJIROO6RKV6E5B46UKMIAEK4TK",
+      "length": "572679"
+    },
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "checked_at_utc": "2026-12-30T21:51:10+00:00",
+    "status": "accessed",
+    "observed_format": "ZIP",
+    "signature_hex": "504b0304140008080800d373c9500000",
+    "private_local_cache": ".guide-tools/writer3-next/omega-early/20200728053040-omegakernel20200609.zip",
+    "inspection_receipt": ".guide-tools/writer3-next/omega-early/independent-review.json",
+    "access_method": "Ordinary historical replay of the actual original-host CDX timestamp/URL pair; retained raw entity independently hashed. No access barrier, TLS validation or challenge bypass.",
+    "inspection_scope": "Complete ZIP directory and CRC/hashes of its kernel and technical text members; bounded literal K:x.xx labels and readme scope only. No execution, implementation, firmware control-flow analysis, source build or hardware test.",
+    "timestamp_limit": "Original filename datecode, archive capture and ZIP DOS member timestamps are separate. DOS timestamps have no assigned timezone and do not prove original publication or first-release identity.",
+    "model": "EZ-FLASH OMEGA",
+    "target_scope": "Original OMEGA historical kernel distribution; not original OMEGA DE or BLUE. Exact per-board/revision accepted-source matrix remains unqualified.",
+    "kernel": "1.07",
+    "firmware": "Not separately identified from the inspected literal kernel label or bundled texts; later cumulative maker history is separate version context.",
+    "raw_http_entity_sha256": "ec9545a10039053ea4dcbacd27864fd51edf6271b64651d80294a546d80c4c68",
+    "received_sha1_base32": "QILDQWSJIROO6RKV6E5B46UKMIAEK4TK",
+    "matches_observed_cdx": true,
+    "decoded_zip_bytes": 573559,
+    "decoded_zip_sha256": "ec9545a10039053ea4dcbacd27864fd51edf6271b64651d80294a546d80c4c68",
+    "member_count": 3,
+    "documents": [
+      {
+        "member": "使用前必读.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn."
+      },
+      {
+        "member": "Read this before use.txt",
+        "decoded_as": "utf-8-sig",
+        "scope": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn."
+      }
+    ],
+    "notes": "English/Chinese technical readmes describe root EZKERNEL.BIN, R at console power-on, conditional automatic firmware update if installed firmware is older, reboot for that firmware stage and no power interruption. No explicit numbered firmware pairing, installed-source minimum or downgrade/recovery matrix. For 1.07 only, Chinese manual URL changes to cn.ezflash.cn while English retains www.ezflash.cn. Received raw-body SHA1 matches the observed CDX digest.",
+    "limitations": "Acquisition observation, not a separately authenticated release. Received raw-body SHA1 matches the observed CDX digest. Literal K labels do not identify embedded firmware, successful physical updating, long-run efficacy or universal revision compatibility.",
+    "source_page": "http://web.archive.org/web/20210625000155id_/http://www.ezflash.cn/download/",
+    "matches_original_maker_member_sha1": true,
+    "listed_kernel_sha1": "2c6cea96be0d8cab783d5d770b2851b8c2786e59",
+    "publisher_history_pairing": {
+      "kernel": "1.07",
+      "firmware": "7",
+      "source_url": "https://www.ezflash.cn/download/",
+      "source_locator": "Visible original OMEGA tab, cumulative K100 FW2 through K107 FW7 changelog; read in the ordinary browser on 2026-12-30.",
+      "checked_on": "2026-12-30",
+      "scope": "Documentary version pairing only; not an independent identification of embedded firmware in the acquired archive or a validated update transition."
+    }
+  },
+  {
+    "file": "omegafw3downgrade.zip",
+    "bytes": 226113,
+    "sha1": "47a5d5aeb710a53b4628d89504a9898d4f172205",
+    "sha256": "15918b87f52369caf2ecb728e122e8ece33adf9625cf8be01d0637d8d9b22013",
+    "members": [
+      {
+        "name": "omegafw3.gba",
+        "bytes": 482292,
+        "member_timestamp": [
+          2018,
+          5,
+          15,
+          10,
+          26,
+          30
+        ],
+        "sha1": "a69d7a19204bae3defadc4f2f8268a54b8820e36",
+        "sha256": "74eaa7df2783d528e5415e59c276ccc1228e8cccc08ba7e7f5d9d607b53e7b9f",
+        "crc32": "72AC1880",
+        "crc_read_validated": true
+      }
+    ],
+    "source_url": "http://web.archive.org/web/20180906035805id_/http://www.ezflash.cn/zip/omegafw3downgrade.zip",
+    "original_url": "http://www.ezflash.cn/zip/omegafw3downgrade.zip",
+    "archive_url": "http://web.archive.org/web/20180906035805id_/http://www.ezflash.cn/zip/omegafw3downgrade.zip",
+    "capture": "20180906035805",
+    "observed_cdx": {
+      "urlkey": "cn,ezflash)/zip/omegafw3downgrade.zip",
+      "timestamp": "20180906035805",
+      "original": "http://www.ezflash.cn/zip/omegafw3downgrade.zip",
+      "mimetype": "application/zip",
+      "statuscode": "200",
+      "digest": "EFHDCCDAAL2GUELMIPYKFYCW4VXB5SFN",
+      "length": "227446"
+    },
+    "source_page": "https://gbatemp.net/threads/ez-flash-omega-white-screen-micro-sd-initial-error-after-kernel-update.503520/",
+    "source_access": "accessed",
+    "checked_on": "2026-12-30",
+    "checked_at_utc": "2026-12-30T21:55:14+00:00",
+    "memento_datetime": "Thu, 06 Sep 2018 03:58:05 GMT",
+    "status": "accessed_replay_digest_mismatch",
+    "observed_format": "ZIP",
+    "raw_http_entity_sha256": "15918b87f52369caf2ecb728e122e8ece33adf9625cf8be01d0637d8d9b22013",
+    "received_sha1_base32": "I6S5LLVXCCSTWRRI3CKQJKMJRVHROIQF",
+    "matches_observed_cdx": false,
+    "decoded_zip_bytes": 226113,
+    "decoded_zip_sha256": "15918b87f52369caf2ecb728e122e8ece33adf9625cf8be01d0637d8d9b22013",
+    "private_local_cache": ".guide-tools/writer3-next/omega-early/omegafw3downgrade-captured.zip",
+    "inspection_receipt": ".guide-tools/writer3-next/omega-early/fw3-downgrade-inspection.json",
+    "model": "EZ-FLASH OMEGA",
+    "target_scope": "Historical May 15, 2018 original-OMEGA diagnostic for affected FW4 units still able to reach the working kernel; not dead-card recovery or a universal board/revision downgrade.",
+    "kernel": "Not a kernel package",
+    "firmware": "Advertised FW3 diagnostic utility; executable firmware implementation and embedded identity not inspected.",
+    "access_method": "Exact original-host href exposed in the manufacturer representative original first-page forum notice, followed through an actual returned historical CDX pair. Source summary is from the full first-page web-reader reading; no raw HTML, inaccessible post permalink or later-page access claimed.",
+    "inspection_scope": "One-member ZIP manifest, CRC and complete member hash only. No executable strings, implementation, physical downgrade or historical software execution.",
+    "timestamp_limit": "The source posts display May 15, 2018; member DOS time May 15, 2018 10:26:30 has no timezone; capture is September 6, 2018. These are distinct and do not authenticate untouched original-release bytes.",
+    "documents": [],
+    "member_count": 1,
+    "notes": "EZ-Flash2 posts 16/18 offer the diagnostic only in the stated FW4/bootable-card context and warn K1.02 will prompt FW4 again. Post17 reports a downgrade but says longer testing is pending. No bundled readme is present.",
+    "limitations": "Received raw-body SHA1 differs from the observed CDX digest; no causal explanation, untouched indexed/first-release identity or long-run efficacy inferred. No modern recommendation, universal source/revision transition matrix or interrupted-write/dead-card recovery qualification."
+  }
+]

@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "product-20100",
+    "date": {
+      "sort": "2002-06-05",
+      "display": "2002; stock report by June 5",
+      "kind": "availability_bound",
+      "note": "Undated distributor notice present by capture. Secondary May shipments/June 2 sell-out are not exact first-sale proof.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20020605064122id_/http://www.romman.net:80/index.asp",
+          "locator": "Undated emergency notice beginning 紧急通知 before the USB GBAX EZ Flash distributor paragraph; actual CDX capture 20020605064122 and returned Memento June 5,2002 06:41:22 GMT."
+        },
+        {
+          "url": "http://web.archive.org/web/20020606065952id_/http://www.romman.net:80/gbx/",
+          "locator": "USB GBAX EZ Flash hardware introduction and seven numbered features; compare original Borden homepage http://web.archive.org/web/20020927031630id_/http://www.ezflash.com.cn:80/"
+        }
+      ]
+    },
+    "title": "EZ-Flash I",
+    "model_ids": [
+      20100
+    ],
+    "description": "Undated distributor notice present by capture. Secondary May shipments/June 2 sell-out are not exact first-sale proof.",
+    "kind": "product",
+    "url": "Models/GBA/2002_EZ-Flash_I/",
+    "image_ids": [
+      "REF-002",
+      "REF-004"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20020605064122id_/http://www.romman.net:80/index.asp",
+        "locator": "Undated emergency notice beginning 紧急通知 before the USB GBAX EZ Flash distributor paragraph; actual CDX capture 20020605064122 and returned Memento June 5,2002 06:41:22 GMT."
+      },
+      {
+        "url": "http://web.archive.org/web/20020606065952id_/http://www.romman.net:80/gbx/",
+        "locator": "USB GBAX EZ Flash hardware introduction and seven numbered features; compare original Borden homepage http://web.archive.org/web/20020927031630id_/http://www.ezflash.com.cn:80/"
+      }
+    ],
+    "section_number": 783161
+  },
+  {
+    "id": "legacy-i-classic-transparent-listed",
+    "date": {
+      "sort": "2002-10-17",
+      "display": "By October 17, 2002",
+      "kind": "availability_bound",
+      "note": "Documentary milestone, not an all-region sale or physical-test date."
+    },
+    "title": "Classic/Transparent I clients separately listed",
+    "model_ids": [
+      20100
+    ],
+    "description": "Original maker directory names two hardware-targeted 1.07b branches; not Transparent first sale.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20021017101140id_/http://www.ezflash.com.cn:80/download.htm",
+        "locator": "First four client download labels"
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 762464
+  },
+  {
+    "id": "legacy-i-512-announcement",
+    "date": {
+      "sort": "2003-05-23",
+      "display": "May 23, 2003",
+      "kind": "announcement",
+      "note": "Documentary milestone, not an all-region sale or physical-test date."
+    },
+    "title": "I 512 Mbit announced as already on sale",
+    "model_ids": [
+      20100
+    ],
+    "description": "Model-specific 64 MiB flash/ 512 KiB SRAM and new mold; original photo leads remain unrecovered.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20030815204834id_/http://www.ezflash.cn:80/ReadNews.asp?NewsID=253&BigClassName=%b2%fa%c6%b7%cd%c6%bc%f6&SmallClassName=EZFlash%cf%b5%c1%d0&SpecialID=0",
+        "locator": "Article title ezI 512m formally released; printed 2003-05-23 17:15:35; capacity and sales paragraphs"
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 830547
+  },
+  {
+    "id": "product-20200",
+    "date": {
+      "sort": "2003-06-12",
+      "display": "June 12, 2003 announcement",
+      "kind": "announcement",
+      "note": "Original Chinese publication 23:49:55; English June 30. Neither is worldwide first sale.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20030702163538id_/http://www.ezflash.cn:80/ReadNews.asp?NewsID=259&BigClassName=EZ%b6%af%cc%ac&SmallClassName=%bf%aa%b7%a2%bd%f8%d5%b9&SpecialID=0",
+          "locator": "Main article title and printed timestamp"
+        },
+        {
+          "url": "http://web.archive.org/web/20030711090833/http://www.ezflash.cn:80/english/",
+          "locator": "EZ-Flash II released; Published 2003-6-30; five feature bullets"
+        }
+      ]
+    },
+    "title": "EZ-Flash II",
+    "model_ids": [
+      20200
+    ],
+    "description": "Original Chinese publication 23:49:55; English June 30. Neither is worldwide first sale.",
+    "kind": "product",
+    "url": "Models/GBA/2003_EZ-Flash_II/",
+    "image_ids": [
+      "REF-006",
+      "REF-005"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20030702163538id_/http://www.ezflash.cn:80/ReadNews.asp?NewsID=259&BigClassName=EZ%b6%af%cc%ac&SmallClassName=%bf%aa%b7%a2%bd%f8%d5%b9&SpecialID=0",
+        "locator": "Main article title and printed timestamp"
+      },
+      {
+        "url": "http://web.archive.org/web/20030711090833/http://www.ezflash.cn:80/english/",
+        "locator": "EZ-Flash II released; Published 2003-6-30; five feature bullets"
+      }
+    ],
+    "section_number": 892124
+  },
+  {
+    "id": "legacy-powerstar-announcement",
+    "date": {
+      "sort": "2003-09-03",
+      "display": "September 3, 2003",
+      "kind": "announcement",
+      "note": "Documentary milestone, not an all-region sale or physical-test date."
+    },
+    "title": "PowerStar Chinese announcement",
+    "model_ids": [
+      20200
+    ],
+    "description": "English localization follows September 4. Manufacturer power claims are not measured current.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20031001112122id_/http://www.ezflash.cn:80/ReadNews.asp?NewsID=274+&BigClassName=EZ%b6%af%cc%ac&SmallClassName=%d7%ee%d0%c2%bb%ee%b6%af&SpecialID=0",
+        "locator": "Main article heading and printed timestamp"
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 779712
+  },
+  {
+    "id": "legacy-ii-1gbit-announcement",
+    "date": {
+      "sort": "2004-06-24",
+      "display": "June 24, 2004",
+      "kind": "announcement",
+      "note": "Documentary milestone, not an all-region sale or physical-test date."
+    },
+    "title": "II 1 Gbit manufacturer announcement",
+    "model_ids": [
+      20200
+    ],
+    "description": "Maker specifies 1 Gbit NOR and 8 Mbit saver; no 768 Mbit fitted SRAM value follows.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20040625084303id_/http://www.ezflash.cn:80/shownewsc.asp?id=13",
+        "locator": "Launch article 13, SRAM/power paragraphs"
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 712288
+  },
+  {
+    "id": "product-20300",
+    "date": {
+      "sort": "2004-09-10",
+      "display": "September 10, 2004 announcement",
+      "kind": "announcement",
+      "note": "Original maker timestamp 15:41:34. Retained 2005 URL, December offer and March 2005 review have separate scope.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20040914003341/http://www.ezflash.cn:80/shownewse.asp?id=30",
+          "locator": "Main article heading and timestamp"
+        },
+        {
+          "url": "https://gathering.tweakers.net/forum/list_messages/942567/1",
+          "locator": "Aidix 2004-12-04 22:01; Bor 2004-12-05 11:31; exact displayed dates in directly retrieved HTML"
+        }
+      ]
+    },
+    "title": "EZ-Flash III",
+    "model_ids": [
+      20300
+    ],
+    "description": "Original maker timestamp 15:41:34. Retained 2005 URL, December offer and March 2005 review have separate scope.",
+    "kind": "product",
+    "url": "Models/GBA/2005_EZ-Flash_III/",
+    "image_ids": [
+      "REF-007"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20040914003341/http://www.ezflash.cn:80/shownewse.asp?id=30",
+        "locator": "Main article heading and timestamp"
+      },
+      {
+        "url": "https://gathering.tweakers.net/forum/list_messages/942567/1",
+        "locator": "Aidix 2004-12-04 22:01; Bor 2004-12-05 11:31; exact displayed dates in directly retrieved HTML"
+      }
+    ],
+    "section_number": 715013
+  },
+  {
+    "id": "legacy-iii-instant-save",
+    "date": {
+      "sort": "2005-02-04",
+      "display": "February 4, 2005",
+      "kind": "announcement",
+      "note": "Documentary milestone, not an all-region sale or physical-test date."
+    },
+    "title": "III Manager 2.0 introduces optional Instant Save",
+    "model_ids": [
+      20300
+    ],
+    "description": "Original announcement warns of incomplete compatibility. Software evolution, not a newly identified cartridge revision.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20050204153610id_/http://www.ezflash.cn:80/shownewse.asp?id=57",
+        "locator": "Original maker Manager 2.0 announcement, Instant Save paragraph."
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 783323
+  },
+  {
+    "id": "product-20400",
+    "date": {
+      "sort": "2006-04-15",
+      "display": "April 15, 2006 announcement",
+      "kind": "announcement",
+      "note": "Maker plans shipments April 21/general sale April 25; actual first transaction Unknown. Retained 2005 URL is historical.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20060615194053id_/http://www.ezflash.cn:80/cn/article.asp?id=34",
+          "locator": "Article 34 title/date and paragraph beginning EZ-FLASH4; actual CDX capture 20060615194053"
+        }
+      ]
+    },
+    "title": "EZ-Flash IV",
+    "model_ids": [
+      20400
+    ],
+    "description": "Maker plans shipments April 21/general sale April 25; actual first transaction Unknown. Retained 2005 URL is historical.",
+    "kind": "product",
+    "url": "Models/GBA/2005_EZ-Flash_IV/",
+    "image_ids": [
+      "REF-008",
+      "REF-009"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20060615194053id_/http://www.ezflash.cn:80/cn/article.asp?id=34",
+        "locator": "Article 34 title/date and paragraph beginning EZ-FLASH4; actual CDX capture 20060615194053"
+      }
+    ],
+    "section_number": 792469
+  },
+  {
+    "id": "product-22000",
+    "date": {
+      "sort": "2006-06-20",
+      "display": "June 2006; receipt reported by June 20",
+      "kind": "availability_bound",
+      "note": "Maker retrospective gives June; June 20 is an attributed owner receipt, not universal first sale. May previews are forecasts/prototypes.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20061119130525id_/http://www.ezflash.cn:80/cn/article.asp?id=43",
+          "locator": "Article 43 printed 2006-08-31 23:02; opening paragraph"
+        },
+        {
+          "url": "https://hardforum.com/threads/ds-media-player.1065714/",
+          "locator": "Post 38, Jun 20, 2006; observed direct permalink https://hardforum.com/threads/ds-media-player.1065714/post-1029584844"
+        }
+      ]
+    },
+    "title": "EZ-Flash IV Lite",
+    "model_ids": [
+      22000
+    ],
+    "description": "Maker retrospective gives June; June 20 is an attributed owner receipt, not universal first sale. May previews are forecasts/prototypes.",
+    "kind": "product",
+    "url": "Models/GBA/2006_EZ-Flash_IV_Lite/",
+    "image_ids": [
+      "REF-009"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20061119130525id_/http://www.ezflash.cn:80/cn/article.asp?id=43",
+        "locator": "Article 43 printed 2006-08-31 23:02; opening paragraph"
+      },
+      {
+        "url": "https://hardforum.com/threads/ds-media-player.1065714/",
+        "locator": "Post 38, Jun 20, 2006; observed direct permalink https://hardforum.com/threads/ds-media-player.1065714/post-1029584844"
+      }
+    ],
+    "section_number": 723765
+  },
+  {
+    "id": "product-22100",
+    "date": {
+      "sort": "2006-08-31",
+      "display": "August 31, 2006 announcement",
+      "kind": "announcement",
+      "note": "Maker plans September launch; independent September reviews are not exact first sale.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20061109073954id_/http://www.ezflash.cn:80/en/article.asp?id=39",
+          "locator": "Main dated article opening and planned-launch paragraph"
+        }
+      ]
+    },
+    "title": "EZ-Flash IV Lite Compact",
+    "model_ids": [
+      22100
+    ],
+    "description": "Maker plans September launch; independent September reviews are not exact first sale.",
+    "kind": "product",
+    "url": "Models/GBA/2006_EZ-Flash_IV_Lite_Compact/",
+    "image_ids": [
+      "REF-010"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20061109073954id_/http://www.ezflash.cn:80/en/article.asp?id=39",
+        "locator": "Main dated article opening and planned-launch paragraph"
+      }
+    ],
+    "section_number": 775203
+  },
+  {
+    "id": "product-22200",
+    "date": {
+      "sort": "2006-08-31",
+      "display": "August 31, 2006 announcement",
+      "kind": "announcement",
+      "note": "Maker plans September launch. September reviews and October bundle milestone do not date exact first sale.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20061109073954id_/http://www.ezflash.cn:80/en/article.asp?id=39",
+          "locator": "Main dated article opening and planned-launch paragraph"
+        }
+      ]
+    },
+    "title": "EZ-Flash IV Lite Deluxe",
+    "model_ids": [
+      22200
+    ],
+    "description": "Maker plans September launch. September reviews and October bundle milestone do not date exact first sale.",
+    "kind": "product",
+    "url": "Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe/",
+    "image_ids": [
+      "REF-011"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20061109073954id_/http://www.ezflash.cn:80/en/article.asp?id=39",
+        "locator": "Main dated article opening and planned-launch paragraph"
+      }
+    ],
+    "section_number": 730912
+  },
+  {
+    "id": "legacy-deluxe-color-bundle",
+    "date": {
+      "sort": "2006-10-09",
+      "display": "October 9, 2006",
+      "kind": "announcement",
+      "note": "Documentary milestone, not an all-region sale or physical-test date."
+    },
+    "title": "Deluxe/EZPASS3 color-matched bundle",
+    "model_ids": [
+      22200
+    ],
+    "description": "Five named sets and bundle-only EZPASS3 presentation; no distinct per-color electronics.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20061121210344id_/http://www.ezflash.cn:80/en/article.asp?id=41",
+        "locator": "Main article; Crystal White, Enamel Navy, Noble Pink, Jet Black, Ice Blue and finalnote"
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 720559
+  },
+  {
+    "id": "product-21300",
+    "date": {
+      "sort": "2006-12-11",
+      "display": "2006",
+      "kind": "announcement",
+      "note": "Original announcement December 11 at 17:54, timezone unresolved; exact first-sale day Unknown.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20070111133956/http://www.ezflash.cn:80/en/article.asp?id=42",
+          "locator": "Dated original V announcement December 11, 2006; first retail day unknown."
+        }
+      ]
+    },
+    "title": "EZ-FLASH V",
+    "model_ids": [
+      21300
+    ],
+    "description": "Original announcement December 11 at 17:54, timezone unresolved; exact first-sale day Unknown.",
+    "kind": "product",
+    "url": "Models/GBA_NDS/2006_EZ-Flash_V/",
+    "image_ids": [
+      "REF-014",
+      "REF-015"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20070111133956/http://www.ezflash.cn:80/en/article.asp?id=42",
+        "locator": "Dated original V announcement December 11, 2006; first retail day unknown."
+      }
+    ],
+    "section_number": 739873
+  },
+  {
+    "id": "product-21200",
+    "date": {
+      "sort": "2007-02-06",
+      "display": "2007",
+      "kind": "announcement",
+      "note": "February 6 maker announcement; April production chronology and Plus plans are different milestones. First retail day Unknown.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20070219073101/http://www.ezflash.cn:80/en/article.asp?id=45",
+          "locator": "Original maker announcement February 6, 2007; first sale unknown."
+        },
+        {
+          "url": "https://gbatemp.net/threads/how-to-tell-which-version-of-the-3in1-you-have.130659/",
+          "locator": "Photographic C10/C13/C3/C11/C5 examples and source-specific manager labels."
+        }
+      ]
+    },
+    "title": "EZ-FLASH 3in1 Expansion Pack",
+    "model_ids": [
+      21200
+    ],
+    "description": "February 6 maker announcement; April production chronology and Plus plans are different milestones. First retail day Unknown.",
+    "kind": "product",
+    "url": "Models/GBA_NDS/2007_EZ-Flash_3in1/",
+    "image_ids": [
+      "REF-016"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20070219073101/http://www.ezflash.cn:80/en/article.asp?id=45",
+        "locator": "Original maker announcement February 6, 2007; first sale unknown."
+      },
+      {
+        "url": "https://gbatemp.net/threads/how-to-tell-which-version-of-the-3in1-you-have.130659/",
+        "locator": "Photographic C10/C13/C3/C11/C5 examples and source-specific manager labels."
+      }
+    ],
+    "section_number": 852342
+  },
+  {
+    "id": "v-nye-announced",
+    "date": {
+      "sort": "2007-12-21",
+      "display": "December 21, 2007",
+      "kind": "announcement",
+      "note": "Maker dated article; exact first retail day Unknown."
+    },
+    "title": "V New Year Edition announced",
+    "model_ids": [
+      21300
+    ],
+    "description": "Changed box/case/gifts under original V; maker packaging-only description and community electrical reports remain distinct.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20071223194741/http://www.ezflash.cn:80/en/article.asp?id=47",
+        "locator": "Maker New Year Edition announcement December 21, 2007; package/accessory changes."
+      },
+      {
+        "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+        "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 758683
+  },
+  {
+    "id": "product-21400",
+    "date": {
+      "sort": "2008-06-01",
+      "display": "2008",
+      "kind": "availability_bound",
+      "note": "Maker says early June 2008, no exact day. June 1 is a month-start sorting key only, not claimed release precision.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+          "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+        }
+      ]
+    },
+    "title": "EZ-FLASH V Plus",
+    "model_ids": [
+      21400
+    ],
+    "description": "Maker says early June 2008, no exact day. June 1 is a month-start sorting key only, not claimed release precision.",
+    "kind": "product",
+    "url": "Models/GBA_NDS/2008_EZ-Flash_V_Plus/",
+    "image_ids": [
+      "CATIMG-HIST-002",
+      "DSGB-IMG-052"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+        "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+      }
+    ],
+    "section_number": 787823
+  },
+  {
+    "id": "3in1-plus-developer-announcement",
+    "date": {
+      "sort": "2008-12-01",
+      "display": "December 1, 2008",
+      "kind": "publication",
+      "note": "Original developer-source announcement, separate from later expected retail timing."
+    },
+    "title": "3in1 Plus developer interface announced",
+    "model_ids": [
+      21200
+    ],
+    "description": "Plus-era 512/128/4 Mbit NOR/PSRAM/SRAM specification is not a complete per-PCB physical map or manager allocation.",
+    "sources": [
+      {
+        "url": "https://gbatemp.net/threads/ezflash-3-in-1-source-code-updated.119667/",
+        "locator": "December 1, 2008 developer-source announcement; planned retail dates are not first-sale proof."
+      },
+      {
+        "url": "http://web.archive.org/web/20081230075738/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13482",
+        "locator": "Maker representative Plus-era 512/128/4 Mbit specification; not per-PCB physical proof."
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 869438
+  },
+  {
+    "id": "product-21500",
+    "date": {
+      "sort": "2008-12-31",
+      "display": "By 2008",
+      "kind": "availability_bound",
+      "note": "Maker lists Vi by December 31, 2008. Exact announcement/first sale Unknown; stable 2009_ path is not a release-date source.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20081231024537/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual December 31, 2008 maker capture already lists Vi; not first-sale proof."
+        },
+        {
+          "url": "http://web.archive.org/web/20090225194543/http://www.ezflash.cn:80/news.htm",
+          "locator": "February 25, 2009 capture contains Vi notice and Standard/Express packages."
+        }
+      ]
+    },
+    "title": "EZ-FLASH Vi",
+    "model_ids": [
+      21500
+    ],
+    "description": "Maker lists Vi by December 31, 2008. Exact announcement/first sale Unknown; stable 2009_ path is not a release-date source.",
+    "kind": "product",
+    "url": "Models/GBA_NDS/2009_EZ-Flash_Vi/",
+    "image_ids": [
+      "CATIMG-HIST-002",
+      "DSGB-IMG-060"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20081231024537/http://www.ezflash.cn:80/products.htm",
+        "locator": "Actual December 31, 2008 maker capture already lists Vi; not first-sale proof."
+      },
+      {
+        "url": "http://web.archive.org/web/20090225194543/http://www.ezflash.cn:80/news.htm",
+        "locator": "February 25, 2009 capture contains Vi notice and Standard/Express packages."
+      }
+    ],
+    "section_number": 781983
+  },
+  {
+    "id": "vi-v101-branch-listed",
+    "date": {
+      "sort": "2010-07-22",
+      "display": "By July 22, 2010",
+      "kind": "availability_bound",
+      "note": "Actual maker software-page capture, not exact first firmware-publication day."
+    },
+    "title": "Unified Vi v101 branch documented",
+    "model_ids": [
+      21500
+    ],
+    "description": "Maker lists 3.0OB1/v101 for 705/805. Authentic bundle requires v12+ source; numerical hardware ID and installed firmware remain separate.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20100722094305/http://www.ezflash.cn:80/software.htm",
+        "locator": "Original maker software capture: 3.0OB1/v101 for 705/805."
+      },
+      {
+        "url": "http://web.archive.org/web/20111210020135/http://www.ezflash.cn/zip/EZVi_kernelV3_OB1_Firmware_V101.7z",
+        "locator": "Authentic v101 bundle: v12+ source, unified 705/805; no universal safe ladder."
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 868176
+  },
+  {
+    "id": "product-22300",
+    "date": {
+      "sort": "2016-11-02",
+      "display": "2016",
+      "kind": "publication",
+      "note": "Manufacturer product page published November 2, 2016; first retail day remains unverified.",
+      "sources": [
+        "http://web.archive.org/web/20161108230353id_/http://www.ezflash.cn:80/product/ez-flash-redux/"
+      ]
+    },
+    "title": "EZ-FLASH Redux",
+    "model_ids": [
+      22300
+    ],
+    "description": "Manufacturer product page published November 2, 2016; first retail day remains unverified.",
+    "kind": "product",
+    "url": "Models/3DS/2016_EZ-Flash_Redux/",
+    "image_ids": [
+      "CATIMG-HIST-001",
+      "REDUX-IMG-001"
+    ],
+    "sources": [
+      "http://web.archive.org/web/20161108230353id_/http://www.ezflash.cn:80/product/ez-flash-redux/"
+    ],
+    "section_number": 827136
+  },
+  {
+    "id": "legacy-iv-auto-patch",
+    "date": {
+      "sort": "2017-06-08",
+      "display": "June 8, 2017",
+      "kind": "announcement",
+      "note": "Documentary milestone, not an all-region sale or physical-test date."
+    },
+    "title": "EZ4 Kernel 2.00 adds onboard patching",
+    "model_ids": [
+      20400
+    ],
+    "description": "Matching standard-IV 2.x accepts clean GBA files; does not qualify all old Lite/Compact/Deluxe.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20170613132229id_/http://www.ezflash.cn:80/ez-flash-iv-kernel-2-00-released/",
+        "locator": "Original maker 2.00 announcement, Auto Patch Engine introduction."
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 858050
+  },
+  {
+    "id": "product-20500",
+    "date": {
+      "sort": "2017-10-18",
+      "display": "October 18, 2017 announcement",
+      "kind": "announcement",
+      "note": "Maker article date; October 21 capture and November retail context are separate.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20171021111917/http://www.ezflash.cn:80/ez-flash-reform-announced/",
+          "locator": "Article date below announcement; first CDX capture 20171021111917"
+        }
+      ]
+    },
+    "title": "EZ-Flash Reform",
+    "model_ids": [
+      20500
+    ],
+    "description": "Maker article date; October 21 capture and November retail context are separate.",
+    "kind": "product",
+    "url": "Models/GBA/2017_EZ-Flash_Reform/",
+    "image_ids": [
+      "CATIMG-MOD-004",
+      "LEG-IMG-REFORM-3",
+      "LEG-IMG-TONCHIKI-00"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20171021111917/http://www.ezflash.cn:80/ez-flash-reform-announced/",
+        "locator": "Article date below announcement; first CDX capture 20171021111917"
+      }
+    ],
+    "section_number": 713744
+  },
+  {
+    "id": "legacy-reform-support-204",
+    "date": {
+      "sort": "2017-10-30",
+      "display": "October 30, 2017",
+      "kind": "announcement",
+      "note": "Documentary milestone, not an all-region sale or physical-test date."
+    },
+    "title": "EZ4 Kernel 2.04 explicitly adds Reform",
+    "model_ids": [
+      20400,
+      20500
+    ],
+    "description": "Maker says IV may update or remain on 2.03. Shared installer filename does not qualify earlier IV packages for Reform.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20171103193552id_/http://www.ezflash.cn:80/ez4kernel-2-04-released/",
+        "locator": "Original maker 2.04 announcement, Reform support/optional IV update paragraphs."
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 790100
+  },
+  {
+    "id": "product-20600",
+    "date": {
+      "sort": "2018-03-23",
+      "display": "2018",
+      "kind": "publication",
+      "note": "Manufacturer product-page publication at 02:20:41 UTC; worldwide first shipment not established.",
+      "sources": [
+        "http://web.archive.org/web/20180326063032id_/http://www.ezflash.cn:80/product/omega/"
+      ]
+    },
+    "title": "EZ-FLASH OMEGA",
+    "model_ids": [
+      20600
+    ],
+    "description": "Manufacturer product-page publication at 02:20:41 UTC; worldwide first shipment not established.",
+    "kind": "product",
+    "url": "Models/GBA/2018_EZ-Flash_Omega/",
+    "image_ids": [
+      "CATIMG-MOD-001"
+    ],
+    "sources": [
+      "http://web.archive.org/web/20180326063032id_/http://www.ezflash.cn:80/product/omega/"
+    ],
+    "section_number": 831575
+  },
+  {
+    "id": "ez-flash-omega-publication",
+    "date": {
+      "sort": "2018-03-23",
+      "display": "2018",
+      "kind": "publication",
+      "note": "Manufacturer product-page publication at 02:20:41 UTC; worldwide first shipment not established."
+    },
+    "title": "Omega product page published",
+    "model_ids": [
+      20600
+    ],
+    "description": "Manufacturer product-page publication at 02:20:41 UTC; worldwide first shipment not established.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20180326063032id_/http://www.ezflash.cn:80/product/omega/",
+        "locator": "Manufacturer product metadata or original announcement"
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 809596
+  },
+  {
+    "id": "product-21000",
+    "date": {
+      "sort": "2019-12-12",
+      "display": "2019",
+      "kind": "announcement",
+      "note": "Announced December 12; promised before Christmas. Exact first-sale day Unknown.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20200227163841/http://www.ezflash.cn:80/ez-flash-junior-announced/",
+          "locator": "Original maker announcement December 12, 2019; promised before Christmas, not first-sale proof."
+        }
+      ]
+    },
+    "title": "EZ-FLASH Junior",
+    "model_ids": [
+      21000
+    ],
+    "description": "Announced December 12; promised before Christmas. Exact first-sale day Unknown.",
+    "kind": "product",
+    "url": "Models/GB/2019_EZ-Flash_Junior/",
+    "image_ids": [
+      "REF-018"
+    ],
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20200227163841/http://www.ezflash.cn:80/ez-flash-junior-announced/",
+        "locator": "Original maker announcement December 12, 2019; promised before Christmas, not first-sale proof."
+      }
+    ],
+    "section_number": 825176
+  },
+  {
+    "id": "product-20700",
+    "date": {
+      "sort": "2021-01-11",
+      "display": "2021",
+      "kind": "publication",
+      "note": "Manufacturer product publication at 02:37:58 UTC. Announcement and dealer-dispatch report are also January 11; regional arrivals differ.",
+      "sources": [
+        "http://web.archive.org/web/20210111161856id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition/",
+        "https://gbatemp.net/threads/ez-flash-omega-definitive-edition-announced.580634/"
+      ]
+    },
+    "title": "EZ-FLASH OMEGA Definitive Edition",
+    "model_ids": [
+      20700
+    ],
+    "description": "Manufacturer product publication at 02:37:58 UTC. Announcement and dealer-dispatch report are also January 11; regional arrivals differ.",
+    "kind": "product",
+    "url": "Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition/",
+    "image_ids": [
+      "CATIMG-MOD-002",
+      "CATIMG-MOD-007"
+    ],
+    "sources": [
+      "http://web.archive.org/web/20210111161856id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition/",
+      "https://gbatemp.net/threads/ez-flash-omega-definitive-edition-announced.580634/"
+    ],
+    "section_number": 886275
+  },
+  {
+    "id": "ez-flash-omega-de-publication",
+    "date": {
+      "sort": "2021-01-11",
+      "display": "2021",
+      "kind": "publication",
+      "note": "Manufacturer product publication at 02:37:58 UTC. Announcement and dealer-dispatch report are also January 11; regional arrivals differ."
+    },
+    "title": "Original Omega DE announced",
+    "model_ids": [
+      20700
+    ],
+    "description": "Manufacturer product publication at 02:37:58 UTC. Announcement and dealer-dispatch report are also January 11; regional arrivals differ.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20210111161856id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition/",
+        "locator": "Manufacturer product metadata or original announcement"
+      },
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-omega-definitive-edition-announced.580634/",
+        "locator": "Manufacturer product metadata or original announcement"
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 749132
+  },
+  {
+    "id": "omega-de-rev-b-announcement",
+    "date": {
+      "sort": "2022-01-18",
+      "display": "January 2022",
+      "kind": "publication",
+      "note": "Metadata January 18; displayed date January 20 after modification. Not a first-production or sale date."
+    },
+    "title": "Original DE Rev.B documented",
+    "model_ids": [
+      20700
+    ],
+    "description": "Manufacturer names OMEGA DE/LX9 Rev.A and new EZODE/LX16 Rev.B, sharing features/kernel but revision-specific FPGA firmware. Separate BLUE came later.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20220524153950id_/https://www.ezflash.cn/ez-flash-omega-definitive-edition-added-a-new-revision/",
+        "locator": "Publication/modification metadata and revision paragraphs"
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 837039
+  },
+  {
+    "id": "product-21100",
+    "date": {
+      "sort": "2024-01-22",
+      "display": "2024",
+      "kind": "availability_bound",
+      "note": "Independent account reports January 22 without region; maker first-sale day unresolved. March 4 webpage publication is a separate milestone.",
+      "sources": [
+        {
+          "url": "https://www.lifehacker101.net/homebrew/ez-flash-parallel-and-gpl/",
+          "locator": "Contemporary account reports January 22, 2024 without region; exact maker first-sale day unresolved."
+        },
+        {
+          "url": "http://web.archive.org/web/20240306135104/https://www.ezflash.cn/product/ez-flash-parallel/",
+          "locator": "Archived maker product page; official exteriors, not complete PCB register."
+        }
+      ]
+    },
+    "title": "EZ-FLASH Parallel",
+    "model_ids": [
+      21100
+    ],
+    "description": "Independent account reports January 22 without region; maker first-sale day unresolved. March 4 webpage publication is a separate milestone.",
+    "kind": "product",
+    "url": "Models/All_DS/2023_EZ-Flash_Parallel/",
+    "image_ids": [
+      "REF-017"
+    ],
+    "sources": [
+      {
+        "url": "https://www.lifehacker101.net/homebrew/ez-flash-parallel-and-gpl/",
+        "locator": "Contemporary account reports January 22, 2024 without region; exact maker first-sale day unresolved."
+      },
+      {
+        "url": "http://web.archive.org/web/20240306135104/https://www.ezflash.cn/product/ez-flash-parallel/",
+        "locator": "Archived maker product page; official exteriors, not complete PCB register."
+      }
+    ],
+    "section_number": 859323
+  },
+  {
+    "id": "product-20800",
+    "date": {
+      "sort": "2025-07-17",
+      "display": "2025",
+      "kind": "publication",
+      "note": "Manufacturer product publication at 07:22:20 UTC; first regional shipment not established.",
+      "sources": [
+        "http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/"
+      ]
+    },
+    "title": "EZ-FLASH Air",
+    "model_ids": [
+      20800
+    ],
+    "description": "Manufacturer product publication at 07:22:20 UTC; first regional shipment not established.",
+    "kind": "product",
+    "url": "Models/GBA/2025_EZ-Flash_Air/",
+    "image_ids": [
+      "CATIMG-MOD-003"
+    ],
+    "sources": [
+      "http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/"
+    ],
+    "section_number": 704807
+  },
+  {
+    "id": "ez-flash-air-publication",
+    "date": {
+      "sort": "2025-07-17",
+      "display": "2025",
+      "kind": "publication",
+      "note": "Manufacturer product publication at 07:22:20 UTC; first regional shipment not established."
+    },
+    "title": "Air product page published",
+    "model_ids": [
+      20800
+    ],
+    "description": "Manufacturer product publication at 07:22:20 UTC; first regional shipment not established.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/",
+        "locator": "Manufacturer product metadata or original announcement"
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 783410
+  },
+  {
+    "id": "product-20900",
+    "date": {
+      "sort": "2026-05-26",
+      "display": "2026",
+      "kind": "publication",
+      "note": "Manufacturer product publication at 03:48:57 UTC; first factory production and regional shipments remain separate, unestablished dates.",
+      "sources": [
+        "http://web.archive.org/web/20260527164453id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition-b/"
+      ]
+    },
+    "title": "EZ-FLASH OMEGA Definitive Edition B",
+    "model_ids": [
+      20900
+    ],
+    "description": "Manufacturer product publication at 03:48:57 UTC; first factory production and regional shipments remain separate, unestablished dates.",
+    "kind": "product",
+    "url": "Models/GBA/2026_EZ-Flash_Omega_Definitive_Edition_B/",
+    "image_ids": [
+      "CATIMG-BLUE-WIKI-001"
+    ],
+    "sources": [
+      "http://web.archive.org/web/20260527164453id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition-b/"
+    ],
+    "section_number": 775353
+  },
+  {
+    "id": "ez-flash-omega-de-b-publication",
+    "date": {
+      "sort": "2026-05-26",
+      "display": "2026",
+      "kind": "publication",
+      "note": "Manufacturer product publication at 03:48:57 UTC; first factory production and regional shipments remain separate, unestablished dates."
+    },
+    "title": "Separate BLUE product page published",
+    "model_ids": [
+      20900
+    ],
+    "description": "Manufacturer product publication at 03:48:57 UTC; first factory production and regional shipments remain separate, unestablished dates.",
+    "sources": [
+      {
+        "url": "http://web.archive.org/web/20260527164453id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition-b/",
+        "locator": "Manufacturer product metadata or original announcement"
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 788644
+  },
+  {
+    "id": "junior-public-fw7-observed",
+    "date": {
+      "sort": "2026-12-30",
+      "display": "December 30, 2026",
+      "kind": "publication",
+      "note": "Actual public listing/acquired pair observed this date; exact first-publication time Unknown."
+    },
+    "title": "Public Junior K1.07/FW7 pair observed",
+    "model_ids": [
+      21000
+    ],
+    "description": "Separate December 25-named public updater and language-specific 1.07 kernels. No private-build equality, universal transition, matching 1.07 source or arbitrary mod compatibility inferred.",
+    "sources": [
+      {
+        "url": "https://www.ezflash.cn/download/",
+        "locator": "Actual maker tabs observed December 30, 2026; listing is not manufacture proof."
+      },
+      {
+        "url": "https://www.ezflash.cn/zip/juniorkernel20261230.zip",
+        "locator": "Actual publisher archive and recomputed members already recorded in package ledger."
+      }
+    ],
+    "kind": "milestone",
+    "section_number": 778483
+  }
+]

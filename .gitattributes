@@ -1,0 +1,2 @@
+# Preserve photo-companion bytes and keep PDF data out of text diffs.
+*.pdf binary

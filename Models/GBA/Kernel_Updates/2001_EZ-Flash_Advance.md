@@ -1,733 +1,165 @@
-# EZ-Flash I / II Software and Loader History
+<a id="51000"></a>
+# [51000] EZ-Flash I/II software and generated loaders
+
+Applicable Models: identified EZ-Flash I, II and II PowerStar, not EZF-Advance.
+
+[Return to Index](../../../README.md#0000) | [Previous Section: EZ-Flash I](../2002_EZ-Flash_I.md#20116) | [Next Section: III Software](2005_EZ-Flash_III.md) | [Related Guides: Saves](../../../Docs/Save.md)
+
+EZClient is the Windows writer application. It builds the cartridge loader and applies game patches. There is no SD-card kernel. Omega, Air, Junior and EZ4 update files do not apply.
+
+<a id="51001"></a>
+## [51001] Release and component directory
+
+This table restores the useful intermediate chronology from the earlier guide and adds releases recovered from original manufacturer packages. **Availability by a dated report/capture is not the same as release on that day.** A version name, ZIP member timestamp or stale PE version string is not enough to invent a release date.
+
+Hardware availability is a separate chronology: a [Romman.net retailer notice captured June 5, 2002](http://web.archive.org/web/20020605064122id_/http://www.romman.net:80/index.asp) reports that its EZ-Flash product stock is already sold out. The linked [June 6 product capture](http://web.archive.org/web/20020606065952id_/http://www.romman.net:80/gbx/) identifies original I hardware; the later manufacturer homepage names Romman as its distributor. This is a retailer-origin stock-report bound, not an exact first-sale day or a date for Client 1.00. See [the model's release evidence](../2002_EZ-Flash_I.md#20103).
+
+Original 2002 Client branch: the [October 17 Chinese download capture](http://web.archive.org/web/20021017101140id_/http://www.ezflash.com.cn:80/download.htm) and [December 8 English directory](http://web.archive.org/web/20021208130854id_/http://www.ezflash.com.cn:80/download_eng.htm) preserve the following original changes. Most entries have no individual release date; they are present by the cited capture, not dated to the capture itself. The English 1.07c heading prints `11/06/2002`; the [original Chinese December 8 capture](http://web.archive.org/web/20021208040127id_/http://www.ezflash.com.cn:80/download.htm) explicitly prints `2002.11.6`, resolving that entry as November 6.
+
+A separate **retailer-origin** [June 14, 2002 software capture](http://web.archive.org/web/20020614032954id_/http://www.romman.net:80/gbx/default.asp?content=ez_soft) already lists early original-I **1.00–1.05 history** and actual simplified-Chinese, traditional-Chinese and English **1.05** links. Older-version download labels are largely unlinked history text. This moves the known listing/history bound earlier than the later manufacturer captures, without dating each release or authenticating any listed binary. The 1.04 block explicitly includes separate `.sav` backup/write alongside EZF handling. The later Classic/Transparent labels remain attached to their own 1.07b/c entries below.
+
+| Original client | Documented changes | Date/compatibility boundary |
+| --- | --- | --- |
+| 1.00 | Original Windows application and WDM driver downloads | Windows 98/XP testing explicitly incomplete in those early labels |
+| 1.01 | Trim-size and detection fixes, remaining-space calculation, multiple input files and manual save-size selection for homebrew | Present in original 2002 directory; exact release day Unknown |
+| 1.02 | Menu/edit-key conflict and program-writing fixes | Same availability bound; early OS-test limits retained |
+| 1.03 | Game-specific save compatibility fixes | No universal claim that every later save format is supported |
+| 1.04 and revisions a/b | Save-write, VRAM and name/backup fixes; standalone `.sav` import/export; relaxed homebrew validation | Original text distinguishes revisions; no invented dates |
+| 1.05 | Further loader/display and save compatibility fixes; resizable client window | Listed with three package links by the retailer's 2002-06-14 capture; individual release day Unknown and those payloads unrecovered. The later manufacturer directory includes a mislabeled language link; do not select a binary solely from its label |
+| 1.06/1.06a | Adds 128 Mbit support and improves EEPROM-save handling | No original individual release day recovered |
+| 1.07/1.07a | Retail-save backup/capacity options, single/multi-program mode, format/check tools and loader-space fix | Source calls early 1.07 test software; formatting remains destructive |
+| Classic/Transparent 1.07b | Separate hardware branches; smaller save banks on new carts, A warm/B cold menu launch and save-operation confirmation | Both branches already listed by October 17, 2002 |
+| Classic/Transparent 1.07c | ZIP input, context-menu removal and verification/minor fixes | Original Chinese entry 2002-11-06; driver 1.20 |
+| Unified I Client 1.08 final | Unifies old/new I branches; refresh/homebrew/save compatibility fixes; removes EZF support | Original Chinese entry 2002-12-05; new authentication affects early white carts |
 
-## Identification Note
+The original V1.05 manual identifies `Client.exe`, its matching `BL.bin` loader and `Client.ini` ROM-directory setting. Its `.ezf` backup container combines program and save. The active I page now includes the original bulk-backup/restore overwrite warnings and save-allocation hazard. The older manual's EZF workflow is version-specific because 1.08 removes that format. The 1.08 original warning about early white cartridges is retained as a compatibility issue, not a bypass instruction. No early binary was authenticated merely from this HTML listing. The later original-host [Client200aEng.rar capture](http://web.archive.org/web/20030409065805id_/http://www.ezflash.com.cn:80/download/Client200aEng.rar) was actually retrieved and subsequently extracted with installed 7-Zip: `yy_English/BL.bin` and `yy_English/EZWriter.exe`, no readme/changelog. Both member CRC checks passed. Internal member dates do not establish first release.
 
-This page covers the original EZ-Flash I and EZ-Flash II cartridges from the official EZ-FLASH product line.
+Static follow-up on **2026-12-30** found textual EXE versions `2, 0, 0, a`, fixed numeric versions `2.0.0.0` and dialog resource 100 labels `EZWriter 2.00` / `EZWriter 2.00a`. The PE timestamp decodes to February 16, 2003; this does not replace the February 15 date printed in the original Chinese/English download entries. The captured archive may contain later-built bytes, and internal timestamps alone do not prove that history. `BL.bin` contains `EZLoader` and `EZLoaderEZL01`, without an established numbered public loader version. Exact hashes, resource IDs, file offsets and method are in [the package ledger](../../../Resources/Research/Claims/legacy_packages.json). No client or loader was executed.
 
-The repository filename uses `EZ-Flash_Advance`, but these cartridges should not be confused with the separate EZF Advance cartridge. EZF Advance used different hardware, transfer software, drivers, and writer equipment.
+The 2003 manufacturer pages reveal two **separate early software branches** before unified EZClient. EZWriter 2.xx targeted original EZ-Cart, while EZ2Writer 1.xx targeted II; the 2003-07-10 note explicitly excludes II from EZWriter 2.05 and the 2003-07-09 II beta note excludes original I. The Chinese July 4 and July 26 II articles independently state that II Writer must not be used on I cartridges. Do not install an early package merely because its version number is larger.
 
-The EZ-Flash I and II do not use a standalone kernel file like the EZ-Flash IV, Omega, or newer models.
+| Early branch/version | Manufacturer printed date | Documented changes and source |
+| --- | --- | --- |
+| Original 1.08a, already marked old | Present by original 2003-03-20 capture; May 16 is a later posting, first release day Unknown | Separate original simplified-Chinese/English/traditional-Chinese downloads; the posting date is not the first release date; [original English download entry](http://web.archive.org/web/20030612041859id_/http://ezflash.cn:80/ReadNews.asp?NewsID=235&BigClassName=%cf%e0%b9%d8%cf%c2%d4%d8&SmallClassName=EZFlash%cf%e0%b9%d8&SpecialID=0) |
+| Original Client 2.00a beta | 2003-02-15 in Chinese/English entries | Original English payload extracted: loader and executable only; embedded client labels corroborate 2.00a, no changelog; [Chinese source](http://web.archive.org/web/20030320053034id_/http://www.ezflash.com.cn:80/download.htm), [English source](http://web.archive.org/web/20030409025931id_/http://www.ezflash.com.cn:80/download_eng.htm). Member timestamps are not release dates |
+| Original EZWriter 2.02F/2.02FC entry | Posted 2003-05-16 | Title says 2.02FC, body describes 2.02F. Documents newer I hardware support, save/capacity and driver fixes, and requires EZDriver 1.2F; it warns that this driver does not support 2.02 or earlier. Do not invent separate F/FC changelogs; [original entry](http://web.archive.org/web/20030612095415id_/http://ezflash.cn:80/ReadNews.asp?NewsID=238&BigClassName=%cf%e0%b9%d8%cf%c2%d4%d8&SmallClassName=EZFlash%cf%e0%b9%d8&SpecialID=0) |
+| Original EZWriter 2.03 | 2003-06-21 | Save export/import, Chinese-loader size, unwanted client exit and ZIP/path fixes; still warns of a ZIP-library limitation under Chinese directory names. Requires driver 1.2F; [original Chinese article](http://web.archive.org/web/20030702163725id_/http://www.ezflash.cn:80/ReadNews.asp?NewsID=260&BigClassName=EZ%b6%af%cc%ac&SmallClassName=%bf%aa%b7%a2%bd%f8%d5%b9&SpecialID=0) |
+| Original EZWriter 2.04 | Chinese 2003-06-23; English 2003-06-30 | Chinese article documents a game-specific save fix, PCE emulator support and Readboy-ROM recognition; the later English posting describes FLASH-save/PCE/backup fixes. Requires EZDriver 1.2F; [Chinese article](http://web.archive.org/web/20030815211221id_/http://www.ezflash.cn:80/ReadNews.asp?NewsID=264&BigClassName=EZ%b6%af%cc%ac&SmallClassName=%bf%aa%b7%a2%bd%f8%d5%b9&SpecialID=0), [English page](http://web.archive.org/web/20030711090833/http://www.ezflash.cn:80/english/) |
+| Original EZWriter 2.05 | 2003-07-10 | New GUI/password/language-derived names, 0.25 Mbit loader, dumping/BOMA fixes; requires driver 1.3; explicitly original I only; [original page](http://web.archive.org/web/20030711090833/http://www.ezflash.cn:80/english/) |
+| Original EZWriter 2.06 | 2003-07-26 | English posting fixes missing-loader issue and 512 Mbit writes beyond 384 Mbit; Chinese article also identifies a minigame-save fix and new help. Requires driver 1.3; [English page](http://web.archive.org/web/20030820212659/http://www.ezflash.cn:80/english/), [Chinese article](http://web.archive.org/web/20030821071341id_/http://www.ezflash.cn:80/ReadNews.asp?NewsID=270&BigClassName=EZ%b6%af%cc%ac&SmallClassName=%bf%aa%b7%a2%bd%f8%d5%b9&SpecialID=0) |
+| EZ II Writer initial download, version not printed | 2003-07-04 Chinese article | II-only client, driver 1.3 and Word/HTML manuals linked; explicitly excludes I. The article does not identify this download as the later English beta 1; [original article](http://web.archive.org/web/20031008190542id_/http://www.ezflash.cn:80/ReadNews.asp?NewsID=266&BigClassName=EZ%b6%af%cc%ac&SmallClassName=%bf%aa%b7%a2%bd%f8%d5%b9&SpecialID=0) |
+| EZ2Writer 1.0 beta 1 | 2003-07-09 | II-only branch and new matching driver; [original page](http://web.archive.org/web/20030711090833/http://www.ezflash.cn:80/english/) |
+| EZ2Writer 1.01 | 2003-07-26 | RTC modification fix, added game/cheat compatibility; Chinese article explicitly II-only and requires driver 1.3; [English page](http://web.archive.org/web/20030820212659/http://www.ezflash.cn:80/english/), [Chinese article](http://web.archive.org/web/20030821064434id_/http://www.ezflash.cn:80/ReadNews.asp?NewsID=271&BigClassName=EZ%b6%af%cc%ac&SmallClassName=%bf%aa%b7%a2%bd%f8%d5%b9&SpecialID=0) |
+| EZ2Writer 1.02 | 2003-09-04 | PowerStar support and compatibility data through game 1141; separate PowerStar and standard-II 1.3 drivers. Chinese entry lists ROM names, game database and additional CHTs; [English page](http://web.archive.org/web/20031001153328/http://www.ezflash.cn:80/english/), [Chinese article](http://web.archive.org/web/20031001134554id_/http://www.ezflash.cn:80/ReadNews.asp?NewsID=277&BigClassName=%cf%e0%b9%d8%cf%c2%d4%d8&SmallClassName=EZFlash%cf%e0%b9%d8&SpecialID=0) |
+| EZ2Writer 1.04 | 2003-11-19 | Manufacturer requires EZDriver 1.4; no detailed changes listed; [original page](http://web.archive.org/web/20031202145929/http://www.ezflash.cn:80/english/) |
 
-Their cartridge menu, game patches, and loader are generated and written through the Windows-based EZClient software.
+The [Chinese 3.02 announcement](http://web.archive.org/web/20040406074528id_/http://www.ezflash.cn:80/shownewsc.asp?id=4) explicitly requires **driver 1.50 for the new II 512 Mbit board**. It calls the still-unavailable feature SMS, whereas the English wording uses SFS. The guide retains both original terms and uses each release's documented behavior. The [Chinese 3.03 announcement](http://web.archive.org/web/20040406075138id_/http://www.ezflash.cn:80/shownewsc.asp?id=7) says SMS occupies `2M` and can prevent a full 128 Mbit game fitting on a 128 Mbit cart, but does not qualify that `2M` token's unit. The guide does not convert it into an invented byte count. Its formatting advice remains destructive historical context, with backups required before any erase.
 
----
+The original 2.06 announcement is earlier than the baseline February 2004 user-report bound. That 2004 discussion remains useful for the transition to 3.0 and changed drivers, but cannot date 2.06's first release. Printed dates are localized announcement/download-entry dates, not guaranteed worldwide retail days. Original early filenames are `204.zip`, `205.zip`, `206.zip`, `ez2v1beta1.zip`, `ez2v101.zip`, `ez2v102.zip` and `104.zip`; payload availability/inspection is recorded separately from the announcement.
 
-## Current Preserved Software
+The earlier 2003 directory lists 1.08a under old software and documents 1 Mbit FLASH-save support, permanent EZF removal and the early-Classic compatibility restriction. Its February 15 heading belongs to the 2.00a beta entry; it does not date all older versions listed below. [Original version-block context](http://web.archive.org/web/20030320053034id_/http://www.ezflash.com.cn:80/download.htm).
 
-- Latest official download: EZClient 3.25
-- Latest known release: EZClient 3.26
-- Standalone kernel: None
-- Separately numbered firmware: None
-- Supported products:
-  - EZ-Flash I
-  - EZ-Flash II
-  - EZ-Flash II PowerStar
-- Operating system: Legacy Windows
-- Writer hardware: Compatible EZ-Writer USB hardware
+The 2.03 save-conversion article explicitly warns that VBA can rewrite an imported battery save when it exits; retain an untouched original export before emulator conversion. Old announcements also describe cartridge formatting and replacing Windows runtime DLLs. Those historical steps are not universal recovery instructions: export saves before any erase and do not overwrite modern system libraries with files from an obsolete bundle.
 
-[Official EZ-FLASH Legacy Download](https://www.ezflash.cn/download/)
+The [original manufacturer news index captured 2005-11-06](http://web.archive.org/web/20051106005603id_/http://www.ezflash.cn:80/newse.asp) supplies printed announcement dates for 3.12 through 3.20. Rows below use those dates where recovered, while package changes still require actual article/readme evidence. In particular, 3.16 was dated July 4, so the potentially edited July 1 community thread cannot date its original release.
 
-[Community EZClient 3.26 Archive](https://gbatemp.net/download/ezclient.3290/)
+| Client | Evidence and availability bound | Documented changes / unresolved claim |
+| --- | --- | --- |
+| 1.07 | [User report, 2002-11-08](https://www.elotrolado.net/hilo_problemas-con-saves-del-ezflash_109806) | Existence reported; original changelog not recovered |
+| 2.06 | Original manufacturer announcement 2003-07-26; [contemporary 2004-02-10 discussion](https://www.elotrolado.net/hilo_donde-encontrar-ez-client-software-verssion-v2-06_272747) | Spanish translation and Linker Driver 1.3 discussed; this is community distribution evidence |
+| 3.00 | Same thread, 2004-02-11 | User contrasts working 2.06 with new 3.0 and a different driver package |
+| 3.01 | [Manufacturer download entry dated 2004-03-03](http://web.archive.org/web/20050827023633id_/http://www.ezflash.cn:80/downloade.asp); [original-host package](http://web.archive.org/web/20050815141615/http://www.ezflash.cn/zip/ezc301.zip) | Original package history lists motherboard compatibility, retail SRAM/FLASH save backup/write, changeable EZLoader background and database updates; entry date is documented separately from package capture |
+| 3.02 | [Manufacturer announcement, 2004-03-10](http://web.archive.org/web/20040406204124id_/http://www.ezflash.cn:80/shownewse.asp?id=5); original package `history.txt` | New EZ-II 512 Mbit support, selectable BMP logo/background, loader/password fixes; source explicitly says SFS absent |
+| 3.03 | [Manufacturer announcement, 2004-04-01](http://web.archive.org/web/20040416224526id_/http://www.ezflash.cn:80/shownewse.asp?id=8); original `history.txt` | Introduces SMS and I cheat support; 512 Mbit/128+ recognition, loader/password and XCODE processing fixes; databases 1437 |
+| 3.04 | [Manufacturer announcement, 2004-05-26](http://web.archive.org/web/20040612012604/http://www.ezflash.cn:80/shownewse.asp?id=10) | Original `304e.msi` installer linked; no detailed changes printed. Payload not retrieved |
+| 3.05 | [Manufacturer announcement, 2004-06-17](http://web.archive.org/web/20040617155142/http://www.ezflash.cn:80/shownewse.asp?id=12) | Improved II 512 Mbit detection; XCODE/ROM names 1531; historical note requires uninstalling 3.04 first. Export saves and retain original host setup before old-client migration |
+| 3.06 | Original history and [manufacturer announcement, 2004-07-23](http://web.archive.org/web/20040726001341/http://www.ezflash.cn:80/shownewse.asp?id=18) | RAR input, regional language selection and bundled emulator updates; direct archive, rather than installer |
+| 3.07 | Original history and [manufacturer announcement, 2004-08-09](http://web.archive.org/web/20040810001810/http://www.ezflash.cn:80/shownewse.asp?id=22) | A12-board II misidentification fix. Package history also lists BOMA/reset and database 1609 changes; these are distinct source observations |
+| 3.08 | [Manufacturer announcement, 2004-08-26](http://web.archive.org/web/20040829101838/http://www.ezflash.cn:80/shownewse.asp?id=24); [independent reproduced changelog](https://tweakers.net/downloads/7149/ezclient-309.html) | Reset/cheat paths with spaces, detection/loader/USB handling; databases 1627 |
+| 3.09 | [Manufacturer announcement, 2004-08-27](http://web.archive.org/web/20040829101949/http://www.ezflash.cn:80/shownewse.asp?id=26) | HTTP server-read fix and green/red cartridge indicator fix |
+| 3.10 | [Manufacturer announcement, 2004-09-08](http://web.archive.org/web/20040914003256/http://www.ezflash.cn:80/shownewse.asp?id=28) | PC compatibility/new-cart identification; EZLoader 2.17; databases 1640. Historical note says formatting required, so preserve all saves before considering this migration |
+| 3.11 | [Manufacturer announcement, 2004-11-01](http://web.archive.org/web/20041116113558/http://www.ezflash.cn:80/shownewse.asp?id=41) | SMS fix for some II 256 Mbit units and I/II recognition; databases 1743 |
+| 3.12 | Manufacturer index: 2005-03-18; [original package](http://web.archive.org/web/20051224020640/http://www.ezflash.cn:80/zip/ezc312.zip) | Package `history.txt` stops at 3.11; standalone 3.12 changes still missing |
+| 3.14 | Manufacturer index: 2005-06-24; [earlier recovered sidebar](http://web.archive.org/web/20050810081817id_/http://www.ezflash.cn:80/shownewse.asp?id=73) | Original article 67 content/payload still missing; version existence and announcement date now documented |
+| 3.15 | Manufacturer index: 2005-06-27; [FAST6191 distribution thread](http://web.archive.org/web/20070114132025/http://ezflash.sosuke.com:80/about221.html) | Original payload/complete changes unrecovered |
+| 3.16 | Manufacturer index: 2005-07-04; same community thread | II 1 Gbit cartridge bug fix reported; potentially edited thread's July 1 timestamp is not this release day |
+| 3.17 | Manufacturer index: 2005-07-14; [original package](http://web.archive.org/web/20051224023811/http://www.ezflash.cn:80/zip/ezc317.zip) | Package history stops at 3.11; new changes remain unresolved |
+| 3.18 | Manufacturer index: 2005-10-08; [community post October 14](http://web.archive.org/web/20061230070211/http://ezflash.sosuke.com:80/viewtopic.php?t=12) | New October 2005 PCB support reported; explicitly not the commercial DS-loading branch |
+| 3.19 | Manufacturer index: 2005-10-18; same thread's October 19 report | Bug fixes/new-PCB improvements attributed to community report |
+| 3.191 | Manufacturer index: 2005-10-28; same-day community report | Integrated writer drivers/EZ_Mode requirement reported; still not commercial DS-loading branch |
+| 3.20 beta | Same thread mentions a leaked early beta before 2005-10-28 | Original beta package/version/date not authenticated; retain as unresolved historical report |
+| 3.20 | Manufacturer index: 2005-11-04; same-day community report | DS loading, mixed GBA/DS compilation and historical launch context reported; no universal compatibility claim |
+| 3.21 | [Manufacturer article, 2005-11-16](http://web.archive.org/web/20060222131238id_/http://www.ezflash.cn:80/en/article.asp?id=12) | Adds particular DS-game compatibility; original historical launch/save-cartridge constraints are not universal present-day setup |
+| 3.22 | [Manufacturer article, 2005-11-22](http://web.archive.org/web/20060222131419id_/http://www.ezflash.cn:80/en/article.asp?id=13) | Fixes post-format GBA-loader return and some II 1 Gbit issues; adds EZPASS2 support. This resolves the earlier attributed-feature/date gap |
+| 3.23 | [Manufacturer article, 2005-12-21](http://web.archive.org/web/20060222131504id_/http://www.ezflash.cn:80/en/article.asp?id=20); [original-host ZIP](http://web.archive.org/web/20060128060225/http://www.ezflash.cn:80/zip/ezc323.zip) | 512 Mbit detection and DS compatibility fixes; manufacturer next-day correction says the original bundle included an old patch.dll |
+| 3.24 | [Manufacturer article, 2006-01-24](http://web.archive.org/web/20060222131538id_/http://www.ezflash.cn:80/en/article.asp?id=25); [original-host RAR](http://web.archive.org/web/20060209001904/http://www.ezflash.cn:80/zip/ezc324.rar) | New-PCB support; original Writer versus Writer3 mode-tool behavior explicitly distinguished |
+| 3.25 | [Manufacturer article, 2006-03-17](http://web.archive.org/web/20060709072530id_/http://www.ezflash.cn:80/en/article.asp?id=30); [original-host ZIP](http://web.archive.org/web/20060616000941/http://www.ezflash.cn:80/zip/ezc325.zip), [later official entry](http://web.archive.org/web/20080829064611/http://www.ezflash.cn:80/software.htm) | Fixes Chinese game-name changes after writing; mode-tool reminder. Original filename and announcement date now both documented |
+| 3.26 | [In use by July 2006](https://gathering.tweakers.net/forum/list_messages/942567/7); archived client thread | Preserved changelog: later DS compatibility, lower DS screen off during GBA play, Goldfinger updates; exact release day Unknown |
 
-The official EZ-FLASH download page currently provides EZClient 3.25.
+The original Chinese `更新历史.txt` in [the captured 3.01 package](http://web.archive.org/web/20050815141615/http://www.ezflash.cn/zip/ezc301.zip) preserves two earlier **3.0 beta** change blocks that the shorter English history omits. Individual beta release dates and beta executables were not recovered:
 
-EZClient 3.26 is the newest confirmed release, but it is currently preserved through community archives rather than the official download page.
+| Historical change block | Documented behavior | Evidence boundary |
+| --- | --- | --- |
+| beta6 | Older white-cart and loader-free save backup/write fixes; loader clock display/settings; cheat selection and multi-file/UI handling | Later package history reports these changes; no universal save-recovery guarantee |
+| beta7 | Larger-cart boundary and loader-save-allocation fixes; GUI/file-recognition changes; compatibility data updates | Its IE5-era online updater is historical context, not a current installation requirement |
+| 3.0 release | Recognition, save-allocation, cheat/loader display fixes and compatibility data through 1350 | Original history supplies changes, but not an independently dated first release |
 
----
+Original Chinese and English 3.03 history entries in [the 3.17 package](http://web.archive.org/web/20051224023811/http://www.ezflash.cn:80/zip/ezc317.zip) credit **胡里胡涂** for the client icon. The [original Chinese 3.03 announcement dated April 1, 2004](http://web.archive.org/web/20040406075138id_/http://www.ezflash.cn:80/shownewsc.asp?id=7) prints the same credit. This preserves the printed contributor handle without implying permission to reproduce the artwork. Both Chinese and English histories in later 3.12/3.17 packages still stop at 3.11; their presence does not supply missing 3.12/3.17 changelogs.
 
-## Confirmed Software Version History
+The newly extracted [3.24 RAR](http://web.archive.org/web/20060209001904/http://www.ezflash.cn:80/zip/ezc324.rar) has actual 3.24 client title text but stale 3.23 PE version fields. Its nested `patchdll.rar` extracts to a DLL byte-identical to the outer `patchDLL.dll`, rather than proving a distinct patch release. This extends the same captured-byte/version-field caution already documented for adjacent clients. Exact hashes and resource locations are in [the package ledger](../../../Resources/Research/Claims/legacy_packages.json).
 
-Only versions supported by an official download, preserved changelog, archived software package, or dated contemporary report are included.
+The old guide's 2005-11-11 date for 3.20 was not a reliable first-release date: the 2005-11-04 report is earlier. The previously omitted 3.04/3.05 versions now have original dated announcements. Remaining numerical gaps are not declared nonexistent. Original 3.01/3.12/3.17 and 3.23/3.24/3.25 packages have stale embedded version fields, so those fields cannot independently date or authenticate a release.
 
-| Version | First Confirmed Period | Status | Confirmed Information |
-| --- | --- | --- | --- |
-| 1.07 | November 2002 | Historical | Confirmed in contemporary EZ-Flash user reports. A complete changelog has not been preserved. |
-| 2.06 | February 2004 | Historical | Confirmed official client release. A community-translated Spanish edition and Linker Driver 1.3 were also distributed. |
-| 3.00 | February 2004 | Historical | First confirmed 3.x release. Introduced a different writer-driver package from 2.06. |
-| 3.01 | March 2004 | Historical | Confirmed through contemporary driver and compatibility discussions. |
-| 3.08 | August 2004 | Historical | Improved cartridge recognition, USB-device compatibility, loader cartridge support, soft-reset and cheat handling, and updated XCODE and ROM-name data to 1627. |
-| 3.09 | August 2004 | Historical | Fixed an HTTP read error involving the new EZ-FLASH web server and corrected the green/red cartridge-detection indicator behavior. |
-| 3.10 | Confirmed by 2006 | Historical | Confirmed installed release. No reliable standalone changelog has been located. |
-| 3.11 | Confirmed by 2005 | Historical | Confirmed release and once distributed as the current EZClient version. No complete changelog has been preserved. |
-| 3.12 | April 2005 | Historical | Confirmed release used with EZ-Flash II hardware. No complete changelog has been preserved. |
-| 3.17 | August 2005 | Historical | Confirmed release. No complete changelog has been preserved. |
-| 3.19 | October 2005 | Historical | Confirmed release immediately preceding the Nintendo DS-focused 3.20 branch. |
-| 3.20 Beta | Late 2005 | Historical beta | Leaked before the completed 3.20 release. Introduced early Nintendo DS loading functions. |
-| 3.20 Final | November 11, 2005 | Historical | Added full Nintendo DS support and allowed FlashMe systems to boot compatible DS software without a PassMe. |
-| 3.21 | December 2005 | Historical | Confirmed release following 3.20. No complete changelog has been preserved. |
-| 3.22 | Late 2005 to early 2006 | Historical | Confirmed EZ-Flash I and II client release. No complete changelog has been preserved. |
-| 3.23 | January 2006 | Historical | Confirmed release. No complete changelog has been preserved. |
-| 3.24 | February 2006 | Historical | Confirmed release. No complete changelog has been preserved. |
-| 3.25 | April 2006 | Current official archive | Latest version currently distributed through the official EZ-FLASH legacy download page. |
-| 3.26 | Confirmed by mid-2006 | Latest known release | Updated Nintendo DS compatibility, turned off the lower DS screen while playing GBA games in DS mode, and updated Goldfinger data for newer GBA games. |
+Static package metadata, exact archive timestamps and SHA-256 hashes are recorded in the [package ledger](../../../Resources/Research/Claims/legacy_packages.json). This directory links original-host captures for provenance; it does not certify a modern binary mirror or recommend installing every old version.
 
-### Version Gaps
+Patch DLL updates are separate components: the manufacturer lists [EEPROM V126 support, 2005-12-02](http://web.archive.org/web/20060222131457id_/http://www.ezflash.cn:80/en/article.asp?id=19), an [incorrect bundled patch.dll correction, December 22](http://web.archive.org/web/20060222131515id_/http://www.ezflash.cn:80/en/article.asp?id=21), and a [December 31 compatibility update](http://web.archive.org/web/20060222131525id_/http://www.ezflash.cn:80/en/article.asp?id=23). A later archive named 3.23 may contain updated components; the name alone does not certify the original December 21 bundle's exact bytes. Use only matched components and retain backups.
 
-The following version ranges may contain additional releases, but they are not listed because sufficiently reliable evidence has not been located:
+<a id="51002"></a>
+## [51002] Downloads and requirements
 
-- Versions before 1.07
-- Versions between 1.07 and 2.06
-- Versions between 2.06 and 3.00
-- Versions 3.02 through 3.07
-- Versions 3.13 through 3.16
-- Version 3.18
+Original entry point: [manufacturer downloads](https://www.ezflash.cn/download/). In the earlier automated-access check, the HTML request was blocked. The Legacy tab was separately read in the ordinary browser on 2026-12-30. Independently, [the archived original software page](http://web.archive.org/web/20080829064611/http://www.ezflash.cn:80/software.htm) was read and the original-host 3.25 ZIP retrieved; a listing read is separate from that package acquisition. The inspected archive SHA-256 is `c83db02ca3bc33ae18744fcb27277f761f0949d16c25914fc46b00aa095cea3e`.
 
-A missing number does not prove that the version was never released.
+That package contains `EZClient.exe`, `EZ_Mode.exe`, `USB_Drivers`, `Sysbin/EZLoader_GBA.bin`, `Sysbin/EZNDSLoader.nds.gba`, supporting DLLs, language resources, skin resources and emulator executables. Keep the matched package intact; the ZIP filename alone does not establish writer compatibility.
 
-Do not assign undocumented changes to a particular version unless an original package, official release note, or reliable contemporary record is found.
+For the separate early 1.05 listing, the three actually exposed `Client105` ZIP URLs and two WDM 1.00 driver URLs each returned no successful capture rows in bounded exact queries. No archive, PE resource or loader metadata was recovered from those links. This negative result does not erase the accessed June 14 listing or establish that the packages never existed elsewhere. Retailer text and later retrieved manufacturer-host packages remain separate evidence.
 
----
+The contemporary 3.09 record lists Windows 9x/NT/2000/XP. Historical unsigned 32-bit driver compatibility is different from support in [the modern unofficial EZ-Flash II Writer](../../../Resources/Community/EZFlash_II_Writer.md). The replacement project's v0.7.9 offers current Windows/Linux/macOS builds but explicitly limits physical qualification, chips and larger-capacity menu handling. No I/III compatibility is inferred from its II target.
 
-## Major Documented Updates
+A legacy Windows VM with USB passthrough can be useful for the original workflow, but is not guaranteed. The writer reconnects under another USB identity after its RAM firmware loads, so the VM can need the new device attached as well. Identify the exact writer before changing drivers.
 
-### EZClient 1.07
+The [manufacturer's 2005 writer FAQ](http://web.archive.org/web/20060222131415id_/http://www.ezflash.cn:80/en/article.asp?id=11) specifically assigns EZ-Writer to I/II, EZ-Writer2 to III, and mode-selectable EZ-Writer3 to both. This supplies an original compatibility boundary; it does not qualify every host OS or unlabelled third-party writer.
 
-EZClient 1.07 is the earliest version currently confirmed in contemporary user reports.
+<a id="51003"></a>
+## [51003] Install or change a loader
 
-At this stage, EZClient already supported:
+1. Record the cartridge label, board markings, capacity and writer type.
+2. Install a complete matching client and driver in a compatible Windows environment.
+3. Connect the writer; confirm stable, correct capacity detection.
+4. Export all important normal saves to two external locations before writing.
+5. Select the correct GBA loader/menu options and add one test executable.
+6. Write the compilation without removing cartridge, cable or power.
+7. Boot the cartridge, verify program operation and test export/reload of its save.
 
-- Writing multiple games to an EZ-Flash cartridge
-- Managing cartridge save data
-- Deleting games from the end of the cartridge list
-- Writing complete cartridge compilations
-- Communicating with the original EZ-Writer hardware
+Success means stable detection, completed write and a working loader/save cycle. Unstable detection is a reason to stop before writing. Rebuilding a compilation can erase games or saves. Backups precede formatting.
 
-A complete official changelog has not been preserved.
+<a id="51004"></a>
+## [51004] Recovery, downgrade and compatibility data
 
----
+Check the matching driver, writer, cable, clean/dry contacts and stable USB connection first. Export readable saves and, where supported, a full compilation backup before any erase. Wrong capacity detection is not a reason to try a destructive format. Do not transfer historical instructions to manually delete Windows driver files into a universal recovery procedure.
 
-### EZClient 2.06
+Older clients can require different drivers. The contemporary 2.06/3.0 discussion explicitly describes that difference. Preserve the whole old package and host configuration before switching. A working 3.12 client may be preferable to a problematic 3.17 installation in the archived support thread, but that report does not qualify every writer or cart revision.
 
-EZClient 2.06 was a mature release from the 2.x generation.
+XCODE and `romname.lst` are separately updated compatibility data, not firmware. The recovered package history records database revisions 1395, 1408, 1437, 1609, 1627, 1640 and 1743 alongside the relevant client changes. A failed obsolete online updater cannot be assumed to recover the cartridge.
 
-Confirmed preserved components include:
+SMS is an optional nonvolatile backup area allocated from cartridge ROM space, distinct from the game's live battery-backed SRAM. Preserve both PC exports and the whole working compilation before rebuilding SMS/loader data. Loader/background/logo/SMS choices reduce available game space. A rechargeable retention cell must be identified before replacement; matching diameter alone does not establish chemistry or charging compatibility.
 
-- EZClient 2.06
-- EZ-Flash Linker Driver 1.3
-- Community-translated language builds
+A universal revision-specific downgrade matrix and reliable hardware recovery for every writer remain Unknown. Modern II Writer snapshot/recovery claims belong to that project's documented hardware scope, not original EZClient.
 
-Contemporary reports indicate that some original EZ-Flash cartridges worked more reliably with EZClient 2.06 than with the first 3.x releases.
+<a id="51005"></a>
+## [51005] Sources and last review
 
-EZClient 2.06 and the 3.x series use different driver packages. Do not assume that their writer drivers are interchangeable.
+Primary documents: [official 2008 software page](http://web.archive.org/web/20080829064611/http://www.ezflash.cn:80/software.htm), the [original-host 3.12 package/history](http://web.archive.org/web/20051224020640/http://www.ezflash.cn:80/zip/ezc312.zip), [3.17 package](http://web.archive.org/web/20051224023811/http://www.ezflash.cn:80/zip/ezc317.zip), [3.25 package](http://web.archive.org/web/20060616000941/http://www.ezflash.cn:80/zip/ezc325.zip) and the [archived original I/II operating FAQ](http://web.archive.org/web/20060623170006/http://www.sosuke.com:80/ezflash/wiki/index.php/EZFlash_II_FAQ), the last being a community document that reproduces some manufacturer material.
 
----
+Contemporary independent records: [2004 client/driver discussion](https://www.elotrolado.net/hilo_donde-encontrar-ez-client-software-verssion-v2-06_272747), [3.08/3.09 announcement](https://tweakers.net/downloads/7149/ezclient-309.html), [client-thread posts](http://web.archive.org/web/20061230070211/http://ezflash.sosuke.com:80/viewtopic.php?t=12), [2004 user reports](https://gathering.tweakers.net/forum/list_messages/942567/1), [2005 reports](https://gathering.tweakers.net/forum/list_messages/942567/2) and [3.23 report](https://gbadev.net/forum-archive/thread/20/7802.html).
 
-### EZClient 3.00 and 3.01
-
-EZClient 3.00 began the 3.x client series in early 2004.
-
-Users upgrading from 2.06 were required to replace or update the writer drivers included with the older client.
-
-Reported symptoms of using the wrong driver included:
-
-- Cartridge appearing and disappearing repeatedly
-- Writer indicator flashing between green and red
-- Cartridge not being detected
-- Client recognizing the cartridge for only a few seconds
-- Write functions failing to begin
-
-EZClient 3.01 followed shortly afterward and used the newer 3.x driver family.
-
-Complete official changelogs for 3.00 and 3.01 have not been preserved.
-
----
-
-### EZClient 3.08
-
-EZClient 3.08 included the following documented changes:
-
-- Fixed Bomberman-type soft-reset problems
-- Fixed cheat-support problems when installed in a folder containing spaces
-- Added flashing support when a non-EZ cartridge was detected
-- Improved cartridge recognition
-- Updated XCODE data to version 1627
-- Updated ROM-name data to version 1627
-- Improved loader cartridge support
-- Improved compatibility with USB devices
-
-A corrupted EZ-Loader file was reportedly included with some copies of 3.08. Affected cartridges could display corrupted text instead of the normal EZ-Loader name.
-
-EZClient 3.09 or replacement files from another working client package corrected the problem.
-
----
-
-### EZClient 3.09
-
-EZClient 3.09 was released one day after 3.08.
-
-Documented changes:
-
-- Fixed an HTTP read error involving the updated EZ-FLASH web server
-- Fixed incorrect green and red writer-light behavior when detecting a cartridge
-
-Because of the corrupted loader reported in some 3.08 packages, 3.09 is the preferred preserved release between those two versions.
-
----
-
-### EZClient 3.10 Through 3.19
-
-The following releases are confirmed, but their full official changelogs have not been preserved:
-
-- 3.10
-- 3.11
-- 3.12
-- 3.17
-- 3.19
-
-These releases occurred during a period of frequent updates involving:
-
-- GBA compatibility data
-- Save patches
-- Loader revisions
-- Cheat and Goldfinger data
-- Writer recognition
-- Nintendo DS preparation
-- New game definitions
-
-Specific changes should not be assigned to an individual release without additional evidence.
-
----
-
-### EZClient 3.20 Beta
-
-A beta version of EZClient 3.20 appeared before the completed release.
-
-This beta introduced early support for changing the cartridge from its GBA loader to a Nintendo DS loader.
-
-The beta was leaked before the official release and should not be treated as the recommended final version.
-
-Possible beta limitations included:
-
-- Incomplete Nintendo DS compatibility
-- Unfinished loader behavior
-- Save problems
-- Missing game patches
-- Dependence on particular PassMe or FlashMe configurations
-
----
-
-### EZClient 3.20 Final
-
-EZClient 3.20 Final was released on November 11, 2005.
-
-Its primary documented addition was full Nintendo DS support for compatible EZ-Flash I and II setups.
-
-Features included:
-
-- Nintendo DS ROM patching
-- Nintendo DS loader generation
-- FlashMe boot support
-- Ability to boot compatible Nintendo DS software without a PassMe when FlashMe was installed
-- Continued GBA cartridge management
-
-Nintendo DS operation still depended on:
-
-- Original Nintendo DS or Nintendo DS Lite hardware
-- FlashMe, PassMe, EZPass, or a compatible boot method
-- Compatible game and save patches
-- Correct loader configuration
-- Supported cartridge capacity
-
-Nintendo DS compatibility remained less complete than normal GBA compatibility.
-
----
-
-### EZClient 3.21 Through 3.25
-
-The following later releases are confirmed:
-
-- 3.21
-- 3.22
-- 3.23
-- 3.24
-- 3.25
-
-Complete official changelogs have not been preserved for each release.
-
-These builds continued the later EZClient branch after Nintendo DS support was introduced.
-
-EZClient 3.25 remains the version currently provided through the official EZ-FLASH website.
-
----
-
-### EZClient 3.26
-
-EZClient 3.26 is the latest confirmed EZClient release.
-
-Documented changes include:
-
-- Updated Nintendo DS compatibility for newer games
-- Turned off the Nintendo DS lower screen while playing GBA games in DS mode
-- Updated Goldfinger cheat data for newer GBA releases
-
-Community notes also recommend processing some Nintendo DS files through EZ4Client before loading them through EZClient when additional compatibility is needed.
-
-EZClient 3.26 is community archived and is not currently offered on the official EZ-FLASH download page.
-
----
-
-## Client and Loader Relationship
-
-EZClient performs several related functions:
-
-- Communicates with the EZ-Writer
-- Detects the cartridge and its capacity
-- Formats cartridge memory
-- Adds and removes games
-- Applies save-type patches
-- Applies compatibility patches
-- Applies cheat or Goldfinger data
-- Generates the multi-game selection menu
-- Creates the GBA loader
-- Creates the Nintendo DS loader on supported versions
-- Writes the completed loader and game compilation to cartridge memory
-- Imports and exports saves
-
-The loader is included in the cartridge image created by EZClient.
-
-There is no separate kernel file that can be copied to the cartridge.
-
-Updating the loader normally requires rewriting the cartridge through EZClient.
-
----
-
-## Driver Compatibility
-
-EZClient packages include drivers for compatible EZ-Writer hardware.
-
-Driver compatibility is important because different client generations may use different drivers.
-
-### Confirmed Driver Change
-
-EZClient 2.06 and EZClient 3.00 or newer use different driver packages.
-
-When moving between major versions:
-
-1. Disconnect the writer.
-2. Remove the currently installed legacy driver.
-3. Restart Windows when required.
-4. Install the driver included with the selected EZClient package.
-5. Reconnect the writer.
-6. Confirm that Windows detects it correctly.
-7. Start EZClient only after driver installation is complete.
-
-Do not freely combine driver files from different EZClient releases.
-
-A mismatched driver can cause:
-
-- Repeated writer disconnection
-- Cartridge detection failures
-- Incorrect capacity reporting
-- Flashing indicator lights
-- Time-out errors
-- Failed erase operations
-- Failed write operations
-
----
-
-## Basic Setup
-
-1. Back up every important save from the cartridge.
-2. Install a supported legacy Windows environment.
-3. Install the EZ-Writer driver included with the selected EZClient release.
-4. Restart Windows if requested.
-5. Connect the EZ-Writer directly to a powered USB port.
-6. Avoid passive USB hubs.
-7. Insert the cartridge into the writer.
-8. Start EZClient.
-9. Wait for the cartridge and its capacity to be detected.
-10. Confirm that the displayed cartridge capacity is correct.
-11. Add the desired GBA files.
-12. Configure save types, cheats, or compatibility options when required.
-13. Write the completed compilation.
-14. Do not remove the cartridge or disconnect the writer during the operation.
-
-Formatting or rewriting the cartridge can erase:
-
-- Games
-- Loader data
-- Save data
-- Cheat data
-- Cartridge settings
-
----
-
-## Modern Windows Compatibility
-
-EZClient and its USB drivers were designed for legacy versions of Windows.
-
-The most reliable environment is:
-
-- Windows XP 32-bit
-- A physical older Windows computer
-- A Windows XP 32-bit virtual machine with USB passthrough
-
-Modern 64-bit Windows versions may reject the unsigned legacy USB driver.
-
-### Virtual Machine Setup
-
-1. Install a Windows XP 32-bit virtual machine.
-2. Enable USB passthrough.
-3. Connect the EZ-Writer to the host computer.
-4. Attach the writer to the virtual machine.
-5. Install the matching EZClient driver inside Windows XP.
-6. Watch for the writer to disconnect and reconnect.
-7. Pass the reconnected USB device back into the virtual machine if necessary.
-8. Start EZClient after Windows detects the writer.
-
-Some writer operations cause the USB device to reconnect using a different device identifier.
-
-The client may appear to freeze while Windows waits for the reconnected writer.
-
----
-
-## GBA XCODE Compatibility Updates
-
-Later GBA compatibility definitions were distributed separately from the main EZClient program.
-
-A preserved update identified as:
-
-```text
-GBA XCODE 2805
-2008-08-28
-```
-
-was intended for:
-
-- EZ-Flash I
-- EZ-Flash II
-- EZ-Flash III
-- EZ-Flash IV
-- EZ-Flash V with 3-in-1
-
-### Installing XCODE Data
-
-1. Close EZClient.
-2. Back up the existing `sysbin` folder.
-3. Download and extract the XCODE package.
-4. Copy the updated files into the EZClient `sysbin` folder.
-5. Replace the older files with the same names.
-6. Restart EZClient.
-7. Rewrite affected games when necessary.
-
-XCODE files contain game-patching and compatibility information.
-
-They are not:
-
-- Cartridge firmware
-- A new loader version
-- A new EZClient version
-- A standalone kernel
-
-Translated games, ROM hacks, and heavily modified ROMs may not match the official XCODE database.
-
----
-
-## Save Management
-
-The original EZ-Flash cartridges use onboard save memory.
-
-EZClient can:
-
-- Read save data from the cartridge
-- Export save data to the computer
-- Import save data
-- Write save data back to the cartridge
-- Associate saves with individual games
-- Apply save-type patches
-- Adjust save allocation when supported
-
-Before formatting or rewriting the cartridge:
-
-1. Connect the cartridge through EZClient.
-2. Export every important save.
-3. Confirm that the files were created successfully.
-4. Keep a second backup outside the EZClient installation directory.
-5. Confirm that each backup belongs to the correct game.
-
-A weak or failed cartridge battery may cause pending save data or cartridge settings to be lost.
-
-Battery type and replacement procedure depend on the exact cartridge model and hardware revision.
-
----
-
-## Loader and Game Compilation
-
-EZClient creates a complete cartridge compilation containing:
-
-- EZ-Flash loader
-- Game-selection menu
-- GBA games
-- Save patches
-- Compatibility patches
-- Game titles and menu information
-- Optional cheats or trainers
-- Nintendo DS loader data on supported versions
-
-Changing the game list may require rewriting some or all of the cartridge image.
-
-Because the cartridges use NOR flash, writing or erasing a full cartridge can take several minutes.
-
-Do not interrupt:
-
-- Formatting
-- Erasing
-- Loader writing
-- Game writing
-- Save restoration
-- Nintendo DS loader installation
-
-An interrupted operation can leave the cartridge without a working loader.
-
----
-
-## EZ-Flash II PowerStar
-
-The EZ-Flash II PowerStar is a hardware revision of the EZ-Flash II family.
-
-It remains compatible with EZClient but may require the correct combination of:
-
-- EZClient release
-- Writer driver
-- EZ-Writer revision
-- Cartridge driver mode
-- USB controller
-
-Possible compatibility symptoms include:
-
-- Cartridge not detected
-- Writer not detected
-- Client remaining on initialization
-- Incorrect capacity shown
-- Write operation immediately failing
-- Cartridge working with one client version but not another
-- Indicator repeatedly switching between green and red
-
-Use the complete driver package supplied with the selected EZClient version.
-
-Do not mix individual driver files from several releases unless performing controlled troubleshooting.
-
----
-
-## Nintendo DS Support
-
-EZClient 3.20 and newer include Nintendo DS-related functions.
-
-Nintendo DS operation may require:
-
-- Original Nintendo DS or Nintendo DS Lite
-- FlashMe
-- PassMe
-- EZPass
-- Compatible loader settings
-- Compatible Nintendo DS ROM
-- Correct save patch
-- Supported cartridge capacity
-
-The EZ-Flash I and II are GBA-slot cartridges. They are not Slot-1 Nintendo DS flashcarts.
-
-Nintendo DS compatibility is incomplete and should be considered a secondary historical feature.
-
-Possible Nintendo DS limitations include:
-
-- Games larger than the cartridge capacity
-- Unsupported save types
-- Download Play problems
-- Nintendo Wi-Fi compatibility problems
-- Anti-piracy protection
-- Games requiring later patch databases
-- Sleep-mode incompatibility
-- PassMe 2 compatibility requirements
-- Failure to boot on unmodified systems
-
-Normal GBA operation should be tested separately when diagnosing Nintendo DS problems.
-
----
-
-## Known Problems
-
-### Writer Not Detected
-
-Possible causes include:
-
-- Missing USB driver
-- Wrong driver for the installed client
-- Unsupported 64-bit Windows environment
-- USB passthrough not enabled
-- Writer connected through an incompatible hub
-- Damaged USB cable
-- Failed writer hardware
-- Insufficient USB power
-
-Connect the writer directly to the computer and test it under Windows XP 32-bit.
-
----
-
-### Cartridge Not Detected
-
-- Clean the cartridge contacts
-- Reinsert the cartridge firmly
-- Restart EZClient
-- Reconnect the writer
-- Test another USB port
-- Install the driver included with the selected EZClient version
-- Test another confirmed EZClient release
-- Confirm that Windows detects the writer
-
----
-
-### Green and Red Indicator Flashing
-
-Repeated green and red flashing can indicate:
-
-- Driver mismatch
-- Unstable cartridge detection
-- Poor cartridge contact
-- Incorrect writer driver
-- Damaged cartridge memory
-- Incompatible client version
-
-EZClient 3.09 corrected one documented indicator-light problem from the 3.08 release.
-
----
-
-### Incorrect Cartridge Capacity
-
-Do not format or write the cartridge when EZClient reports the wrong capacity.
-
-Incorrect capacity can indicate:
-
-- Driver communication failure
-- Wrong writer driver
-- Poor cartridge contact
-- Unsupported writer revision
-- Damaged cartridge memory
-- Incorrectly detected cartridge type
-
-Reconnect the writer and verify the hardware before continuing.
-
----
-
-### Time-Out Error
-
-A time-out while deleting, erasing, or writing can be caused by:
-
-- Driver mismatch
-- USB communication failure
-- Writer power problem
-- Incompatible USB controller
-- Cartridge memory failure
-- Damaged writer hardware
-- Using a USB hub
-
-Test another direct USB port and reinstall the matching writer driver.
-
----
-
-### Failed or Interrupted Write
-
-An interrupted write may leave the cartridge without a usable loader.
-
-To recover:
-
-1. Reconnect the cartridge.
-2. Confirm that the correct capacity is detected.
-3. Back up accessible saves.
-4. Format the cartridge when required.
-5. Rewrite the complete loader and game compilation.
-6. Allow the operation to finish without interruption.
-
-Do not remove power during recovery.
-
----
-
-### Games Freeze or Fail to Save
-
-Possible causes include:
-
-- Incorrect save-type patch
-- Old XCODE data
-- Modified ROM
-- Incorrectly trimmed ROM
-- Cheat or trainer conflict
-- Failed write
-- Weak cartridge battery
-- Unsupported game
-- Damaged cartridge memory
-
-Test a verified clean ROM without cheats or additional patches.
-
----
-
-### Loader Displays Corrupted Text
-
-Some EZClient 3.08 packages reportedly contained a corrupted loader.
-
-Symptoms can include:
-
-- Corrupted characters
-- Repeated `ÿ` symbols
-- Missing EZ-Loader name
-- Menu failing to start normally
-
-Install EZClient 3.09 or replace the affected files in `sysbin` using a known-good package.
-
----
-
-### Virtual Machine Reconnection
-
-The writer may disconnect and reconnect during initialization.
-
-Some virtual-machine programs treat the reconnected writer as a new USB device.
-
-Attach the device to the Windows XP guest again before restarting EZClient.
-
----
-
-## Upgrade and Usage Warnings
-
-- There is no standalone kernel update file.
-- Do not use `ezfla_up.bin`.
-- Do not install EZ-Flash III, IV, Omega, Air, Junior, Parallel, or other model files.
-- Export saves before formatting or rewriting the cartridge.
-- Do not interrupt a write or erase operation.
-- Confirm that the detected cartridge capacity is correct.
-- Use the driver supplied with the selected EZClient version.
-- Do not mix EZClient 2.x and 3.x drivers.
-- Keep archived copies of known-working software and drivers.
-- Use the official 3.25 release when testing unexplained problems.
-- Use 3.26 when its later Nintendo DS and Goldfinger updates are needed.
-- Scan third-party archives before running preserved executables.
-
----
-
-## Notes
-
-- EZClient 1.07 is the earliest currently confirmed release.
-- EZClient 2.06 is a confirmed mature 2.x release.
-- EZClient 3.00 introduced a new driver generation.
-- EZClient 3.08 and 3.09 have preserved official changelogs.
-- EZClient 3.20 introduced full Nintendo DS support.
-- EZClient 3.25 remains the official legacy download.
-- EZClient 3.26 is the latest known release.
-- The cartridge loader is generated by EZClient.
-- No standalone kernel is installed manually.
-- Compatibility data can be updated through the `sysbin` folder.
-- Legacy Windows is normally required.
-- Keep backups of working clients, drivers, game lists, and saves.
-
----
-
-## Sources
-
-- [Official EZ-FLASH Download Page](https://www.ezflash.cn/download/)
-- [EZClient 3.26 Community Archive](https://gbatemp.net/download/ezclient.3290/)
-- [EZClient 3.26 Preserved Changelog](https://www.dekazeta.net/foro/files/file/848-ezclient/)
-- [EZClient 2.06, 3.00, and 3.01 Discussion](https://www.elotrolado.net/hilo_donde-encontrar-ez-client-software-verssion-v2-06_272747)
-- [EZClient 3.08 and 3.09 Changelog](https://tweakers.net/downloads/7149/ezclient-309.html)
-- [EZClient 3.20 Release Report](https://www.dcemu.co.uk/list/section/1-DCEmu-Featured-News-Articles?page=9841)
-- [EZ-Flash Hardware and Software History](https://gbasp.ru/ezflashhistory2-en.html)
-- [EZ-Flash I Setup and Software Guide](https://gbasp.ru/ezflash1-en.html)
-- [GBA XCODE 2805 Information](https://bbs.newwise.com/thread-232523-1-1.html)
-- [EZClient 3.23 Contemporary Report](https://gbadev.net/forum-archive/thread/20/7802.html)
-- [EZClient 3.24 Contemporary Report](https://gueux-forum.net/index.php?%2Fprofile%2F31045-kakaman%2Fcontent%2F=&change_section=1)
+General review 2026-12-29; targeted Client 2.00a, all-package selected-member/resource inspection, original-I stock-report provenance and June 14 early-client-listing follow-up 2026-12-30. Original archives were listed and selected text/resources inspected, with hashes in [the package ledger](../../../Resources/Research/Claims/legacy_packages.json). No application, driver, firmware or cartridge was run/tested here. Remaining gaps include original release days, missing intermediate change lists, 3.26 original-host payload and an exhaustive writer/board recovery matrix. The [research log](../../../Resources/Research/Legacy_Research_Log.md) records active follow-up.

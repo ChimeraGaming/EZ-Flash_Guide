@@ -2,3 +2,7 @@
 .site-build/
 __pycache__/
 *.pyc
+output/*
+!output/pdf/
+output/pdf/*
+!output/pdf/Chimera_EZ_Flash_Photo_Reference.pdf

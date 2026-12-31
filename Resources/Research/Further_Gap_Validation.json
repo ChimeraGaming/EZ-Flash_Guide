@@ -1,0 +1,102 @@
+{
+  "generated_at_utc": "2026-12-30T22:40:00+00:00",
+  "status": "passed within the stated scope",
+  "scope": "Early OMEGA package bodies, original V documentation, bounded writer/board-photo follow-up, comparison feature presentation, generated references and selected local browser checks. This is not a completeness or physical-hardware certification.",
+  "counts": {
+    "active_markdown_pages": 176,
+    "claim_records": 764,
+    "claim_ledgers": 5,
+    "parent_products": 19,
+    "typed_revision_and_variant_entries": 42,
+    "additional_accessories": 9,
+    "source_image_records": 213,
+    "permission_recorded_originals": 38,
+    "consolidated_image_records": 251,
+    "package_and_documentation_observations": 99,
+    "built_html_files": 175,
+    "plain_text_canonical_pages": 170,
+    "plain_text_sections": 2095,
+    "plain_text_lines": 71681,
+    "unchanged_original_and_navigation_photo_assets": 114
+  },
+  "research_additions": {
+    "early_omega": "Ten observations covering literal K1.00 through K1.07: nine distinct raw bodies, eight decoded ZIPs and eight distinct kernels. Raw/index mismatches and one GZIP-wrapped ZIP remain explicit; these are not eight established firmware transitions.",
+    "historical_omega_diagnostic": "One separate maker-linked 2018 FW3 diagnostic observation, limited to the contemporary affected FW4/bootable-card context; no present recovery guarantee.",
+    "original_v_manual": "One maker-linked documentation archive, containing a four-page manual printed updated January 2, 2007. Early FAT32/FAT16, shell and save-path evidence stays separate from the later 1.61 FAT16 update prerequisite.",
+    "blue_source_images": "Two source-linked owner references: readable EZODE-B through a closed shell and browser-viewed Rev.BLUE HELP. The second raw file was not retained; no hash or firm FW/K transcription. No public JPEG or permission-backed original was added.",
+    "writer_photo_search": "Renewed retailer, review and owner-source checks did not establish an independently type-labelled Writer3 photograph. Two earlier attributed source photos remain only in the requested local preview, with exact-type and unknown-rights qualifications.",
+    "follow_through_limit": "DS Style pages 13/14 were reached in the ordinary browser after earlier text-reader failures. A bounded owner/photo-keyword scan found no promised bare-board follow-up. This is not an absence claim across the full thread or other sources."
+  },
+  "comparison_presentation": {
+    "definition": "In feature rows, No means no listed or documented support for the selected entry.",
+    "fields": [
+      "rtc",
+      "states",
+      "reset",
+      "cheats",
+      "rumble",
+      "link",
+      "expansion"
+    ],
+    "preserved": "Qualified support and limitations, technical/firmware Unknown values, revision parent links and passive-shell nonapplicability.",
+    "writer_context": "Renderer-only save-transfer context for exactly the three USB-writer entries, after sourced overrides and scoped save behavior; no writer context added to technical data.",
+    "independent_semantic_assertions": 132,
+    "source_derived_entries": 70,
+    "comparison_cells_exercised": 2520,
+    "correction": "An intermediate build rejected 15 injected derived values. The helper was restored byte-for-byte and context moved into JavaScript; the final hardware validator passes. The earlier 128-check fixture is superseded by the 132-check source-input review.",
+    "csv_scope": "No CSV exporter exists in this comparison implementation; none was added or claimed tested."
+  },
+  "verification": {
+    "guide_structure": {
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "claim_structure": {
+      "exit_code": 0,
+      "errors": 0
+    },
+    "hardware_catalog": {
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0,
+      "pillow_decode_checks": true
+    },
+    "generated_reference_check": "passed",
+    "image_catalog_check": "passed",
+    "plain_text_check": "passed: 170 canonical pages, 2095 sections, 71681 lines",
+    "outlined_banner_check": "20 banners, 64-68 columns, 12-13 rows; 19 model titles",
+    "strict_local_site_build_exit_code": 0,
+    "local_photo_overlay": "Two unchanged source references reapplied after build; repeat application changed zero HTML pages.",
+    "photo_preservation": "All 114 pre-pass original/navigation photo hashes match. The intentional Assets change is hardware-catalog.js.",
+    "browser": [
+      "Writer2/Writer3: all seven feature rows show No; kernel/client and firmware remain Unknown; distinct local source photos decode at 3072x2304 and 400x306.",
+      "Writer table inspected at default desktop and a 390x844 phone override in dark/light modes; no document horizontal overflow (1266 desktop client pixels, 375 phone client pixels).",
+      "OMEGA DE/Reform/passive shell: supported cheat/rumble descriptions preserved, Reform cheats No, passive shell explicitly not applicable; desktop and phone screenshots inspected.",
+      "Early OMEGA history 50691: desktop table and phone stacked rows visually inspected without document overflow.",
+      "Original V storage paragraph visually inspected; early manual filesystem advice and later 1.61 prerequisite remain distinct.",
+      "New BLUE source cards visually inspected on desktop/phone with credits, source links and identity/reuse limits.",
+      "Homepage visually inspected on desktop/phone. Search finds EZ5Manual2.rar as its own observation, omegakernel20180627.zip as its observation/history (4 sections), and blue_kkatsby_help_rev_blue as its source/gallery/credit references (13 sections).",
+      "No captured browser console errors during the selected local session. Temporary viewport override reset; dark-mode writer comparison left open."
+    ]
+  },
+  "remaining_gaps": [
+    "Independently type-labelled Writer3 exterior/PCB photograph and clear original writer-revision component inventory.",
+    "Missing separately identified original OMEGA K1.08/FW9 container.",
+    "Authenticated opposite-side board/component pairs, complete LX16/BLUE component inventories and per-batch distinctions.",
+    "Physical update, interrupted-write recovery, downgrade, timing, power and complete title/console compatibility qualification."
+  ],
+  "limits": [
+    "Package/documentation observation counts are not unique releases or installable kernels.",
+    "Structure, hashes and selected screenshots do not authenticate every source claim, establish image rights or replace physical testing.",
+    "No historical program, driver or updater execution, hardware write, source build, protected-implementation analysis or access-security bypass.",
+    "No outbound contact, commit, push, deployment or publication. Earlier dated reports retain their original scopes."
+  ],
+  "source_records": [
+    "Modern_Research_Log.md#16463",
+    "Modern_Research_Log.md#16464",
+    "DS_GB_Research_Log.md#16547",
+    "Community_and_Visual_Research_Log.md#16756",
+    "Community_and_Visual_Research_Log.md#16757"
+  ]
+}

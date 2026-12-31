@@ -1,0 +1,1330 @@
+[
+  {
+    "model": "V/V Plus/old Vi",
+    "original_url": "http://www.ezflash.cn/zip/2.0RC20.rar",
+    "capture": "20110605040235",
+    "archive_url": "http://web.archive.org/web/20110605040235/http://www.ezflash.cn/zip/2.0RC20.rar",
+    "filename": "2.0RC20.rar",
+    "status": "accessed",
+    "size": 4139628,
+    "sha256": "fbfe06fa73b4784c60aca33b7a04d8b087b77f7a0543aa3dcd368948b963d83d",
+    "checked_on": "2026-12-29",
+    "limitations": "Hash identifies retrieved archived bytes, not a manufacturer signature. Capture/member dates are not automatically first-release dates. Static manifest/configuration review only; no executable run or cartridge tested.",
+    "selected_members": [
+      {
+        "member": "changelogs.txt",
+        "size": 1431,
+        "member_date": "2011-01-26 10:48:56",
+        "sha256": "440c53fb79a5ac35ab569e5c50dc0df2b343b0aaa9faae9c02789d528bfd6ecc"
+      },
+      {
+        "member": "ez5sys.bin",
+        "size": 480832,
+        "member_date": "2011-01-26 10:46:56",
+        "sha256": "58dcd193cbdb09ae7a301e559dbf48c5d6ed64960b4d861fca3b573bb14b327a"
+      }
+    ],
+    "observed_format": "ZIP",
+    "member_count": 59
+  },
+  {
+    "model": "Vi",
+    "original_url": "http://www.ezflash.cn/zip/3.0OB8.rar",
+    "capture": "20180213234647",
+    "archive_url": "http://web.archive.org/web/20180213234647/http://www.ezflash.cn/zip/3.0OB8.rar",
+    "filename": "3.0OB8.rar",
+    "status": "accessed",
+    "size": 3985526,
+    "sha256": "118e3f841d10029229cc99cce64fb5bc2a0a107ce2a6803356a2aac1b108381d",
+    "checked_on": "2026-12-29",
+    "limitations": "Hash identifies retrieved archived bytes, not a manufacturer signature. Capture/member dates are not automatically first-release dates. Static manifest/configuration review only; no executable run or cartridge tested.",
+    "selected_members": [
+      {
+        "member": "ez5isys.bin",
+        "size": 489024,
+        "member_date": "2012-04-28 15:08:53.0597978",
+        "sha256": "1357a6bbbf4d337eea69b18818ee7256b37ba89dbba6f5347b0a2149038472fe",
+        "sha1": "594e241ff24b5912828b9b3c9ad4ed701cc54705",
+        "followup_checked_on": "2026-12-30"
+      },
+      {
+        "member": "changelogs.txt",
+        "size": 2003,
+        "sha256": "ae1b9e931f85dd47de3d7806528596802a48f69bf9cfe09a0a2dfaee8865a90a"
+      }
+    ],
+    "observed_format": "RAR",
+    "member_count": 60,
+    "extraction_followup": "Installed 7-Zip 26.03 successfully decoded the formerly unsupported RAR member on December 30; fingerprint only, no code execution."
+  },
+  {
+    "model": "Vi",
+    "original_url": "http://www.ezflash.cn/zip/V108a.rar",
+    "capture": "20120708032815",
+    "archive_url": "http://web.archive.org/web/20120708032815/http://www.ezflash.cn/zip/V108a.rar",
+    "filename": "V108a.rar",
+    "status": "accessed",
+    "size": 1065142,
+    "sha256": "ff36dd1dbe046b533a9883c61d9a6a4ae91f1d69e142dd7481b87b1ffd96ec64",
+    "checked_on": "2026-12-29",
+    "limitations": "Hash identifies retrieved archived bytes, not a manufacturer signature. Capture/member dates are not automatically first-release dates. Static manifest/configuration review only; no executable run or cartridge tested.",
+    "selected_members": [
+      {
+        "member": "V108a changelogs.txt",
+        "size": 434,
+        "sha256": "9a346ef98e8a1392a7bcd87dbd171d5069a80790aa96b8421c45890f9e5c520a"
+      },
+      {
+        "member": "ez5firmwreUP_V108a.nds",
+        "size": 2349632,
+        "member_date": "2011-12-28 14:46:53.0869952",
+        "sha256": "e370342d34138ee4b46d8d6ab02a50553d85e01fc5eb9e9b6f7593752570b1ac",
+        "sha1": "5392958c9037929ccd9334e7bb525cf0274bdc64",
+        "followup_checked_on": "2026-12-30"
+      }
+    ],
+    "observed_format": "RAR",
+    "member_count": 2,
+    "readme_findings": [
+      "v108a fixes white screens.",
+      "Certain existing v108 white-screen cases use Unbricker2.0.",
+      "v107 uses Unbricker2.0 to reach v108.",
+      "v108 requires firmware v101 minimum."
+    ],
+    "extraction_followup": "Installed 7-Zip 26.03 successfully decoded the formerly unsupported RAR member on December 30; fingerprint only, no code execution."
+  },
+  {
+    "model": "3in1 PC tool",
+    "original_url": "http://www.ezflash.cn/zip/3in1tool.zip",
+    "capture": "20111203164427",
+    "archive_url": "http://web.archive.org/web/20111203164427/http://www.ezflash.cn/zip/3in1tool.zip",
+    "filename": "3in1tool.zip",
+    "status": "accessed",
+    "size": 1680747,
+    "sha256": "dc78888b9154e30844c6c6c2f981bedefab709685bdce368a836e64bf898df84",
+    "checked_on": "2026-12-29",
+    "limitations": "Hash identifies retrieved archived bytes, not a manufacturer signature. Capture/member dates are not automatically first-release dates. Static manifest/configuration review only; no executable run or cartridge tested.",
+    "selected_members": [
+      {
+        "member": "3In1Tools.exe",
+        "size": 462848,
+        "member_date": "2008-01-17 10:20:22",
+        "sha256": "114aa2403c9bf231aac7dc55e3a4685efa5942568874885bf6f0b4862e5a5a62"
+      },
+      {
+        "member": "EZ4Patch.dll",
+        "size": 135168,
+        "member_date": "2007-03-09 16:38:32",
+        "sha256": "73ec6f56e50654baec990871baeb2bdaa9385ba61cc10911a7ee9c52ddfc1d0d"
+      }
+    ],
+    "observed_format": "ZIP",
+    "member_count": 1367
+  },
+  {
+    "model": "Parallel",
+    "original_url": "https://www.ezflash.cn/zip/ezpkernelen20240303.zip",
+    "capture": "20240304081503",
+    "archive_url": "http://web.archive.org/web/20240304081503/https://www.ezflash.cn/zip/ezpkernelen20240303.zip",
+    "filename": "ezpkernelen20240303.zip",
+    "status": "accessed",
+    "size": 5437356,
+    "sha256": "36e2cdf1726f7d69785b9a750e54ef1555c0725907944cd6eecf8d62b8955a51",
+    "checked_on": "2026-12-29",
+    "limitations": "Hash identifies retrieved archived bytes, not a manufacturer signature. Capture/member dates are not automatically first-release dates. Static manifest/configuration review only; no executable run or cartridge tested.",
+    "selected_members": [
+      {
+        "member": "__ezds/globalsettings.ini",
+        "size": 434,
+        "member_date": "2024-02-26 09:45:50",
+        "sha256": "7eb9ba4c9f2c7b28c0fe0f229c5ee34fc22df8bf68e4c6c1900908ded78933c5"
+      },
+      {
+        "member": "EZDS.dat",
+        "size": 378944,
+        "member_date": "2024-03-01 16:18:12",
+        "sha256": "fd4158429fe417cee25d63ecb9a2caf3c6a16039602d4cb6d3866d6fc0b28418"
+      }
+    ],
+    "observed_format": "ZIP",
+    "member_count": 45,
+    "observed_config": {
+      "saveext": ".nds.sav",
+      "softreset": "0",
+      "rts": "0",
+      "uiName": "ezflash"
+    }
+  },
+  {
+    "model": "Parallel",
+    "original_url": "https://www.ezflash.cn/zip/ezpkernelen20240315.zip",
+    "capture": "20240329095211",
+    "archive_url": "http://web.archive.org/web/20240329095211/https://www.ezflash.cn/zip/ezpkernelen20240315.zip",
+    "filename": "ezpkernelen20240315.zip",
+    "status": "accessed",
+    "size": 5442656,
+    "sha256": "86f540d1daf9a7e21046382c9a926a58a4dd7367159f1aaa82109715cc362d55",
+    "checked_on": "2026-12-29",
+    "limitations": "Hash identifies retrieved archived bytes, not a manufacturer signature. Capture/member dates are not automatically first-release dates. Static manifest/configuration review only; no executable run or cartridge tested.",
+    "selected_members": [
+      {
+        "member": "__ezds/globalsettings.ini",
+        "size": 434,
+        "member_date": "2024-02-26 09:45:50",
+        "sha256": "7eb9ba4c9f2c7b28c0fe0f229c5ee34fc22df8bf68e4c6c1900908ded78933c5"
+      },
+      {
+        "member": "EZDS.dat",
+        "size": 388672,
+        "member_date": "2024-03-15 16:04:24",
+        "sha256": "465b7f59a39f622efb5b5dc23c1347eeb2a816a3ee295bfcb15935edefc32f00"
+      }
+    ],
+    "observed_format": "ZIP",
+    "member_count": 45,
+    "observed_config": {
+      "saveext": ".nds.sav",
+      "softreset": "0",
+      "rts": "0",
+      "uiName": "ezflash"
+    }
+  },
+  {
+    "model": "Parallel",
+    "original_url": "https://www.ezflash.cn/zip/ezpkernelen20240322.zip",
+    "capture": "20240329095136",
+    "archive_url": "http://web.archive.org/web/20240329095136/https://www.ezflash.cn/zip/ezpkernelen20240322.zip",
+    "filename": "ezpkernelen20240322.zip",
+    "status": "accessed",
+    "size": 5443067,
+    "sha256": "03b51fc8c58d6f34782080228e3c9e72b404385ba6a2c26f91986bc78614c19c",
+    "checked_on": "2026-12-29",
+    "limitations": "Hash identifies retrieved archived bytes, not a manufacturer signature. Capture/member dates are not automatically first-release dates. Static manifest/configuration review only; no executable run or cartridge tested.",
+    "selected_members": [
+      {
+        "member": "__ezds/globalsettings.ini",
+        "size": 434,
+        "member_date": "2024-02-26 09:45:50",
+        "sha256": "7eb9ba4c9f2c7b28c0fe0f229c5ee34fc22df8bf68e4c6c1900908ded78933c5"
+      },
+      {
+        "member": "EZDS.dat",
+        "size": 389696,
+        "member_date": "2024-03-22 16:45:56",
+        "sha256": "76bf148e14bade372ab0732e098f9f6d49ad8d7ade9a9f368fd7e8b19c775fc6"
+      }
+    ],
+    "observed_format": "ZIP",
+    "member_count": 45,
+    "observed_config": {
+      "saveext": ".nds.sav",
+      "softreset": "0",
+      "rts": "0",
+      "uiName": "ezflash"
+    }
+  },
+  {
+    "model": "Parallel",
+    "original_url": "https://www.ezflash.cn/zip/ezpkernelen20240425.zip",
+    "capture": "20240502132524",
+    "archive_url": "http://web.archive.org/web/20240502132524/https://www.ezflash.cn/zip/ezpkernelen20240425.zip",
+    "filename": "ezpkernelen20240425.zip",
+    "status": "accessed",
+    "size": 5444608,
+    "sha256": "11bad69185f4ee56c0d849f15e658c57d5061157620c8742c2feae3268c8449c",
+    "checked_on": "2026-12-29",
+    "limitations": "Hash identifies retrieved archived bytes, not a manufacturer signature. Capture/member dates are not automatically first-release dates. Static manifest/configuration review only; no executable run or cartridge tested.",
+    "selected_members": [
+      {
+        "member": "__ezds/globalsettings.ini",
+        "size": 434,
+        "member_date": "2024-02-26 09:45:50",
+        "sha256": "7eb9ba4c9f2c7b28c0fe0f229c5ee34fc22df8bf68e4c6c1900908ded78933c5"
+      },
+      {
+        "member": "EZDS.dat",
+        "size": 392256,
+        "member_date": "2024-04-25 16:42:20",
+        "sha256": "c9a216e3371cc8b15f2d152c967fbd8b45ff71efee3cb123ff9781cb0f5322ea"
+      }
+    ],
+    "observed_format": "ZIP",
+    "member_count": 45,
+    "observed_config": {
+      "saveext": ".nds.sav",
+      "softreset": "0",
+      "rts": "0",
+      "uiName": "ezflash"
+    }
+  },
+  {
+    "model": "EZ-FLASH Junior",
+    "original_url": "https://raw.githubusercontent.com/ezflash-team/ezgbkernel/5dc2758e5cdfce28ed0cbb1a3b2ac204ca585ec7/release/en/ezgb.dat",
+    "source_page": "https://github.com/ezflash-team/ezgbkernel/tree/5dc2758e5cdfce28ed0cbb1a3b2ac204ca585ec7",
+    "source_revision": "5dc2758e5cdfce28ed0cbb1a3b2ac204ca585ec7",
+    "filename": "release/en/ezgb.dat",
+    "status": "accessed",
+    "download_method": "Ordinary HTTPS urllib request to actual file observed in official repository tree; TLS checks retained.",
+    "size": 163840,
+    "sha1": "8814c57e33438b8306a8bc9a1ce31ce2df4e4a63",
+    "sha256": "c59554f8bb36a8e96b868055c8f4338c433c409f556af8d1d6bf829c19fe6427",
+    "checked_on": "2026-12-29",
+    "limitations": "Hash identifies official repository file bytes. No source-to-binary reproducibility build or hardware test. Current official manufacturer ZIP kernel was compared and differs byte-for-byte."
+  },
+  {
+    "model": "EZ-FLASH Junior",
+    "original_url": "https://www.ezflash.cn/zip/juniorkernel20261127.zip",
+    "source_page": "https://www.ezflash.cn/download/",
+    "filename": "juniorkernel20261127.zip",
+    "status": "accessed",
+    "checked_on": "2026-12-29",
+    "download_method": "Parent agent loaded the live manufacturer download page in its dedicated browser source tab after normal passive verification, followed the visible official package link and saved the ZIP. This agent read the resulting local ZIP and recomputed hashes. No CAPTCHA was solved, security protection bypassed, updater run or cartridge flashed.",
+    "size": 126389,
+    "sha256": "6dc6e7e5a680a40b029947561644bfa690094480bbf85b83af769457296abf0a",
+    "member_count": 2,
+    "selected_members": [
+      {
+        "member": "Update_FW6_20261127.gb",
+        "size": 182284,
+        "member_date": "2026-11-27 13:48:06",
+        "sha1": "c2493aee4ec1fcd48d81fce256c7bcfcd9e6cae7",
+        "sha256": "397210abd9fa3c8d3b62c18de6a186a148697675bccbab9ccf2100cda9c81bba"
+      },
+      {
+        "member": "ezgb.dat",
+        "size": 163840,
+        "member_date": "2026-11-27 13:48:06",
+        "sha1": "6f791ae4d34fc29a773e9b2cd308761b9a0d04ce",
+        "sha256": "0a4f1f02cef472710e0737981ee931e97ad6913b7a1f6d020cdf7035bd059e3a"
+      }
+    ],
+    "limitations": "Static package manifest/configuration and displayed-checksum comparison. Checksums identify bytes and are not a manufacturer digital signature or compatibility test.",
+    "displayed_checksum_match": {
+      "ezgb.dat": "SHA1 6f791ae4d34fc29a773e9b2cd308761b9a0d04ce matches live page",
+      "Update_FW6_20261127.gb": "SHA1 c2493aee4ec1fcd48d81fce256c7bcfcd9e6cae7 matches live page"
+    },
+    "comparison": "Public kernel differs byte-for-byte from the separately published official repository English release binary. Its SHA1 agrees with the original developer November 27 record."
+  },
+  {
+    "model": "EZ-FLASH Parallel",
+    "original_url": "https://www.ezflash.cn/zip/ezpkernelen20240425.zip",
+    "source_page": "https://www.ezflash.cn/download/",
+    "filename": "ezpkernelen20240425.zip",
+    "status": "accessed",
+    "checked_on": "2026-12-29",
+    "download_method": "Parent agent loaded the live manufacturer download page in its dedicated browser source tab after normal passive verification, followed the visible official package link and saved the ZIP. This agent read the resulting local ZIP and recomputed hashes. No CAPTCHA was solved, security protection bypassed, updater run or cartridge flashed.",
+    "size": 5444608,
+    "sha256": "11bad69185f4ee56c0d849f15e658c57d5061157620c8742c2feae3268c8449c",
+    "member_count": 45,
+    "selected_members": [
+      {
+        "member": "__ezds/globalsettings.ini",
+        "size": 434,
+        "member_date": "2024-02-26 09:45:50",
+        "sha1": "fbc816a1951e10df7306bea27292d4044984e519",
+        "sha256": "7eb9ba4c9f2c7b28c0fe0f229c5ee34fc22df8bf68e4c6c1900908ded78933c5"
+      },
+      {
+        "member": "EZDS.dat",
+        "size": 392256,
+        "member_date": "2024-04-25 16:42:20",
+        "sha1": "98eabad4db5ecd591ca491ea7c412c3e2f788dd3",
+        "sha256": "c9a216e3371cc8b15f2d152c967fbd8b45ff71efee3cb123ff9781cb0f5322ea"
+      }
+    ],
+    "limitations": "Static package manifest/configuration and displayed-checksum comparison. Checksums identify bytes and are not a manufacturer digital signature or compatibility test.",
+    "comparison": "Complete current ZIP is byte-for-byte identical to the actual May 2, 2024 archived manufacturer payload.",
+    "observed_config": {
+      "saveext": ".nds.sav",
+      "softreset": "0",
+      "rts": "0",
+      "uiName": "ezflash"
+    }
+  },
+  {
+    "model": "EZ-FLASH Vi",
+    "original_url": "http://www.ezflash.cn/zip/ez5firmwarev5.zip",
+    "capture": "20110731093526",
+    "archive_url": "http://web.archive.org/web/20110731093526/http://www.ezflash.cn/zip/ez5firmwarev5.zip",
+    "filename": "ez5firmwarev5.zip",
+    "status": "accessed",
+    "size": 181038,
+    "sha256": "d598c3c32519cae56cb481864f046e35aac6426c3fe53861c6c018006221a291",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5firmwarev5.nds",
+        "size": 464960,
+        "member_date": "2009-03-05 17:23:58",
+        "extraction_exit": 0,
+        "sha256": "6cc581939a51ff3a588e20fd778bb7bbe4562db8a0e0ff64e51a7faa048c9368",
+        "sha1": "6c07d00e2bdea2c20a5c711ec00e62cb97457090"
+      }
+    ],
+    "member_count": 1,
+    "member_count_basis": "regular files",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "EZ-FLASH Vi",
+    "original_url": "http://www.ezflash.cn/zip/ezfirmwareV9.rar",
+    "capture": "20150114003206",
+    "archive_url": "http://web.archive.org/web/20150114003206/http://www.ezflash.cn/zip/ezfirmwareV9.rar",
+    "filename": "ezfirmwareV9.rar",
+    "status": "accessed",
+    "size": 174770,
+    "sha256": "cc535ea76a1d213fffa27d0e0e5f4d6ca0e33f31caa2731cd71c5b576dcb73ad",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5firmwreUP.nds",
+        "size": 465472,
+        "member_date": "2009-06-30 09:17:51.0705217",
+        "extraction_exit": 0,
+        "sha256": "6946dc0b2e770c1b2563f5220aa9f1830b0b3dbe507fb97a4117a0a141c601fc",
+        "sha1": "c6d1a34926fd512cc0dc13fbfadc211c1d55b8f5"
+      }
+    ],
+    "member_count": 1,
+    "member_count_basis": "regular files",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "EZ-FLASH Vi",
+    "original_url": "http://www.ezflash.cn/zip/ez5firmwareV15.rar",
+    "capture": "20181028231515",
+    "archive_url": "http://web.archive.org/web/20181028231515/http://www.ezflash.cn/zip/ez5firmwareV15.rar",
+    "filename": "ez5firmwareV15.rar",
+    "status": "accessed",
+    "size": 251236,
+    "sha256": "6971b7d31014107d940b9f6b10d83ae99b1c8c0c06e02d961497e8ac9bfd4361",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5firmwareV15.nds",
+        "size": 796224,
+        "member_date": "2009-12-17 09:24:59.3305591",
+        "extraction_exit": 0,
+        "sha256": "a52520da420526d5e2cb57f5e9f9e7d3d8ab52e0936e578c3f8c0343be797a37",
+        "sha1": "a522b7d0abae6cb2a014634ce7e7751e35df08bc"
+      }
+    ],
+    "member_count": 1,
+    "member_count_basis": "regular files",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "EZ-FLASH Vi",
+    "original_url": "http://www.ezflash.cn/zip/EZVi_kernelV3_OB1_Firmware_V101.7z",
+    "capture": "20111210020135",
+    "archive_url": "http://web.archive.org/web/20111210020135/http://www.ezflash.cn/zip/EZVi_kernelV3_OB1_Firmware_V101.7z",
+    "filename": "EZVi_kernelV3_OB1_Firmware_V101.7z",
+    "status": "accessed",
+    "size": 1691817,
+    "sha256": "6dccff0e50442187aa80feed2cba22a7363d9b535d01748022db1e6b7123315e",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5isys.bin",
+        "size": 468032,
+        "member_date": "2010-06-10 07:51:28.2519532",
+        "extraction_exit": 0,
+        "sha256": "a9e275e0ee64e82dd390ac2f81003b7f69cbd55bf332f1eaa552563b54ab0e91",
+        "sha1": "3663bb89bc8fa2dc342823eb4b69bd9c36a87784"
+      },
+      {
+        "member": "ez5sys.bin",
+        "size": 479296,
+        "member_date": "2010-04-30 02:43:20.7167968",
+        "extraction_exit": 0,
+        "sha256": "145523303a2b1ee94b3fee4d64fdb5b006fae3a58b155421c628c486426a9462",
+        "sha1": "806a0329d9956d574b3612fd656e1a7ab4796529"
+      },
+      {
+        "member": "ez5i_firmwreUP_V101.nds",
+        "size": 927296,
+        "member_date": "2010-06-04 11:01:36.3993672",
+        "extraction_exit": 0,
+        "sha256": "cb0ec4da7d614180836e5f757eb2b1e33221c9898f32fe55cf3f012a31ce4ad3",
+        "sha1": "a08cbe485d66227dec34e501bb4fc36801f085fe"
+      },
+      {
+        "member": "logs.txt",
+        "size": 1577,
+        "member_date": "2010-06-10 09:17:33.6611329",
+        "extraction_exit": 0,
+        "sha256": "433e2b7a3d91836bf92f19eae0938e16da9e1fc9b227b6251aa1c4eb710611ef"
+      }
+    ],
+    "member_count": 60,
+    "member_count_basis": "regular files",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "EZ-FLASH Vi",
+    "original_url": "http://www.ezflash.cn/zip/ez5firmwreUP_V104.rar",
+    "capture": "20110605040246",
+    "archive_url": "http://web.archive.org/web/20110605040246/http://www.ezflash.cn/zip/ez5firmwreUP_V104.rar",
+    "filename": "ez5firmwreUP_V104.rar",
+    "status": "accessed",
+    "size": 391780,
+    "sha256": "6242fd36a3ba59ec108ed3496f71419fded5872e7e191044a15ab0b418723e0e",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5firmwreUP_V104.nds",
+        "size": 980032,
+        "member_date": "2011-06-03 13:29:02.7380717",
+        "extraction_exit": 0,
+        "sha256": "6b3dff772be62ee7b6e3127eb75fa6f0bceb300829ce5036e6e2d258e709f1f6",
+        "sha1": "6ace023ba549fcc66fb54907bf273a1d21ccf74c"
+      },
+      {
+        "member": "V104changelogs.txt",
+        "size": 252,
+        "member_date": "2011-06-03 13:59:12.2252748",
+        "extraction_exit": 0,
+        "sha256": "c9f1662b0c42eb7f8d07e1c0e40c6f47d1afaea6ad554bfe30286cfd352e8fa7"
+      }
+    ],
+    "member_count": 2,
+    "member_count_basis": "regular files",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "EZ-FLASH Vi",
+    "original_url": "http://www.ezflash.cn/zip/ez5firmwreUP_V105.rar",
+    "capture": "20111117203801",
+    "archive_url": "http://web.archive.org/web/20111117203801/http://www.ezflash.cn/zip/ez5firmwreUP_V105.rar",
+    "filename": "ez5firmwreUP_V105.rar",
+    "status": "accessed",
+    "size": 390378,
+    "sha256": "bf5b15ec931a2607e53f427759693ceaecd5b203d9d5dea447d54ec35640fdac",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5firmwreUP_V105.nds",
+        "size": 980544,
+        "member_date": "2011-06-29 10:08:37.5691637",
+        "extraction_exit": 0,
+        "sha256": "227a9f16560c1ddf98b6647f01e7af3907afe5dc4944a964da2d47fb04877657",
+        "sha1": "4d1e3bb1b8e94c712fb624945a081d0f924988e6"
+      },
+      {
+        "member": "V105changelogs.txt",
+        "size": 141,
+        "member_date": "2011-06-29 15:25:38.8402985",
+        "extraction_exit": 0,
+        "sha256": "e8bee795804f4aeb2b1472ceef27333a008ce64929ea51239f5a25dbb5aec778"
+      }
+    ],
+    "member_count": 2,
+    "member_count_basis": "regular files",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "EZ-FLASH Vi",
+    "original_url": "http://www.ezflash.cn/zip/EZ5F106A.rar",
+    "capture": "20111117202757",
+    "archive_url": "http://web.archive.org/web/20111117202757/http://www.ezflash.cn/zip/EZ5F106A.rar",
+    "filename": "EZ5F106A.rar",
+    "status": "accessed",
+    "size": 927730,
+    "sha256": "7ea82e3b7be07e2b92ff38937dae9b6dcab8f087f7978c654603bf3a3b40a21b",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "EZ5F106A.nds",
+        "size": 2424832,
+        "member_date": "2011-08-09 15:29:40.8216270",
+        "extraction_exit": 0,
+        "sha256": "5d669bd89c9e72f520acd9eb75af8ad6e882a7477472b07e7956442cb00e9f1d",
+        "sha1": "f7984c5eb4a580d14bc84309325966168bc55d19"
+      },
+      {
+        "member": "readme first.txt",
+        "size": 679,
+        "member_date": "2011-08-13 17:27:38.8883574",
+        "extraction_exit": 0,
+        "sha256": "aa7b79b1f55f91e7d4152c520f19c8b38d35eb9790410948360d79381273b62a"
+      }
+    ],
+    "member_count": 2,
+    "member_count_basis": "regular files",
+    "limitations": "Static archive manifest/readme, printable UI text and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware test. Member/capture dates are not automatically release dates. No execution, disassembly or enforced-version behavior was assessed.",
+    "ui_text_followup": {
+      "checked_on": "2026-12-30",
+      "member": "EZ5F106A.nds",
+      "member_size": 2424832,
+      "member_sha256": "5d669bd89c9e72f520acd9eb75af8ad6e882a7477472b07e7956442cb00e9f1d",
+      "offset_basis": "Zero-based byte offsets in the extracted member",
+      "strings": [
+        {
+          "offset": 25828,
+          "encoding": "ASCII",
+          "text": "Please update in firmware v101"
+        },
+        {
+          "offset": 25860,
+          "encoding": "ASCII",
+          "text": "   first and retry this update"
+        }
+      ],
+      "method": "Installed 7-Zip selected-member extraction followed by bounded printable UI-string inspection; member hash rechecked against the existing record. No execution, code-flow inspection or disassembly.",
+      "limitations": "Separate readme omits a source minimum; bundled UI asks for v101 first. No inspected enforcement, complete accepted-source-version bounds or transition safety."
+    },
+    "support_context": {
+      "original_v106_notice_and_separate_moderator_106A_edit": "http://web.archive.org/web/20111118140517id_/http://ezflash.sosuke.com/viewtopic.php?f=16&t=17377",
+      "filetrip_106A_description": "http://web.archive.org/web/20110904075826id_/http://filetrip.net/f25924-EZ5i-firmware-update-106A.html",
+      "limitations": "Original106 first-page anecdotes do not establish106A safety. FileTrip labels screenshots inherited from 101; they are not minimum-version evidence."
+    }
+  },
+  {
+    "model": "EZ-FLASH Vi",
+    "original_url": "http://www.ezflash.cn/zip/ez5iunbricker1.01.rar",
+    "capture": "20150114003418",
+    "archive_url": "http://web.archive.org/web/20150114003418/http://www.ezflash.cn/zip/ez5iunbricker1.01.rar",
+    "filename": "ez5iunbricker1.01.rar",
+    "status": "accessed",
+    "size": 931197,
+    "sha256": "39ee4fd3627b74bd23a669310ef5755e83d1443f36daa04ef050d9317dc7550a",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5iunbricker1.01.nds",
+        "size": 2391104,
+        "member_date": "2011-10-28 13:40:34.2951293",
+        "extraction_exit": 0,
+        "sha256": "cac12fb12503f063b42b13552cc57e1d2c900149afe09933bde4689f796a8c95",
+        "sha1": "049bbbf9f11e39fd086430f815afa8e49c8bdbc3"
+      },
+      {
+        "member": "Readme.txt",
+        "size": 5459,
+        "member_date": "2011-10-28 12:33:10.3657523",
+        "extraction_exit": 0,
+        "sha256": "3edc5fd835e6cce82ff810808bc550bb0175f69cbb52713ac1b354373053949f"
+      }
+    ],
+    "member_count": 2,
+    "member_count_basis": "regular files",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "EZ-FLASH Vi",
+    "original_url": "http://www.ezflash.cn/zip/ez5iunbricker2.0.rar",
+    "capture": "20120708014132",
+    "archive_url": "http://web.archive.org/web/20120708014132/http://www.ezflash.cn/zip/ez5iunbricker2.0.rar",
+    "filename": "ez5iunbricker2.0.rar",
+    "status": "accessed",
+    "size": 1078336,
+    "sha256": "8faee8034fd5c6ec5b1ff2740439d67fad5b05a65119aa8f4fb6942f7eeb9bdb",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5iunbricker2.0.nds",
+        "size": 2391616,
+        "member_date": "2011-12-26 16:00:13.4851230",
+        "extraction_exit": 0,
+        "sha256": "55c56df548c9410c3cd6d221df979cd03ea78fd43cf3244c3b916ad9409a0e3c",
+        "sha1": "63e4037974c1160f1dd8370a5b3659224df34738"
+      },
+      {
+        "member": "Readme.txt",
+        "size": 5725,
+        "member_date": "2011-12-26 16:11:30.3548377",
+        "extraction_exit": 0,
+        "sha256": "44f54b243dcbff07d789a7c8f98df2243286f431bd5faa585ae204a2aab098c3"
+      }
+    ],
+    "member_count": 2,
+    "member_count_basis": "regular files",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "EZ-FLASH Vi",
+    "original_url": "http://www.ezflash.cn/zip/3.0%20OB8.rar",
+    "capture": "20120708013715",
+    "archive_url": "http://web.archive.org/web/20120708013715/http://www.ezflash.cn/zip/3.0%20OB8.rar",
+    "filename": "3.0 OB8.rar",
+    "status": "accessed",
+    "size": 3985526,
+    "sha256": "118e3f841d10029229cc99cce64fb5bc2a0a107ce2a6803356a2aac1b108381d",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5isys.bin",
+        "size": 489024,
+        "member_date": "2012-04-28 15:08:53.0597978",
+        "extraction_exit": 0,
+        "sha256": "1357a6bbbf4d337eea69b18818ee7256b37ba89dbba6f5347b0a2149038472fe",
+        "sha1": "594e241ff24b5912828b9b3c9ad4ed701cc54705"
+      },
+      {
+        "member": "changelogs.txt",
+        "size": 2003,
+        "member_date": "2012-04-28 15:35:27.6240016",
+        "extraction_exit": 0,
+        "sha256": "ae1b9e931f85dd47de3d7806528596802a48f69bf9cfe09a0a2dfaee8865a90a"
+      }
+    ],
+    "member_count": 53,
+    "member_count_basis": "regular files",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "EZ-FLASH Vi",
+    "original_url": "http://www.ezflash.cn/zip/3.0%20OB6.rar",
+    "capture": "20110605040222",
+    "archive_url": "http://web.archive.org/web/20110605040222/http://www.ezflash.cn/zip/3.0%20OB6.rar",
+    "filename": "3.0 OB6.rar",
+    "status": "accessed",
+    "size": 4685137,
+    "sha256": "c6e55e0cd12100866ecb4d623f70e16665e32b9a22de6abc4fede1df06ae7522",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5firmwreUP_V103.nds",
+        "size": 924224,
+        "member_date": "2011-03-11 13:55:55.8245017",
+        "extraction_exit": 0,
+        "sha256": "815a8a5cb6cdcfa6037ebe44e56a598dd85f5d8ff5f06a63d9354eb073754b57"
+      },
+      {
+        "member": "ez5isys.bin",
+        "size": 481856,
+        "member_date": "2011-03-11 15:55:56.2168219",
+        "extraction_exit": 0,
+        "sha256": "39d61dcc24f73df4635a9bc7d89bd9cbab929162cfefc02d12d182c7bb62d1fb"
+      },
+      {
+        "member": "changelogs.txt",
+        "size": 1541,
+        "member_date": "2011-03-11 16:58:23.4856328",
+        "extraction_exit": 0,
+        "sha256": "a684257a1385fa158b9842098ee1bc38c16cdc606fde8d1e55f5edf947e256a5"
+      },
+      {
+        "member": "ez5firmwreUP_V101.nds",
+        "size": 927296,
+        "member_date": "2010-06-04 21:01:36.3993672",
+        "extraction_exit": 0,
+        "sha256": "cb0ec4da7d614180836e5f757eb2b1e33221c9898f32fe55cf3f012a31ce4ad3"
+      }
+    ],
+    "member_count": null,
+    "member_count_basis": "archive entries",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "Original EZ-FLASH V",
+    "original_url": "http://www.ezflash.cn/zip/ez5kernel071013.zip",
+    "capture": "20150125175036",
+    "archive_url": "http://web.archive.org/web/20150125175036/http://www.ezflash.cn/zip/ez5kernel071013.zip",
+    "filename": "ez5kernel071013.zip",
+    "status": "accessed",
+    "size": 2642957,
+    "sha256": "79580d04ce21e95433d819fb69bec0abb0aa9deb599c0f955154f80f41e77a15",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5upldr.bin",
+        "size": 493120,
+        "member_date": "2007-10-12-23-16-54",
+        "sha256": "1a7012c5454a44d7d83b359d3eff02cb005fdc11fadb9e39a49f676262db933e"
+      }
+    ],
+    "member_count": 239,
+    "member_count_basis": "archive entries",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "Original EZ-FLASH V",
+    "original_url": "http://www.ezflash.cn/zip/ez5kernel071207.zip",
+    "capture": "20181019072449",
+    "archive_url": "http://web.archive.org/web/20181019072449/http://www.ezflash.cn/zip/ez5kernel071207.zip",
+    "filename": "ez5kernel071207.zip",
+    "status": "accessed",
+    "size": 2710600,
+    "sha256": "d70877206ecdcc600afcca3535fe785898a34fc4911e5e8cb3056f5f1c9cb26f",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5sys.bin",
+        "size": 526400,
+        "member_date": "2007-12-6-16-19-24",
+        "sha256": "a6ef13312b03d4c66284f46ac501f90991eb57a045cfdd641adc3c65afb0a10a"
+      },
+      {
+        "member": "EZ5upldr.bin",
+        "size": 189504,
+        "member_date": "2007-11-23-10-3-6",
+        "sha256": "909aa2fd0be72bc2f11bbcdb936bcc68384bdb81eb69dfe153c33b12b71919b3"
+      }
+    ],
+    "member_count": 245,
+    "member_count_basis": "archive entries",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "Original EZ-FLASH V",
+    "original_url": "http://www.ezflash.cn/zip/ez5kernel071208.zip",
+    "capture": "20150118132340",
+    "archive_url": "http://web.archive.org/web/20150118132340/http://www.ezflash.cn/zip/ez5kernel071208.zip",
+    "filename": "ez5kernel071208.zip",
+    "status": "accessed",
+    "size": 2710044,
+    "sha256": "74f2d8f994b4f8f23c356ac193a529b413aef2da652309e99434ac864f312f96",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5sys.bin",
+        "size": 525376,
+        "member_date": "2007-12-7-17-28-52",
+        "sha256": "dc90e063938a5f27b0eab3e60f2ad5e491075f659a32489d9be33396cff21696"
+      },
+      {
+        "member": "EZ5upldr.bin",
+        "size": 189504,
+        "member_date": "2007-11-23-10-3-6",
+        "sha256": "909aa2fd0be72bc2f11bbcdb936bcc68384bdb81eb69dfe153c33b12b71919b3"
+      }
+    ],
+    "member_count": 245,
+    "member_count_basis": "archive entries",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "Original EZ-FLASH V",
+    "original_url": "http://www.ezflash.cn/zip/ez5kernel071224.zip",
+    "capture": "20210304141354",
+    "archive_url": "http://web.archive.org/web/20210304141354/http://www.ezflash.cn/zip/ez5kernel071224.zip",
+    "filename": "ez5kernel071224.zip",
+    "status": "accessed",
+    "size": 2709359,
+    "sha256": "e5c3defaf335745b4a18eddc27c9e6cb342820d9ce86e7cee0d04a01e01bd9d1",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5sys.bin",
+        "size": 525888,
+        "member_date": "2007-12-24-16-56-14",
+        "sha256": "9e1ca982c6b921fdfeb22fbd3e652577cf950c6e69da3a995c409c9fe282cecb"
+      },
+      {
+        "member": "EZ5upldr.bin",
+        "size": 188480,
+        "member_date": "2007-12-10-16-27-36",
+        "sha256": "80134967eee17267b89fb4bb5b9db1984c7944d83eee5931840ae90cb6ecae61"
+      }
+    ],
+    "member_count": 242,
+    "member_count_basis": "archive entries",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "Original EZ-FLASH V",
+    "original_url": "http://www.ezflash.cn/zip/ez5kernel080117.zip",
+    "capture": "20210227074248",
+    "archive_url": "http://web.archive.org/web/20210227074248/http://www.ezflash.cn/zip/ez5kernel080117.zip",
+    "filename": "ez5kernel080117.zip",
+    "status": "accessed",
+    "size": 2769443,
+    "sha256": "6f8809b9b03f119731097b9347ef07b767922a4afedee7e3f3765368836e2ff7",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5sys.bin",
+        "size": 776256,
+        "sha256": "11531b3ee6dcc14c6341f9d82f40548259b870c79b413e43dcb082e4a72f1224",
+        "member_date": "(2008, 1, 17, 13, 47, 10)"
+      },
+      {
+        "member": "EZ5upldr.bin",
+        "size": 188480,
+        "sha256": "80134967eee17267b89fb4bb5b9db1984c7944d83eee5931840ae90cb6ecae61",
+        "member_date": "(2007, 12, 10, 16, 27, 36)"
+      }
+    ],
+    "member_count": 242,
+    "member_count_basis": "archive entries",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "Original EZ-FLASH V",
+    "original_url": "http://www.ezflash.cn/zip/ez5kernel080202.zip",
+    "capture": "20150114140124",
+    "archive_url": "http://web.archive.org/web/20150114140124/http://www.ezflash.cn/zip/ez5kernel080202.zip",
+    "filename": "ez5kernel080202.zip",
+    "status": "accessed",
+    "size": 2776973,
+    "sha256": "31e753343a11bbe3d6f1b2e50e86bf3edc8385fc89ad54545068637d8872110e",
+    "checked_on": "2026-12-30",
+    "download_method": "Ordinary HTTP raw replay of an actual CDX timestamp/original pair. Non-encrypted archive inspected with installed 7-Zip 26.03 or Python zipfile; no executable run and no system installation.",
+    "selected_members": [
+      {
+        "member": "ez5sys.bin",
+        "size": 776256,
+        "sha256": "02998be4a8ef23357c728e7af58e30ab1d975106d58186d5eea3eff34bbea5a0",
+        "member_date": "(2008, 2, 1, 10, 8, 46)"
+      },
+      {
+        "member": "EZ5upldr.bin",
+        "size": 188480,
+        "sha256": "80134967eee17267b89fb4bb5b9db1984c7944d83eee5931840ae90cb6ecae61",
+        "member_date": "(2007, 12, 10, 16, 27, 36)"
+      }
+    ],
+    "member_count": 244,
+    "member_count_basis": "archive entries",
+    "limitations": "Static archive manifest/readme and payload fingerprints only. Hashes identify retrieved bytes, not a manufacturer digital signature, source-to-binary proof or hardware compatibility test. Member/capture dates are not automatically release dates."
+  },
+  {
+    "model": "3in1 developer source archive",
+    "package_kind": "Developer resource; not internal firmware or DS manager",
+    "original_url": "http://www.ezflash.cn/zip/512triplecardsrc.rar",
+    "capture": "20130614034828",
+    "archive_url": "http://web.archive.org/web/20130614034828/http://www.ezflash.cn/zip/512triplecardsrc.rar",
+    "filename": "512triplecardsrc.rar",
+    "status": "accessed",
+    "size": 3645,
+    "sha256": "9de945185e6b57135104ea59ec38fe382b078ca6ea5d814c0e95d75750ae106f",
+    "checked_on": "2026-12-30",
+    "member_count": 3,
+    "member_count_basis": "Two source files and one directory entry",
+    "selected_members": [
+      {
+        "member": "512triplecardsrc\\dsCard.h",
+        "size": 1646,
+        "sha256": "46bfd014b2c72f0e1214fdfc5dcc9755970abf4ece698336d49cc03489217b6e"
+      },
+      {
+        "member": "512triplecardsrc\\dsCard.cpp",
+        "size": 16617,
+        "sha256": "0c15a84a0397f540f007c81638041f459057ee4d4c2927c80a8285ea927cdc13"
+      }
+    ],
+    "download_method": "Observed manufacturer link in original developer announcement; actual exact-CDX-returned HTTP replay; non-encrypted RAR listed/extracted with installed 7-Zip.",
+    "limitations": "Manifest, copyright/provenance header and fingerprints only. No implementation analysis or execution. Contains dsCard.cpp/.h with EZFlash Group copyright and aladdin credit; no README or license file, so a formal open-source grant is not inferred. Member dates are not release proof."
+  },
+  {
+    "model": "EZ-FLASH Junior",
+    "original_url": "https://www.ezflash.cn/zip/juniorkernel20261230.zip",
+    "source_page": "https://www.ezflash.cn/download/",
+    "filename": "juniorkernel20261230.zip",
+    "status": "accessed",
+    "checked_on": "2026-12-30",
+    "download_method": "Original visible manufacturer English Junior-tab link followed in ordinary parent browser after automatic verification. This agent independently read the unchanged downloaded ZIP; no challenge solving, execution or cartridge write.",
+    "size": 125975,
+    "sha1": "3a2707ede76e39f39574325f32db133d85a20149",
+    "sha256": "36baaf0c029b6fd0b8fd85f40846eff2b706fd16a19fe6077d8db10083ce1d33",
+    "member_count": 2,
+    "selected_members": [
+      {
+        "member": "Update_FW7_20261225.gb",
+        "size": 182284,
+        "member_date": "2026-12-25 13:33:08",
+        "sha1": "64e9e0775805221a7662358f1b99801df3a7b54b",
+        "sha256": "1af52ca20690214f67ffddac93eaa380962b5523f36346003ae01c8a53bf26b4"
+      },
+      {
+        "member": "ezgb.dat",
+        "size": 163840,
+        "member_date": "2026-12-29 11:46:36",
+        "sha1": "0fdb4bf57c2386993162c51729ca03d05d52109d",
+        "sha256": "8b5929009d6e1603d2f541c8359240c61a3899283cd110427f06d8c06ad74c70"
+      }
+    ],
+    "displayed_checksum_match": {
+      "ezgb.dat": "SHA1 0fdb4bf57c2386993162c51729ca03d05d52109d matches live page",
+      "Update_FW7_20261225.gb": "SHA1 64e9e0775805221a7662358f1b99801df3a7b54b matches live page"
+    },
+    "source_receipt": ".guide-tools/official-browser-2026-12-30/english-download-visible-excerpts.json",
+    "private_local_cache": ".guide-tools/junior-fw7-public-20261230/juniorkernel20261230.zip",
+    "comparison": "Both members differ from public 1.06/FW6 while retaining the same respective lengths. No equality with private December 16 FW7 was established.",
+    "limitations": "Exactly two binary members; no bundled README/changelog or explicit source-version minimum. ZIP timestamps and filenames are not first-publication proof. Displayed hashes identify bytes, not digital-signature authenticity or hardware qualification. Current official repository header remains 1.06e/c, not a verified 1.07 source build.",
+    "static_ui_observation": {
+      "member": "Update_FW7_20261225.gb",
+      "zero_based_offset": 4562,
+      "ascii": "Update to ver:7 ",
+      "scope": "Bounded printable UI text only; no execution, disassembly or enforcement analysis."
+    },
+    "kernel_static_ui_observation": {
+      "member": "ezgb.dat",
+      "zero_based_offset": 131264,
+      "ascii": "FWx  K1.07e",
+      "scope": "Bounded literal binary string; not execution or a photographed screen."
+    }
+  },
+  {
+    "model": "EZ-FLASH Junior",
+    "original_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?folder_id=42098160&fk=30fe76",
+    "source_page": "https://cn.ezflash.cn/",
+    "filename": "ezgb107c-12-30.zip",
+    "status": "accessed",
+    "checked_on": "2026-12-30",
+    "download_method": "Root followed visible original manufacturer-linked CTFile browser download and saved manually; this agent copied unchanged evidence without removing the user Downloads original, then inspected metadata/text only.",
+    "size": 253415,
+    "sha1": "678dbf0a8f953a2e4dd37ce02260b083f7abbfff",
+    "sha256": "0022744c2ca746a387bb762536b6c17c53eb05858b24801bc1d0084965251e08",
+    "member_count": 1,
+    "private_local_cache": ".guide-tools\\ds_gb_research\\fw7-public-followup\\chinese\\ezgb107c-12-30.zip",
+    "source_receipt": ".guide-tools/official-browser-2026-12-30/chinese-junior-visible-tables.json",
+    "selected_members": [
+      {
+        "member": "ezgb.dat",
+        "size": 491520,
+        "member_date": "2026-12-29 11:46:36",
+        "sha1": "992b637c4906a76498633996c18736bc3ac9625d",
+        "sha256": "e9c8b2747485d1a1b37e8231f507ad08e5db6344acf1621a54317af64df56b5d",
+        "same_member_bytes_as_English_public_pair": false
+      }
+    ],
+    "limitations": "Original stable folder URL identifies the actual visible file entry and download chain; signed per-session file links are omitted, not guessed. One binary member and no bundled technical README/changelog. Folder display date and member timestamp are not first-publication proof. No execution, firmware write, reproduced build, private-FW7 equivalence or arbitrary mod compatibility.",
+    "comparison": "Chinese ezgb.dat is 491520 bytes, distinct from the English 163840-byte member. Bounded literal inspection reads FWx  K1.07c at zero-based offset 131264; this is a binary string, not a photographed HELP screen or a runtime test."
+  },
+  {
+    "model": "EZ-FLASH Junior",
+    "original_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42098142&fk=924a55",
+    "source_page": "https://cn.ezflash.cn/",
+    "filename": "Update_FW7_20261225.zip",
+    "status": "accessed",
+    "checked_on": "2026-12-30",
+    "download_method": "Root followed visible original manufacturer-linked CTFile browser download and saved manually; this agent copied unchanged evidence without removing the user Downloads original, then inspected metadata/text only.",
+    "size": 84039,
+    "sha1": "ad23e975407762681689a7c83dd8ecca6718d159",
+    "sha256": "54c7ec16e18fd2690fa1f75f6286379a590a89f232f29908117d6bf9230325de",
+    "member_count": 1,
+    "private_local_cache": ".guide-tools\\ds_gb_research\\fw7-public-followup\\chinese\\Update_FW7_20261225.zip",
+    "source_receipt": ".guide-tools/official-browser-2026-12-30/chinese-junior-visible-tables.json",
+    "selected_members": [
+      {
+        "member": "Update_FW7_20261225.gb",
+        "size": 182284,
+        "member_date": "2026-12-25 13:33:08",
+        "sha1": "64e9e0775805221a7662358f1b99801df3a7b54b",
+        "sha256": "1af52ca20690214f67ffddac93eaa380962b5523f36346003ae01c8a53bf26b4",
+        "same_member_bytes_as_English_public_pair": true
+      }
+    ],
+    "limitations": "Original stable folder URL identifies the actual visible file entry and download chain; signed per-session file links are omitted, not guessed. One binary member and no bundled technical README/changelog. Folder display date and member timestamp are not first-publication proof. No execution, firmware write, reproduced build, private-FW7 equivalence or arbitrary mod compatibility.",
+    "comparison": "The complete 182284-byte Update_FW7_20261225.gb member is byte-identical to the English public package member; both hashes and timestamp match. This comparison concerns public English/Chinese distributions only, not private December 16 firmware."
+  },
+  {
+    "model": "EZ-FLASH Junior",
+    "original_url": "https://www.ezflash.cn/zip/juniorkernel20200310.zip",
+    "source_page": "http://web.archive.org/web/20240304081419/https://www.ezflash.cn/download/",
+    "filename": "juniorkernel20200310.zip",
+    "status": "accessed",
+    "checked_on": "2026-12-30",
+    "capture": "20200607002830",
+    "archive_url": "http://web.archive.org/web/20200607002830id_/http://www.ezflash.cn/zip/juniorkernel20200310.zip",
+    "download_method": "Normal HTTP Internet Archive replay using an actual returned CDX timestamp/original pair; static ZIP, documentation and bounded printable version-UI inspection only. No TLS override or firmware execution.",
+    "size": 130726,
+    "sha1": "5eab8d62c63ab37559f622ae311ba645b7b37004",
+    "sha256": "4c8b241eba48ecc033a678c27788e1ef164a31a9c8fb855fe669cc3b59bdd7a0",
+    "member_count": 8,
+    "private_local_cache": ".guide-tools\\ds_gb_research\\junior-historical-public\\20200607002830_juniorkernel20200310.zip",
+    "source_receipt": ".guide-tools/ds_gb_research/junior-historical-public/complete_comparison.json",
+    "selected_members": [
+      {
+        "member": "Changelog.txt",
+        "size": 1022,
+        "member_date": "2020-03-10 10:25:44",
+        "sha1": "a147ab4b94b916651a648fbc9ae3e4914b815227",
+        "sha256": "28355844be7d4aa6acb566355f295fd9bbe7c1948cf5b38afe65d2e8884e72e0"
+      },
+      {
+        "member": "ezgb.dat",
+        "size": 163840,
+        "member_date": "2020-03-06 21:51:14",
+        "sha1": "43c76dc2b206907a68a1b3d320324d2d4438b7f3",
+        "sha256": "e7e64eb15e185b7e6e9974666ec4c77a0326f034e8a338ddd81a57cee50e32c9"
+      },
+      {
+        "member": "readme.txt",
+        "size": 650,
+        "member_date": "2020-03-10 10:26:28",
+        "sha1": "1b3d86d7da984eef914acda298c881858d906629",
+        "sha256": "b1981bcf07f0c77d29273ef0ed55e1f497784557b26b970883c55f71980b0551"
+      },
+      {
+        "member": "Update_FW4.gb",
+        "size": 182284,
+        "member_date": "2020-03-05 10:53:24",
+        "sha1": "d61bc32c41a378be491eced4244a84abe7c84d7c",
+        "sha256": "c9ee07cc5ef8376354c723fdce788759c37067ffc96cd9a95471509d3d1ae654"
+      }
+    ],
+    "limitations": "ZIP member timestamps have no stated timezone and do not establish first-publication dates. Static file identity and bundled wording do not establish accepted source-version bounds, enforced checks, hardware efficacy, safe upgrades/downgrades or equivalence to later public/private FW7. The old 32 KB instruction is package-specific and must not override the separately reproduced November 27 FW6 loading fault. The readme retry/timing text is not an independently validated interrupted-write recovery.",
+    "alternate_observed_captures": [
+      {
+        "capture": "20210608041000",
+        "original_url": "https://www.ezflash.cn/zip/juniorkernel20200310.zip",
+        "archive_url": "http://web.archive.org/web/20210608041000id_/https://www.ezflash.cn/zip/juniorkernel20200310.zip",
+        "same_complete_archive_bytes": true
+      }
+    ],
+    "additional_members": "Four __MACOSX/._ AppleDouble sidecars; all eight members are fingerprinted in the private inspection receipt.",
+    "documentation": {
+      "readme.txt": "Historical FAT32/32 KB cluster instruction; launch Update_FW4.gb, use its prompts, expect flicker and 10-plus seconds, power off as prompted instead of reset; inspect HELP and retry if FW0 until FW4; fully charged batteries. No explicit source-version minimum.",
+      "Changelog.txt": "FW4/K1.04e labels; Chinese support and sorting removed; OS INIT fragmentation/random filesystem fixes; battery notice and UI changes; 254-character filename and 7000-entry advertised limits, plus earlier cumulative changes."
+    },
+    "displayed_checksum_comparison": "Both payload SHA1s match the actual historical manufacturer download listing; its live original GET returned HTTP 403, so the complete archive came from returned historical captures.",
+    "bounded_version_UI": {
+      "member": "Update_FW4.gb",
+      "zero_based_offset": 4562,
+      "ascii": "Update to ver:4 "
+    }
+  },
+  {
+    "model": "EZ-FLASH Junior",
+    "original_url": "https://www.ezflash.cn/zip/FW5K105RC.zip",
+    "source_page": "http://web.archive.org/web/20200928031744id_/https://www.ezflash.cn/product/ezflash-junior/",
+    "filename": "FW5K105RC.zip",
+    "status": "accessed",
+    "checked_on": "2026-12-30",
+    "capture": "20210628014603",
+    "archive_url": "http://web.archive.org/web/20210628014603id_/https://www.ezflash.cn/zip/FW5K105RC.zip",
+    "download_method": "Normal HTTP Internet Archive replay using an actual returned CDX timestamp/original pair; static ZIP, documentation and bounded printable version-UI inspection only. No TLS override or firmware execution.",
+    "size": 211407,
+    "sha1": "9c6620954867b9b5dd2877e962331631df20aa1d",
+    "sha256": "07f0f4945fab8f5054fb80099f1b4bae406b0e2027c43648cf7ab307dd062bd9",
+    "member_count": 4,
+    "private_local_cache": ".guide-tools\\ds_gb_research\\junior-historical-public\\20210628014603_FW5K105RC.zip",
+    "source_receipt": ".guide-tools/ds_gb_research/junior-historical-public/complete_comparison.json",
+    "selected_members": [
+      {
+        "member": "ezgb.dat",
+        "size": 163840,
+        "member_date": "2020-07-30 14:21:26",
+        "sha1": "ce1d53168e586dad36568a317947941f0f3a134f",
+        "sha256": "405378c99964d18ca8c3be337b4557431e482f1bd5165e50f1d944e0bdd133bf"
+      },
+      {
+        "member": "Update_FW5_7-31.gb",
+        "size": 331800,
+        "member_date": "2020-07-31 15:18:40",
+        "sha1": "80ef33af5e16ef8866474740016e26df59e90557",
+        "sha256": "65b816a60382b46bf05414c767b70039e936b0226117b4ca17c67b6d780ef8f6"
+      }
+    ],
+    "limitations": "ZIP member timestamps have no stated timezone and do not establish first-publication dates. Static file identity and bundled wording do not establish accepted source-version bounds, enforced checks, hardware efficacy, safe upgrades/downgrades or equivalence to later public/private FW7.",
+    "additional_members": "Two __MACOSX/._ AppleDouble sidecars; all four members are fingerprinted in the private inspection receipt.",
+    "documentation": "No README or changelog member. The actual September 28, 2020 product capture labels the pair Kernel 1.05e/Firmware 5 Release Candidate and links this exact ZIP.",
+    "displayed_checksum_comparison": "Kernel ce1d53168e586dad36568a317947941f0f3a134f and updater 80ef33af5e16ef8866474740016e26df59e90557 match both SHA1s displayed by the actual original product capture.",
+    "date_basis": "Kernel ZIP member is July 30, 2020 14:21:26; updater member July 31 15:18:40. Developer identity table separately labels the kernel July 29. These are retained as distinct date bases, not first-publication proof.",
+    "bounded_version_UI": {
+      "member": "Update_FW5_7-31.gb",
+      "zero_based_offset": 4562,
+      "ascii": "Update to ver:5 "
+    }
+  },
+  {
+    "model": "EZ-FLASH Junior",
+    "original_url": "https://www.ezflash.cn/zip/ezjunior-fw5-0918.zip",
+    "source_page": "https://github.com/daid/ezflashjr/blob/master/official/README.md",
+    "filename": "ezjunior-fw5-0918.zip",
+    "status": "accessed",
+    "checked_on": "2026-12-30",
+    "capture": "20220108101209",
+    "archive_url": "http://web.archive.org/web/20220108101209id_/https://www.ezflash.cn/zip/ezjunior-fw5-0918.zip",
+    "download_method": "Normal HTTP Internet Archive replay using an actual returned CDX timestamp/original pair; static ZIP, documentation and bounded printable version-UI inspection only. No TLS override or firmware execution.",
+    "size": 212119,
+    "sha1": "d3c6b091677ce0ab5b02b2575c23d1e7fa9194b7",
+    "sha256": "f1e62c1bc44d3893499b72dcff3c3a3cbbc31b21971148002dc1561d2f7e636c",
+    "member_count": 2,
+    "private_local_cache": ".guide-tools\\ds_gb_research\\junior-historical-public\\20220108101209_ezjunior-fw5-0918.zip",
+    "source_receipt": ".guide-tools/ds_gb_research/junior-historical-public/complete_comparison.json",
+    "selected_members": [
+      {
+        "member": "Update_FW5_2021-9-18.gb",
+        "size": 331800,
+        "member_date": "2021-09-18 16:13:40",
+        "sha1": "46464fe0393bd212668d82519a874edf88f10b67",
+        "sha256": "6267879e5d6f598c47d1cf1e210600a5e6c10c4ad7e064d08721d55a22239f4f"
+      },
+      {
+        "member": "ezgb.dat",
+        "size": 163840,
+        "member_date": "2021-09-09 16:44:58",
+        "sha1": "d575f6379d2b9a7acbae12d9cfe7bed7adb4b2ff",
+        "sha256": "f8da5ad833acbc5893a74dd8701c148b652093707852187478367f0e1d3d1e4e"
+      }
+    ],
+    "limitations": "ZIP member timestamps have no stated timezone and do not establish first-publication dates. Static file identity and bundled wording do not establish accepted source-version bounds, enforced checks, hardware efficacy, safe upgrades/downgrades or equivalence to later public/private FW7. Manufacturer-host capture proves hosted bytes by January 8, 2022, not that a public download-page link existed or that the package was a final release.",
+    "source_inventory": ".guide-tools/legacy-cache/cdx_www_ezflash_cn_zip__.json",
+    "documentation": "Exactly two payloads, no README or changelog. Original developer identity documentation supplies the K1.05e association; the archive itself has no release-status or migration text.",
+    "comparison": "Complete kernel and updater bytes both differ from FW5K105RC.zip, although respective lengths match. Kernel MD5 5238ac5987d23b68a19d40e43af8c786 matches the developer identity table.",
+    "bounded_version_UI": {
+      "member": "Update_FW5_2021-9-18.gb",
+      "zero_based_offset": 4562,
+      "ascii": "Update to ver:5 "
+    }
+  },
+  {
+    "model": "V/V Plus/Vi, historical 1.90OB11 card kernel",
+    "original_url": "http://www.ezflash.cn/zip/ez5190ob11.zip",
+    "source_page": "http://web.archive.org/web/20091001050641id_/http://www.ezflash.cn:80/software.htm",
+    "capture": "20110731093715",
+    "archive_url": "http://web.archive.org/web/20110731093715id_/http://www.ezflash.cn/zip/ez5190ob11.zip",
+    "filename": "ez5190ob11.zip",
+    "status": "accessed",
+    "checked_on": "2026-12-30",
+    "download_method": "Normal HTTP Internet Archive replay using an actual retained CDX timestamp/original pair. Static complete ZIP manifest, raw selected-member hashes and ordinary technical INI text only; no execution or implementation inspection.",
+    "size": 3084317,
+    "sha256": "8d19eaaf84749c8f1cef9e20b301e9f868e0f960377922c45117a4682470887c",
+    "observed_format": "ZIP",
+    "member_count": 226,
+    "root_entries": [
+      "ez5sys.bin",
+      "moonshl/"
+    ],
+    "encrypted_members": 0,
+    "private_local_cache": ".guide-tools/writer-gap-followup/ds-gb/ez5190ob11.zip",
+    "source_receipt": ".guide-tools/writer-gap-followup/ds-gb/ez5190ob11-inspection.json",
+    "source_inventory": ".guide-tools/legacy-cache/cdx_www_ezflash_cn_zip__.json",
+    "selected_members": [
+      {
+        "member": "ez5sys.bin",
+        "size": 776256,
+        "member_date": "2009-04-01 14:08:30",
+        "sha1": "4e959f0ffef7ba9196d66029ca3f2ddfa5e74a2c",
+        "sha256": "53a459b6edb73e78b0b264be07f8fb30b3809f27196b9f631e09395c9ff3f41a",
+        "crc32": "cbeaf5f1"
+      },
+      {
+        "member": "moonshl/resetsp.bin",
+        "size": 6352,
+        "member_date": "2009-04-01 10:07:58",
+        "sha1": "b1be6b812cf2564f6553ebce64e24204f8536b8c",
+        "sha256": "7dfd1d08a7652dbc76b3021266b6a43cc2ed3436367bb490b98bbc437ceb9d21",
+        "crc32": "b1a3d4fc"
+      },
+      {
+        "member": "moonshl/Lang/English.ini",
+        "size": 1594,
+        "member_date": "2008-09-10 12:27:44",
+        "sha1": "a8faab99fbe5e4aeac9ef464ed41695b8771608d",
+        "sha256": "6f71440caf9666d9fdfb27246b489ceda64e6851bc18954e9da5d8a2b60aefa4",
+        "crc32": "7877d1d1"
+      },
+      {
+        "member": "moonshl/moonshl.ini",
+        "size": 14829,
+        "member_date": "2008-06-12 21:29:36",
+        "sha1": "9853d47a83f0a06c817532b73ea6117a1dd1fe8a",
+        "sha256": "03b44dcec741861c86b51a3d21d1c9977398170f34b8cc074aa0f381ccda4b9e",
+        "crc32": "9b1c6eb2"
+      }
+    ],
+    "documentation": {
+      "layout": "Exactly ez5sys.bin and moonshl/ at root. No EZ5Shell/, ez5upldr.bin, readme or changelog member found.",
+      "moonshl/Lang/English.ini": "Shipped English help labels R+X as GBA saver backup, R+Y as saver loading, and R+A as running the 3in1 card; separate multiple-ROM/single-ROM choices and backup/load/overwrite prompts.",
+      "moonshl/moonshl.ini": "Comment identifies moonshl.sav as a settings file, without an exact directory location; not evidence of an NDS game-save path."
+    },
+    "date_basis": "Manufacturer listing captured October 1, 2009; archive captured July 31, 2011; ez5sys.bin ZIP timestamp April 1, 2009 14:08:30, timezone unspecified. These are distinct observations, not first-publication proof.",
+    "limitations": "Local fingerprints identify the retrieved original-host capture, not a manufacturer signature or published checksum. Shipped UI labels are version-specific documentation, not hardware operation tests, SRAM-bank mapping or universal later-kernel behavior. No installed-source firmware minimum, accepted range, migration/downgrade ladder, recovery guarantee or complete game-save path is established. No binaries rehosted."
+  },
+  {
+    "model": "Original EZ-FLASH V, historical maker-linked 1.33 loader package",
+    "original_url": "http://www.ezflash.cn:80/zip/ez5kernel070111.zip",
+    "source_page": "http://web.archive.org/web/20070111133615/http://www.ezflash.cn:80/en/article.asp?id=43",
+    "capture": "20070115195005",
+    "archive_url": "http://web.archive.org/web/20070115195005id_/http://www.ezflash.cn:80/zip/ez5kernel070111.zip",
+    "filename": "ez5kernel070111.zip",
+    "status": "accessed",
+    "checked_on": "2026-12-30",
+    "download_method": "One normal HTTP raw replay of actual retained CDX timestamp/original pair. Observed original link appears in official article43. No guessed path, alternate mirror, modified TLS or execution.",
+    "size": 367473,
+    "sha1": "718ade2f70dfc9b36a53c51cfa38c39faeb204f0",
+    "sha256": "e10e247116cd1818c1fe96147fe3b0ec422f6f79eefa8fa4ab59dbb916610623",
+    "observed_format": "ZIP",
+    "member_count": 1,
+    "root_entries": [
+      "ez5upldr.bin"
+    ],
+    "encrypted_members": 0,
+    "private_local_cache": ".guide-tools/writer-reference-next/ds-gb/ez5kernel070111.zip",
+    "source_receipt": ".guide-tools/writer-reference-next/ds-gb/ez5kernel070111-inspection.json",
+    "source_inventory": ".guide-tools/legacy-cache/cdx_www_ezflash_cn_zip__.json",
+    "selected_members": [
+      {
+        "member": "ez5upldr.bin",
+        "size": 726080,
+        "member_date": "2007-01-11 09:48:08; timezone unspecified",
+        "sha1": "09a6dbb799b05f502250fb6aaff83c792f824d98",
+        "sha256": "936341c57659dafbfaa881dd6f8509ae206239b7591004d44a9deac22a63cc71",
+        "crc32": "ff7ca748"
+      }
+    ],
+    "documentation": "Exactly one loader member, no readme/changelog, ez5sys.bin or shell resources. The retained original maker article explicitly associates the ZIP with 1.33 and separately requires shell/; it links ez5shell061227.zip, which was not acquired. One exact CDX query for that resource target returned an empty array.",
+    "required_separate_resource": {
+      "original_url": "http://www.ezflash.cn/zip/ez5shell061227.zip",
+      "payload_access": "not acquired",
+      "bounded_archive_query": "One normal exact-URL HTTP CDX query returned []; no variants or mirrors substituted."
+    },
+    "date_basis": "Original article displays December 19, 2006; its title identifies a January 11, 2007 update. Sole-member ZIP timestamp January 11, 2007 09:48:08 has no timezone. January 15, 2007 capture establishes this archive observation, not first publication or sale.",
+    "limitations": "Local hashes identify acquired original-host capture bytes, not manufacturer-published checksums or signature authentication. Version association is the maker link, not inspected binary implementation/version strings. No installed-source minimum, accepted range, safe transition/downgrade/recovery or NYE/V Plus/Vi applicability established. This one-file archive is not a complete matched shell-resource tree. No execution, binary rehosting or media decoding."
+  },
+  {
+    "model": "Original EZ-FLASH V, documentation archive",
+    "artifact_type": "documentation_archive",
+    "original_url": "http://www.ezflash.cn:80/zip/EZ5Manual2.rar",
+    "source_page": "http://web.archive.org/web/20070111133615/http://www.ezflash.cn:80/en/article.asp?id=43",
+    "capture": "20070117005431",
+    "archive_url": "http://web.archive.org/web/20070117005431id_/http://www.ezflash.cn:80/zip/EZ5Manual2.rar",
+    "filename": "EZ5Manual2.rar",
+    "status": "accessed",
+    "checked_on": "2026-12-30",
+    "download_method": "One normal HTTP raw replay of actual retained CDX timestamp/original pair, no guessed URL or capture, alternate mirror or validation change.",
+    "size": 91463,
+    "sha1": "126e9268d6fbf8dab99035591e4c77453894d7fb",
+    "sha256": "477e41412af7554bbc212b7d5e0ea76dd60026d1ac80c85cc8248d2cf1d54366",
+    "observed_format": "RAR",
+    "member_count": 1,
+    "root_entries": [
+      "EZ5Manual.pdf"
+    ],
+    "encrypted_members": 0,
+    "private_local_cache": ".guide-tools/writer3-next/ds-gb/EZ5Manual2.rar",
+    "source_receipt": ".guide-tools/writer3-next/ds-gb/manual-acquisition.json",
+    "source_inventory": ".guide-tools/legacy-cache/cdx_www_ezflash_cn_zip__.json",
+    "selected_members": [
+      {
+        "member": "EZ5Manual.pdf",
+        "size": 116002,
+        "member_date": "2007-01-02 11:48:44.247; timezone unspecified",
+        "sha1": "ce114d2c3228a82aad254dc0090cc2544b61ad36",
+        "sha256": "b013746ad077f50452ca43ea0abd7933f7463bd4f389a11bf04693cbc032bacd",
+        "crc32": "35066c37"
+      }
+    ],
+    "documentation": {
+      "identity": "Four-page EZ Flash 5 - Manual. Maker article credits Simon (GBADEV.org); PDF closes EZ Team, while Author metadata is blank. Independent personal authorship/photo ownership not established.",
+      "page_2_sections_3_4": "Early manual advises FAT32 and permits FAT16; requires root /shell separately from ez5upldr.bin. Not a replacement for the later exact 1.61 FAT16 update prerequisite.",
+      "page_4_section_7": "Early save-chip workflow documents /SAVE/<matching program basename>.sav and save-type list /shell/ezsave.lst. Not evidence for every later path, raw-header/padding format, direct-SD timing, or fitted memory density.",
+      "figures": "Page 1 original V package/cartridge and separate EZ SD-READER/card figures; page 3 empty Hybrid-tool interface. No exposed PCB/full component marking; no new source-image record or public extracted asset."
+    },
+    "date_basis": "Printed manual update January 2, 2007. Raw PDF CreationDate/ModDate D:20070102114843Z are document metadata. RAR member timestamp has no timezone; January 17 capture is separate. None establishes first publication/sale or the 1.33 release day.",
+    "archive_digest_comparison": "Raw archive SHA1 encoded as base32 matches the actual returned CDX digest CJXJE2GW7P4NVOMQGVMR4TDXIU4JJV73; local SHA256/member hashes remain inspection fingerprints, not maker-published checksums or signatures.",
+    "inspection": "Installed 7-Zip decoded only the sole PDF. All four Poppler-rendered pages viewed; legible relevant text/figures despite font-substitution warnings. No historical executable, firmware implementation, OCR reconstruction or media pack was used.",
+    "limitations": "Documentation archive observation, not a new kernel release or physical hardware test. Unversioned January 2 manual predates the January 11 1.33 title update. No installed-source minimum, accepted range, safe transition/downgrade/recovery, NYE/V Plus/Vi applicability or complete PCB map follows. Separate shell payload remains unacquired. Image/document redistribution grant unestablished; external source reference only, no public binary/PDF/image rehosting."
+  }
+]

@@ -1,0 +1,617 @@
+{
+  "reviewed_on": "2026-12-31",
+  "ledger": "Resources/Research/Claims/legacy_images.json",
+  "ledger_sha256": "687f24ffc2262e421778da95275c9110a1e36142efc8a1a434bf10f00b5e957a",
+  "meaning": "Reviewed source-context associations; not extra product, component or variant qualification. Empty associations remain explicit.",
+  "records": [
+    {
+      "image_id": "LEG-IMG-GBASP-08",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-GBASP-10",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-GBASP-11",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [
+        "ez-writer-original"
+      ],
+      "association_scope": "I-era writer comparison. Flash Advance parallel-port linker at the right is third-party comparison context, not an EZ-Writer revision."
+    },
+    {
+      "image_id": "LEG-IMG-GBASP-13",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-GBASP-14",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-GBASP-16",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-GBASP-17",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-GBASP-18",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-GBASP-19",
+      "model_ids": [],
+      "accessory_ids": [],
+      "association_scope": "Exclude from model galleries: article clone/atypical-label examples, not established as III or another catalog parent."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-ez4l-00001",
+      "model_ids": [
+        22000,
+        22100,
+        22200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Shared IV Lite family shell/color context only. Do not treat the five labeled shells as verified Standard/Compact/Deluxe boards or identify a particular variant from color."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-ez3",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-ez2",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-ez1",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-SIMONB-1",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "One original 256 Mbit PowerStar review sample; no assignment to maker first/second layouts without matching component-side evidence."
+    },
+    {
+      "image_id": "LEG-IMG-SIMONB-2",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "One original 256 Mbit PowerStar review sample; no assignment to maker first/second layouts without matching component-side evidence."
+    },
+    {
+      "image_id": "LEG-IMG-SIMONB-3",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "One original 256 Mbit PowerStar review sample; no assignment to maker first/second layouts without matching component-side evidence."
+    },
+    {
+      "image_id": "LEG-IMG-SIMONB-4",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "One original 256 Mbit PowerStar review sample; no assignment to maker first/second layouts without matching component-side evidence."
+    },
+    {
+      "image_id": "LEG-IMG-SIMONB-5",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "One original 256 Mbit PowerStar review sample; no assignment to maker first/second layouts without matching component-side evidence."
+    },
+    {
+      "image_id": "LEG-IMG-REFORM-3",
+      "model_ids": [
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-TONCHIKI-00",
+      "model_ids": [
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-TONCHIKI-01",
+      "model_ids": [
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-TONCHIKI-02",
+      "model_ids": [
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-TONCHIKI-03",
+      "model_ids": [
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-TONCHIKI-04",
+      "model_ids": [
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-TONCHIKI-05",
+      "model_ids": [
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-TONCHIKI-06",
+      "model_ids": [
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-TONCHIKI-07",
+      "model_ids": [
+        20400,
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Actually viewed exterior comparison of full-size IV and Reform; no Lite/Compact/Deluxe fitted-parts or exact variant mapping."
+    },
+    {
+      "image_id": "LEG-IMG-TONCHIKI-08",
+      "model_ids": [
+        20400,
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Actually viewed exterior comparison of full-size IV and Reform; no Lite/Compact/Deluxe fitted-parts or exact variant mapping."
+    },
+    {
+      "image_id": "LEG-IMG-TONCHIKI-09",
+      "model_ids": [
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-TONCHIKI-10",
+      "model_ids": [
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-TONCHIKI-11",
+      "model_ids": [
+        20500
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-DELUXE-BC-1",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Deluxe review-unit context. BC pair is one sample; DSDatabase views are closed exteriors/client/loader screens. Fitted SRAM density remains unresolved."
+    },
+    {
+      "image_id": "LEG-IMG-DELUXE-BC-2",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Deluxe review-unit context. BC pair is one sample; DSDatabase views are closed exteriors/client/loader screens. Fitted SRAM density remains unresolved."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-BUNDLE-white",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [
+        "ezpass3"
+      ],
+      "association_scope": "Maker Deluxe plus EZPASS3 bundle context. Five colors and grouped views do not establish five different Deluxe PCBs; EZPass Bundle Edition label alone has no numeral 3."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-BUNDLE-navy",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [
+        "ezpass3"
+      ],
+      "association_scope": "Maker Deluxe plus EZPASS3 bundle context. Five colors and grouped views do not establish five different Deluxe PCBs; EZPass Bundle Edition label alone has no numeral 3."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-BUNDLE-pink",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [
+        "ezpass3"
+      ],
+      "association_scope": "Maker Deluxe plus EZPASS3 bundle context. Five colors and grouped views do not establish five different Deluxe PCBs; EZPass Bundle Edition label alone has no numeral 3."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-BUNDLE-iceblue",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [
+        "ezpass3"
+      ],
+      "association_scope": "Maker Deluxe plus EZPASS3 bundle context. Five colors and grouped views do not establish five different Deluxe PCBs; EZPass Bundle Edition label alone has no numeral 3."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-BUNDLE-black",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [
+        "ezpass3"
+      ],
+      "association_scope": "Maker Deluxe plus EZPASS3 bundle context. Five colors and grouped views do not establish five different Deluxe PCBs; EZPass Bundle Edition label alone has no numeral 3."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-BUNDLE-all",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [
+        "ezpass3"
+      ],
+      "association_scope": "Maker Deluxe plus EZPASS3 bundle context. Five colors and grouped views do not establish five different Deluxe PCBs; EZPass Bundle Edition label alone has no numeral 3."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-BUNDLE-all 2",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [
+        "ezpass3"
+      ],
+      "association_scope": "Maker Deluxe plus EZPASS3 bundle context. Five colors and grouped views do not establish five different Deluxe PCBs; EZPass Bundle Edition label alone has no numeral 3."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-BUNDLE-all 3",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [
+        "ezpass3"
+      ],
+      "association_scope": "Maker Deluxe plus EZPASS3 bundle context. Five colors and grouped views do not establish five different Deluxe PCBs; EZPass Bundle Edition label alone has no numeral 3."
+    },
+    {
+      "image_id": "LEG-IMG-I512-ORIGINAL-1",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [],
+      "association_scope": "Original 512 Mbit announcement image URL discovered; actual image remains unrecovered/uninspected. No local asset or part transcription."
+    },
+    {
+      "image_id": "LEG-IMG-I512-ORIGINAL-2",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [],
+      "association_scope": "Original 512 Mbit announcement image URL discovered; actual image remains unrecovered/uninspected. No local asset or part transcription."
+    },
+    {
+      "image_id": "LEG-IMG-POWERSTAR-ORIGINAL-1",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Original PowerStar article image URL discovered; actual image remains unrecovered/uninspected. Source lead only, no local asset or fitted-parts claim."
+    },
+    {
+      "image_id": "LEG-IMG-POWERSTAR-ORIGINAL-2",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Original PowerStar article image URL discovered; actual image remains unrecovered/uninspected. Source lead only, no local asset or fitted-parts claim."
+    },
+    {
+      "image_id": "LEG-IMG-BORDEN-DESK",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [
+        "ez-writer-original"
+      ],
+      "association_scope": "Early original-I maker/writer context; DESK/DESK2 visibly credit Borden. Enclosure view does not establish a universal BOM."
+    },
+    {
+      "image_id": "LEG-IMG-BORDEN-DESK2",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [
+        "ez-writer-original"
+      ],
+      "association_scope": "Early original-I maker/writer context; DESK/DESK2 visibly credit Borden. Enclosure view does not establish a universal BOM."
+    },
+    {
+      "image_id": "LEG-IMG-BORDEN-DESK3",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [
+        "ez-writer-original"
+      ],
+      "association_scope": "Early original-I maker/writer context; DESK/DESK2 visibly credit Borden. Enclosure view does not establish a universal BOM."
+    },
+    {
+      "image_id": "LEG-IMG-BORDEN-CLIENT",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [],
+      "association_scope": "Original I client GUI screenshot, not hardware photography or an actual transfer test."
+    },
+    {
+      "image_id": "LEG-IMG-BORDEN-CLIENT_ENG",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [],
+      "association_scope": "Original I client GUI screenshot, not hardware photography or an actual transfer test."
+    },
+    {
+      "image_id": "LEG-IMG-DSDB-1239",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [],
+      "association_scope": "III kit/reviewer writer context; source photographs do not provide a legible Writer3 type label. Retail cartridge context is not a newly tested workflow."
+    },
+    {
+      "image_id": "LEG-IMG-DSDB-1243",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [],
+      "association_scope": "III package artwork lists capacity options; not an actual specimen of every listed capacity."
+    },
+    {
+      "image_id": "LEG-IMG-DSDB-1242",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [
+        "ez-writer2"
+      ],
+      "association_scope": "Original reviewer calls its III-kit writer EZ Writer II; source-attributed context only, without a readable factory type identifier or universal Writer2/Writer3 board qualification."
+    },
+    {
+      "image_id": "LEG-IMG-III-MANUAL-WRITER",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [
+        "ez-writer2"
+      ],
+      "association_scope": "III manual intended-writer context; amber enclosure alone does not prove an independently type-labelled writer or Writer3."
+    },
+    {
+      "image_id": "LEG-IMG-II-MANUAL-WRITER",
+      "model_ids": [
+        20100,
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Unified I/II manual driver context; physical writer type is not read from this purple-enclosure figure. No Writer3 inference."
+    },
+    {
+      "image_id": "LEG-IMG-III-MANUAL-INV",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [],
+      "association_scope": "III manager UI evidence for a root-level .inv state; screenshot, not a hardware photograph or ROM artwork."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-PRODUCT-I",
+      "model_ids": [
+        20100
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-PRODUCT-II",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-OFFICIAL-PRODUCT-III",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [],
+      "association_scope": "Parent-product/source-context association only; no extra variant or fitted-part claim."
+    },
+    {
+      "image_id": "LEG-IMG-DELUXE-DSDB-01",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Deluxe review-unit context. BC pair is one sample; DSDatabase views are closed exteriors/client/loader screens. Fitted SRAM density remains unresolved."
+    },
+    {
+      "image_id": "LEG-IMG-DELUXE-DSDB-04",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Deluxe review-unit context. BC pair is one sample; DSDatabase views are closed exteriors/client/loader screens. Fitted SRAM density remains unresolved."
+    },
+    {
+      "image_id": "LEG-IMG-DELUXE-DSDB-05",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Deluxe review-unit context. BC pair is one sample; DSDatabase views are closed exteriors/client/loader screens. Fitted SRAM density remains unresolved."
+    },
+    {
+      "image_id": "LEG-IMG-DELUXE-DSDB-06",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Deluxe review-unit context. BC pair is one sample; DSDatabase views are closed exteriors/client/loader screens. Fitted SRAM density remains unresolved."
+    },
+    {
+      "image_id": "LEG-IMG-DELUXE-DSDB-07",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Deluxe review-unit context. BC pair is one sample; DSDatabase views are closed exteriors/client/loader screens. Fitted SRAM density remains unresolved."
+    },
+    {
+      "image_id": "LEG-IMG-OPIUM-WRITER",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [
+        "ez-writer3"
+      ],
+      "association_scope": "III-era writer-family source context only on the Writer3 reference page; the photograph does not identify the pictured unit as Writer3. No shell-color, board, firmware or interchangeability qualification."
+    },
+    {
+      "image_id": "LEG-IMG-IV-MICROSD-2015-01",
+      "model_ids": [
+        20400
+      ],
+      "accessory_ids": [],
+      "association_scope": "Maker-labelled native-MicroSD IV exterior and packaging only; no component, writer or other IV-family revision qualification."
+    },
+    {
+      "image_id": "LEG-IMG-IV-MICROSD-2015-02",
+      "model_ids": [
+        20400
+      ],
+      "accessory_ids": [],
+      "association_scope": "Maker-labelled native-MicroSD IV exterior and packaging only; no component, writer or other IV-family revision qualification."
+    },
+    {
+      "image_id": "LEG-IMG-IV-MICROSD-2015-03",
+      "model_ids": [
+        20400
+      ],
+      "accessory_ids": [],
+      "association_scope": "Maker-labelled native-MicroSD IV exterior and packaging only; no component, writer or other IV-family revision qualification."
+    },
+    {
+      "image_id": "LEG-IMG-IV-FAST2015-01",
+      "model_ids": [
+        20400
+      ],
+      "accessory_ids": [],
+      "association_scope": "One identified native-microSD IV review sample; comparison panels include a separate green miniSD unit. No automatic batch/component qualification."
+    },
+    {
+      "image_id": "LEG-IMG-IV-FAST2015-02",
+      "model_ids": [
+        20400
+      ],
+      "accessory_ids": [],
+      "association_scope": "One identified native-microSD IV review sample; comparison panels include a separate green miniSD unit. No automatic batch/component qualification."
+    },
+    {
+      "image_id": "LEG-IMG-IV-FAST2015-03",
+      "model_ids": [
+        20400
+      ],
+      "accessory_ids": [],
+      "association_scope": "One identified native-microSD IV review sample; comparison panels include a separate green miniSD unit. No automatic batch/component qualification."
+    },
+    {
+      "image_id": "LEG-IMG-IV-FAST2015-04",
+      "model_ids": [
+        20400
+      ],
+      "accessory_ids": [],
+      "association_scope": "One identified native-microSD IV review sample; comparison panels include a separate green miniSD unit. No automatic batch/component qualification."
+    }
+  ]
+}

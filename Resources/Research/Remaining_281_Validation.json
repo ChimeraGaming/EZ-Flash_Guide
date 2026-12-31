@@ -1,0 +1,1852 @@
+{
+  "generated_at_utc": "2026-12-31T01:51:56+00:00",
+  "status": "passed",
+  "research_status": "Active; specific component, capacity, repair and exact Writer3 evidence remains unresolved.",
+  "pass_started_at_utc": "2026-12-31T01:00:23.048348+00:00",
+  "scope": "All 281 generic comparison cells at the frozen December 31 checkpoint, fresh exact Writer3-photo avenues, and the stated selected local rendering checks.",
+  "comparison_cells": {
+    "catalog_entries": 70,
+    "display_cells": 2520,
+    "assessed_baseline_generic_cells": 281,
+    "source_qualified_replacements_this_pass": 93,
+    "remaining_generic_cells": 188,
+    "remaining_evidence_groups": {
+      "fitted_or_matched_hardware": 150,
+      "unit_specific_repair": 18,
+      "capacity": 6,
+      "specific_documentary_gaps": 13,
+      "current_production_status": 1
+    },
+    "other_existing_display_changes": 1,
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 534,
+      "generic_unknown_cells": 188,
+      "accessory_generic_unknown_cells": 0
+    },
+    "all_remaining_generic_cells_have_specific_proof_needs": true,
+    "meaning": "Displayed cells, not independent missing or resolved facts. Replacements include partial documentary context with explicit remaining limits."
+  },
+  "evidence": {
+    "claim_counts": {
+      "legacy": 316,
+      "modern": 191,
+      "ds_gb": 189,
+      "community_and_visuals": 76,
+      "torii": 19
+    },
+    "total_claims": 791,
+    "source_image_counts": {
+      "legacy_images": 68,
+      "modern_images": 47,
+      "ds_gb_images": 87,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "total_source_image_records": 221,
+    "consolidated_image_records": 259,
+    "new_source_image_records": 3,
+    "new_image_scope": "Maker-labelled 2015 native-MicroSD IV exterior/packaging; credited source links with no new reuse grant or canonical source JPEG.",
+    "package_documentation_observations": {
+      "legacy_packages": 32,
+      "modern_packages": 29,
+      "ds_gb_packages": 38
+    },
+    "total_package_documentation_observations": 99,
+    "package_count_scope": "Three manufacturer/history/documentation ledgers; observations, not unique releases. Separate DSSMM and Junior-community ledgers are outside this count.",
+    "exact_writer3_photograph": "Not established. Newly inspected generic kits do not show a readable writer-type label; case color, drivers and bundled cartridge do not establish Writer3.",
+    "canonical_photo_assets_byte_unchanged": 114,
+    "local_source_reference_copies": 7
+  },
+  "validation": {
+    "hardware": {
+      "generated_at_utc": "2026-12-31T01:44:04+00:00",
+      "scope": "Catalog inputs, canonical-summary preservation, generated relationships/paths, recorded source/grant metadata, local original identities and navigation thumbnails. No network, source-authenticity or hardware test.",
+      "status": "passed",
+      "passed": true,
+      "source_inputs_passed": true,
+      "generated_outputs_checked": true,
+      "counts": {
+        "family_inputs": {
+          "legacy": {
+            "models": 8,
+            "variants": 22,
+            "accessories": 3,
+            "timeline_events": 8
+          },
+          "modern": {
+            "models": 4,
+            "variants": 2,
+            "accessories": 3,
+            "timeline_events": 5
+          },
+          "ds_gb": {
+            "models": 6,
+            "variants": 18,
+            "accessories": 3,
+            "timeline_events": 4
+          },
+          "additional": {
+            "models": 1,
+            "variants": 0,
+            "accessories": 0,
+            "timeline_events": 0
+          }
+        },
+        "parent_products": 19,
+        "parent_accessories": 1,
+        "typed_entries": 42,
+        "typed_classes": {
+          "hardware_revision": 12,
+          "capacity_variant": 12,
+          "marketed_variant": 9,
+          "pcb_revision": 5,
+          "component_variant": 4
+        },
+        "additional_accessories": 9,
+        "source_image_records": 221,
+        "local_original_records": 38,
+        "package_acquisition_observations": 99,
+        "runtime_image_records_including_aliases": 51,
+        "runtime_json_bytes": 811350,
+        "hardware_markdown_files": 82,
+        "hardware_numeric_anchors": 456,
+        "consolidated_image_records": 259,
+        "timeline_entries": 36,
+        "generated_parent_accessories": 1
+      },
+      "filter_metadata_matrix": {
+        "native": {
+          "gb": [
+            21000
+          ],
+          "gba": [
+            20100,
+            20200,
+            20300,
+            20400,
+            22000,
+            22200,
+            20500,
+            20600,
+            20700,
+            20800,
+            20900,
+            21200
+          ],
+          "gbc": [
+            21000
+          ],
+          "n3ds": [
+            22300
+          ],
+          "nds": [
+            22100,
+            21100,
+            21300,
+            21400,
+            21500
+          ],
+          "ndsi": []
+        },
+        "host": {
+          "gb": [
+            {
+              "model_id": 21000,
+              "relations": [
+                "native"
+              ]
+            }
+          ],
+          "gba": [
+            {
+              "model_id": 20100,
+              "relations": [
+                "native"
+              ]
+            },
+            {
+              "model_id": 20200,
+              "relations": [
+                "native"
+              ]
+            },
+            {
+              "model_id": 20300,
+              "relations": [
+                "native"
+              ]
+            },
+            {
+              "model_id": 20400,
+              "relations": [
+                "native"
+              ]
+            },
+            {
+              "model_id": 20500,
+              "relations": [
+                "native"
+              ]
+            },
+            {
+              "model_id": 20600,
+              "relations": [
+                "native"
+              ]
+            },
+            {
+              "model_id": 20700,
+              "relations": [
+                "native"
+              ]
+            },
+            {
+              "model_id": 20800,
+              "relations": [
+                "native"
+              ]
+            },
+            {
+              "model_id": 20900,
+              "relations": [
+                "native"
+              ]
+            },
+            {
+              "model_id": 21000,
+              "relations": [
+                "backward"
+              ]
+            },
+            {
+              "model_id": 21200,
+              "relations": [
+                "conditional"
+              ]
+            }
+          ],
+          "gbc": [
+            {
+              "model_id": 21000,
+              "relations": [
+                "native"
+              ]
+            }
+          ],
+          "n3ds": [
+            {
+              "model_id": 21100,
+              "relations": [
+                "conditional"
+              ]
+            },
+            {
+              "model_id": 21500,
+              "relations": [
+                "conditional"
+              ]
+            },
+            {
+              "model_id": 22300,
+              "relations": [
+                "conditional"
+              ]
+            }
+          ],
+          "nds": [
+            {
+              "model_id": 20100,
+              "relations": [
+                "slot2"
+              ]
+            },
+            {
+              "model_id": 20200,
+              "relations": [
+                "slot2"
+              ]
+            },
+            {
+              "model_id": 20300,
+              "relations": [
+                "slot2"
+              ]
+            },
+            {
+              "model_id": 20400,
+              "relations": [
+                "slot2"
+              ]
+            },
+            {
+              "model_id": 22000,
+              "relations": [
+                "slot2"
+              ]
+            },
+            {
+              "model_id": 22100,
+              "relations": [
+                "conditional"
+              ]
+            },
+            {
+              "model_id": 22200,
+              "relations": [
+                "slot2"
+              ]
+            },
+            {
+              "model_id": 20500,
+              "relations": [
+                "slot2"
+              ]
+            },
+            {
+              "model_id": 20600,
+              "relations": [
+                "slot2"
+              ]
+            },
+            {
+              "model_id": 20700,
+              "relations": [
+                "slot2"
+              ]
+            },
+            {
+              "model_id": 20800,
+              "relations": [
+                "slot2"
+              ]
+            },
+            {
+              "model_id": 20900,
+              "relations": [
+                "slot2"
+              ]
+            },
+            {
+              "model_id": 21100,
+              "relations": [
+                "native"
+              ]
+            },
+            {
+              "model_id": 21200,
+              "relations": [
+                "slot2"
+              ]
+            },
+            {
+              "model_id": 21300,
+              "relations": [
+                "native"
+              ]
+            },
+            {
+              "model_id": 21400,
+              "relations": [
+                "native"
+              ]
+            },
+            {
+              "model_id": 21500,
+              "relations": [
+                "native"
+              ]
+            }
+          ],
+          "ndsi": [
+            {
+              "model_id": 21100,
+              "relations": [
+                "conditional"
+              ]
+            },
+            {
+              "model_id": 21500,
+              "relations": [
+                "conditional"
+              ]
+            }
+          ]
+        }
+      },
+      "source_checks": {
+        "explicit_local_fragments": 131,
+        "external_references_syntax_only": 2349,
+        "local_references": 64,
+        "local_json_named_locators": 1
+      },
+      "asset_checks": {
+        "pillow_decoded_unique_assets": 114,
+        "header_checked_unique_assets": 114
+      },
+      "pillow_decoder_available": true,
+      "thumbnail_byte_budget": 524288,
+      "unassigned_source_or_context_image_ids": [
+        "LEG-IMG-GBASP-19",
+        "image_de_original_1",
+        "image_de_original_2",
+        "image_de_original_3",
+        "DSGB-IMG-085",
+        "DSGB-IMG-086",
+        "DSGB-IMG-087",
+        "COMM-IMG-SATORU-BUILD",
+        "COMM-IMG-SATORU-FOLDER",
+        "COMM-IMG-SATORU-PATCH",
+        "COMM-IMG-SATORU-SAVES",
+        "COMM-IMG-SATORU-DISPLAY",
+        "COMM-IMG-SATORU-DESIGNS",
+        "COMM-IMG-SATORU-LANGUAGES",
+        "REF-001",
+        "CATIMG-DSGB-EZPASS2-OWNER"
+      ],
+      "errors": [],
+      "warnings": [],
+      "input_and_asset_fingerprints": {
+        "Resources/Data/legacy.json": {
+          "bytes": 38990,
+          "sha256": "ce96c87c31d3770279ba0765570151b907691ee2b909202734a1098422670fed"
+        },
+        "Resources/Data/legacy_firmware.json": {
+          "bytes": 12821,
+          "sha256": "465d04e241e328a26309a34063f2c19fc760aaa2d67b26d0538b89f475c1aaf1"
+        },
+        "Resources/Data/Catalog/legacy.json": {
+          "bytes": 256803,
+          "sha256": "a568a15728b29b365fd34feb2a623bff0292154e3d8ec1809ef3352ba3cbe972"
+        },
+        "Resources/Data/modern.json": {
+          "bytes": 22648,
+          "sha256": "dd1c45cb5ae436f5311271e87cf338382b90f7734772bf343f6305583fdd6e3a"
+        },
+        "Resources/Data/modern_firmware.json": {
+          "bytes": 8914,
+          "sha256": "4ee762e67284af5db235aa2c232c7b36ec475db335e2a8ced677af767dcba493"
+        },
+        "Resources/Data/Catalog/modern.json": {
+          "bytes": 41203,
+          "sha256": "40d8ad7c1f9757084bf2bfc7d01680b83b3550b42b29f80cdd2acc5cf070478f"
+        },
+        "Resources/Data/ds_gb.json": {
+          "bytes": 36002,
+          "sha256": "38f42991195b0f5bceffc4bacf42ff9eaeb6ce76080915314552cecb077d1bbb"
+        },
+        "Resources/Data/ds_gb_firmware.json": {
+          "bytes": 32462,
+          "sha256": "d3b7fb865065ea22407033b476da839af22222f0fbd38decf0f5bc69853ee1cb"
+        },
+        "Resources/Data/Catalog/ds_gb.json": {
+          "bytes": 148555,
+          "sha256": "813d0660b14a4ae62106001c4cc27d940b88d9b2595383f34f7b57663ba94cc3"
+        },
+        "Resources/Data/additional.json": {
+          "bytes": 3506,
+          "sha256": "24c7fe5bdd05439dd5024129a8b7d7a76b06425a74007bc62cdfe814cebb649e"
+        },
+        "Resources/Data/additional_firmware.json": {
+          "bytes": 1366,
+          "sha256": "62bcdc823d15e74e0e4348b58976003465c7ebd38cda600eae799990fb714ab1"
+        },
+        "Resources/Data/Catalog/additional.json": {
+          "bytes": 2736,
+          "sha256": "2f24c2267609844cd47eba1f3a650591d7b78036a00f1f1dd8aff3d9ff92d1d8"
+        },
+        "Resources/Research/Claims/legacy_images.json": {
+          "bytes": 133838,
+          "sha256": "5f67d3bb4cd47412bdd6357923310c511c06aa769831b2745467d6805a2d3cb9"
+        },
+        "Resources/Research/Claims/modern_images.json": {
+          "bytes": 67475,
+          "sha256": "cd9e5a5cbe67e4a93da1f389ca6e838a37647a623253fc34ab0cef0aa1b194f7"
+        },
+        "Resources/Research/Claims/ds_gb_images.json": {
+          "bytes": 155995,
+          "sha256": "c7e9fb71c4d888a304ed617289857ce29d4854d4dfdbcf01d2ef1b30ca012bd4"
+        },
+        "Resources/Research/Claims/redux_image_candidates.json": {
+          "bytes": 18948,
+          "sha256": "d08c8810cbf36fcfbf6be3d57936b866da1664b124d817b57b9610736e063702"
+        },
+        "Resources/Research/Claims/community_images.json": {
+          "bytes": 14938,
+          "sha256": "aa75c2530131aac89aa1871322a9ee7e2e9b13808f1b78846e03532835434d8b"
+        },
+        "Resources/Research/Claims/legacy_packages.json": {
+          "bytes": 244169,
+          "sha256": "3cecd32835e41bc2043ce31979cd0618443597735f01410b10c9de1597136c4f"
+        },
+        "Resources/Research/Claims/modern_packages.json": {
+          "bytes": 124944,
+          "sha256": "6bea1a8050c2cd2f2ec135840c5c53440eaeb7d0848e69cf4edbdb1803421450"
+        },
+        "Resources/Research/Claims/ds_gb_packages.json": {
+          "bytes": 71416,
+          "sha256": "2bdd22702698c3e89c4645d860b8c513fb06ccb842112ffe30490cba9dd4adc5"
+        },
+        "Resources/Images/manifest.json": {
+          "bytes": 26083,
+          "sha256": "13d20e3ba54a8de9d436c4375ba97c252af8a388d34c601599f4d9ed79b2d7c8"
+        },
+        "Resources/Images/catalog_additions.json": {
+          "bytes": 15911,
+          "sha256": "57c29e1d23b94793865abd14fe10fec19e1f9419cda54be6da3cde3fae1c9743"
+        },
+        "Resources/Images/catalog_all_product_additions.json": {
+          "bytes": 9018,
+          "sha256": "ad9138b84bfd44c768b33bc5a64c764ee1c9b82048f4f61f12d8e9550aef052c"
+        },
+        "Resources/Images/catalog_ds_gb_additions.json": {
+          "bytes": 3127,
+          "sha256": "ad212f809736626025b689ca68c1526f4d920a188f2e912e7039c480cf84233a"
+        },
+        "Resources/Images/catalog_historical_additions.json": {
+          "bytes": 1983,
+          "sha256": "c1bd6c0d1137b8264ebaed3f19c243d1c54c87facf9f6f821dce2838be7dd4d1"
+        },
+        "Models/GBA/2002_EZ-Flash_I.md": {
+          "bytes": 40234,
+          "sha256": "5e565b74b88e2dd655b33660b615539f529fd6e4d4cfa51cd5b807fb4c3d7366"
+        },
+        "Models/GBA/2003_EZ-Flash_II.md": {
+          "bytes": 38782,
+          "sha256": "8515aee1598c4cf6f1d3db9ab21ef3038662f51fd42aad2dc48688af28427d12"
+        },
+        "Models/GBA/2005_EZ-Flash_III.md": {
+          "bytes": 35182,
+          "sha256": "d4994e347316ccfb805e1fe31ebc5377950c12ea8397aa757382f1a54413f1b2"
+        },
+        "Models/GBA/2005_EZ-Flash_IV.md": {
+          "bytes": 30920,
+          "sha256": "26a66f4952cb9706abbae3b3f89233797f7337ce0b9bf39fbef665ba262b4669"
+        },
+        "Models/GBA/2017_EZ-Flash_Reform.md": {
+          "bytes": 28284,
+          "sha256": "7cc717fca83bf66dab185874b7a7b1b097746f566092790fc8bab9d16ff56b72"
+        },
+        "Models/GBA/2006_EZ-Flash_IV_Lite.md": {
+          "bytes": 29226,
+          "sha256": "059eecf7256de2df0f79d3cdea4759594f0c8c00317dcf65ff0cba117dee1bf2"
+        },
+        "Models/GBA/2006_EZ-Flash_IV_Lite_Compact.md": {
+          "bytes": 27571,
+          "sha256": "99d20f8d93e0541ad225678f87245825910dfa552714987e067e3e03d4857986"
+        },
+        "Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md": {
+          "bytes": 31143,
+          "sha256": "19807ce46f93aee9e57a9e0b846f3999ec6d5c44e1ba63a7a530010e1a06d9b5"
+        },
+        "Models/GBA/2018_EZ-Flash_Omega.md": {
+          "bytes": 29995,
+          "sha256": "e8b97a8d4cc9f9bb2303788c215437bc231d50bdea13541aa2390015114d2da2"
+        },
+        "Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition.md": {
+          "bytes": 41851,
+          "sha256": "65329df5805678d35b6b4bb260cd1c257f87bfe2ea4031c690310907489660c9"
+        },
+        "Models/GBA/2025_EZ-Flash_Air.md": {
+          "bytes": 40018,
+          "sha256": "e14510bf307113d181dc2d63da9baa5536309b7b3340108464976c603e9704ba"
+        },
+        "Models/GBA/2026_EZ-Flash_Omega_Definitive_Edition_B.md": {
+          "bytes": 44877,
+          "sha256": "dbd156492068170c311ef56c5893bae40a5364c50a8eaf0c1775dd404a728205"
+        },
+        "Models/GB/2019_EZ-Flash_Junior.md": {
+          "bytes": 56052,
+          "sha256": "aaa54a624388ed76aff0b0a6b663e5de3deb6194795beb80838fff0b7a8add69"
+        },
+        "Models/All_DS/2023_EZ-Flash_Parallel.md": {
+          "bytes": 32081,
+          "sha256": "106ee8bec3026a522d9865e9e8d13e89ef4365efd8029d2bb9bf25c5cf615fa1"
+        },
+        "Models/GBA_NDS/2007_EZ-Flash_3in1.md": {
+          "bytes": 33227,
+          "sha256": "a71e8c93b658c8e4baef710d728dda1e8150f9050a667481ee8eda78c300ebc8"
+        },
+        "Models/GBA_NDS/2006_EZ-Flash_V.md": {
+          "bytes": 41325,
+          "sha256": "a434a9261d00f9fa3d6e72eede67ad3ea07ed2103190352d7f82e64adde134d6"
+        },
+        "Models/GBA_NDS/2008_EZ-Flash_V_Plus.md": {
+          "bytes": 31621,
+          "sha256": "bcc3cdddc35d3e593be3270bda0143382e526b7f2bc2c4ed1d11f36e8174ddfc"
+        },
+        "Models/GBA_NDS/2009_EZ-Flash_Vi.md": {
+          "bytes": 42052,
+          "sha256": "a16a976b4d0509c653bb2c12b19ebb6ab3f51fff97bda25211f560fdec7bc585"
+        },
+        "Models/3DS/2016_EZ-Flash_Redux.md": {
+          "bytes": 21365,
+          "sha256": "ce7545e3b859f28249b5e2f92302f68faf27a46b872b97cf530880913af54a0e"
+        },
+        "Assets/Reference/family.webp": {
+          "bytes": 346246,
+          "sha256": "91ee54e1b8eb9523702c8f1bcdc672cfea3609b436cc50a1c0bc328329d52818"
+        },
+        "Assets/Reference/i-white.webp": {
+          "bytes": 296722,
+          "sha256": "768ed29926c3670986731979aea4b5c89623d8e1f588df4bfbe8d421701ba916"
+        },
+        "Assets/Reference/i-pcb.webp": {
+          "bytes": 404734,
+          "sha256": "8ebe9764312abb2d80bfde8ba1e33340387a117ed986cbbed99679117befa87e"
+        },
+        "Assets/Reference/i-transparent.webp": {
+          "bytes": 341384,
+          "sha256": "7a94a5c014b995db0f97107ff6def0a0f7c32f8de0d90fbea8b9464c4cc41e41"
+        },
+        "Assets/Reference/ii.webp": {
+          "bytes": 404340,
+          "sha256": "0342e03513b07bf2b350334eb0355dbabec12007c69e7637d34270560b05e41d"
+        },
+        "Assets/Reference/ii-powerstar.webp": {
+          "bytes": 564688,
+          "sha256": "6367692cccb1ab5c24047eddd39190f28b53bf58034b7698b10a413dc28c8fff"
+        },
+        "Assets/Reference/iii.webp": {
+          "bytes": 345778,
+          "sha256": "7a357932d8562124843139bffe78284db3501648740e765b09def7576fbeeb3f"
+        },
+        "Assets/Reference/iv-family.webp": {
+          "bytes": 256406,
+          "sha256": "6164fff83e9968cd2bd2445d74a33e2b10068139e54541adb47837d4fc95c42f"
+        },
+        "Assets/Reference/iv-and-lite.webp": {
+          "bytes": 160944,
+          "sha256": "ced5465539ebc365817980838c898a489d5be2528246fff84a94905fd7234d16"
+        },
+        "Assets/Reference/iv-compact.webp": {
+          "bytes": 161356,
+          "sha256": "fb8eb2915b008735fb5ef533e6872c0860d794776b98000ceb192f912f79e678"
+        },
+        "Assets/Reference/iv-deluxe.webp": {
+          "bytes": 208318,
+          "sha256": "5a1b92a927f8d3ac2f5d02d5972985423a0e9d97ceb19c3c0c98949a16915d82"
+        },
+        "Assets/Reference/omega-de-boards.jpg": {
+          "bytes": 491730,
+          "sha256": "4cbd308d46469912aa24587643a2354ccebd5ef5717eafb205bae7fc109dbf93"
+        },
+        "Assets/Reference/de-switch.webp": {
+          "bytes": 446254,
+          "sha256": "117fa7e23e92497073327d6b5f76e999b0dfeae3de0356c3711d92d7c7214916"
+        },
+        "Assets/Reference/v-family.webp": {
+          "bytes": 433110,
+          "sha256": "5d2c58d5695c3ece6f957db7c7b48452f8f6cd12033f4b3633aa9fad7528d483"
+        },
+        "Assets/Reference/v-exterior.webp": {
+          "bytes": 247960,
+          "sha256": "5ec6bcc36ec4fd83aa7fdf69c7a9dbc27d39b22588618ecc43c14f73da28c4a3"
+        },
+        "Assets/Reference/3in1-package.webp": {
+          "bytes": 394290,
+          "sha256": "0847be3208c25fcf4219b29ff1345fdd3342589947eac7f8fb8f8b55133892cd"
+        },
+        "Assets/Reference/parallel-exterior.webp": {
+          "bytes": 485820,
+          "sha256": "e043739c55ee2b3791b3147b5dcd5470049274d7f4830665602248513bdc53d2"
+        },
+        "Assets/Reference/junior-exterior.webp": {
+          "bytes": 21640,
+          "sha256": "74ca6c0fe12e53cf084aaf75653da33b9b61ce14e4cf6b421962db052199d41a"
+        },
+        "Assets/Reference/i-blue-marking.webp": {
+          "bytes": 323210,
+          "sha256": "d9e1c694399843d7e9bbe54cb9293bb52288408e4771f26f8f683680c1c5919c"
+        },
+        "Assets/Reference/i-writer-comparison.webp": {
+          "bytes": 345350,
+          "sha256": "d3219d6d3ed079a6edb7bf51c3d659b0bc94d07510625e5ae1e6c17f37725d7b"
+        },
+        "Assets/Hardware/ez-flash-omega/original/image32.webp": {
+          "bytes": 242992,
+          "sha256": "121ffbd4e8c39c64325ff72de3fec2fde023856139b9a101e024cce8746b9a8d"
+        },
+        "Assets/Hardware/ez-flash-omega-de/original/image38.webp": {
+          "bytes": 216760,
+          "sha256": "98daa254c79bef203328e8438f154ad16ae5931a493fd966077d0c19d41e0398"
+        },
+        "Assets/Hardware/ez-flash-air/original/image1.webp": {
+          "bytes": 141662,
+          "sha256": "a668f12aece3cff85e40e73f38a87e7c1d55470bf851c18ba13551a9aa999f3e"
+        },
+        "Assets/Hardware/ez-flash-reform/original/image30.webp": {
+          "bytes": 274058,
+          "sha256": "e01f336d3b6b8a34efe3ca7e314597bcc9a381ef88d3a930f29df6f0346a0680"
+        },
+        "Assets/Hardware/ez-flash-omega/original/image34.webp": {
+          "bytes": 185518,
+          "sha256": "763c99ed2c6a257042db92b18fc6dfe2b01af74fe7fb8c616ea0efd28063fd5c"
+        },
+        "Assets/Hardware/ez-flash-omega/original/image35.webp": {
+          "bytes": 297120,
+          "sha256": "31d39dd48f4ad055f3240287d39b1fdda4d150f15317b2baffd6afffc5f1d0cc"
+        },
+        "Assets/Hardware/ez-flash-omega-de/original/image1.webp": {
+          "bytes": 936848,
+          "sha256": "9b7aba0c06bc73292bf6f217f71a2d3a4c14d8a43f9d5078bff57060672b0fbe"
+        },
+        "Assets/Hardware/ez-flash-omega/original/image2.webp": {
+          "bytes": 188150,
+          "sha256": "5004a2299273b73c4ba2b6c1f3ab828a753d2c4b114f93873b88c2a49a452bcb"
+        },
+        "Assets/Hardware/ez-flash-omega/original/image4.webp": {
+          "bytes": 196222,
+          "sha256": "3e36e6db21c96c6564ee194583135f29ab99c2c3e44434f1b5462a6f1b433def"
+        },
+        "Assets/Hardware/ez-flash-omega/original/image5.webp": {
+          "bytes": 186536,
+          "sha256": "cfebc52d3bc9cdac849dd8612ea8d9212b3453711a0d89ad6172b2496bcb1eee"
+        },
+        "Assets/Hardware/ez-flash-air/original/image3.webp": {
+          "bytes": 55784,
+          "sha256": "b6f293550afca52b5fc882b324d7bc5570e6c4b52d3b4f6b46cd57c73765f951"
+        },
+        "Assets/Hardware/ez-flash-omega-de-b/original/EZFlash_Omega_DE_B.png": {
+          "bytes": 248929,
+          "sha256": "f74a00216dcf9d226afe5fa0599d3e9778043bbbcd1180cc2d78bb4e81d4f1cf"
+        },
+        "Assets/Hardware/ez-flash-v-plus/original/gbasp-family-collection.webp": {
+          "bytes": 389790,
+          "sha256": "aaea3a9d6d5e62d14796cebce07533e9828a74ec31bf93d40ba391f1a027a809"
+        },
+        "Assets/Hardware/reference/original/gbasp-ezpass2-owner.webp": {
+          "bytes": 307792,
+          "sha256": "b5191bf1153fb373011cd3946c9d525564b558aa18d22be13362d61765690f02"
+        },
+        "Assets/Hardware/ez-writer-family/original/iii-8gb-kit.webp": {
+          "bytes": 206296,
+          "sha256": "32b60655a05c31497185d646c9e3ca2897177f92e96d2ca042defb91e46415b4"
+        },
+        "Assets/Hardware/ezpass/original/cartridge-context.webp": {
+          "bytes": 195838,
+          "sha256": "55d748198983dc4c6a043983c9af9e2aab7b24663abcd1b2a046eca41f994c95"
+        },
+        "Assets/Hardware/ezpass3/original/cartridge-context.webp": {
+          "bytes": 289230,
+          "sha256": "413da6436b79a9f291e9a57683bf68170b04a07519d2967a008eb6cd01b85b8c"
+        },
+        "Assets/Hardware/redux/original/3ds-cartridge-comparison.webp": {
+          "bytes": 545230,
+          "sha256": "768e2e0060e96f9b10b73effdbcc9b008ba1abc169052bcb34c9981084a26add"
+        },
+        "Resources/Data/hardware.json": {
+          "bytes": 1446601,
+          "sha256": "9e084301448a90620757d7c6752ac301421801088475067760b361aa8b36ecac"
+        },
+        "Hardware/Revisions/ez-flash-i-classic.md": {
+          "bytes": 8845,
+          "sha256": "5b5962700c7cdc2b4ac7bad78521a3f609f267d2ec050995be7e8027c2207ca4"
+        },
+        "Hardware/Revisions/ez-flash-i-transparent.md": {
+          "bytes": 9150,
+          "sha256": "489a6a021c1d0e67bddb2f374a3caef58f8253bea663b6048fb88ce0560e361f"
+        },
+        "Hardware/Revisions/ez-flash-i-128-mbit.md": {
+          "bytes": 8378,
+          "sha256": "a27052e1b9cd95c0a5237abb67c6578044803416f324f99c6eddb050e9f86590"
+        },
+        "Hardware/Revisions/ez-flash-i-256-mbit.md": {
+          "bytes": 8155,
+          "sha256": "e78aea8aa0b0238d337dba0e97e6a76a0b315b14f37e19409bd4444d9bdf5c2b"
+        },
+        "Hardware/Revisions/ez-flash-i-512-mbit.md": {
+          "bytes": 8749,
+          "sha256": "29aa2cab7e63bdd44515b074ced0b21747cd2658cde987c5cf720be06d1916a7"
+        },
+        "Hardware/Revisions/ez-flash-ii-original.md": {
+          "bytes": 10433,
+          "sha256": "1af79b717abb6a67484dd9a780b1bbe1484f559ceffaeecf165a8ff827f5c676"
+        },
+        "Hardware/Revisions/ez-flash-ii-powerstar.md": {
+          "bytes": 12647,
+          "sha256": "c570b647e626d6352cce3a1ffcb9b3aa8d37c8b9acadc6e13e25320d3db8c665"
+        },
+        "Hardware/Revisions/ez-flash-ii-powerstar-first.md": {
+          "bytes": 10418,
+          "sha256": "b436b3bde096c829e48b2e3e0eac812b1f9dd5046cfae8c8c6e7b90c6abfdb62"
+        },
+        "Hardware/Revisions/ez-flash-ii-powerstar-second.md": {
+          "bytes": 10410,
+          "sha256": "8f0d6864d106b307de8590d4721c874a158054ba0a57e1fd4a32c932edddd75c"
+        },
+        "Hardware/Revisions/ez-flash-ii-a12.md": {
+          "bytes": 8151,
+          "sha256": "4db0342a8d5b40014c62be63e5cbade9ce477c6eb57b661109d2fb305d346af2"
+        },
+        "Hardware/Revisions/ez-flash-ii-128-mbit.md": {
+          "bytes": 9326,
+          "sha256": "475c214d5caf0bfca68ef07d6fe3bcb6387aba6681619f155178c2d4294a6a5a"
+        },
+        "Hardware/Revisions/ez-flash-ii-256-mbit.md": {
+          "bytes": 9731,
+          "sha256": "af6903b682ee3fa53223b9ce9fe28d386b60630ef734832bfa253cab30c949d4"
+        },
+        "Hardware/Revisions/ez-flash-ii-512-mbit.md": {
+          "bytes": 10404,
+          "sha256": "930d7ab9a9cb914aa3ed76ac3c397b2b0094ea4645bd52b97d9e371314bca910"
+        },
+        "Hardware/Revisions/ez-flash-ii-1024-mbit.md": {
+          "bytes": 9656,
+          "sha256": "0a8d22a327ed9270a2f1c08a5b508a6ce22ce86318d032878ffb6500d5d53c79"
+        },
+        "Hardware/Revisions/ez-flash-iii-1-gbit.md": {
+          "bytes": 9162,
+          "sha256": "9019c2d4c24a7cb8610571e869d3d62180a6af53240ecaef10b8a8650a795513"
+        },
+        "Hardware/Revisions/ez-flash-iii-2-gbit.md": {
+          "bytes": 6502,
+          "sha256": "ea8b9eb60fd837087cf73adaa9efedaf17afef045ea36b3be30bcf18dfe302ec"
+        },
+        "Hardware/Revisions/ez-flash-iii-4-gbit.md": {
+          "bytes": 7554,
+          "sha256": "6d2d1a627dfb05cab3648048dd782a79a4437821018a8e854bfcbf0059b19ded"
+        },
+        "Hardware/Revisions/ez-flash-iii-8-gbit.md": {
+          "bytes": 8350,
+          "sha256": "3d2a28ee9be0ef6899d66be9103d12a4c0d14e8f2c9a1a8368711168bf8fe6ec"
+        },
+        "Hardware/Revisions/ez-flash-iii-ez395.md": {
+          "bytes": 7512,
+          "sha256": "e02acba8dcb46cf526075ccfa2b123c11abe23145828a7f800e5ebc3429eac09"
+        },
+        "Hardware/Revisions/ez-flash-iv-original-minisd.md": {
+          "bytes": 8230,
+          "sha256": "8920d4719669c3f1b7ecdc7a9a594d41a77b9410e294ffc029281b0ae165b1c6"
+        },
+        "Hardware/Revisions/ez-flash-iv-fullsize-microsd.md": {
+          "bytes": 8329,
+          "sha256": "2a321689a3ef1466433bbb89ffd866c107b6d9b14ca04beee66e068bfaad7625"
+        },
+        "Hardware/Revisions/ez-flash-iv-lite-deluxe-color-bundle.md": {
+          "bytes": 9179,
+          "sha256": "fffac45d30f4ea684e8a213ec29a164cd6db2f2f96cd8d107818852c67294cf6"
+        },
+        "Hardware/Revisions/omega-de-rev-a.md": {
+          "bytes": 11963,
+          "sha256": "bb164d2eed8e39d332554d72b2cd40dfdc3e1a1510f131aa5b03109dcd621459"
+        },
+        "Hardware/Revisions/omega-de-rev-b.md": {
+          "bytes": 10758,
+          "sha256": "12f739bf1c37e4fe97329607ce225a38b51b88bbe24652dba61861c91588b57c"
+        },
+        "Hardware/Revisions/3in1-original-c10.md": {
+          "bytes": 5578,
+          "sha256": "0ce9f9df47e3174253c280bda80c787b532b21c6e3b2f4c741459f22d68aec5b"
+        },
+        "Hardware/Revisions/3in1-new-c13.md": {
+          "bytes": 5556,
+          "sha256": "4a7c99a56ed5685d6ba0eb4b79c500f58b015e5e25d6db04e9c1ffc97f573714"
+        },
+        "Hardware/Revisions/3in1-plus.md": {
+          "bytes": 6234,
+          "sha256": "9af6768e84cc25048785a25dc071f73fbfb37e7e0c72fd63a4b50242de85784e"
+        },
+        "Hardware/Revisions/3in1-later-c11.md": {
+          "bytes": 5622,
+          "sha256": "23c6e51cbc27dcca7f410ef6e37d134283e4c0895766bf6c5392c8218a12238c"
+        },
+        "Hardware/Revisions/3in1-full-size-c5.md": {
+          "bytes": 5292,
+          "sha256": "0aef1ea41394252f79253941d787807d52a1fb15019f78aaaf6348613e6e1b0b"
+        },
+        "Hardware/Revisions/v-new-year-edition.md": {
+          "bytes": 6918,
+          "sha256": "274d4c9f9be016a1a4aa868171a7387b9197f14c16300768d612a05ba91362e7"
+        },
+        "Hardware/Revisions/vi-h705.md": {
+          "bytes": 5909,
+          "sha256": "5e74e58568b76d2346d0e5899937650e68064e1c78f4d8c8e503aba914154762"
+        },
+        "Hardware/Revisions/vi-h805.md": {
+          "bytes": 5909,
+          "sha256": "46bcca0b4662b813b5355d074e6ba61321208acbd2b496e80ddde54c69cce47e"
+        },
+        "Hardware/Revisions/junior-71gl064a08.md": {
+          "bytes": 8513,
+          "sha256": "5263933d87ee2b6238036280fed2457300ed01d8aaeefe74e09df4f4285dfa56"
+        },
+        "Hardware/Revisions/junior-71gl032a08.md": {
+          "bytes": 8607,
+          "sha256": "537429656fb9f6459941428da43956bc06c85b4d9f2afd05eeb272696ebf4488"
+        },
+        "Hardware/Revisions/junior-71pl032j80.md": {
+          "bytes": 7772,
+          "sha256": "abe533549237db96f3be17bb95db382199ceeb8310b308e5f882b03b5406a96b"
+        },
+        "Hardware/Revisions/junior-71gl032a40.md": {
+          "bytes": 8363,
+          "sha256": "e42f24fc904fa2433f58a786455e485439f068a768f52efaa614b9c2596992b6"
+        },
+        "Hardware/Revisions/v-plus-bundle.md": {
+          "bytes": 5675,
+          "sha256": "191a4c29046afadfa7be7389b9b39ff53144e5c425ee50a2ed7108ecb23ca043"
+        },
+        "Hardware/Revisions/v-plus-standard.md": {
+          "bytes": 5350,
+          "sha256": "642c0cb6111537d9678b09d8658c9b48e797c5b85475ed4d21409834014ec77e"
+        },
+        "Hardware/Revisions/v-plus-express.md": {
+          "bytes": 6277,
+          "sha256": "664170b4db71533e07701821e2ab99e7cb625bdaca3c6478837459bb7ea8a0bb"
+        },
+        "Hardware/Revisions/vi-standard.md": {
+          "bytes": 6079,
+          "sha256": "154bda1d666e5e77aa893ab4c85426f55dc39e75068434c8e1f2f20831c4bb75"
+        },
+        "Hardware/Revisions/vi-express.md": {
+          "bytes": 5711,
+          "sha256": "59b99ada8a9d4b8cd735bbeb76a2e927255e754ae3ceb1d72e7e0556d059cbec"
+        },
+        "Hardware/Revisions/v-bundle.md": {
+          "bytes": 5069,
+          "sha256": "cab8469539413ac137b16fb6e8199a90cc957be3845fb2d09e00dffcd734adb8"
+        },
+        "Resources/Data/Catalog/accessory_details.json": {
+          "bytes": 1873,
+          "sha256": "6793e7c7d599b3dd45f8ea6c39e7990704330ecb40c3d923cf36a2f1274e639a"
+        },
+        "Hardware/Accessories/ez-writer-original.md": {
+          "bytes": 15940,
+          "sha256": "61616516b78e5f45cde7827d79a592663fe50c198777718faca9adfb46a0f8e6"
+        },
+        "Hardware/Accessories/ez-writer2.md": {
+          "bytes": 12770,
+          "sha256": "9d8d07efd0fb6886062bb493a8589e6a2966997f84d3f6b92bc0d8453c6690f1"
+        },
+        "Hardware/Accessories/ez-writer3.md": {
+          "bytes": 11133,
+          "sha256": "b9ed266d4af7bf7b7bd08bdc4417a942cdbcc38d6ff4b5a672f4d9b4bd0aa853"
+        },
+        "Hardware/Accessories/omega-interchangeable-shells.md": {
+          "bytes": 6724,
+          "sha256": "3a047c9b87c5e90a2ddb26207bf52bc9e72cdac3a4dff2dce32d107cd8bf7848"
+        },
+        "Hardware/Accessories/omega-colored-shells.md": {
+          "bytes": 3656,
+          "sha256": "339778ef66c0ca2e0cdd9478d7422d0ba31a724ec2cb36b59ab81e01520b143f"
+        },
+        "Hardware/Accessories/air-optional-colored-shells.md": {
+          "bytes": 4372,
+          "sha256": "be944ac13e32274cdfe71e29b62a9aae1512e95b8d9e098bc289672f1a37b78c"
+        },
+        "Hardware/Accessories/ezpass.md": {
+          "bytes": 6410,
+          "sha256": "7446aab8ea5d00e2946c34d34ad2111c47804a710880bd97baf05c61ef296ee7"
+        },
+        "Hardware/Accessories/ezpass2.md": {
+          "bytes": 7629,
+          "sha256": "b22aa58d6dde3356c8ace8bea3d68c69eb4118f3c7cc46d41a24a90a251d1118"
+        },
+        "Hardware/Accessories/ezpass3.md": {
+          "bytes": 16227,
+          "sha256": "d039c4bef4e0f28de251b7674f67cad608cc130260f9d2ac4c7a88c3f30914e2"
+        },
+        "Assets/Hardware/ez-flash-i/thumbnails/ref-002-320.webp": {
+          "bytes": 17792,
+          "sha256": "596b3b1a63bdaf8a3fedbdbc99d48155f39744f68bdfef77b7328f147cc9cb4f"
+        },
+        "Assets/Hardware/ez-flash-i/thumbnails/ref-002-640.webp": {
+          "bytes": 63272,
+          "sha256": "25d42cce3d4298f032613c5bad5495b15d977853edeb129b29fd9aa88be09926"
+        },
+        "Assets/Hardware/ez-flash-i/thumbnails/ref-003-320.webp": {
+          "bytes": 24112,
+          "sha256": "4b942142fd3d94a1828041cc658b7ce1af574215b994a8000e54221ce972b34d"
+        },
+        "Assets/Hardware/ez-flash-i/thumbnails/ref-003-640.webp": {
+          "bytes": 99766,
+          "sha256": "660a147eb0898f396c7c2505e5e54e7fe6579b4a8ff48625c53b9322385f6ecb"
+        },
+        "Assets/Hardware/ez-flash-i/thumbnails/ref-020-320.webp": {
+          "bytes": 20394,
+          "sha256": "6b80649023622b99911219505088a20f384611bab59fa94505c581d7a3043c28"
+        },
+        "Assets/Hardware/ez-flash-i/thumbnails/ref-020-640.webp": {
+          "bytes": 75122,
+          "sha256": "02cf7dacbf146bacb478bba36934bf5300d0ce1f6d99edbe459c3e04041d6d88"
+        },
+        "Assets/Hardware/ez-flash-i/thumbnails/ref-019-320.webp": {
+          "bytes": 30408,
+          "sha256": "15ae2c28b6b520241dee5cfd06d4d3e4c315bd3d5e916d8ed4faff35ccb32e5c"
+        },
+        "Assets/Hardware/ez-flash-i/thumbnails/ref-019-640.webp": {
+          "bytes": 104556,
+          "sha256": "bda9540ef6a6aefe2aad59d0925d942396d096b687466c57e3c9629c74ad8bca"
+        },
+        "Assets/Hardware/ez-flash-i/thumbnails/ref-004-320.webp": {
+          "bytes": 20862,
+          "sha256": "6fb22a42676cbea15d57c82f18eb9d76e93e0f66c0d0fcac8b9e0cda4ad1f3d7"
+        },
+        "Assets/Hardware/ez-flash-i/thumbnails/ref-004-640.webp": {
+          "bytes": 73082,
+          "sha256": "42f40603ebabc070860f52e370084eacaaea82c035aaa43d07403004c3aa08e9"
+        },
+        "Assets/Hardware/ez-flash-ii/thumbnails/ref-005-320.webp": {
+          "bytes": 21252,
+          "sha256": "e011cb088f54ef8153845df5010609b26582aaea3f2ff2bc49f936537bb4d620"
+        },
+        "Assets/Hardware/ez-flash-ii/thumbnails/ref-005-640.webp": {
+          "bytes": 75222,
+          "sha256": "5743c06a85246cbb5f35b4006aecf598d2483bb440dc94355cf344e7780dee95"
+        },
+        "Assets/Hardware/ez-flash-ii/thumbnails/ref-006-320.webp": {
+          "bytes": 26926,
+          "sha256": "2e03730aa5d7253d7e50188f018a6f920e85faffed162ec74520d4ad766fa407"
+        },
+        "Assets/Hardware/ez-flash-ii/thumbnails/ref-006-640.webp": {
+          "bytes": 101612,
+          "sha256": "80d08446a9e736ea2fcf244918c75cc4ab7b6cdfef86dbd2ac302c704c2df12a"
+        },
+        "Assets/Hardware/ez-flash-iii/thumbnails/ref-007-320.webp": {
+          "bytes": 19316,
+          "sha256": "54ae372f5e3ac92f39614f05fc6ec2f3c5251af1a6e434259a88b523e99f012f"
+        },
+        "Assets/Hardware/ez-flash-iii/thumbnails/ref-007-640.webp": {
+          "bytes": 79724,
+          "sha256": "5e066b92d3efc8baae0c4a81e4c0a0cb6de3491a6e9e328e0650643fecc11ca9"
+        },
+        "Assets/Hardware/ez-flash-junior/thumbnails/ref-018-320.webp": {
+          "bytes": 7308,
+          "sha256": "f63c614f26f3e142ae62648cec6ddc4663333d78d238e1c5aeba01e534a12381"
+        },
+        "Assets/Hardware/ez-flash-junior/thumbnails/ref-018-640.webp": {
+          "bytes": 21334,
+          "sha256": "8b2d44dc1a298b236c6a2a8e6f2be729f102dbb6dd814e391776d2e191554c7a"
+        },
+        "Assets/Hardware/ez-flash-v/thumbnails/ref-015-320.webp": {
+          "bytes": 22576,
+          "sha256": "c4a5b7345a8e8b03e431a2588bd0beba776d88c1259c6a120038eef612c90485"
+        },
+        "Assets/Hardware/ez-flash-v/thumbnails/ref-015-640.webp": {
+          "bytes": 68672,
+          "sha256": "b175b631a312b5111cd294d9da5a6ed1ebb5c3154eecab7eaeb3a93b8f47439e"
+        },
+        "Assets/Hardware/ez-flash-v/thumbnails/ref-014-320.webp": {
+          "bytes": 32848,
+          "sha256": "c20fc551e219e1412b27b0bf84601795fb86e36f9b272cc61718654152ca4fbe"
+        },
+        "Assets/Hardware/ez-flash-v/thumbnails/ref-014-640.webp": {
+          "bytes": 110858,
+          "sha256": "2f4e68571ea3d176354afd68da7b11745aabb8334bfba2aab93b19435a809b92"
+        },
+        "Assets/Hardware/ez-flash-3in1/thumbnails/ref-016-320.webp": {
+          "bytes": 21656,
+          "sha256": "fad75db938a6769ca25c0079e29983fdaa38a5b7a86a1ce54575bdcc307a7da2"
+        },
+        "Assets/Hardware/ez-flash-3in1/thumbnails/ref-016-640.webp": {
+          "bytes": 92292,
+          "sha256": "08869c0068aae4fdd142cb4898e5d38041674e77fe6ba5b285e65d41a0cf3a44"
+        },
+        "Assets/Hardware/ez-flash-parallel/thumbnails/ref-017-320.webp": {
+          "bytes": 25934,
+          "sha256": "9a44f754bdb5506424bb62dae607c229882ae8df083e204b13fcaf1481b3bebf"
+        },
+        "Assets/Hardware/ez-flash-parallel/thumbnails/ref-017-640.webp": {
+          "bytes": 92462,
+          "sha256": "fdd587731e9a66bb05b9d2057d518c259924d7abf08fbf5133e7564734781d2e"
+        },
+        "Assets/Hardware/reference/thumbnails/ref-001-320.webp": {
+          "bytes": 16808,
+          "sha256": "71945bd807a2da0d58e07aa48ad1290c26b708bbdb59e9851c30e934b6f7cb15"
+        },
+        "Assets/Hardware/reference/thumbnails/ref-001-640.webp": {
+          "bytes": 69560,
+          "sha256": "a9690eefbeab724a832b6464b6cf1ea7e702708f97cf4ce7ba546cb86c64ab07"
+        },
+        "Assets/Hardware/ez-flash-iv/thumbnails/ref-008-320.webp": {
+          "bytes": 12940,
+          "sha256": "3a67221a280733b9e7233ef89cf44fd7dd459bc594f0ab1be68245a7469dbac0"
+        },
+        "Assets/Hardware/ez-flash-iv/thumbnails/ref-008-640.webp": {
+          "bytes": 46670,
+          "sha256": "f313108c3995521c922c580e90376e622c754964aaff6b5d04a1b327adfc92c6"
+        },
+        "Assets/Hardware/ez-flash-iv/thumbnails/ref-009-320.webp": {
+          "bytes": 13584,
+          "sha256": "641ee9edcaeee7347851a02153683255504f036072c706141591709ce74a83cb"
+        },
+        "Assets/Hardware/ez-flash-iv/thumbnails/ref-009-640.webp": {
+          "bytes": 42754,
+          "sha256": "0bd6d80c61f4978fde9358e579d3f4e542fbc0b4289f088bf976e26ef411c764"
+        },
+        "Assets/Hardware/ez-flash-iv-lite-compact/thumbnails/ref-010-320.webp": {
+          "bytes": 11972,
+          "sha256": "97d77ea2df0df8199f70e41ca3b5339961fb31164a3fec7eacbd554ce1a90bc9"
+        },
+        "Assets/Hardware/ez-flash-iv-lite-compact/thumbnails/ref-010-640.webp": {
+          "bytes": 35166,
+          "sha256": "4a508e7e24497612d521fa7fe20103c808ab105bfa6735fcd013506715898998"
+        },
+        "Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/ref-011-320.webp": {
+          "bytes": 15120,
+          "sha256": "5c8b795fed76913cd72be328684a322d0c085570601b90e30b8f53bfea092dbd"
+        },
+        "Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/ref-011-640.webp": {
+          "bytes": 51424,
+          "sha256": "c60755e90dbb23f65f077f87bd2c42a2129b6484da259969fe3dae095da28d35"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/ref-012-320.webp": {
+          "bytes": 34030,
+          "sha256": "28f3cd2081c2d2f088d184060b408af0d8e0eb442c24f1b3da020e091b5f17ac"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/ref-012-640.webp": {
+          "bytes": 128766,
+          "sha256": "6b8f39529784d441785f1b55365cf4d9db2eeb8eeb5f6b1630d9cde4e150d912"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/ref-013-320.webp": {
+          "bytes": 32972,
+          "sha256": "535fbb4627c70899c1fb254959a95662572ae02cdd79aab3a79c5529713d9de0"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/ref-013-640.webp": {
+          "bytes": 122970,
+          "sha256": "7de5e84de9ced1c579ed3a344ebcd462f75134a535e3c4d98fd61bad5ace2ddd"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/catimg-mod-001-320.webp": {
+          "bytes": 10776,
+          "sha256": "b046f6cd9428b437ffefc75ee4a6b4b7449f126d755389b61bf18a04881d0fde"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/catimg-mod-001-640.webp": {
+          "bytes": 39212,
+          "sha256": "aefe58f912280bfb37c7f178560c2bfa1c669bda4fb21d46d5ddad922eaf0803"
+        },
+        "Assets/Hardware/ez-flash-omega-de/thumbnails/catimg-mod-002-320.webp": {
+          "bytes": 11256,
+          "sha256": "818b0f6f67a647cec856ef953803f777b9404a05402512e44946f05d0257d498"
+        },
+        "Assets/Hardware/ez-flash-omega-de/thumbnails/catimg-mod-002-640.webp": {
+          "bytes": 39136,
+          "sha256": "432275087522e02f145225b77c28f3dc42b69b67e23e4d6049d46b389a93731a"
+        },
+        "Assets/Hardware/ez-flash-air/thumbnails/catimg-mod-003-320.webp": {
+          "bytes": 11358,
+          "sha256": "53815b2e13946b0118a53b39cd73ae73bbe9151d7dbc7ff6a81b6a4ddbd38763"
+        },
+        "Assets/Hardware/ez-flash-air/thumbnails/catimg-mod-003-640.webp": {
+          "bytes": 34712,
+          "sha256": "0dbc2a982dd8b317fdeafe9bf955b5959d1ab29974c21e7fb679864eb6eaf84b"
+        },
+        "Assets/Hardware/ez-flash-iv/thumbnails/catimg-mod-004-320.webp": {
+          "bytes": 13908,
+          "sha256": "d7df6fcbd80b0788ad7991e02a1a5dfa40989a055166a664778ddc90556e709a"
+        },
+        "Assets/Hardware/ez-flash-iv/thumbnails/catimg-mod-004-640.webp": {
+          "bytes": 50580,
+          "sha256": "ba63a82314b599dfac009ca64c9a9fe3dfa3254eafe9dc42fb8990ddaad454b2"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/catimg-mod-005-320.webp": {
+          "bytes": 12144,
+          "sha256": "f65fe235f506dbf936f5be33a2d4959e5112ef9063663f415fc45e307ca093f9"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/catimg-mod-005-640.webp": {
+          "bytes": 39306,
+          "sha256": "f080d60dfc2d6ff6a694618b5c13c58a3d928bfadee7161ff348d27edab512f1"
+        },
+        "Assets/Hardware/ez-flash-reform/thumbnails/catimg-mod-006-320.webp": {
+          "bytes": 11618,
+          "sha256": "618c4339f4a37ae33bcd6b8c0df0a5dfff6ab6541451c62a8c8e90dcd3891112"
+        },
+        "Assets/Hardware/ez-flash-reform/thumbnails/catimg-mod-006-640.webp": {
+          "bytes": 46694,
+          "sha256": "5d19026ffb318e04e5372ba830a9f9f9019a0568dbe47abb71b1888fb4aaf135"
+        },
+        "Assets/Hardware/ez-flash-omega-de/thumbnails/catimg-mod-007-320.webp": {
+          "bytes": 27410,
+          "sha256": "58e331da30d273ee27564fd989b6a0577029d2619aeb51650f41db530624180d"
+        },
+        "Assets/Hardware/ez-flash-omega-de/thumbnails/catimg-mod-007-640.webp": {
+          "bytes": 104028,
+          "sha256": "8738e035626c4fdf49a24c46cb0b654c65e0c75b0c950e86e89cb36c03464092"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/catimg-mod-008-320.webp": {
+          "bytes": 27676,
+          "sha256": "c960ed436d5e3932aa848ff9da4e9212cd0cd06b032ecacb0d3323ad578b6ed2"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/catimg-mod-008-640.webp": {
+          "bytes": 101382,
+          "sha256": "7ff4856f9d721b272d69fe74223800ed99a13a7d3f8a900cfd9b92d6d28a80d2"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/catimg-mod-009-320.webp": {
+          "bytes": 25796,
+          "sha256": "5e5d9d45cfe00875b7186671d136e0281c7404e125328fe010aec5bfdee8e743"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/catimg-mod-009-640.webp": {
+          "bytes": 98772,
+          "sha256": "e8bddbe896955c4de64730d9cd13328ab0d5342fc3c74d5bcac2078336753b7c"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/catimg-mod-010-320.webp": {
+          "bytes": 25588,
+          "sha256": "1dbcbd6988df6c386f02ad41fd70485a54ac3b7810dfe23021ca42e128afa28d"
+        },
+        "Assets/Hardware/ez-flash-omega/thumbnails/catimg-mod-010-640.webp": {
+          "bytes": 97024,
+          "sha256": "75f3d0099d398ecf6fb3bf70edb1c0a9973191e478d47332cf2a8e2345dc29a5"
+        },
+        "Assets/Hardware/ez-flash-air/thumbnails/catimg-mod-011-320.webp": {
+          "bytes": 6476,
+          "sha256": "d99ac4b1b531c9d3f419ab7e844e9749f78c72df5de06b473dc44bfe60ea688e"
+        },
+        "Assets/Hardware/ez-flash-air/thumbnails/catimg-mod-011-640.webp": {
+          "bytes": 18650,
+          "sha256": "b8eb2a0cd3445d4703219e6c1e9aac2566c89586a585873cb75c4761cb120869"
+        },
+        "Assets/Hardware/ez-flash-omega-de-b/thumbnails/catimg-blue-wiki-001-320.webp": {
+          "bytes": 15098,
+          "sha256": "6685a169c368365195361d04d51938506c2c42e05dd7d0d07cb3467b7ed27b32"
+        },
+        "Assets/Hardware/ez-flash-omega-de-b/thumbnails/catimg-blue-wiki-001-640.webp": {
+          "bytes": 27638,
+          "sha256": "1b99df2d502e05f7505662261f20a80e321af0b5f071a420c855f2f30b4a3415"
+        },
+        "Assets/Hardware/ez-flash-v-plus/thumbnails/catimg-hist-002-320.webp": {
+          "bytes": 28634,
+          "sha256": "9e38451c9969c65234dc45827490db483adc1e8a7b79f3b8d49eb7cc6de003a1"
+        },
+        "Assets/Hardware/ez-flash-v-plus/thumbnails/catimg-hist-002-640.webp": {
+          "bytes": 91154,
+          "sha256": "c4d08a864bc1d5ba25e2b7818bc337c5b90e77c62da4017001451f51821ee91c"
+        },
+        "Assets/Hardware/reference/thumbnails/catimg-dsgb-ezpass2-owner-320.webp": {
+          "bytes": 17080,
+          "sha256": "b23bf2ed07c410fca5e9397c192c571d694c12a305af66c4fed34fc1c36e6031"
+        },
+        "Assets/Hardware/reference/thumbnails/catimg-dsgb-ezpass2-owner-640.webp": {
+          "bytes": 61618,
+          "sha256": "207a0ee958bbbba15420e4ecb6137ca9fed418e57790e47b34326ad6b190bb69"
+        },
+        "Assets/Hardware/ez-flash-iii/thumbnails/catimg-hist-003-320.webp": {
+          "bytes": 17996,
+          "sha256": "a2ab1e7188589cd54aff9b538250e6d3a9022cd3ad08f5dc6680d4be45382e7d"
+        },
+        "Assets/Hardware/ez-flash-iii/thumbnails/catimg-hist-003-640.webp": {
+          "bytes": 59332,
+          "sha256": "1d6cc0de878167c76aeb30009c36607f28b28f1024e191bdfbf9a31b97665ff7"
+        },
+        "Assets/Hardware/ez-flash-i/thumbnails/cat-dsgb-ezpass-320.webp": {
+          "bytes": 13574,
+          "sha256": "8c1cd32ff3f6e02a7c438513aa0d809f3c25dd1cce566bdaeefbc785eee76e76"
+        },
+        "Assets/Hardware/ez-flash-i/thumbnails/cat-dsgb-ezpass-640.webp": {
+          "bytes": 46732,
+          "sha256": "cacd205be7a1ed3b677f3d2a73695bf5e8f59ecbb9ff6061e5ffba1954013e26"
+        },
+        "Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/cat-dsgb-ezpass3-320.webp": {
+          "bytes": 12322,
+          "sha256": "e9c58b6e913e0778c7c0877d65bda1b9b589635154faa80d242674b1ce5ca8f8"
+        },
+        "Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/cat-dsgb-ezpass3-640.webp": {
+          "bytes": 52920,
+          "sha256": "f26e6bef2776b63802dc9eeb54a67b26227fdbbb61c1a119951b635cf673b868"
+        },
+        "Assets/Hardware/redux/thumbnails/catimg-hist-001-320.webp": {
+          "bytes": 26696,
+          "sha256": "88334688f106bff390bc8d11e7001322f5ae9107eb6007f2ea219fcc7fe16c43"
+        },
+        "Assets/Hardware/redux/thumbnails/catimg-hist-001-640.webp": {
+          "bytes": 91016,
+          "sha256": "70b5013b823a981101575fe950187b71b2660761c09fa7a426f9b8b0e2e54740"
+        },
+        "Resources/Data/revisions.json": {
+          "bytes": 333005,
+          "sha256": "be90e3d60befe23a36f347498e916fa8b9c81984584224db2a73c51b9904675d"
+        },
+        "Resources/Data/image-sources.json": {
+          "bytes": 664181,
+          "sha256": "22a89b8b1b3643089ed718aeb119f92ab56c81e92b7b4b48bfa1166cd531c71d"
+        },
+        "Resources/Data/timeline.json": {
+          "bytes": 39563,
+          "sha256": "daf522645858e9eeba723481f00edeb72e46c80b9f41f1ecdbca4dbbbbbfa576"
+        },
+        "Resources/Data/compatibility.json": {
+          "bytes": 25096,
+          "sha256": "d0f41abbbc11a39fe69b2fd617313dda28bb71b4cd9809b15b3e723ae9fbb81e"
+        },
+        "Resources/Data/firmware.json": {
+          "bytes": 528566,
+          "sha256": "244ae7aa56ba1317dbd6293d318852ce24f708390a31e2ca7e9a6d895661eb62"
+        },
+        "Resources/Data/sources.json": {
+          "bytes": 404216,
+          "sha256": "e05ef75a1f6c68e9a17dcf421c6e29429eabd79252bb0c4f207f107646f78e83"
+        },
+        "Resources/Research/Claims/community_and_visuals.json": {
+          "bytes": 79024,
+          "sha256": "f0ca34041722237ccc61db65947621b7e102d1a0b40188dda7502b4308a03545"
+        },
+        "Resources/Research/Claims/ds_gb.json": {
+          "bytes": 155659,
+          "sha256": "3e64d603fec6ea982bd3fadc9014ce284202cd3a9b4ee7bae23e804bc58a514a"
+        },
+        "Resources/Research/Claims/ds_gb_datasheets.json": {
+          "bytes": 2444,
+          "sha256": "08d6b28a6482072722abd92e77a7ea251a8f69e3046441023f5b657a261060f2"
+        },
+        "Resources/Research/Claims/dssmm_packages.json": {
+          "bytes": 4577,
+          "sha256": "47036bfdb463e9bacf5cbe8d5d1f2c37273360fe68838febbefe3a3c54c98371"
+        },
+        "Resources/Research/Claims/junior_community_packages.json": {
+          "bytes": 2231,
+          "sha256": "677265de9dd9ed5c2f71a0b68813cf39c8f883040575af3aacfba1de66bfba89"
+        },
+        "Resources/Research/Claims/legacy.json": {
+          "bytes": 252792,
+          "sha256": "74ad578285af0ee03afb205273615cc4b569dc1c1f05d254a255ad03854fa1e2"
+        },
+        "Resources/Research/Claims/modern.json": {
+          "bytes": 161664,
+          "sha256": "b8387d146a45bff6948605f37388c26e847e62af39bcbc2f843e3c9b117a0ec7"
+        },
+        "Resources/Research/Claims/official_download_listings.json": {
+          "bytes": 12038,
+          "sha256": "a2f96174f52b7e35e14b4e0b36fcecb1b6071bddbbf60f2cad85a4bcc557d1ce"
+        },
+        "Resources/Research/Claims/torii.json": {
+          "bytes": 15354,
+          "sha256": "297b9b2bbfc52e8e7285e5887a0480b06ca4a4a0fc130ce2df79a922555a3ae2"
+        },
+        "Resources/Data/hardware-ui.json": {
+          "bytes": 811350,
+          "sha256": "0079f4ce20676571f727762a7cb741e70764270194510157cc17be41249f7581"
+        },
+        "Hardware/Accessories/README.md": {
+          "bytes": 2202,
+          "sha256": "a08b4fcf228dc54fe9c8e6fe8f3dbc837f0a31ec45ce59a77cc280207c24902e"
+        },
+        "Hardware/Compare.md": {
+          "bytes": 1217,
+          "sha256": "b13709faf7a9aed52c41b64e99c3d9c54e3a3481773560bbe814a8481a37a072"
+        },
+        "Hardware/Data.md": {
+          "bytes": 1986,
+          "sha256": "cb60bfd1119c8ebb764c150327a1e29ab07242174c6d967772f84c2d5b6c7557"
+        },
+        "Hardware/Galleries/ez-flash-3in1.md": {
+          "bytes": 15957,
+          "sha256": "d381ff1cba80065a43ed8f68cda8ab4fead707e59b6a05de1e4b1847a83a113c"
+        },
+        "Hardware/Galleries/ez-flash-air.md": {
+          "bytes": 14908,
+          "sha256": "09a09711e7574192c91291a21d0d6532110939556ef04834953adeeb4fe1e7b5"
+        },
+        "Hardware/Galleries/ez-flash-i.md": {
+          "bytes": 19558,
+          "sha256": "646f9992c8b913082e14183acec4aadf71e6101a15295be183523b371ac6ce52"
+        },
+        "Hardware/Galleries/ez-flash-ii.md": {
+          "bytes": 13829,
+          "sha256": "9217f3facace09fc7d68c627021cdff8c1c06e1bd93ddcc1ce68b54efcce358d"
+        },
+        "Hardware/Galleries/ez-flash-iii.md": {
+          "bytes": 14060,
+          "sha256": "48278a4ca9d692989eed2f979be1dfc9560e64728ae1449efb96f2e8092cf183"
+        },
+        "Hardware/Galleries/ez-flash-iv-lite-compact.md": {
+          "bytes": 3260,
+          "sha256": "ae5ca67f630630c9dc50f1ddca1467c9d0fddceea2f9a93be10f1653d5f0b375"
+        },
+        "Hardware/Galleries/ez-flash-iv-lite-deluxe.md": {
+          "bytes": 21473,
+          "sha256": "052f297e6495f12d474f1d75988577bd2b28bff53be80d192ae6c02f8c904fc4"
+        },
+        "Hardware/Galleries/ez-flash-iv-lite.md": {
+          "bytes": 3285,
+          "sha256": "71b8f1fb479ac267f02ffc69c658a8d9b140d5a79bd1181f917c5dda4dd4352f"
+        },
+        "Hardware/Galleries/ez-flash-iv.md": {
+          "bytes": 11632,
+          "sha256": "40319f3ddccc1c23fb35ef7276f45b735bd729063af29c49bdf242c4602290ec"
+        },
+        "Hardware/Galleries/ez-flash-junior.md": {
+          "bytes": 23012,
+          "sha256": "c5db5eb31fe9b87299c5b839fda4239e7908d1e77691da3a89d41e11c975ee68"
+        },
+        "Hardware/Galleries/ez-flash-omega-de-b.md": {
+          "bytes": 13739,
+          "sha256": "d69b425d7f2ca260ec8ba538deb2258dc15d50763e3e0f5ce3b4cf1454560f67"
+        },
+        "Hardware/Galleries/ez-flash-omega-de.md": {
+          "bytes": 19797,
+          "sha256": "f63ababca6cf37d4cdb801a30b18c0deacddbc8954412171a0e837ab82394426"
+        },
+        "Hardware/Galleries/ez-flash-omega.md": {
+          "bytes": 26473,
+          "sha256": "f2844aac3aef0f9f5ecb86bbcd603d68d4b032d2ff748d6f5fd84e3246f607b6"
+        },
+        "Hardware/Galleries/ez-flash-parallel.md": {
+          "bytes": 13734,
+          "sha256": "b4e22540a808d190a2db9aaa2ab9252be110e8186af4bbf92364d3afe2cf3328"
+        },
+        "Hardware/Galleries/ez-flash-reform.md": {
+          "bytes": 16421,
+          "sha256": "0b72a4313cff20166665da620f90ea1ad31a5497066f5aa1446ce8f1ec9bd2e4"
+        },
+        "Hardware/Galleries/ez-flash-v-plus.md": {
+          "bytes": 18854,
+          "sha256": "10fbea4bce99538b56be1dcaddad06cb60c0f20a1666b286150cf0ed3750428a"
+        },
+        "Hardware/Galleries/ez-flash-v.md": {
+          "bytes": 17232,
+          "sha256": "d8da0f1b4724d9bb3839f62490570508422195e68602d05ad92645f086c2032a"
+        },
+        "Hardware/Galleries/ez-flash-vi.md": {
+          "bytes": 18486,
+          "sha256": "793cc7946e6a98aa1e0d431732e02fb21cd1e6e34ff9076edbc38a7b45677749"
+        },
+        "Hardware/Galleries/README.md": {
+          "bytes": 1363,
+          "sha256": "57d41c2e096247ef52a714cf29f0d2392accd55bee9b927ab3fdd9f1b8d7e0aa"
+        },
+        "Hardware/Galleries/redux.md": {
+          "bytes": 15615,
+          "sha256": "09750f50ce4634e2cdc119639a0508efec41842a266b4c121392189c0fff1002"
+        },
+        "Hardware/Identify.md": {
+          "bytes": 10827,
+          "sha256": "8f555c3799c2e010d9b0a0db41a05979f7cd4c142980834aa10777c64e321a14"
+        },
+        "Hardware/Image_Credits.md": {
+          "bytes": 233787,
+          "sha256": "5d6a796b1b6f29187baf8ba8821d77f40503c188a4a3a716d780590a5cf823b0"
+        },
+        "Hardware/Inventory_Audit.md": {
+          "bytes": 17267,
+          "sha256": "543b3e7f0fbf4694215ac34a52ff5ed6eb8d987f527e90348e480cb26650d16d"
+        },
+        "Hardware/README.md": {
+          "bytes": 11048,
+          "sha256": "b16c927e137039f2e5414cda61f7796576b353def4107be053ba5e2abbad229d"
+        },
+        "Hardware/Research_Gaps.md": {
+          "bytes": 26052,
+          "sha256": "2f7a507f2e1a519dc56fe0c8632fd59c3451f2abc946a6927db5db98194cda46"
+        },
+        "Hardware/Revisions/README.md": {
+          "bytes": 11431,
+          "sha256": "642b7093e68c1e32541b71c05b88ccd59b89772e2c2cbefdeaa732d63e2b9200"
+        },
+        "Hardware/Testing.md": {
+          "bytes": 1857,
+          "sha256": "a7bede1288e5357cfd0a684c8f890c533fc6e223891fb95813c293c35b9215eb"
+        },
+        "Hardware/Timeline.md": {
+          "bytes": 25982,
+          "sha256": "67cd685e4d45aa87aeff750668fad081fe53421c3dd58a0f13bf561ec729a97c"
+        }
+      },
+      "limitations": [
+        "A valid source URL/locator is not proof of the claim or an authenticated historical publication. External references are not requested.",
+        "Local Markdown fragments use explicit anchors/simple heading slugs, not a complete CommonMark/MkDocs parser; remote anchors and PDF page fragments are not verified.",
+        "Recorded permissions are checked for explicit grant/source/date metadata, not legal ownership or continuing authorization.",
+        "Dimensions/aspect ratio and hashes cannot establish photographic identity, chip markings, physical behavior or absence of content cropping; captions still need human review.",
+        "Without optional Pillow, decoder/ICC and GIF frame-count checks are unavailable; actual format/dimensions and file identities still use standard-library headers.",
+        "Typed entries can overlap on one unit and include capacities, components, bundles and cosmetics. Counts are not exhaustive electrical-revision totals.",
+        "This report does not test browser filtering, keyboard behavior, responsive layout, search, deployment, firmware writes or recovery."
+      ]
+    },
+    "guide": {
+      "generated_at_utc": "2026-12-31T01:48:05+00:00",
+      "status": "passed",
+      "scope": "Active repository Markdown and model/firmware datasets; no technical source verification or hardware testing",
+      "counts": {
+        "markdown_files": 176,
+        "parsed_links": 14555,
+        "tables": 259,
+        "numbered_headings": 2125,
+        "models": 19,
+        "model_categories_evaluated": 893,
+        "model_datasets": {
+          "legacy": 8,
+          "modern": 4,
+          "ds_gb": 6,
+          "additional": 1
+        },
+        "firmware_datasets": {
+          "legacy": 8,
+          "modern": 4,
+          "ds_gb": 6,
+          "additional": 1
+        },
+        "errors": 0,
+        "warnings": 0
+      },
+      "model_coverage": [
+        {
+          "name": "EZ-Flash I",
+          "path": "Models/GBA/2002_EZ-Flash_I.md",
+          "id": 20100,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 35
+        },
+        {
+          "name": "EZ-Flash II",
+          "path": "Models/GBA/2003_EZ-Flash_II.md",
+          "id": 20200,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 32
+        },
+        {
+          "name": "EZ-Flash III",
+          "path": "Models/GBA/2005_EZ-Flash_III.md",
+          "id": 20300,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 28
+        },
+        {
+          "name": "EZ-Flash IV",
+          "path": "Models/GBA/2005_EZ-Flash_IV.md",
+          "id": 20400,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 21
+        },
+        {
+          "name": "EZ-Flash Reform",
+          "path": "Models/GBA/2017_EZ-Flash_Reform.md",
+          "id": 20500,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 16
+        },
+        {
+          "name": "EZ-Flash IV Lite",
+          "path": "Models/GBA/2006_EZ-Flash_IV_Lite.md",
+          "id": 22000,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 21
+        },
+        {
+          "name": "EZ-Flash IV Lite Compact",
+          "path": "Models/GBA/2006_EZ-Flash_IV_Lite_Compact.md",
+          "id": 22100,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 15
+        },
+        {
+          "name": "EZ-Flash IV Lite Deluxe",
+          "path": "Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md",
+          "id": 22200,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 18
+        },
+        {
+          "name": "EZ-FLASH OMEGA",
+          "path": "Models/GBA/2018_EZ-Flash_Omega.md",
+          "id": 20600,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 30
+        },
+        {
+          "name": "EZ-FLASH OMEGA Definitive Edition",
+          "path": "Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition.md",
+          "id": 20700,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 28
+        },
+        {
+          "name": "EZ-FLASH Air",
+          "path": "Models/GBA/2025_EZ-Flash_Air.md",
+          "id": 20800,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 19
+        },
+        {
+          "name": "EZ-FLASH OMEGA Definitive Edition B",
+          "path": "Models/GBA/2026_EZ-Flash_Omega_Definitive_Edition_B.md",
+          "id": 20900,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 23
+        },
+        {
+          "name": "EZ-FLASH Junior",
+          "path": "Models/GB/2019_EZ-Flash_Junior.md",
+          "id": 21000,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 45
+        },
+        {
+          "name": "EZ-FLASH Parallel",
+          "path": "Models/All_DS/2023_EZ-Flash_Parallel.md",
+          "id": 21100,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 16
+        },
+        {
+          "name": "EZ-FLASH 3in1 Expansion Pack",
+          "path": "Models/GBA_NDS/2007_EZ-Flash_3in1.md",
+          "id": 21200,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 22
+        },
+        {
+          "name": "EZ-FLASH V",
+          "path": "Models/GBA_NDS/2006_EZ-Flash_V.md",
+          "id": 21300,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 40
+        },
+        {
+          "name": "EZ-FLASH V Plus",
+          "path": "Models/GBA_NDS/2008_EZ-Flash_V_Plus.md",
+          "id": 21400,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 34
+        },
+        {
+          "name": "EZ-FLASH Vi",
+          "path": "Models/GBA_NDS/2009_EZ-Flash_Vi.md",
+          "id": 21500,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 50
+        },
+        {
+          "name": "EZ-FLASH Redux",
+          "path": "Models/3DS/2016_EZ-Flash_Redux.md",
+          "id": 22300,
+          "categories": 47,
+          "contents_ids_present": 47,
+          "source_urls_in_dataset": 5
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "parser_limitations": [
+        "Parses ordinary inline links, images, reference links/definitions, autolinks, and quoted HTML href/src attributes; it is not a full CommonMark renderer.",
+        "Fenced code and inline code are ignored for links. Indented code blocks, HTML block parsing, Liquid templates, and dynamically generated links are not fully interpreted.",
+        "Fragments are checked for Markdown files using explicit HTML anchors and permissive GitHub/Python-Markdown heading slugs; PDF/image fragment semantics are not checked.",
+        "Tables are checked structurally; escaped pipes and pipes inside code spans are treated as cell content. Renderer-specific handling can differ.",
+        "Reachable links, a populated model category, and a reviewed date do not establish technical accuracy or completed hardware testing."
+      ]
+    },
+    "claim_schema": {
+      "generated_at_utc": "2026-12-31T01:36:56+00:00",
+      "scope": "Claim JSON structure, unique IDs, standard evidence labels, source locators, dates and explicit access status",
+      "meaning": "A pass confirms record structure only. It does not verify a source, claim, hardware test, payload, licensing or completeness.",
+      "files": {
+        "community_and_visuals.json": 76,
+        "ds_gb.json": 189,
+        "legacy.json": 316,
+        "modern.json": 191,
+        "torii.json": 19
+      },
+      "claim_count": 791,
+      "classifications": {
+        "Officially Documented": 581,
+        "Independently Verified": 69,
+        "Community Reported": 126,
+        "Unknown": 12,
+        "Unverified": 3
+      },
+      "source_access": {
+        "accessed": 791
+      },
+      "index_only_records": [],
+      "errors": [],
+      "passed": true
+    },
+    "preservation": {
+      "checked_at_utc": "2026-12-31T01:50:26+00:00",
+      "status": "passed",
+      "canonical_photo_assets_byte_unchanged": 114,
+      "canonical_script_style_ascii_sources_byte_unchanged": 28,
+      "claim_and_package_preservation": {
+        "Resources/Research/Claims/legacy.json": {
+          "original_records_preserved": 313,
+          "new_records": 3
+        },
+        "Resources/Research/Claims/modern.json": {
+          "original_records_preserved": 191,
+          "new_records": 0
+        },
+        "Resources/Research/Claims/ds_gb.json": {
+          "original_records_preserved": 182,
+          "new_records": 7
+        },
+        "Resources/Research/Claims/community_and_visuals.json": {
+          "original_records_preserved": 76,
+          "new_records": 0
+        },
+        "Resources/Research/Claims/torii.json": {
+          "original_records_preserved": 19,
+          "new_records": 0
+        },
+        "Resources/Research/Claims/ds_gb_packages.json": {
+          "byte_identical": true
+        },
+        "Resources/Research/Claims/dssmm_packages.json": {
+          "byte_identical": true
+        },
+        "Resources/Research/Claims/junior_community_packages.json": {
+          "byte_identical": true
+        },
+        "Resources/Research/Claims/legacy_packages.json": {
+          "byte_identical": true
+        },
+        "Resources/Research/Claims/modern_packages.json": {
+          "byte_identical": true
+        },
+        "Resources/Research/Claims/official_download_listings.json": {
+          "byte_identical": true
+        }
+      },
+      "source_image_records_appended": 3,
+      "old_image_records_and_associations_unchanged": true,
+      "limits": "This verifies preservation and append-only ledgers. It does not establish the truth of new claims or physical hardware compatibility."
+    },
+    "selected_local_rendering": {
+      "status": "passed",
+      "checked_on": "2026-12-31",
+      "method": "Actual local browser DOM observations and screenshots. Selected responsive views after source integration; final phone search/homepage refreshed again after the last wording correction. No UI scripts, styles or canonical image assets changed in this pass.",
+      "checks": [
+        {
+          "view": "Homepage, desktop",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "themes": [
+            "dark",
+            "light"
+          ],
+          "observed": "Clear title, full-site search, cartridge grid and visible source photographs; no extra main-page bounding box. Theme toggle changes moon/sun state and colors. Interactive controls enabled after the catalog loaded.",
+          "document_client_width": 1265,
+          "document_scroll_width": 1265
+        },
+        {
+          "view": "Junior 71GL064A08 component reference",
+          "desktop_viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "phone_viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "theme": "light",
+          "observed": "Paragraph labels, save-memory qualifications and component context are legible at both widths. Phone text wraps within the page.",
+          "desktop_document_client_width": 1265,
+          "desktop_document_scroll_width": 1265,
+          "phone_document_client_width": 375,
+          "phone_document_scroll_width": 375
+        },
+        {
+          "view": "Native-microSD IV reference and new photo links",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "theme": "dark",
+          "observed": "New advertisement bound and 2GB–32GB/already-applied1.75 text are visible with their limits. Three photo references have distinct descriptive labels with one ID each, without the earlier duplicate-ID label. Full evidence limits remain in the source records.",
+          "document_client_width": 375,
+          "document_scroll_width": 375
+        },
+        {
+          "view": "Interactive hardware comparison",
+          "selected_entries": [
+            "EZ-Flash IV later full-size microSD hardware",
+            "Junior 71GL064A08 save-store variant"
+          ],
+          "desktop_viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "phone_viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "theme": "dark",
+          "observed": "Two selections add correctly. Phone comparison stacks labelled model values; desktop displays columns. New media-range and nominal NOR values match the catalog. The feature caption defines No as no listed/documented support. Parent links remain separate from values.",
+          "phone_document_client_width": 375,
+          "phone_document_scroll_width": 375
+        },
+        {
+          "view": "Search, printed component marking",
+          "query": "71GL064A08",
+          "observed": "33 matching sections; the Junior variant appears first with a working link to its reference.",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "view": "Search, new IV evidence",
+          "query": "MicroSD 1.75",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "observed": "46 matching sections. First results include the new maker-photo reference, native-microSD IV entry and parent model. The final refreshed excerpt says preinstalled kernel1.75; the lingering factory wording was corrected in the generator and rebuilt.",
+          "document_client_width": 375,
+          "document_scroll_width": 375
+        },
+        {
+          "view": "Writer3-family local reference and image dialog",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "observed": "The unchanged Opium image loads and enlarges with its correct aspect ratio. Exact type remains explicitly unverified and reuse permission unestablished. Credits and limits are visible; Close photographs dismisses the dialog.",
+          "natural_image_dimensions": {
+            "width": 400,
+            "height": 306
+          },
+          "displayed_dialog_image_dimensions": {
+            "width": 325,
+            "height": 249
+          },
+          "console_errors": []
+        },
+        {
+          "view": "Final homepage",
+          "observed": "Search cleared, dark theme restored, temporary viewport override reset, local homepage left open and marked as the deliverable.",
+          "final_document_client_width": 1266,
+          "final_document_scroll_width": 1266,
+          "console_errors": []
+        }
+      ],
+      "limits": "Selected browser viewport checks, not a fresh all-page review, physical-device test or comprehensive accessibility certification. Below-viewport lazy photographs were not counted as failed images. Source-photo identification limits remain separate from display quality."
+    },
+    "local_preview_integrity": {
+      "status": "passed",
+      "unchanged_local_source_copies": 7,
+      "canonical_and_staged_ui_image_records": 51,
+      "local_runtime_ui_image_records": 58,
+      "local_runtime_additions": 7,
+      "descriptive_photo_labels": 3,
+      "corrected_image_page_and_search_excerpt": true,
+      "scope": "The UI projection is deliberately smaller than the full 259-record source registry. Local reference overlays affect built runtime data, with original staging preserved."
+    }
+  },
+  "current_field_inventory": "Unknown_Field_Audit.json",
+  "hardware_json_sha256": "9e084301448a90620757d7c6752ac301421801088475067760b361aa8b36ecac",
+  "limits": [
+    "Historical listing and advertisement bounds are separate from first sale, manufacture dates, exact PCB/bundle status and present stock.",
+    "Nominal component density, usable storage, save-file naming and raw encoding are distinct. Source context does not become an every-board or every-kernel physical test.",
+    "The 1,202-cell frozen baseline proof queue and the earlier 519-cell assessments remain historical; all 281 latest cells have separate current dispositions.",
+    "Selected phone/desktop checks are not an all-page, all-device accessibility or compatibility certification.",
+    "No historical executable, driver, updater or hardware write was run. No outgoing contact, commit, push, deployment or publication occurred."
+  ]
+}

@@ -1,0 +1,751 @@
+{
+  "models": [
+    {
+      "model_id": 20600,
+      "slug": "ez-flash-omega",
+      "aliases": [
+        "EZ-Flash Omega",
+        "OMEGA"
+      ],
+      "date": {
+        "sort": "2018-03-23",
+        "display": "2018",
+        "kind": "publication",
+        "note": "Manufacturer product-page publication at 02:20:41 UTC; worldwide first shipment not established.",
+        "sources": [
+          "http://web.archive.org/web/20180326063032id_/http://www.ezflash.cn:80/product/omega/"
+        ]
+      },
+      "native_platforms": [
+        "gba"
+      ],
+      "hosts": [
+        {
+          "platform": "gba",
+          "relation": "native",
+          "note": "GBA, GBA SP and Game Boy Micro; native GBA software."
+        },
+        {
+          "platform": "nds",
+          "relation": "slot2",
+          "note": "Original DS and DS Lite in GBA mode through Slot-2. Not native DS-game loading; DSi/3DS lack this slot."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "gba-slot2"
+        ],
+        "form": [
+          "gba-full-height",
+          "ds-lite-low-profile"
+        ],
+        "shell": [
+          "translucent"
+        ],
+        "colors": [
+          "purple",
+          "green",
+          "blue",
+          "black"
+        ],
+        "storage": [
+          "microsd"
+        ],
+        "markings": [
+          "OMEGA"
+        ],
+        "switch": [
+          "none"
+        ]
+      },
+      "card_image_ids": [
+        "CATIMG-MOD-001"
+      ],
+      "availability": {
+        "status": "unknown",
+        "note": "GBASP reports production discontinued and replacement by Air in mid-2025. A manufacturer production-end notice and exact final-production day are not established here; official software remains listed.",
+        "sources": [
+          "https://gbasp.ru/ezflashomega-en.html",
+          "https://gbasp.ru/flashgba-en.html",
+          "https://www.ezflash.cn/download/"
+        ]
+      },
+      "historical": true,
+      "identification_notes": "Original Omega has no Mode A/B switch. Full-height and short covers are form factors, not hardware revisions. Color or a blue board does not identify BLUE. Full production revision count is Unknown. GB/GBC and NES playback is emulation, not native GB/GBC-cartridge operation.",
+      "source_refs": [
+        {
+          "url": "http://web.archive.org/web/20180326063032id_/http://www.ezflash.cn:80/product/omega/",
+          "locator": "article:published_time and product gallery"
+        },
+        {
+          "url": "https://github.com/ez-flash/omega-kernel/blob/ea5cc4efd23fb03d7bc718dbbc471b85b50ca457/docs/EZ-FLASH%20OMEGA%20DOCUMENT.pdf",
+          "locator": "Page 1 annotated sample board"
+        },
+        {
+          "url": "https://gbasp.ru/ezflashomega-en.html",
+          "locator": "Opening developer-supplied colored-case statement and Package Contents"
+        }
+      ]
+    },
+    {
+      "model_id": 20700,
+      "slug": "ez-flash-omega-de",
+      "aliases": [
+        "EZ-Flash Omega Definitive Edition",
+        "Original ODE",
+        "EZODE",
+        "OMEGA DE",
+        "Original DE Rev.A",
+        "Original DE Rev.B"
+      ],
+      "date": {
+        "sort": "2021-01-11",
+        "display": "2021",
+        "kind": "publication",
+        "note": "Manufacturer product publication at 02:37:58 UTC. Announcement and dealer-dispatch report are also January 11; regional arrivals differ.",
+        "sources": [
+          "http://web.archive.org/web/20210111161856id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition/",
+          "https://gbatemp.net/threads/ez-flash-omega-definitive-edition-announced.580634/"
+        ]
+      },
+      "native_platforms": [
+        "gba"
+      ],
+      "hosts": [
+        {
+          "platform": "gba",
+          "relation": "native",
+          "note": "GBA, GBA SP and Game Boy Micro; native GBA software."
+        },
+        {
+          "platform": "nds",
+          "relation": "slot2",
+          "note": "Original DS and DS Lite in GBA mode through Slot-2. Not native DS-game loading; DSi/3DS lack this slot."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "gba-slot2"
+        ],
+        "form": [
+          "gba-full-height"
+        ],
+        "shell": [
+          "translucent"
+        ],
+        "colors": [
+          "smoke"
+        ],
+        "storage": [
+          "microsd"
+        ],
+        "markings": [
+          "OMEGA DE",
+          "EZODE"
+        ],
+        "switch": [
+          "mode-a-b"
+        ]
+      },
+      "card_image_ids": [
+        "CATIMG-MOD-002",
+        "CATIMG-MOD-007"
+      ],
+      "availability": {
+        "status": "discontinued",
+        "note": "Chinese manufacturer BLUE warning calls original EZODE already discontinued, observed December 30, 2026. Exact last-production day, dealer stock and support end are not established; original-DE 1.06 remains listed.",
+        "sources": [
+          "https://cn.ezflash.cn/",
+          "https://www.ezflash.cn/download/"
+        ]
+      },
+      "historical": true,
+      "identification_notes": "Two manufacturer-documented original revisions: OMEGA DE/LX9 Rev.A and EZODE/LX16 Rev.B. The side A/B switch selects operating modes, not hardware revisions. Separate blue EZODE-B is another product/updater. Closed shell/color alone cannot identify original Rev.A/B.",
+      "source_refs": [
+        {
+          "url": "http://web.archive.org/web/20210111161856id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition/",
+          "locator": "Publication metadata and features"
+        },
+        {
+          "url": "http://web.archive.org/web/20220524153950id_/https://www.ezflash.cn/ez-flash-omega-definitive-edition-added-a-new-revision/",
+          "locator": "Rev.A/Rev.B identifiers; shared features/kernel and distinct embedded firmware"
+        },
+        {
+          "url": "https://cn.ezflash.cn/",
+          "locator": "BLUE feature block describes original EZODE as already discontinued"
+        }
+      ]
+    },
+    {
+      "model_id": 20800,
+      "slug": "ez-flash-air",
+      "aliases": [
+        "EZ-Flash Air",
+        "EZ-FLASH AIR",
+        "Rev.Air"
+      ],
+      "date": {
+        "sort": "2025-07-17",
+        "display": "2025",
+        "kind": "publication",
+        "note": "Manufacturer product publication at 07:22:20 UTC; first regional shipment not established.",
+        "sources": [
+          "http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/"
+        ]
+      },
+      "native_platforms": [
+        "gba"
+      ],
+      "hosts": [
+        {
+          "platform": "gba",
+          "relation": "native",
+          "note": "GBA, GBA SP and Game Boy Micro; native GBA software."
+        },
+        {
+          "platform": "nds",
+          "relation": "slot2",
+          "note": "Original DS and DS Lite in GBA mode through Slot-2. Not native DS-game loading; DSi/3DS lack this slot."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "gba-slot2"
+        ],
+        "form": [
+          "gba-full-height"
+        ],
+        "shell": [
+          "translucent"
+        ],
+        "colors": [
+          "clear",
+          "red",
+          "blue",
+          "green"
+        ],
+        "storage": [
+          "microsd"
+        ],
+        "markings": [
+          "AIR (packaging)",
+          "EZ-FLASH"
+        ],
+        "switch": [
+          "mode-a-b"
+        ]
+      },
+      "card_image_ids": [
+        "CATIMG-MOD-003"
+      ],
+      "availability": {
+        "status": "listed",
+        "note": "Listed on English/Chinese manufacturer pages inspected December 30, 2026; not a guarantee of every dealer stock or production schedule.",
+        "sources": [
+          "https://cn.ezflash.cn/",
+          "https://www.ezflash.cn/download/"
+        ]
+      },
+      "historical": false,
+      "identification_notes": "Separate NOR-loading GBA product, not an Omega shell revision. The battery backs SRAM and RTC. Optional colors do not identify PCB revisions. Retailer revision B stock wording does not establish a separate official Air B product or a complete revision count, which remains Unknown.",
+      "source_refs": [
+        {
+          "url": "http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/",
+          "locator": "datePublished and Air gallery/features"
+        },
+        {
+          "url": "http://web.archive.org/web/20250721150540id_/https://www.ezflash.cn/air.pdf",
+          "locator": "Pages 1-3 save workflow; page 6 photographed SRAM sample"
+        },
+        {
+          "url": "https://gbasp.ru/ezflashair-en.html",
+          "locator": "Package Contents and original Air/optional-shell photographs"
+        },
+        {
+          "url": "https://handheldlegend.com/en-it/products/ez-flash-air",
+          "locator": "Retailer stock statement revision B as of July 18, 2025; not a manufacturer revision register"
+        }
+      ]
+    },
+    {
+      "model_id": 20900,
+      "slug": "ez-flash-omega-de-b",
+      "aliases": [
+        "EZ-Flash Omega Definitive Edition B",
+        "EZODE-B",
+        "Rev.BLUE",
+        "BLUE"
+      ],
+      "date": {
+        "sort": "2026-05-26",
+        "display": "2026",
+        "kind": "publication",
+        "note": "Manufacturer product publication at 03:48:57 UTC; first factory production and regional shipments remain separate, unestablished dates.",
+        "sources": [
+          "http://web.archive.org/web/20260527164453id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition-b/"
+        ]
+      },
+      "native_platforms": [
+        "gba"
+      ],
+      "hosts": [
+        {
+          "platform": "gba",
+          "relation": "native",
+          "note": "GBA, GBA SP and Game Boy Micro; native GBA software."
+        },
+        {
+          "platform": "nds",
+          "relation": "slot2",
+          "note": "Original DS and DS Lite in GBA mode through Slot-2. Not native DS-game loading; DSi/3DS lack this slot."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "gba-slot2"
+        ],
+        "form": [
+          "gba-full-height"
+        ],
+        "shell": [
+          "translucent"
+        ],
+        "colors": [
+          "smoke"
+        ],
+        "storage": [
+          "microsd"
+        ],
+        "markings": [
+          "EZODE-B"
+        ],
+        "switch": [
+          "mode-a-b"
+        ]
+      },
+      "card_image_ids": [
+        "CATIMG-BLUE-WIKI-001"
+      ],
+      "availability": {
+        "status": "listed",
+        "note": "Separate BLUE product/updater listed by the manufacturer December 30, 2026; dealer stock and complete batch/revision schedule are unverified.",
+        "sources": [
+          "https://cn.ezflash.cn/",
+          "https://www.ezflash.cn/download/"
+        ]
+      },
+      "historical": false,
+      "identification_notes": "Check exact EZODE-B board marking, not blue color or ambiguous DE B seller names. Original Omega boards may be blue; original DE Rev.B is EZODE/LX16. Rev.BLUE is a software family label, not a complete fitted-parts record. Full revision count is Unknown.",
+      "source_refs": [
+        {
+          "url": "http://web.archive.org/web/20260527164453id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition-b/",
+          "locator": "datePublished and exact EZODE-B gallery identifier"
+        },
+        {
+          "url": "https://cn.ezflash.cn/",
+          "locator": "BLUE heading, CR1025 guidance and separate-updater warning"
+        },
+        {
+          "url": "https://www.reddit.com/r/EzFlash/comments/1w4n2oi/ez_flash_omega_definitive_edition_b_ezodeb/",
+          "locator": "Identified original user board photograph; image rights unknown, source link only"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "omega-de-rev-a",
+      "number": 42000,
+      "name": "Original Omega DE Rev.A",
+      "model_id": 20700,
+      "kind": "hardware_revision",
+      "period": "Original 2021 generation; retrospectively named Rev.A by the January 2022 comparison.",
+      "identification": {
+        "pcb_marking": "OMEGA DE",
+        "fpga_family": "Xilinx Spartan-6 LX9",
+        "exterior_limit": "Closed shell and A/B operating switch cannot identify revision."
+      },
+      "differences": [
+        "LX9 rather than later LX16. Manufacturer says features/kernel are shared, but embedded FPGA firmware differs."
+      ],
+      "image_ids": [
+        "official_de_pdf_p1",
+        "official_de_revision_comparison",
+        "beyondconsoles_de_2022_fpga_side",
+        "beyondconsoles_de_2022_fram_side"
+      ],
+      "technical_overrides": {
+        "identity": "Original OMEGA DE/LX9 Rev.A, not BLUE.",
+        "firmware": "Current shared original-DE K1.06 bundle contains firmware 5 for Rev.A.",
+        "save_memory": "Manufacturer pictured Rev.A uses FM28V100 1 Mbit FRAM; pictured component families do not establish every production batch.",
+        "native": "Native GBA software. The manufacturer explicitly says original Rev.A and Rev.B have the same product features; GB/GBC/NES playback remains embedded emulation, not native cartridge operation.",
+        "consoles": "Original-DE documented hosts: GBA, GBA SP, Game Boy Micro, Nintendo DS and DS Lite through the GBA slot. The manufacturer retains product features across Rev.A/B; this is documentation, not a test of every host or modification.",
+        "cartridge_slot": "GBA cartridge / DS or DS Lite Slot-2 form factor. Original Rev.A/B are full-height original-DE cartridges; neither gains the original OMEGA short-shell option.",
+        "storage": "microSD, as documented for the shared original-DE kernel and product features. This does not identify a particular card-controller component or every compatible card.",
+        "capacity": "Original-DE manual specifies 4-128 GB microSD cards. The revision notice retains product features; this is a published range, not a capacity test of every card on each revision.",
+        "filesystem": "Original-DE manual documents FAT32 with 32 KiB allocation units for cards up to 32 GB and exFAT above 32 GB. Both original revisions use the shared kernel; format a backed-up card and retain model-specific setup guidance.",
+        "psram": "Documented original-DE game-memory capacity: 256 Mbit (32 MiB) PSRAM. The revision notice retains product features. This is a published usable capacity, not proof of the same fitted MCP or every production batch.",
+        "nor": "Documented original-DE game NOR capacity: 512 Mbit (64 MiB). The original hardware document separately lists the boot/kernel NOR. Retained product features do not establish identical chip suffixes or a production-wide BOM.",
+        "battery": "Manufacturer original-DE guidance specifies a holder-mounted CR1025 for RTC only; FRAM saves do not depend on it. This family guidance is distinct from a legible fitted-cell photograph for every revision/batch.",
+        "save_location": "Stock shared original-DE kernel: /SAVER/ for ordinary game saves. Complete pending Mode A backup first; last-used Mode B LINK needs its explicit NOR SAVE SAV FILE export before copying the card.",
+        "save_format": "Ordinary stock GBA game saves use .sav files. Save states are separate from ordinary saves. The shared original-DE kernel/file workflow does not make every game, emulator or custom-kernel format interchangeable.",
+        "rtc": "RTC is a documented shared original-DE product feature. The CR1025 maintains it; game/emulator-specific RTC support remains qualified in the parent guide.",
+        "states": "Addon real-time save is documented for the shared original-DE product. The manual warns of hardware register limits, graphical/audio glitches and possible crashes; it is not a universal game-compatibility guarantee.",
+        "reset": "Addon soft reset is documented for the shared original-DE product; default L+R+START can be configured. Clean boot and title-specific compatibility remain separate.",
+        "cheats": "The shared original-DE kernel lists stock .cht cheats with addon launching. Game-specific codes, versions and clean-boot behavior still require the parent guide.",
+        "rumble": "Rumble is a documented shared original-DE feature: supported GBA uses and the Mode B DS RUMBLE setting. This does not qualify every game or rumble-using homebrew.",
+        "link": "Mode B LINK presents the first NOR game for supported DS-GBA linking. The original-DE manual requires explicit LOAD SAVE FILE / SAVE SAV FILE synchronization; complete pending Mode A backup before switching modes.",
+        "expansion": "The original-DE manual documents Mode B RAM expansion and DS RUMBLE settings; the manufacturer says original Rev.A/B retain product features. This is advertised/documentary support, not qualification of every DS application or console.",
+        "kernel": "Original-DE Kernel 1.06 is explicitly applicable to both Rev.A and Rev.B in the manufacturer listing. The shared updater supplies FW5 for Rev.A and FW7 for Rev.B; historical same-kernel-number packages can contain different complete bytes.",
+        "update_file": "ezkernelnew.bin, the original-DE updater explicitly listed for both original revisions. Separate BLUE uses ezbluekernel.bin and is not this hardware family; no safe downgrade ladder is implied.",
+        "repair": "The original-DE manual documents CR1025 RTC-cell replacement in its holder. Back up pending game saves first. Exact revision/batch repair parts, fault diagnosis and recovery success are not established by that maintenance instruction.",
+        "sram": "The manufacturer pictured original OMEGA DE/LX9 Rev.A sample documents an S71GL064A08 MCP with 8 Mbit (1 MiB) SRAM, separate from 1 Mbit FRAM. This sample documentation is not a complete fitted-parts register for every batch.",
+        "issues": "The original-DE manual documents title-dependent addon/RTS limits. A universal current Rev.A defect or failure rate is not established; historical package and host reports retain their own dates and configurations.",
+        "manufacturing_status": "The January 2022 manufacturer notice says LX9 sourcing could not continue for the foreseeable future and introduces Rev.B. The original-DE family was later described as discontinued in December 2026; exact Rev.A last production and dealer stock remain unestablished.",
+        "gaps": "Complete Rev.A fitted-part suffix/substitution chronology, current host/peripheral test matrix and universal update/recovery qualification remain unresolved. The documented original sample is not a production-wide BOM."
+      },
+      "firmware_scope": "Original-DE ezkernelnew.bin family with exact revision/package instructions. No general downgrade ladder follows from shared kernel labels.",
+      "save_scope": "Original-DE FRAM workflow. Finish pending Mode A backup before microSD copying or mode changes. Last-used Mode B LINK requires its documented explicit NOR save export.",
+      "limitations": "Identified Rev.A samples have manufacturer and independent paired photos. Complete per-batch suffixes/substitutions are not mapped; source-only photographs retain their own rights limits.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20220524153950id_/https://www.ezflash.cn/ez-flash-omega-definitive-edition-added-a-new-revision/",
+          "locator": "Left LX9/OMEGA DE board named Rev.A"
+        },
+        {
+          "url": "https://github.com/ez-flash/omega-de-kernel/blob/12cb68be1d24152f7b6a68ed2abfca0725337207/EZ-FLASH%20OMEGA%20DE%20DOCUMENT.pdf",
+          "locator": "Pages 1-2 documented original sample"
+        },
+        {
+          "url": "https://www.beyondconsoles.tk/2022/03/ez-flash-omega-definitive-edition.html",
+          "locator": "Section 3 paired Rev.A board photographs"
+        },
+        {
+          "url": "https://www.ezflash.cn/download/",
+          "locator": "Ordinary-browser inspection December 30, 2026: original-DE K1.06, applicable to both Rev.A/B, shared ezkernelnew.bin SHA1 939be5c5aef62c3465b99d7bdd8311db1c96ac1a, FW5/Rev.A and FW7/Rev.B; documentary scope only."
+        },
+        {
+          "url": "http://web.archive.org/web/20260515235048id_/https://www.ezflash.cn/omegade-en.pdf",
+          "locator": "Original-DE FAQ/user manual: battery page 2, microSD preparation page 3, save backup and SAVER directory, addon warnings and Mode B LOAD/SAVE/RAM/RUMBLE instructions; shared product features per revision notice."
+        },
+        {
+          "url": "https://cn.ezflash.cn/",
+          "locator": "December 30, 2026 ordinary-browser BLUE warning describes original EZODE as already discontinued; exact production day and dealer stock not established."
+        },
+        {
+          "url": "http://web.archive.org/web/20210111161856id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition/",
+          "locator": "Original manufacturer Basic OMEGA features table: native GBA, emulated GB/GBC/NES, cheat/state/RTC, 256 Mbit PSRAM, 512 Mbit game NOR, FAT32/exFAT and 4-128 GB. The separate revision notice explicitly retains product features."
+        },
+        {
+          "url": "https://www.beyondconsoles.tk/2022/03/ez-flash-omega-definitive-edition.html",
+          "locator": "Original Rev.A review, introduction and Mode B section: GBA/DS host context, DS/DS Lite expansion modes and no half-length DS Lite version. These original sample observations are distinct from manufacturer feature equivalence."
+        }
+      ]
+    },
+    {
+      "id": "omega-de-rev-b",
+      "number": 42010,
+      "name": "Original Omega DE Rev.B",
+      "model_id": 20700,
+      "kind": "hardware_revision",
+      "period": "January 2022 announcement: metadata January 18, displayed January 20 after modification. First production day Unknown.",
+      "identification": {
+        "pcb_marking": "EZODE",
+        "fpga_family": "Xilinx Spartan-6 LX16",
+        "not_this_product": "Separate 2026 blue EZODE-B",
+        "mode_limit": "Hardware Rev.B is not operating Mode B."
+      },
+      "differences": [
+        "LX16 replaces Rev.A LX9; manufacturer retains features/kernel and changes embedded FPGA firmware."
+      ],
+      "image_ids": [
+        "official_de_revision_comparison"
+      ],
+      "technical_overrides": {
+        "identity": "Original EZODE/LX16 Rev.B, not separate EZODE-B/BLUE.",
+        "firmware": "Current shared original-DE K1.06 bundle contains firmware 7 for Rev.B.",
+        "save_memory": "Original-DE FRAM workflow. Complete paired readable Rev.B component photos remain unresolved; the no-photo S71PL sample report is not a universal BOM.",
+        "native": "Native GBA software. The manufacturer explicitly says original Rev.A and Rev.B have the same product features; GB/GBC/NES playback remains embedded emulation, not native cartridge operation.",
+        "consoles": "Original-DE documented hosts: GBA, GBA SP, Game Boy Micro, Nintendo DS and DS Lite through the GBA slot. The manufacturer retains product features across Rev.A/B; this is documentation, not a test of every host or modification.",
+        "cartridge_slot": "GBA cartridge / DS or DS Lite Slot-2 form factor. Original Rev.A/B are full-height original-DE cartridges; neither gains the original OMEGA short-shell option.",
+        "storage": "microSD, as documented for the shared original-DE kernel and product features. This does not identify a particular card-controller component or every compatible card.",
+        "capacity": "Original-DE manual specifies 4-128 GB microSD cards. The revision notice retains product features; this is a published range, not a capacity test of every card on each revision.",
+        "filesystem": "Original-DE manual documents FAT32 with 32 KiB allocation units for cards up to 32 GB and exFAT above 32 GB. Both original revisions use the shared kernel; format a backed-up card and retain model-specific setup guidance.",
+        "psram": "Documented original-DE game-memory capacity: 256 Mbit (32 MiB) PSRAM. The revision notice retains product features. This is a published usable capacity, not proof of the same fitted MCP or every production batch.",
+        "nor": "Documented original-DE game NOR capacity: 512 Mbit (64 MiB). The original hardware document separately lists the boot/kernel NOR. Retained product features do not establish identical chip suffixes or a production-wide BOM.",
+        "battery": "Manufacturer original-DE guidance specifies a holder-mounted CR1025 for RTC only; FRAM saves do not depend on it. This family guidance is distinct from a legible fitted-cell photograph for every revision/batch.",
+        "save_location": "Stock shared original-DE kernel: /SAVER/ for ordinary game saves. Complete pending Mode A backup first; last-used Mode B LINK needs its explicit NOR SAVE SAV FILE export before copying the card.",
+        "save_format": "Ordinary stock GBA game saves use .sav files. Save states are separate from ordinary saves. The shared original-DE kernel/file workflow does not make every game, emulator or custom-kernel format interchangeable.",
+        "rtc": "RTC is a documented shared original-DE product feature. The CR1025 maintains it; game/emulator-specific RTC support remains qualified in the parent guide.",
+        "states": "Addon real-time save is documented for the shared original-DE product. The manual warns of hardware register limits, graphical/audio glitches and possible crashes; it is not a universal game-compatibility guarantee.",
+        "reset": "Addon soft reset is documented for the shared original-DE product; default L+R+START can be configured. Clean boot and title-specific compatibility remain separate.",
+        "cheats": "The shared original-DE kernel lists stock .cht cheats with addon launching. Game-specific codes, versions and clean-boot behavior still require the parent guide.",
+        "rumble": "Rumble is a documented shared original-DE feature: supported GBA uses and the Mode B DS RUMBLE setting. This does not qualify every game or rumble-using homebrew.",
+        "link": "Mode B LINK presents the first NOR game for supported DS-GBA linking. The original-DE manual requires explicit LOAD SAVE FILE / SAVE SAV FILE synchronization; complete pending Mode A backup before switching modes.",
+        "expansion": "The original-DE manual documents Mode B RAM expansion and DS RUMBLE settings; the manufacturer says original Rev.A/B retain product features. This is advertised/documentary support, not qualification of every DS application or console.",
+        "kernel": "Original-DE Kernel 1.06 is explicitly applicable to both Rev.A and Rev.B in the manufacturer listing. The shared updater supplies FW5 for Rev.A and FW7 for Rev.B; historical same-kernel-number packages can contain different complete bytes.",
+        "update_file": "ezkernelnew.bin, the original-DE updater explicitly listed for both original revisions. Separate BLUE uses ezbluekernel.bin and is not this hardware family; no safe downgrade ladder is implied.",
+        "repair": "The original-DE manual documents CR1025 RTC-cell replacement in its holder. Back up pending game saves first. Exact revision/batch repair parts, fault diagnosis and recovery success are not established by that maintenance instruction.",
+        "sram": "Rev.B working-SRAM fitted part and capacity are not independently settled by a readable paired EZODE/LX16 board photograph. Do not copy the Rev.A sample 8 Mbit SRAM component value into a universal Rev.B BOM.",
+        "issues": "The manufacturer documented FW6 fixing graphical glitches/freezes in a small batch of original Rev.B and later FW7 adding S98 020-suffix support. These are release-scoped statements, not evidence that every Rev.B is faulty or that a present fault has the same cause.",
+        "manufacturing_status": "The Chinese manufacturer BLUE warning describes original EZODE as already discontinued, observed December 30, 2026. Exact Rev.B last production, dealer stock and support-end dates remain unestablished; original-DE Kernel 1.06 remains listed.",
+        "gaps": "An identified original EZODE/LX16 paired board with complete memory markings and opposite-face parts remains missing from inspected sources. Batch component/cell inventories, exact production chronology and universal update/recovery qualification remain unresolved."
+      },
+      "firmware_scope": "Use original-DE ezkernelnew.bin and exact package revision guidance. BLUE ezbluekernel.bin is incompatible. Historical complete K1.03 updaters differ despite their common displayed kernel version.",
+      "save_scope": "Original-DE FRAM workflow. Finish pending Mode A backup before microSD copying or mode changes. Last-used Mode B LINK requires its documented explicit NOR save export.",
+      "limitations": "The manufacturer identifies EZODE/LX16. A readable paired original Rev.B PCB with complete MCP marks/opposite face is still missing from inspected sources; batch-wide BOM and fitted-cell register remain Unknown.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20220524153950id_/https://www.ezflash.cn/ez-flash-omega-definitive-edition-added-a-new-revision/",
+          "locator": "Right LX16/EZODE board named Rev.B; shared kernel/features and different firmware"
+        },
+        {
+          "url": "http://web.archive.org/web/20260602225210id_/https://www.ezflash.cn/download/",
+          "locator": "Original-DE K1.06/FW7 listing; detailed revision-qualified history retained"
+        },
+        {
+          "url": "https://www.ezflash.cn/download/",
+          "locator": "Ordinary-browser inspection December 30, 2026: original-DE K1.06, applicable to both Rev.A/B, shared ezkernelnew.bin SHA1 939be5c5aef62c3465b99d7bdd8311db1c96ac1a, FW5/Rev.A and FW7/Rev.B; documentary scope only."
+        },
+        {
+          "url": "http://web.archive.org/web/20260515235048id_/https://www.ezflash.cn/omegade-en.pdf",
+          "locator": "Original-DE FAQ/user manual: battery page 2, microSD preparation page 3, save backup and SAVER directory, addon warnings and Mode B LOAD/SAVE/RAM/RUMBLE instructions; shared product features per revision notice."
+        },
+        {
+          "url": "https://cn.ezflash.cn/",
+          "locator": "December 30, 2026 ordinary-browser BLUE warning describes original EZODE as already discontinued; exact production day and dealer stock not established."
+        },
+        {
+          "url": "http://web.archive.org/web/20240304081419id_/https://www.ezflash.cn/download/",
+          "locator": "Original-DE changelog: Firmware6 fixes graphics/freezes in a small batch of Rev.B; current firmware and other chip variants are separately qualified."
+        },
+        {
+          "url": "http://web.archive.org/web/20210111161856id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition/",
+          "locator": "Original manufacturer Basic OMEGA features table: native GBA, emulated GB/GBC/NES, cheat/state/RTC, 256 Mbit PSRAM, 512 Mbit game NOR, FAT32/exFAT and 4-128 GB. The separate revision notice explicitly retains product features."
+        },
+        {
+          "url": "https://www.beyondconsoles.tk/2022/03/ez-flash-omega-definitive-edition.html",
+          "locator": "Original Rev.A review, introduction and Mode B section: GBA/DS host context, DS/DS Lite expansion modes and no half-length DS Lite version. These original sample observations are distinct from manufacturer feature equivalence."
+        }
+      ]
+    }
+  ],
+  "accessories": [
+    {
+      "id": "omega-interchangeable-shells",
+      "name": "Omega full-height and DS Lite-size covers",
+      "number": 42800,
+      "period": "Documented with the original 2018 Omega family; package contents can vary.",
+      "date": null,
+      "description": "Alternate front covers give original Omega full-height GBA and low-profile DS Lite-size forms.",
+      "identification": {
+        "forms": [
+          "full-height GBA cover",
+          "short DS Lite-size cover"
+        ],
+        "scope": "Original Omega form-factor accessories, not memory/PCB revisions."
+      },
+      "related_models": [
+        20600
+      ],
+      "image_ids": [
+        "CATIMG-MOD-005",
+        "CATIMG-MOD-009",
+        "CATIMG-MOD-010",
+        "image_omega_1",
+        "image_omega_6"
+      ],
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20180326063032id_/http://www.ezflash.cn:80/product/omega/",
+          "locator": "Original package/shell gallery"
+        },
+        {
+          "url": "https://gbasp.ru/ezflashomega-en.html",
+          "locator": "Package Contents and short-cover photograph"
+        }
+      ],
+      "limitations": "Do not generalize to original DE, Air or BLUE. A short cover does not enable native DS-game loading or DSi/3DS Slot-1 operation.",
+      "technical_overrides": {
+        "issues": "The reviewed original OMEGA cover references describe full-height GBA and short DS Lite-size configurations. They do not establish cross-model fit, every third-party molding/fastener tolerance, a recurring shell defect or a failure rate."
+      }
+    },
+    {
+      "id": "omega-colored-shells",
+      "name": "Omega colored replacement covers",
+      "number": 42810,
+      "period": "Developer-supplied examples documented by GBASP; first retail availability not established.",
+      "date": null,
+      "description": "Blue Omega with pink, red, green, orange and purple covers; the author says developers supplied colored cases for the guide.",
+      "identification": {
+        "type": "Cosmetic replacement covers",
+        "scope": "Photographed collection, not a complete official SKU/color register."
+      },
+      "related_models": [
+        20600
+      ],
+      "image_ids": [
+        "CATIMG-MOD-008",
+        "CATIMG-MOD-001"
+      ],
+      "sources": [
+        {
+          "url": "https://gbasp.ru/ezflashomega-en.html",
+          "locator": "Opening developer-supplied-case statement and photograph"
+        },
+        {
+          "url": "https://gbasp.ru/ezflashivomegadejunior-en.html",
+          "locator": "Green-shell Omega sample"
+        }
+      ],
+      "limitations": "Color does not prove capacity, PCB revision, firmware or provenance of another seller shell. These are not separate cartridge models.",
+      "technical_overrides": {
+        "issues": "The reviewed publisher photographs document developer-supplied original OMEGA cosmetic covers, not a complete replacement-shell SKU or quality register. Color does not establish PCB revision or cross-model fit; no recurring defect or failure rate is established by these cover references."
+      }
+    },
+    {
+      "id": "air-optional-colored-shells",
+      "name": "Air optional three-color shell set",
+      "number": 42820,
+      "period": "Pictured in launch gallery and GBASP review; exact first accessory-sale date Unknown.",
+      "date": null,
+      "description": "Optional red, blue and green full-height covers beside the clear-shell Air. The review distinguishes this optional set from cartridge-only contents.",
+      "identification": {
+        "type": "Air cosmetic shell accessories",
+        "colors": [
+          "red",
+          "blue",
+          "green"
+        ]
+      },
+      "related_models": [
+        20800
+      ],
+      "image_ids": [
+        "CATIMG-MOD-011",
+        "image_air_4",
+        "image_air_5"
+      ],
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/",
+          "locator": "Optional-color shell gallery"
+        },
+        {
+          "url": "https://gbasp.ru/ezflashair-en.html",
+          "locator": "Package Contents and original optional-shell photograph"
+        }
+      ],
+      "limitations": "Color does not establish Air revision B or another memory configuration. Cross-model shell interchangeability is not established.",
+      "technical_overrides": {
+        "issues": "The reviewed manufacturer/review cover references describe the optional red, blue and green full-height Air set. They do not qualify every separately sold housing or BLUE fit, and establish no recurring shell defect or failure rate."
+      }
+    }
+  ],
+  "timeline_events": [
+    {
+      "id": "ez-flash-omega-publication",
+      "date": {
+        "sort": "2018-03-23",
+        "display": "2018",
+        "kind": "publication",
+        "note": "Manufacturer product-page publication at 02:20:41 UTC; worldwide first shipment not established."
+      },
+      "title": "Omega product page published",
+      "model_ids": [
+        20600
+      ],
+      "description": "Manufacturer product-page publication at 02:20:41 UTC; worldwide first shipment not established.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20180326063032id_/http://www.ezflash.cn:80/product/omega/",
+          "locator": "Manufacturer product metadata or original announcement"
+        }
+      ]
+    },
+    {
+      "id": "ez-flash-omega-de-publication",
+      "date": {
+        "sort": "2021-01-11",
+        "display": "2021",
+        "kind": "publication",
+        "note": "Manufacturer product publication at 02:37:58 UTC. Announcement and dealer-dispatch report are also January 11; regional arrivals differ."
+      },
+      "title": "Original Omega DE announced",
+      "model_ids": [
+        20700
+      ],
+      "description": "Manufacturer product publication at 02:37:58 UTC. Announcement and dealer-dispatch report are also January 11; regional arrivals differ.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20210111161856id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition/",
+          "locator": "Manufacturer product metadata or original announcement"
+        },
+        {
+          "url": "https://gbatemp.net/threads/ez-flash-omega-definitive-edition-announced.580634/",
+          "locator": "Manufacturer product metadata or original announcement"
+        }
+      ]
+    },
+    {
+      "id": "ez-flash-air-publication",
+      "date": {
+        "sort": "2025-07-17",
+        "display": "2025",
+        "kind": "publication",
+        "note": "Manufacturer product publication at 07:22:20 UTC; first regional shipment not established."
+      },
+      "title": "Air product page published",
+      "model_ids": [
+        20800
+      ],
+      "description": "Manufacturer product publication at 07:22:20 UTC; first regional shipment not established.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/",
+          "locator": "Manufacturer product metadata or original announcement"
+        }
+      ]
+    },
+    {
+      "id": "ez-flash-omega-de-b-publication",
+      "date": {
+        "sort": "2026-05-26",
+        "display": "2026",
+        "kind": "publication",
+        "note": "Manufacturer product publication at 03:48:57 UTC; first factory production and regional shipments remain separate, unestablished dates."
+      },
+      "title": "Separate BLUE product page published",
+      "model_ids": [
+        20900
+      ],
+      "description": "Manufacturer product publication at 03:48:57 UTC; first factory production and regional shipments remain separate, unestablished dates.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20260527164453id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition-b/",
+          "locator": "Manufacturer product metadata or original announcement"
+        }
+      ]
+    },
+    {
+      "id": "omega-de-rev-b-announcement",
+      "date": {
+        "sort": "2022-01-18",
+        "display": "January 2022",
+        "kind": "publication",
+        "note": "Metadata January 18; displayed date January 20 after modification. Not a first-production or sale date."
+      },
+      "title": "Original DE Rev.B documented",
+      "model_ids": [
+        20700
+      ],
+      "description": "Manufacturer names OMEGA DE/LX9 Rev.A and new EZODE/LX16 Rev.B, sharing features/kernel but revision-specific FPGA firmware. Separate BLUE came later.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20220524153950id_/https://www.ezflash.cn/ez-flash-omega-definitive-edition-added-a-new-revision/",
+          "locator": "Publication/modification metadata and revision paragraphs"
+        }
+      ]
+    }
+  ]
+}

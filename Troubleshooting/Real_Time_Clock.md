@@ -1,88 +1,41 @@
-## RTC Retention Issues
+<a id="1240"></a>
+# [1240] RTC and time-based game events
 
-### Overview
+[Return to Index](../README.md) | [Previous Section](README.md#1211) | [Next Section](Crystal_Oscillator_Failure_No_Nintendo_Logo_Fix.md)
 
-Some users experience **RTC (Real-Time Clock)** issues when transferring `.sav` files between authentic Pokémon cartridges, the EZ-Flash Omega DE (EZFODE), R4 cards, and emulators like mGBA. Common symptoms include:
+Applicable models: carts/emulators with the relevant RTC implementation; IV/Reform do not acquire physical RTC from a software patch. Related: [battery role](../Models/Batteries.md), [save transfer](../Docs/Save.md#0704). Reviewed 2026-12-29.
 
-- Berries not growing
-- Daily events not triggering
-- Clock-based events stuck or out of sync
+<a id="1241"></a>
+## [1241] Separate hardware clock from game timestamps
 
-This occurs when the RTC in `.sav` files becomes inaccurate or desynchronized.
+A save can contain a time offset, last-event time, or elapsed-time state while actual clock registers live elsewhere. Copying only `.sav` does not necessarily transfer both. Emulator RTC metadata is format-specific. Symptoms such as berries not growing do not by themselves prove a dead battery.
 
----
+| Observation | First investigation |
+| --- | --- |
+| Menu date/time resets after power-off | Battery/holder, clock setup, RTC hardware |
+| Menu clock holds but one game stops daily events | Game offset/timestamps, enabled RTC option, game-specific compatibility |
+| Problem began after device/emulator transfer | Whether RTC registers/metadata and offsets were transferred consistently |
+| Only GB/GBC emulated on GBA fails | Emulator RTC implementation, mapper support, emulator version |
+| Only direct/Mode B fails | Exact product and firmware; consult its RTC fix history |
+| Model has no physical RTC | Supported software clock patch or emulation, with stated limits |
 
-### Solutions to Keep RTC Accurate
+<a id="1242"></a>
+## [1242] Diagnose with preserved data
 
-#### 1. Use mGBA to Adjust RTC
+1. Back up the save and any supported RTC metadata. Record current console/menu time and game time.
+2. Identify exact cartridge revision, kernel, game region/revision, and whether it is native or emulated.
+3. Verify the RTC option and set the menu clock using the model instructions.
+4. Test whether the clock continues over a powered-off interval. Do not overwrite the only valuable game save for the test.
+5. If the hardware clock holds, investigate the game's own offset/event behavior and transfer format.
+6. Use a compatible tool only after identifying what must change. Keep the original values so the edit can be reversed.
 
-- Load your `.sav` and `.gba` file in **mGBA**
-- Let the game run for a few seconds to resync the clock
-- Save in-game and export the `.sav`
-- Move the updated `.sav` to your EZFODE `/SAVER/` folder
+[FlashGBX](https://github.com/lesserkuma/FlashGBX) can preserve/read/write supported original-cartridge RTC registers with compatible readers. [mGBA](https://mgba.io/) can test supported games, but “run for a few seconds” is not a universal clock-resynchronization procedure. [PKHeX](https://github.com/kwsch/PKHeX) supports particular game data; editing one timer is not equivalent to repairing an RTC circuit.
 
-Best for syncing real-time events (e.g., berries, tides, clocks)
+<a id="1243"></a>
+## [1243] Claims that are not established
 
----
+Writing a game to NOR does not inherently make its RTC more stable. Short ROM paths do not resynchronize clock registers. No universal defect in Epilogue's software is established by this guide; consult the current [Playback documentation](https://www.epilogue.co/software/playback) and export format.
 
-#### 2. Edit Time-Based Events Using PKHeX
+Battery replacement can help a verified retention problem, but it may erase pending SRAM on some carts. It is not restricted to original retail game cartridges: Junior, Air, and other battery-equipped flashcarts also need correct retention power.
 
-- Load the `.sav` file in **PKHeX**
-- While it won't adjust RTC directly, you can view and fix time-sensitive data (e.g., mystery gift timers, daycare status)
-- Save and export the file
-
-Use this when timers are broken but you need a quick workaround
-
----
-
-#### 3. Flash ROMs to NOR Mode on EZFODE
-
-- On the EZFODE, press `SELECT` on your Pokémon ROM and choose **Write to NOR Clean**
-- This pins the game to NOR memory, increasing RTC stability
-- Ensure the `.sav` has the exact same filename as the `.gba`
-
-Recommended for Gen III Pokémon titles
-
----
-
-#### 4. Avoid Using GB Operator for RTC Transfers
-
-- The Epilogue GB Operator does not maintain RTC data accurately
-- Any delay between dumping and writing can cause time drift
-- Use it for backups, not active RTC-based saves
-
-Not currently reliable for RTC synchronization
-
----
-
-#### 5. Replace Cartridge Battery (Original Carts Only)
-
-- Replace the CR2025 or CR1616 battery in real Pokémon cartridges
-- Use tools like the R4 RTC fixer or mGBA to reinitialize RTC
-
-Applies only to original hardware, not flashcarts
-
----
-
-### Summary Table
-
-| Task                          | Tool          | Purpose                          |
-|-------------------------------|---------------|----------------------------------|
-| Fix/Sync RTC in `.sav`        | mGBA          | Real-time clock synchronization  |
-| Edit time-based save data     | PKHeX         | View/fix events and timers       |
-| Preserve RTC between boots    | EZFODE NOR    | Persistent save + RTC stability  |
-| Avoid inaccurate clock reads  | GB Operator   | Not RTC-safe (beta limitations)  |
-| Physical RTC restoration      | Original Cart | Replace battery + reset RTC      |
-
----
-
-### Best Practices
-
-Always ensure `.gba` and `.sav` filenames match exactly, and keep them in simple, shallow folders:
-
-```
-/GBA/YourGame.gba  
-/SAVER/YourGame.sav
-```
-
-This improves RTC handling and save detection on flashcarts.
+Sources: [DE manual](https://www.ezflash.cn/omegade-en.pdf), [Junior research](https://github.com/daid/ezflashjr), [GBATEK RTC protocol](https://problemkaputt.de/gbatek.htm), [Pan Docs RTC](https://gbdev.io/pandocs/MBC3.html), and linked tool documentation. Unknown transfer formats and untested hardware combinations remain unresolved.

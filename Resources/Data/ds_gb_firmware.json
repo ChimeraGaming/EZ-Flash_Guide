@@ -1,0 +1,474 @@
+[
+  {
+    "model": "EZ-FLASH Junior",
+    "kernel": "1.07e/c public language-specific binaries; separate official 1.06e/c source",
+    "firmware": "Public FW7; older public FW6 and private December 16 FW7 remain distinct",
+    "date": "Public pair observed 2026-12-30; updater member 2026-12-25, kernel member 2026-12-29; exact first publication unknown",
+    "filename": "ezgb.dat; Update_FW7_20261225.gb",
+    "hardware": "Junior; all board compatibility not exhaustively established",
+    "download": "https://www.ezflash.cn/zip/juniorkernel20261230.zip",
+    "changelog": "https://www.ezflash.cn/download/",
+    "installation": "Commit pending save and back up. Existing affected November 27 stock FW6 needs 16 KB-or-smaller clusters before an updater load. Maker says repeat if upgrade returns to FW4 until FW7 is displayed; ZIP has no separate source-minimum/migration readme. This does not establish every safe transition.",
+    "known_issues": "New public pair has no independent specific 32 KiB-cluster-fix, per-board or community-mod qualification. Pinned public source still identifies 1.06 and is not a reproduced 1.07 build. Older replacement FW6 large-cluster load fault remains documented.",
+    "recovery": "Matched kernel/card first. FW5-to 4 is described, but universal FW6/FW7 downgrade or unbrick safety is unverified.",
+    "archived_versions": "K1.04e/FW4; distinct K1.05e 0731/0918 FW5 builds; withdrawn November 24 FW6; replacement November 27 K1.06e/FW6; separate private December 16 FW7.",
+    "verified": "2026-12-30",
+    "status": "English and manufacturer-linked Chinese archives independently inspected: public FW7 updater members match; Chinese 491520-byte and English 163840-byte kernels differ. Actual visible-link receipts and hashes retained; no execution or private-build equality test. Historical FW4 and both dated FW5 ZIPs also recovered and fingerprinted separately; FW4 original readme/changelog inspected.",
+    "package_history": [
+      {
+        "date": "2020-03-10 filename; kernel member March 6/updater March 5; actual June 7, 2020 capture, not exact first-publication proof",
+        "kernel": "1.04e",
+        "firmware": "4",
+        "filename": "juniorkernel20200310.zip; ezgb.dat; Update_FW4.gb; Changelog.txt; readme.txt",
+        "source": "http://web.archive.org/web/20200607002830id_/http://www.ezflash.cn/zip/juniorkernel20200310.zip",
+        "scope": "Complete ZIP and technical docs inspected; both payload SHA1s match maker listing. Historical readme: FAT32/32 KB clusters, prompt-directed power-off rather than reset, HELP retry if FW0 until FW4; no source-version minimum. Not an override for affected FW6 loading precautions or universal recovery.",
+        "sha256": "4c8b241eba48ecc033a678c27788e1ef164a31a9c8fb855fe669cc3b59bdd7a0"
+      },
+      {
+        "date": "July-named 2020 build; kernel ZIP timestamp July 30, developer table separately July 29; updater member July 31; actual June 28, 2021 capture",
+        "kernel": "1.05e",
+        "firmware": "5RC, original product-page label",
+        "filename": "FW5K105RC.zip; ezgb.dat; Update_FW5_7-31.gb",
+        "source": "http://web.archive.org/web/20210628014603id_/https://www.ezflash.cn/zip/FW5K105RC.zip",
+        "scope": "Actual ZIP payload SHA1s match original product listing; two payloads plus AppleDouble sidecars, no README/changelog. Both members differ from 0918 despite equal respective lengths; exact first publication and accepted source minimum unestablished.",
+        "sha256": "07f0f4945fab8f5054fb80099f1b4bae406b0e2027c43648cf7ab307dd062bd9"
+      },
+      {
+        "date": "Updater member September 18, 2021; kernel September 9; actual January 8, 2022 capture, not exact first-publication proof",
+        "kernel": "1.05e, developer identity attribution",
+        "firmware": "5, September-named build",
+        "filename": "ezjunior-fw5-0918.zip; ezgb.dat; Update_FW5_2021-9-18.gb",
+        "source": "http://web.archive.org/web/20220108101209id_/https://www.ezflash.cn/zip/ezjunior-fw5-0918.zip",
+        "scope": "Actual manufacturer-host two-member ZIP, no readme/changelog or source-version minimum. Hosting does not establish public download-page listing or final-release status; HELP label alone cannot identify dated payloads.",
+        "sha256": "f1e62c1bc44d3893499b72dcff3c3a3cbbc31b21971148002dc1561d2f7e636c"
+      },
+      {
+        "date": "2026-11-24; withdrawn 2026-11-26",
+        "kernel": "1.06e",
+        "firmware": "6",
+        "filename": "Update_FW6_20261124.gb",
+        "source": "https://github.com/lukesau/ezgb/blob/main/stage0/docs/fw6.md",
+        "scope": "Earlier public build, distinct from the replacement loading regression."
+      },
+      {
+        "date": "2026-11-27",
+        "kernel": "1.06e",
+        "firmware": "6",
+        "filename": "Update_FW6_20261127.gb",
+        "source": "https://github.com/lukesau/ezgb/blob/main/stage0/docs/fw6.md",
+        "scope": "32 KB or larger allocation loading fault documented independently."
+      },
+      {
+        "date": "2026-12-15",
+        "kernel": "1.06e/c official source",
+        "firmware": "Not an updater",
+        "filename": "release/en/ezgb.dat;release/zh/ezgb.dat",
+        "source": "https://github.com/ezflash-team/ezgbkernel",
+        "scope": "Apache-2.0 public source repository; no binary equivalence or hardware test implied."
+      },
+      {
+        "date": "2026-12-16",
+        "kernel": "Separate from firmware",
+        "firmware": "7 private",
+        "filename": "Update_FW7_20261216.gb",
+        "source": "https://github.com/lukesau/ezgb/blob/main/stage0/docs/fw7.md",
+        "scope": "Private manufacturer email to developer; stock simulation and modified-build hardware tests distinguished. Later public December25-named updater is a separate package; equivalence not established."
+      },
+      {
+        "date": "Publicly observed 2026-12-30; ZIP member timestamps are not release dates",
+        "kernel": "1.07e",
+        "firmware": "7 public",
+        "filename": "ezgb.dat; Update_FW7_20261225.gb",
+        "source": "https://www.ezflash.cn/zip/juniorkernel20261230.zip",
+        "scope": "Maker ROM/menu/filtering/slower-card notes and repeat-if-FW4 instruction; no separate source minimum/readme, source-to-binary match, private FW7 equivalence or specific 32 KiB-fault repair independently established."
+      },
+      {
+        "date": "Publicly observed 2026-12-30; folder date is not initial-publication proof",
+        "kernel": "1.07c",
+        "firmware": "Separate public FW7 archive",
+        "filename": "ezgb107c-12-30.zip > ezgb.dat",
+        "source": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?folder_id=42098160&fk=30fe76",
+        "scope": "Actual 491520-byte Chinese kernel, distinct from English; literal K1.07c marker. One-member archive, no technical README/changelog or reproduced source build."
+      },
+      {
+        "date": "Publicly observed 2026-12-30; updater member timestamp 2026-12-25",
+        "kernel": "Not included in this archive",
+        "firmware": "7 public",
+        "filename": "Update_FW7_20261225.zip > Update_FW7_20261225.gb",
+        "source": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42098142&fk=924a55",
+        "scope": "Actual Chinese-folder archive updater member is byte-identical to the English public member. No source-minimum readme, private December 16 equality or safe arbitrary transition is inferred."
+      }
+    ],
+    "package_sha256": "36baaf0c029b6fd0b8fd85f40846eff2b706fd16a19fe6077d8db10083ce1d33"
+  },
+  {
+    "model": "EZ-FLASH Parallel",
+    "kernel": "1.06",
+    "firmware": "Not separately numbered in reviewed public releases",
+    "date": "1.06: April 25-named 2024 package, listed officially by May 2",
+    "filename": "EZDS.DAT + __ezds/",
+    "hardware": "Parallel only",
+    "download": "https://www.ezflash.cn/zip/ezpkernelen20240425.zip",
+    "changelog": "http://web.archive.org/web/20240502132810/https://www.ezflash.cn/download/",
+    "installation": "Back up saves/settings; extract full matched Parallel kernel to root",
+    "known_issues": "Older <=1.05 Casper flash corruption; 1.06 flash write protection; sleep/storage limitations",
+    "recovery": "Spare FAT32 clean kernel if cartridge boots; no universal official unbrick verified",
+    "archived_versions": "1.02 March 3-named ZIP; 1.03 March 15; 1.04 March 22; 1.05 April 17, replay failed; 1.06 April 25.",
+    "verified": "2026-12-29",
+    "status": "Live official ZIP retrieved through parent browser and statically inspected; byte-identical to actual archived May 2024 copy. No execution or cartridge test.",
+    "package_history": [
+      {
+        "date": "2024-03-04 capture",
+        "kernel": "1.02",
+        "filename": "ezpkernelen20240303.zip",
+        "source": "http://web.archive.org/web/20240304081503/https://www.ezflash.cn/zip/ezpkernelen20240303.zip",
+        "scope": "Actual manifest/configuration; official initial sleep failure acknowledged."
+      },
+      {
+        "date": "2024-03-15 listing",
+        "kernel": "1.03",
+        "filename": "ezpkernelen20240315.zip",
+        "source": "http://web.archive.org/web/20240329095211/https://www.ezflash.cn/zip/ezpkernelen20240315.zip",
+        "scope": "Actual manifest and configuration read."
+      },
+      {
+        "date": "2024-03-25 listing",
+        "kernel": "1.04",
+        "filename": "ezpkernelen20240322.zip",
+        "source": "http://web.archive.org/web/20240329095136/https://www.ezflash.cn/zip/ezpkernelen20240322.zip",
+        "scope": "Actual manifest and configuration read."
+      },
+      {
+        "date": "2024-04-23 listing",
+        "kernel": "1.05",
+        "filename": "ezpkernelen20240417.zip",
+        "source": "http://web.archive.org/web/20240423024349/https://www.ezflash.cn/download/",
+        "scope": "Official link observed; package replay returned 404."
+      },
+      {
+        "date": "2024-05-02 listing",
+        "kernel": "1.06",
+        "filename": "ezpkernelen20240425.zip",
+        "source": "http://web.archive.org/web/20240502132524/https://www.ezflash.cn/zip/ezpkernelen20240425.zip",
+        "scope": "Actual manifest/configuration; official required upgrade; default .nds.sav."
+      }
+    ],
+    "package_sha256": "11bad69185f4ee56c0d849f15e658c57d5061157620c8742c2feae3268c8449c"
+  },
+  {
+    "model": "EZ-FLASH 3in1",
+    "kernel": "Not Applicable",
+    "firmware": "Not Applicable",
+    "date": "Official PC tool 1.0 listed 2008; original 0.58b author post December 21, 2008; GBAtemp announcement December 22; actual payload build date Unknown",
+    "filename": "PC 3In1Tools.exe is distinct from DS GBA_ExpLoader.nds",
+    "hardware": "Manager must detect actual expansion revision",
+    "download": "http://web.archive.org/web/20111203164427/http://www.ezflash.cn/zip/3in1tool.zip",
+    "changelog": "https://gbatemp.net/threads/gba-exploader-v0-58b-released.124412/",
+    "installation": "Host manager only; no internal cartridge firmware step",
+    "known_issues": "Manager SRAM metadata differs; Plus 64 MB writes do not imply retail banking support; per-PCB SRAM conflict.",
+    "recovery": "Preserve SRAM; check host software and battery first",
+    "archived_versions": "Rudolph 0.57 source/readme; 0.58b final original; ApacheThunder maintained fork.",
+    "verified": "2026-12-30",
+    "status": "Original official PC ZIP manifest, original author README/INI and maintained README inspected; no execution. Original manufacturer 512 Mbit developer-source archive and representative specification recovered; not onboard firmware.",
+    "package_history": [
+      {
+        "date": "2008 official listing; archived payload December 3, 2011",
+        "kernel": "PC tool 1.0",
+        "filename": "3In1Tools.exe",
+        "source": "http://web.archive.org/web/20111203164427/http://www.ezflash.cn/zip/3in1tool.zip",
+        "scope": "PC patcher/DLL resources; not DS manager or firmware."
+      },
+      {
+        "date": "2008-05-12",
+        "kernel": "Rudolph 0.57",
+        "filename": "GBA_ExpLoader.NDS",
+        "source": "https://github.com/ApacheThunder/GBA-Exploader",
+        "scope": "Original README preserved with recovered source."
+      },
+      {
+        "date": "Original author post December 21, 2008; contemporary thread December 22; actual payload build date Unknown",
+        "kernel": "Rudolph 0.58b",
+        "filename": "GBA_ExpLoader.NDS",
+        "source": "https://gbatemp.net/threads/gba-exploader-v0-58b-released.124412/",
+        "scope": "Original final; tentative Plus support up to 32 MB; later source unrecovered."
+      },
+      {
+        "date": "2025-12-26 catalog",
+        "kernel": "ApacheThunder 0.67",
+        "filename": "Release-specific",
+        "source": "https://github.com/ApacheThunder/GBA-Exploader",
+        "scope": "Maintained 0.57-based fork; current release prerequisites apply."
+      },
+      {
+        "date": "December 1, 2008 original announcement; actual source capture2013-06-14",
+        "kernel": "Not Applicable; developer source resource",
+        "filename": "512triplecardsrc.rar; dsCard.cpp and dsCard.h",
+        "source": "http://web.archive.org/web/20130614034828/http://www.ezflash.cn/zip/512triplecardsrc.rar",
+        "scope": "Original manufacturer I/O source for 512 Mbit model; no bundled license/readme or internal firmware step"
+      }
+    ],
+    "downgrade": "Not Applicable for onboard firmware. Host-manager version changes require the exact expansion revision, matching documentation and preservation of pending SRAM saves."
+  },
+  {
+    "model": "EZ-FLASH V",
+    "kernel": "2.0RC20, highest recovered official listing",
+    "firmware": "Original internal-loader transition documented; not a Vi updater",
+    "date": "Manufacturer directory capture June 2, 2026 retains these historical branches; member/capture dates are not first releases",
+    "filename": "2.0RC20 ez5sys.bin + EZ5Shell; early resources vary",
+    "hardware": "Original V and New Year Edition non-SDHC boards",
+    "download": "http://web.archive.org/web/20260602225210/https://www.ezflash.cn/download/",
+    "changelog": "http://web.archive.org/web/20110605040235/http://www.ezflash.cn/zip/2.0RC20.rar",
+    "installation": "Complete matched card kernel; internal updater requires exact hardware/readme",
+    "known_issues": "No SDHC; NYE historical card/save issues; old bootloader",
+    "recovery": "Matched kernel/card first; identified original V bootstrap transition only. No universal hardware unbrick verified.",
+    "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable.",
+    "verified": "2026-12-30",
+    "status": "2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Original 2007/2008 manufacturer loader/kernel pairs statically fingerprinted. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Original maker-linked 1.33 one-member loader ZIP statically fingerprinted; required separate shell payload remains unacquired. Maker-linked January 2 manual documentation archive inspected separately from kernel releases; early filesystem/resource/save-path evidence remains version-scoped.",
+    "package_history": [
+      {
+        "date": "Article original timestamp 2006-12-19; 1.33 title update label 2007-01-11; member 2007-01-11, timezone unspecified; archive capture 2007-01-15; first publication Unknown",
+        "kernel": "1.33, maker-linked original V loader package",
+        "filename": "ez5kernel070111.zip; only ez5upldr.bin",
+        "source": "http://web.archive.org/web/20070115195005id_/http://www.ezflash.cn:80/zip/ez5kernel070111.zip",
+        "scope": "Original V evidence only. Sole member 726080 bytes; no ez5sys.bin, resources or readme/changelog. Maker separately requires shell/ and links ez5shell061227.zip; that resource payload remains unacquired after one empty exact CDX query. No source minimum, safe transition/recovery or NYE/V Plus/Vi applicability inferred."
+      },
+      {
+        "date": "Original named package; member dates in package ledger",
+        "kernel": "ez5kernel071013.zip",
+        "filename": "ez5upldr.bin",
+        "source": "http://web.archive.org/web/20150125175036/http://www.ezflash.cn/zip/ez5kernel071013.zip",
+        "scope": "Original V only; no embedded root readme found; kernel/updater roles preserved without execution"
+      },
+      {
+        "date": "Original named package; member dates in package ledger",
+        "kernel": "ez5kernel071207.zip",
+        "filename": "ez5sys.bin; EZ5upldr.bin",
+        "source": "http://web.archive.org/web/20181019072449/http://www.ezflash.cn/zip/ez5kernel071207.zip",
+        "scope": "Original V only; no embedded root readme found; kernel/updater roles preserved without execution"
+      },
+      {
+        "date": "Original named package; member dates in package ledger",
+        "kernel": "ez5kernel071208.zip",
+        "filename": "ez5sys.bin; EZ5upldr.bin",
+        "source": "http://web.archive.org/web/20150118132340/http://www.ezflash.cn/zip/ez5kernel071208.zip",
+        "scope": "Original V only; no embedded root readme found; kernel/updater roles preserved without execution"
+      },
+      {
+        "date": "Original named package; member dates in package ledger",
+        "kernel": "ez5kernel071224.zip",
+        "filename": "ez5sys.bin; EZ5upldr.bin",
+        "source": "http://web.archive.org/web/20210304141354/http://www.ezflash.cn/zip/ez5kernel071224.zip",
+        "scope": "Original V only; no embedded root readme found; kernel/updater roles preserved without execution"
+      },
+      {
+        "date": "Original named package; member dates in package ledger",
+        "kernel": "ez5kernel080117.zip",
+        "filename": "ez5sys.bin; EZ5upldr.bin",
+        "source": "http://web.archive.org/web/20210227074248/http://www.ezflash.cn/zip/ez5kernel080117.zip",
+        "scope": "Original V only; no embedded root readme found; kernel/updater roles preserved without execution"
+      },
+      {
+        "date": "Original named package; member dates in package ledger",
+        "kernel": "ez5kernel080202.zip",
+        "filename": "ez5sys.bin; EZ5upldr.bin",
+        "source": "http://web.archive.org/web/20150114140124/http://www.ezflash.cn/zip/ez5kernel080202.zip",
+        "scope": "Original V only; no embedded root readme found; kernel/updater roles preserved without execution"
+      },
+      {
+        "date": "2008-08-29 snapshot",
+        "kernel": "1.86, V/V Plus",
+        "filename": "ez5kernel080806.zip",
+        "source": "http://web.archive.org/web/20080829064611/http://www.ezflash.cn:80/software.htm",
+        "scope": "Official listing/cumulative changelog; moonshl resources."
+      },
+      {
+        "date": "2009-10-01 listing capture; 2009-04-01 kernel ZIP timestamp, timezone unspecified; 2011-07-31 archive capture; first publication Unknown",
+        "kernel": "1.90OB11, V/V Plus/Vi",
+        "filename": "ez5190ob11.zip; ez5sys.bin + moonshl/",
+        "source": "http://web.archive.org/web/20110731093715id_/http://www.ezflash.cn/zip/ez5190ob11.zip",
+        "scope": "Original maker listing includes V/V Plus/Vi and excludes Vi from 1.86H. Actual 226-member 1.90OB11 ZIP inspected; no EZ5Shell/, ez5upldr.bin, readme or changelog. Shipped English help labels R+X backup, R+Y load and R+A run 3in1; version-specific labels only. No installed-source minimum or recovery path established."
+      },
+      {
+        "date": "2011-01-26 members; 2011-06-05 capture",
+        "kernel": "2.0RC20, old branch",
+        "filename": "2.0RC20.rar (ZIP payload); ez5sys.bin",
+        "source": "http://web.archive.org/web/20110605040235/http://www.ezflash.cn/zip/2.0RC20.rar",
+        "scope": "Manifest/changelog inspected; ez5sys.bin and EZ5Shell; RAR-named URL holds ZIP."
+      }
+    ],
+    "documentation_history": [
+      {
+        "date": "Printed update 2007-01-02; raw PDF metadata 2007-01-02T11:48:43Z; original-host capture 2007-01-17; first publication Unknown",
+        "title": "Original V manual, maker credit Simon (GBADEV.org), PDF closing EZ Team",
+        "filename": "EZ5Manual2.rar; sole EZ5Manual.pdf",
+        "source": "http://web.archive.org/web/20070117005431id_/http://www.ezflash.cn:80/zip/EZ5Manual2.rar",
+        "scope": "Documentation, not a kernel release. Four pages; original /shell and ez5upldr.bin layout, early /SAVE matching-basename .sav and /shell/ezsave.lst. Earlier FAT32 advice permits FAT16; later exact 1.61 FAT16 updater requirement remains separate. No source minimum, safe transition/recovery, later-variant applicability or full PCB evidence."
+      }
+    ]
+  },
+  {
+    "model": "EZ-FLASH V Plus",
+    "kernel": "2.0RC20, highest recovered official listing",
+    "firmware": "Do not use original V bootstrap or Vi updater",
+    "date": "Manufacturer directory capture June 2, 2026 retains these historical branches; member/capture dates are not first releases",
+    "filename": "2.0RC20 ez5sys.bin + EZ5Shell; early resources vary",
+    "hardware": "SDHC-capable V Plus",
+    "download": "http://web.archive.org/web/20260602225210/https://www.ezflash.cn/download/",
+    "changelog": "http://web.archive.org/web/20110605040235/http://www.ezflash.cn/zip/2.0RC20.rar",
+    "installation": "Complete matched card kernel only; original-V bootstrap and Vi internal updater are not V Plus procedures",
+    "known_issues": "Wrong original-V updater or mixed kernel files",
+    "recovery": "Matched kernel/card first; do not use original V bootstrap or Vi recovery tools. No universal hardware unbrick verified.",
+    "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable.",
+    "verified": "2026-12-30",
+    "status": "2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution.",
+    "package_history": [
+      {
+        "date": "2008-08-29 snapshot",
+        "kernel": "1.86, V/V Plus",
+        "filename": "ez5kernel080806.zip",
+        "source": "http://web.archive.org/web/20080829064611/http://www.ezflash.cn:80/software.htm",
+        "scope": "Official listing/cumulative changelog; moonshl resources."
+      },
+      {
+        "date": "2009-10-01 listing capture; 2009-04-01 kernel ZIP timestamp, timezone unspecified; 2011-07-31 archive capture; first publication Unknown",
+        "kernel": "1.90OB11, V/V Plus/Vi",
+        "filename": "ez5190ob11.zip; ez5sys.bin + moonshl/",
+        "source": "http://web.archive.org/web/20110731093715id_/http://www.ezflash.cn/zip/ez5190ob11.zip",
+        "scope": "Original maker listing includes V/V Plus/Vi and excludes Vi from 1.86H. Actual 226-member 1.90OB11 ZIP inspected; no EZ5Shell/, ez5upldr.bin, readme or changelog. Shipped English help labels R+X backup, R+Y load and R+A run 3in1; version-specific labels only. No installed-source minimum or recovery path established."
+      },
+      {
+        "date": "2011-01-26 members; 2011-06-05 capture",
+        "kernel": "2.0RC20, old branch",
+        "filename": "2.0RC20.rar (ZIP payload); ez5sys.bin",
+        "source": "http://web.archive.org/web/20110605040235/http://www.ezflash.cn/zip/2.0RC20.rar",
+        "scope": "Manifest/changelog inspected; ez5sys.bin and EZ5Shell; RAR-named URL holds ZIP."
+      }
+    ]
+  },
+  {
+    "model": "EZ-FLASH Vi",
+    "kernel": "Installed pre-v101 firmware: ez5sys.bin/2.0RC20; post-v101 generation on H705/H805: ez5isys.bin/3.0OB8",
+    "firmware": "v101 source minimum v12; v103/v104/v105/v108 baseline v101; v107 special recovery; separate 106A readme omits minimum, bundled UI asks for v101 first; enforcement/safety unassessed",
+    "date": "Manufacturer directory capture June 2, 2026 retains these historical branches; member/capture dates are not first releases",
+    "filename": "Matched kernel name; authenticated v101 filename variants;106A exact EZ5F106A.nds;108a ez5firmwreUP_V108a.nds",
+    "hardware": "Numerical H705/H805 separate from installed pre-/post-v101 firmware; historical old/new Vi directory labels do not establish a third hardware family",
+    "download": "http://web.archive.org/web/20260602225210/https://www.ezflash.cn/download/",
+    "changelog": "http://web.archive.org/web/20120708032815/http://www.ezflash.cn/zip/V108a.rar",
+    "installation": "Record H/F/kernel; obey exact readme minimum; no firmware downgrade assurance or inferred intermediate-version ladder",
+    "known_issues": "Kernel-name mismatch; 106A filename dependency/write-loop history; 108 white screens; stale 107 text in Unbricker 2.0",
+    "recovery": "Vi-only DS/DSLite readme scope; 1.01 target 107 versus2.0 target 108; later directory requires 3.0OB8 for Vi host; no universal success",
+    "archived_versions": "Official 1.33/1.61/1.86 are V-family history; 1.90OB11 includes Vi; 1.86H excludes Vi; 2.0RC20 pre-v101 kernel branch; 3.0OB8 post-v101 kernel generation on H705/H805.",
+    "verified": "2026-12-30",
+    "status": "Original v5/v9/v15/v101/v103/v104/v105/106A and recovery payload/readmes inspected statically with 7-Zip; no execution. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution.",
+    "package_history": [
+      {
+        "date": "2008-08-29 snapshot",
+        "kernel": "1.86, V/V Plus",
+        "filename": "ez5kernel080806.zip",
+        "source": "http://web.archive.org/web/20080829064611/http://www.ezflash.cn:80/software.htm",
+        "scope": "Official listing/cumulative changelog; moonshl resources."
+      },
+      {
+        "date": "2009-10-01 listing capture; 2009-04-01 kernel ZIP timestamp, timezone unspecified; 2011-07-31 archive capture; first publication Unknown",
+        "kernel": "1.90OB11, V/V Plus/Vi",
+        "filename": "ez5190ob11.zip; ez5sys.bin + moonshl/",
+        "source": "http://web.archive.org/web/20110731093715id_/http://www.ezflash.cn/zip/ez5190ob11.zip",
+        "scope": "Original maker listing includes V/V Plus/Vi and excludes Vi from 1.86H. Actual 226-member 1.90OB11 ZIP inspected; no EZ5Shell/, ez5upldr.bin, readme or changelog. Shipped English help labels R+X backup, R+Y load and R+A run 3in1; version-specific labels only. No installed-source minimum or recovery path established."
+      },
+      {
+        "date": "2011-01-26 members; 2011-06-05 capture",
+        "kernel": "2.0RC20, pre-v101 firmware branch",
+        "filename": "2.0RC20.rar (ZIP payload); ez5sys.bin",
+        "source": "http://web.archive.org/web/20110605040235/http://www.ezflash.cn/zip/2.0RC20.rar",
+        "scope": "Manifest/changelog inspected; ez5sys.bin and EZ5Shell; RAR-named URL holds ZIP."
+      },
+      {
+        "date": "2012-04-28 members; 2018-02-13 capture",
+        "kernel": "3.0OB8, post-v101 firmware generation",
+        "filename": "3.0OB8.rar; ez5isys.bin",
+        "source": "http://web.archive.org/web/20180213234647/http://www.ezflash.cn/zip/3.0OB8.rar",
+        "scope": "H705/H805 with the installed v101-generation firmware; ez5isys.bin, not for V/V Plus. Hardware ID alone does not determine kernel compatibility."
+      },
+      {
+        "date": "2012-07-08 capture; December 2011 contemporary discussion",
+        "kernel": "Separate internal firmware updater",
+        "firmware": "108a",
+        "filename": "ez5firmwreUP_V108a.nds",
+        "source": "http://web.archive.org/web/20120708032815/http://www.ezflash.cn/zip/V108a.rar",
+        "scope": "Minimum v101; v107 needs Unbricker 2.0; official later directory requires 3.0OB8 for that tool."
+      },
+      {
+        "date": "Original member/capture dates are recorded in package ledger; not automatically release dates",
+        "filename": "ez5firmwarev5.zip; ez5firmwarev5.nds",
+        "source": "http://web.archive.org/web/20110731093526/http://www.ezflash.cn/zip/ez5firmwarev5.zip",
+        "scope": "Single updater; no readme supplied; complete source/hardware prerequisites unresolved",
+        "firmware": "v5"
+      },
+      {
+        "date": "Original member/capture dates are recorded in package ledger; not automatically release dates",
+        "filename": "ezfirmwareV9.rar; ez5firmwreUP.nds",
+        "source": "http://web.archive.org/web/20150114003206/http://www.ezflash.cn/zip/ezfirmwareV9.rar",
+        "scope": "Single updater; no readme supplied; source/hardware scope comes separately from original support history",
+        "firmware": "v9"
+      },
+      {
+        "date": "Original member/capture dates are recorded in package ledger; not automatically release dates",
+        "filename": "ez5firmwareV15.rar; ez5firmwareV15.nds",
+        "source": "http://web.archive.org/web/20181028231515/http://www.ezflash.cn/zip/ez5firmwareV15.rar",
+        "scope": "Original support history assigns805; actual payload contains no bundled readme",
+        "firmware": "v15"
+      },
+      {
+        "date": "Original member/capture dates are recorded in package ledger; not automatically release dates",
+        "filename": "EZVi_kernelV3_OB1_Firmware_V101.7z; ez5i_firmwreUP_V101.nds; both kernel names",
+        "source": "http://web.archive.org/web/20111210020135/http://www.ezflash.cn/zip/EZVi_kernelV3_OB1_Firmware_V101.7z",
+        "scope": "logs.txt requires source v12+, unifies 705/805 and changes kernel to ez5isys.bin",
+        "firmware": "v101",
+        "kernel": "3.0OB1 transition bundle"
+      },
+      {
+        "date": "Original member/capture dates are recorded in package ledger; not automatically release dates",
+        "filename": "ez5firmwreUP_V104.nds; V104changelogs.txt",
+        "source": "http://web.archive.org/web/20110605040246/http://www.ezflash.cn/zip/ez5firmwreUP_V104.rar",
+        "scope": "v101 minimum; fixes a CRC-error case updating from v103",
+        "firmware": "v104"
+      },
+      {
+        "date": "Original member/capture dates are recorded in package ledger; not automatically release dates",
+        "filename": "ez5firmwreUP_V105.nds; V105changelogs.txt",
+        "source": "http://web.archive.org/web/20111117203801/http://www.ezflash.cn/zip/ez5firmwreUP_V105.rar",
+        "scope": "v101 minimum in original readme",
+        "firmware": "v105"
+      },
+      {
+        "date": "Original member/capture dates are recorded in package ledger; not automatically release dates",
+        "filename": "EZ5F106A.nds; readme first.txt",
+        "source": "http://web.archive.org/web/20111117202757/http://www.ezflash.cn/zip/EZ5F106A.rar",
+        "scope": "Write-loop fix; exact unmodified root filename required. Separate readme omits a source minimum; authenticated bundled UI asks for v101 first. No inspected enforcement, complete accepted-source bounds or transition-safety claim.",
+        "firmware": "106A"
+      },
+      {
+        "date": "Original member/capture dates are recorded in package ledger; not automatically release dates",
+        "filename": "ez5iunbricker1.01.nds; Readme.txt",
+        "source": "http://web.archive.org/web/20150114003418/http://www.ezflash.cn/zip/ez5iunbricker1.01.rar",
+        "scope": "Vi-only DS/DSLite scope; recognition fix; bundled EZ5i-host note3.0OB7 final",
+        "firmware": "Recovery tool1.01; documented target 107"
+      },
+      {
+        "date": "Original member/capture dates are recorded in package ledger; not automatically release dates",
+        "filename": "ez5iunbricker2.0.nds; Readme.txt",
+        "source": "http://web.archive.org/web/20120708014132/http://www.ezflash.cn/zip/ez5iunbricker2.0.rar",
+        "scope": "Adds higher-firmware warning but retains stale 107 walkthrough; later directory requires 3.0OB8 for Vi host",
+        "firmware": "Recovery tool2.0; opening target 108"
+      },
+      {
+        "date": "Members March 2011; actual June 5, 2011 capture",
+        "kernel": "3.0OB6",
+        "firmware": "Bundled v101 and v103",
+        "filename": "3.0 OB6.rar; ez5isys.bin; ez5firmwreUP_V101.nds; ez5firmwreUP_V103.nds",
+        "source": "http://web.archive.org/web/20110605040222/http://www.ezflash.cn/zip/3.0%20OB6.rar",
+        "scope": "V103 requires V101; bundled v101 bytes match original 7z despite filename variant"
+      }
+    ]
+  }
+]

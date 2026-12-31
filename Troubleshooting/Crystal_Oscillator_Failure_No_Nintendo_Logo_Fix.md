@@ -1,71 +1,43 @@
-## EZ-Flash Omega - Crystal Oscillator Replacement Guide
+<a id="1230"></a>
+# [1230] No Nintendo logo: diagnosis and historical oscillator claim
 
-Related discussion: [Issue #3 - Crystal Oscillator Failure (No Nintendo Logo)](https://github.com/ChimeraGaming/GBA-EZ-Flash-2025-Guide/issues/3)
+[Return to Index](../README.md) | [Previous Section](README.md#1202) | [Next Section](Real_Time_Clock.md)
 
-If your EZ-Flash Omega boots **without showing the Nintendo logo**, and you've already:
+Applicable models: cartridge detection symptoms across the line; the historical image below concerns an original Omega. Related: [symptom index](README.md), [model identification](../Models/README.md), [battery reference](../Models/Batteries.md). Reviewed 2026-12-29.
 
-- Cleaned the cartridge pins  
-- Reformatted the SD card to FAT32 (64K allocation)  
-- Reloaded the kernel (`ezkernel.bin`)  
-- Held `R` during boot to force a kernel reflash  
-- Tested in another GBA/SP device  
+<a id="1231"></a>
+## [1231] What the original report establishes
 
-Then the issue may be a **faulty crystal oscillator**.
+In [repository issue #3](https://github.com/ChimeraGaming/EZ-Flash_Guide/issues/3), an original Omega stopped displaying the Nintendo logo. A possible oscillator problem was inferred from photographs. The owner returned the cart and reported that a replacement DE worked. There was no measured clock diagnosis, successful oscillator replacement, part datasheet, or verified repair result.
 
----
+**Community Reported:** detection failure and successful return/replacement. **Unverified:** oscillator as the failed component, a universal 24.545 MHz/3.3 V/3225 replacement specification, and pad orientation. The former page presented those inferred values as a completed repair recipe; that certainty has been withdrawn.
 
-### Identifying the Faulty Component
+![Historical user-contributed Omega component image, not a confirmed fault diagnosis](https://github.com/user-attachments/assets/6d72e5a4-8943-4c26-8fc9-d30adceea00a)
 
-The oscillator is a small silver 4-pin SMD part, labeled `24.545`, located just below the yellow RTC battery.
+The image reference is preserved from the original guide. It must not be used to identify every later model's clock component.
 
-#### Oscillator Location  
-![image](https://github.com/user-attachments/assets/6d72e5a4-8943-4c26-8fc9-d30adceea00a)
+There is now primary support for a narrower statement: the manufacturer's [annotated Omega programming document](https://github.com/ez-flash/omega-kernel/blob/ea5cc4efd23fb03d7bc718dbbc471b85b50ca457/docs/EZ-FLASH%20OMEGA%20DOCUMENT.pdf), page 1, labels the pictured board's main clock component **Crystal 24.545M** and separately labels the **32.768K** RTC crystal. This was visually checked in the full page. It supports the labels on that sample; it does not establish the failed part in issue #3, every board revision's supply/pinout/package, or a universal replacement recipe.
 
----
+<a id="1232"></a>
+## [1232] Reversible detection checks
 
-### Replacement Specifications
+1. Turn the console off before removing or reinserting the cart/card.
+2. Check an original known-good cartridge in that console.
+3. Inspect the suspect cart's contacts, seating, shell fit, switch position if present, and visible damage.
+4. Clean contacts gently using appropriate electronics practice and let them dry.
+5. Test another known-compatible console and a supported known-good card/kernel if applicable.
+6. Record whether the cart is completely undetected or reaches a loader/card error. These are different stages.
+7. If detection fails consistently, preserve the device and pending save before board work or return.
 
-| Property   | Value                         |
-|------------|-------------------------------|
-| Type       | Crystal Oscillator (XO or TCXO) |
-| Frequency  | 24.545 MHz                    |
-| Voltage    | 3.3V                          |
-| Output     | CMOS / HCMOS                  |
-| Package    | 3225 (3.2 mm x 2.5 mm)        |
-| Pads       | 4-pad SMD                     |
+An absent logo does not prove a filesystem fault, and changing clusters is not a verified oscillator test. Do not insert at an angle, press on a powered PCB, or rely on an undocumented “NAND reset” combination.
 
----
+<a id="1233"></a>
+## [1233] Board-level diagnosis
 
-### Recommended Part Search
+A qualified repairer should identify the exact board and component markings, verify supply rails and continuity, then measure relevant clocks or bus activity. Match frequency, voltage, output type, package, enable behavior, and pinout using actual component documentation.
 
-Due to limited availability, we recommend manually searching for a compatible oscillator:
+[Issue #16](https://github.com/ChimeraGaming/EZ-Flash_Guide/issues/16) asks whether a separate DE B uses 50 MHz instead of 24.545 MHz. The removed component was unavailable for inspection and the thread never established the answer. Neither frequency is prescribed here for that board. The later-inspected [original annotated photograph](https://github.com/ChimeraGaming/EZ-Flash_Guide/issues/16#issuecomment-5861767565) shows the unpopulated footprint, not the removed component. Its readable FRAM marking and layout context do not identify the missing oscillator; [photo limits](../Resources/Images/Source_Index.md#image-blue_sylviojoao_repair_fram_side) remain explicit.
 
-- [Digi-Key Oscillator Search](https://www.digikey.com/en/products/filter/oscillators/151)
-- [Mouser Oscillator Search](https://www.mouser.com/c/timing-devices/oscillators/)
-- [Octopart Cross-Vendor Search](https://octopart.com/search?q=24.545%20mhz%20oscillator%203.3v%203225)
+No blind hot-air reflow or oscillator substitution is recommended. [Digi-Key oscillator catalogue](https://www.digikey.com/en/products/filter/oscillators/151), [Mouser catalogue](https://www.mouser.com/c/timing-devices/oscillators/), and [Octopart](https://octopart.com/) are component references after identification, not evidence that a particular part repairs this symptom.
 
-**Search Terms**:  
-```
-24.545 MHz oscillator 3.3V 3225 SMD
-```
-
-Make sure your part exactly matches the specifications above.
-
----
-
-### Replacement Tips
-
-1. Use hot air or a fine-tip iron to desolder the old oscillator  
-2. Clean the pads with flux and solder wick  
-3. Align and reflow the new 3225 oscillator carefully  
-4. Once installed:
-   - Insert your microSD card with a fresh `ezkernel.bin`
-   - Hold `R` on boot to reload the kernel
-   - Test the cart in a known working GBA/SP
-
----
-
-### Notes
-
-- Only replace this part if you're confident with SMD soldering or have access to proper tools.
-- Ensure the frequency is **exactly 24.545 MHz** - other values will cause the cart to fail detection.
+Sources: linked original issue threads and [manufacturer Omega recovery document](https://www.ezflash.cn/zip/recovery-en.pdf), whose software recovery scope is distinct from physical component diagnosis.

@@ -1,0 +1,237 @@
+{
+  "checked_on": "2026-12-30",
+  "method": "Read-only ordinary browser inspection of visible official product tabs and linked public CTFile directory tables. No challenge solved, sign-in, payment, software execution or firmware write.",
+  "official_english_source": "https://www.ezflash.cn/download/",
+  "english_tabs": [
+    {
+      "tab": "BLUE",
+      "displayed_version": "1.02 / FW3",
+      "visible_package_url": "https://www.ezflash.cn/zip/omegade-B-F3K102.zip"
+    },
+    {
+      "tab": "Original DE",
+      "displayed_version": "1.06 / Rev A FW5, Rev B FW7",
+      "visible_package_url": "https://www.ezflash.cn/zip/omegade-k1.06-fw7.zip"
+    },
+    {
+      "tab": "Air",
+      "displayed_version": "1.06 / FW5",
+      "visible_package_url": "https://www.ezflash.cn/zip/air20260929.zip"
+    },
+    {
+      "tab": "Omega",
+      "displayed_version": "1.10 / FW9",
+      "visible_package_url": "https://www.ezflash.cn/zip/omegakernel20240905.zip"
+    },
+    {
+      "tab": "Junior",
+      "displayed_version": "1.07e / FW7; retained 1.06e / FW6 and 1.04e / FW4",
+      "visible_package_url": "https://www.ezflash.cn/zip/juniorkernel20261230.zip",
+      "retained_package_urls": [
+        "https://www.ezflash.cn/zip/juniorkernel20261127.zip",
+        "https://www.ezflash.cn/zip/juniorkernel20200310.zip"
+      ],
+      "displayed_member_sha1": {
+        "ezgb.dat": "0fdb4bf57c2386993162c51729ca03d05d52109d",
+        "Update_FW7_20261225.gb": "64e9e0775805221a7662358f1b99801df3a7b54b"
+      }
+    },
+    {
+      "tab": "Parallel",
+      "displayed_version": "1.06",
+      "visible_package_url": "https://www.ezflash.cn/zip/ezpkernelen20240425.zip"
+    },
+    {
+      "tab": "Legacy",
+      "displayed_version": "IV 2.05 and 1.78; III 2.22; I/II 3.25; old/new Vi labels retained"
+    }
+  ],
+  "official_chinese_source": "https://cn.ezflash.cn/",
+  "official_linked_public_folder": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679",
+  "folder_observations": [
+    {
+      "scope": "Junior firmware",
+      "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42098142&fk=924a55",
+      "visible_entries": [
+        "Update_FW7_20261225.zip — 82.07 KB — 2026-12-30",
+        "Update_FW6_20261127.zip — 82.50 KB — 2026-11-27",
+        "Update_FW4.rar — 80.45 KB — 2021-01-18"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "scope": "Junior kernel",
+      "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42098160&fk=30fe76",
+      "visible_entries": [
+        "ezgb107c-12-30.zip — 247.48 KB — 2026-12-30",
+        "ezgb106c-11-27.zip — 247.42 KB — 2026-11-27",
+        "ezgb104c-03-09.zip — 301.84 KB — 2021-01-18"
+      ],
+      "checked_on": "2026-12-30"
+    },
+    {
+      "scope": "BLUE",
+      "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=164349403&fk=304dde",
+      "visible_entries": [
+        "这是EZODE-B的升级文件，不是EZODE的升级文件 — warning folder",
+        "omegade-B-F3K102.zip — 579.62 KB — 2026-08-10",
+        "omegade-B-F2K101.zip — 580.20 KB — 2026-06-25",
+        "ezode-B-F1K1.zip — 581.22 KB — 2026-06-01"
+      ]
+    },
+    {
+      "scope": "Air",
+      "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d",
+      "visible_entries": [
+        "air20260929.zip — 548.53 KB — 2026-09-29",
+        "更新履历.txt — 1.11 KB — 2026-09-29",
+        "air20260630.zip — 539.95 KB — 2026-06-30",
+        "air20250922.zip — 537.91 KB — 2025-09-22",
+        "air20250802.zip — 546.16 KB — 2025-08-02",
+        "air-cn.pdf — 333.79 KB — 2025-07-29",
+        "air20250729.zip — 545.94 KB — 2025-07-29"
+      ]
+    },
+    {
+      "scope": "Original DE firmware/kernel",
+      "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42143133&fk=9c9df3",
+      "visible_entries": [
+        "omegade-k1.06-fw7.zip — 1.44 MB — 2025-09-01",
+        "更新内容.txt — 459 B — 2025-09-01"
+      ]
+    },
+    {
+      "scope": "Omega firmware/kernel",
+      "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42098154&fk=cfbdd6",
+      "visible_entries": [
+        "更新内容.txt — 117 B — 2024-09-05",
+        "omegakernel20240905.zip — 707.53 KB — 2024-09-05"
+      ]
+    },
+    {
+      "scope": "Parallel",
+      "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=59756434&fk=05c614",
+      "visible_entries": [
+        "更新履历.txt — 478 B — 2024-04-25",
+        "ezpkernel20240425.zip — 6.36 MB — 2024-04-25",
+        "ezpkernel20240417.zip — 6.36 MB — 2024-04-17"
+      ]
+    },
+    {
+      "scope": "Legacy directory",
+      "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42098133&fk=0abf78",
+      "visible_entries": [
+        "EZ-FLASH 1 and 2",
+        "EZ-FLASH 4",
+        "EZ-FLASH V(Vi)"
+      ]
+    },
+    {
+      "scope": "Legacy I/II",
+      "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42098163&fk=f68556",
+      "visible_entries": [
+        "ezc325.zip — 2.87 MB — 2021-01-18"
+      ]
+    },
+    {
+      "scope": "Legacy IV",
+      "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42098145&fk=cf0216",
+      "visible_entries": [
+        "ez4_20180104.zip — 373.21 KB — 2021-01-18"
+      ]
+    },
+    {
+      "scope": "Legacy V/Vi",
+      "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42098148&fk=55bdea",
+      "visible_entries": [
+        "2.0RC20.rar — 3.95 MB — 2021-01-18"
+      ]
+    }
+  ],
+  "limits": "Directory and listing metadata; the two new Junior Chinese public ZIPs were downloaded through visible browser controls for separate static inspection. Other cloud payloads were not compared in this listing audit. Folder/file display dates are not proof of initial publication or first sale. Absence is bounded to the observed tables. Artwork and music folders were not opened. Temporary CTFile download tokens are intentionally omitted.",
+  "retailer_checksum_conflict": {
+    "source_url": "https://www.ezflashomega.com/pages/EZ-Flash-Omega-Definitive-Edition-Downloads.html",
+    "displayed_version": "1.06",
+    "first_download_href": "https://www.ezflash.cn/zip/omegade-k1.06-fw7.zip",
+    "displayed_sha1": "7243068080de03140f07dbd01ff7520f7713531b",
+    "official_1_06_member_sha1": "939be5c5aef62c3465b99d7bdd8311db1c96ac1a",
+    "interpretation": "Retailer checksum text is stale; its first download link targets official 1.06. The old checksum does not prove that the current link serves 1.05. SHA-1 values identify kernel members, not ZIP archives."
+  },
+  "support_source_conflict": {
+    "source_url": "https://www.flashcarts.net/gba-quick-start-guide",
+    "observation": "BLUE section still describes source as unreleased and community kernels as unlikely; this conflicts with the directly inspected manufacturer ezbluekernel repository and DSSMM BLUE release.",
+    "limitations": "Useful support source with a stale specific assertion; not adopted as current source-availability evidence."
+  },
+  "earlier_checkpoints": [
+    {
+      "scope": "Earlier same-audit Junior tab observation",
+      "observation": {
+        "tab": "Junior",
+        "displayed_version": "1.06e / FW6; retained 1.04e / FW4",
+        "visible_package_url": "https://www.ezflash.cn/zip/juniorkernel20261127.zip"
+      },
+      "limits": "Retained research checkpoint; the later direct live-page reading now includes public FW7/K1.07e. It is not proof of an exact publication time."
+    },
+    {
+      "scope": "Earlier same-audit Junior firmware table",
+      "observation": {
+        "scope": "Junior firmware",
+        "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42098142&fk=924a55",
+        "visible_entries": [
+          "Update_FW6_20261127.zip — 82.50 KB — 2026-11-27",
+          "Update_FW4.rar — 80.45 KB — 2021-01-18"
+        ]
+      },
+      "limits": "Historical checkpoint superseded by the December30 browser reading; absence applied only to the earlier observed table."
+    },
+    {
+      "scope": "Earlier same-audit Junior kernel table",
+      "observation": {
+        "scope": "Junior kernel",
+        "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42098160&fk=30fe76",
+        "visible_entries": [
+          "ezgb106c-11-27.zip — 247.42 KB — 2026-11-27",
+          "ezgb104c-03-09.zip — 301.84 KB — 2021-01-18"
+        ]
+      },
+      "limits": "Historical checkpoint superseded by the December30 browser reading; absence applied only to the earlier observed table."
+    }
+  ],
+  "english_followup": {
+    "checked_on": "2026-12-30",
+    "scope": "All seven tabs re-read through ordinary browser after automatic verification completed; relevant visible text and actual hrefs retained for source comparison, not inferred from a package manifest.",
+    "new_junior_listing": "Public FW7/K1.07e package observed and downloaded through its original visible anchor. The two members match the displayed SHA1 values.",
+    "limits": "An observed current listing, package filename and ZIP member timestamps do not establish its exact first publication time. No hardware operation, private-build equivalence, source availability or community-mod compatibility is inferred."
+  },
+  "chinese_junior_followup": {
+    "checked_on": "2026-12-30",
+    "scope": "Both actual public Junior firmware/kernel tables re-read; new FW7 and1.07c archives acquired from their visible browser controls.",
+    "receipt": ".guide-tools/official-browser-2026-12-30/chinese-junior-visible-tables.json",
+    "limits": "Transcribed visible table evidence, not raw HTML. Payload equivalence, release chronology, hardware behavior and compatibility are independently scoped."
+  },
+  "followup_rechecks": [
+    {
+      "checked_on": "2026-12-30",
+      "completed_by_utc": "2026-12-30T16:06:19Z",
+      "observer": "root",
+      "source_url": "https://www.ezflash.cn/download/",
+      "method": "Ordinary in-app browser, clicked each of all seven visible English product tabs and read its actual rendered text/links. No binary download, source build or hardware write in this recheck.",
+      "result": "Current version headers, observed package hrefs and displayed member digests agree with the existing English listing observations. Chinese folders were not rechecked in this particular pass.",
+      "scope": [
+        "BLUE 1.02/FW3, ff66ff0413dea3715023c8f04e51faaf96b87014",
+        "Original DE 1.06, Rev.A FW5 / Rev.B FW7, 939be5c5aef62c3465b99d7bdd8311db1c96ac1a",
+        "Air 1.06/FW5, facf8094914bb23bf19f4d9a45c7f81547230c61",
+        "OMEGA 1.10/FW9, ecbcddbde9e398103b47844e6c5d3c23167afc6d",
+        "Junior 1.07e/FW7, retained 1.06e/FW6 and 1.04e/FW4; current kernel/updater digests unchanged",
+        "Parallel 1.06, ezpkernelen20240425.zip",
+        "Legacy Redux1.0; IV2.05/1.78; old V-family2.0RC20; Vi705/805 3.0ob8/v108a/v104/unbricker; III2.22; I/II3.25"
+      ],
+      "retained_limits": [
+        "Original DE pane still prints stale K105 after-upgrade wording beneath its K1.06 heading; the guide retains the known distinction.",
+        "Air page omits revoked K1.03/FW2 while inspected original cumulative package notes supply it.",
+        "Parallel lists no digest and gives only a nonspecific current bug-fix description.",
+        "A fresh visible listing read is not a new payload inspection, exact release-date proof or physical update qualification."
+      ]
+    }
+  ]
+}

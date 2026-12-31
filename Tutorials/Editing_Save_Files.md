@@ -1,104 +1,42 @@
-# Editing Save Files
+<a id="0710"></a>
+# [0710] Editing and converting a save safely
 
-Learn how to safely extract, edit, and reinsert save files (`.sav`) for use with the EZ-Flash Omega Definitive Edition and other GBA/GB carts. Whether you're modifying items, unlocking events, or fixing a corrupted save, this guide walks you through it.
+[Return to Index](../README.md) | [Previous Section](../Docs/Save.md) | [Next Section](../Troubleshooting/Real_Time_Clock.md)
 
----
+Applicable models: all with an exportable save; exact transfer method differs. Related: [save timing and restoration](../Docs/Save.md), [tools](../Docs/Recommended_Tools.md). General review 2026-12-29; fixed-cartridge export/import follow-up 2026-12-30.
 
-## Where Save Files Are Stored
+<a id="0711"></a>
+## [0711] Export the real current save
 
-On the microSD, look inside the `/SAVER/` folder.  
-Each file follows this format:
+For I/II, create the computer file through the matching external writer and PC client's save export. For III, first enter its matching cartridge OS and let the pending **SRAM-to-NAND backup** finish without skipping it, then export through the matching manager. Preserve early `.ezf` containers with their correct client and use the [legacy export branch](../Docs/Save.md#0703). The editing steps begin with that exported file. Removable-card models use the card-copy workflow below.
 
-```
-/SAVER/GameName.sav
-```
+1. Finish the cartridge's pending backup. For DE, IV, Junior, and similar deferred workflows, an old SD file is not necessarily current.
+2. Power off and copy the save to a computer. Keep an untouched original in a dated folder.
+3. Record game region/revision, any patch, cartridge/kernel, file size, and source directory.
+4. If using an emulator, export its ordinary battery/in-game save rather than a save state.
+5. If using Goomba or another wrapper, extract the individual game's data with a compatible tool; do not rename the container and assume conversion.
 
-- `.sav` files are typically 64KB or 128KB  
-- Pokémon and some larger games use 128KB dual-slot saves  
-- Save files are automatically backed up by the kernel after powering off properly
+<a id="0712"></a>
+## [0712] Edit a working copy
 
----
+1. Use a tool that explicitly supports that game and format, such as [PKHeX](https://github.com/kwsch/PKHeX) for its listed Pokémon formats.
+2. Open a copy. If rejected, check game/version, truncation, state-versus-save confusion, or an emulator wrapper. Do not assume the rejection means the cartridge is defective.
+3. Make one small change and export to a new filename on the computer.
+4. Validate in a compatible emulator where possible. A successful emulator load does not establish RTC or link compatibility on hardware.
+5. Restore using [the full import sequence](../Docs/Save.md#0704): I/II import through the matching writer/client; III completes any pending SRAM-to-NAND backup before manager import. For a removable-card model with deferred backup, finish that backup before replacing the SD file.
+6. Confirm the edited progress and a subsequent restart, then create another external backup.
 
-## Important Save Workflow
+A hack's changed structure may be unsupported by a standard editor. “Save twice” does not convert an unsupported layout. Conversion tools remove or add known containers; they do not reconstruct missing gameplay.
 
-Before removing the SD card from your cart:
+<a id="0713"></a>
+## [0713] RTC and NOR cases
 
-1. Save in-game TWICE, waiting at least 5 seconds between saves (especially in Pokémon and large games).
-2. Return to the kernel menu (via in-game addon or soft reset).
-3. Wait for the auto-backup to complete (you'll see "Saving... Do not turn off").
-4. Power off the device.
-5. Only then remove the SD card and insert it into your PC.
+Clock registers and the game's stored clock offset may need separate treatment. Follow [RTC diagnosis](../Troubleshooting/Real_Time_Clock.md) and preserve the original RTC metadata if the dumper supports it.
 
-Skipping this process can result in a blank or overwritten `.sav` file.
+For example, the reviewed [DS Style Card Companion source](../Resources/Community/DSSMM.md#1530) explicitly excludes RTC preservation when converting SAV and Goomba ESV files. Importing SRAM from a recognized RTC-bearing save can omit its 48-byte clock trailer. Keep the complete original; successful progress conversion does not establish transfer of the clock or every newer emulator format. This is a documented source path, not a converter run for this guide.
 
----
+A game in NOR still has separate active save memory. Do not erase NOR to retrieve a save. I/II use their matching writer/client export; III completes pending SRAM-to-NAND backup before manager export. Deferred removable-card workflows use the model's documented menu backup.
 
-## Tools for Editing `.sav` Files
+For other standalone/NOR or Mode B workflows, follow the exact cartridge and manager's synchronization process with the correct game/save entry. Change any physical mode switch only with console power off, then start the required management loader or manager before exporting or importing data.
 
-| Tool | Platform | Best For |
-|------|----------|----------|
-| [PKHeX](https://projectpokemon.org/home/files/file/1-pkhex/) | Windows | Pokémon GBA/DS save editing |
-| [A-Save](https://projectpokemon.org/home/forums/topic/27119-a-save-3rd-generation-save-editor/) | Windows | Gen III Pokémon box & event edits |
-| [GBA Tool Advance (GBATA)](https://www.romhacking.net/utilities/601/) | Windows | Header cleaning and save-type inspection |
-| [VBA-M](https://github.com/visualboyadvance-m/visualboyadvance-m) | Windows/macOS/Linux | Emulator + save exporting |
-| [mGBA](https://mgba.io/) | All platforms | Emulator + debug tools |
-| [Hex Editor Neo](https://www.hhdsoftware.com/free-hex-editor) | Windows | Manual edits (advanced users only) |
-
----
-
-## PKMDS or PKHeX Save File Errors
-
-You may see this error:
-
-> "The selected save file is invalid. If this save file came from a ROM hack, it is not supported. Otherwise, try saving in-game and re-exporting / re-uploading the save file."
-
-### Fixes:
-
-- For ROM hacks: Most editors do not support custom headers or save structures used in hacks. These saves are often incompatible with PKMDS/PKHeX.
-- Try resaving in-game twice and allow proper export as described above.
-- Convert the save to match expected format using this online tool:  
-  [Save File Converter (GBA/NDS/MiSTer)](https://savefileconverter.com/#/mister)
-
----
-
-## How to Edit a Save
-
-1. Complete the in-game save process (see above).
-2. Insert the SD card into your PC.
-3. Navigate to `/SAVER/` and find your `.sav`.
-4. Make a backup copy - rename it to `Game_backup.sav`.
-5. Open the file in a supported save editor (see tools above).
-6. Make your changes, then save/overwrite the `.sav` file.
-7. Reinsert the SD into your cart and launch the game to verify.
-
----
-
-## Common Pitfalls
-
-- Game shows "corrupted save": The cart expects valid checksum or dual-slot sync. Use PKHeX or in-game saves to revalidate.
-- Wrong save size: Some games use 64KB while others (Pokémon, Boktai) require 128KB. If unsure, check with GBATA.
-- Save edits not appearing: Make sure you replaced the correct `.sav`, followed the full save flow, and used compatible tools. (Could have been overwritten when loading up EZ-Flash if you skipped this step before)
-
----
-
-## Advanced: Extracting Saves from NOR
-
-If the game was flashed to NOR memory, your save might be stuck in internal SRAM.  
-To retrieve it:
-
-1. Boot the NOR game, then immediately return to the kernel.
-2. The cart will auto-dump the current SRAM save into `/SAVER/`.
-
----
-
-## Safety Tips
-
-- Never remove the SD card while powered on
-- Save twice and return to menu before powering off
-- Always keep a backup of `.sav` before editing
-- Test edits in an emulator before using on hardware
-- Avoid editing ROM hack saves unless you're familiar with their custom structure
-
----
-
-Return to: [Tutorials Index](./README.md)
+Sources: [FlashGBX](https://github.com/lesserkuma/FlashGBX), [mGBA](https://mgba.io/), [Goomba Save Manager](https://github.com/libertyernie/goombasav), [Save File Converter](https://github.com/euan-forrester/save-file-converter), and each model's source section.

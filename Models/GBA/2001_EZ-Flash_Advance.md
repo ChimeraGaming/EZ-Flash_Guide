@@ -1,55 +1,36 @@
-# EZ-Flash Advance (2001)
+<a id="20000"></a>
+# [20000] EZ-Flash Advance: identify the cartridge first
 
-> One of the earliest flash cartridges designed for the Game Boy Advance system. Required a linker cable and PC software for ROM flashing. Now considered obsolete but historically significant.
+Applicable Models: historical listings called EZ-Flash Advance, original EZ-Flash I/II and the separately named EZF-Advance.
 
----
+[Return to Index](../README.md#0200) | [Previous Section: Model Directory](../README.md) | [Next Section: EZ-Flash I](2002_EZ-Flash_I.md)
 
-### Overview
-The **EZ-Flash Advance** was released in the early 2000s during the infancy of GBA flashcart development. It relied on onboard NOR memory and required a proprietary linker to transfer ROMs from a PC. These models are no longer manufactured but were widely used before microSD-based solutions took over.
+This URL is preserved for existing links. **"EZ-Flash Advance (2001)" is not sufficiently precise identification for selecting software, a USB writer or a replacement battery.** The earlier page combined claims from several early cartridges.
 
----
+<a id="20001"></a>
+## [20001] Choose the correct reference
 
-### Key Features
+| What you have | Reference | Important distinction |
+| --- | --- | --- |
+| Original EZ-Flash/EZ-Cart with an external writer | [EZ-Flash I](2002_EZ-Flash_I.md) | Historical research places retail availability in 2002 |
+| EZ-Flash II or II PowerStar | [EZ-Flash II](2003_EZ-Flash_II.md) | II adds RTC and hardware save emulation; client patch features also depend on version |
+| EZF-Advance, often shortened to EZFA | Separate product requiring its own original documentation | Do not install I/II software just because the name resembles EZ-Flash |
+| Unlabelled early cartridge | Photograph board and writer for identification | Do not format/erase it as an identification experiment |
 
-- Onboard memory sizes: **64Mbit**, **128Mbit**, **256Mbit**, **512Mbit** (8MB to 64MB)  
-- No SD/microSD support (ROMs had to be flashed over USB)  
-- No Real-Time Clock (RTC)  
-- No Save States  
-- No Theme or Cheat Support  
-- No Soft Reset  
-- No in-game menu  
-- No DS compatibility  
-- Save Type: **SRAM**, backed by a **rechargeable battery**  
+The [historical reconstruction](https://gbasp.ru/ezflashhistory1-en.html) distinguishes original EZ-Flash from Borden's later EZF-Advance project. A [contemporary 2004 comparison](https://gbadev.net/forum-archive/thread/17/2609.html) also treats EZF-Advance and EZ-Flash II PowerStar as different devices. These historical/community sources are not a complete manufacturer compatibility register.
 
----
+<a id="20002"></a>
+## [20002] Corrections and related guides
 
-### Save System
-- **SRAM saves (64K)** written directly to onboard memory  
-- Required a real-time clock only in some patched ROMs  
-- Battery may need replacement to retain saves  
+The former 2001 title did not establish a commercial launch date. Fixed NOR capacity, save memory, rechargeable retention cells, RTC and reset behavior must be checked against the actual I/II revision. Neither has a microSD slot. The old blanket assertion that early cartridges have no RTC, cheats, themes or reset is not an accurate description of the whole family.
 
----
+[I/II software history](Kernel_Updates/2001_EZ-Flash_Advance.md), [save management](../../Docs/Save.md), [tools](../../Docs/Recommended_Tools.md), [model directory](../README.md).
 
-### Usage Notes
-- Required use of proprietary **EZ Client** or **EZ Writer** software to flash ROMs  
-- Game saves and patches had to be applied *before* flashing  
-- Multiple games could be loaded with a small boot menu depending on cart size  
+<a id="20003"></a>
+## [20003] Sources and review date
 
----
+- [Original-line historical research](https://gbasp.ru/ezflashhistory1-en.html).
+- [Contemporary EZF-Advance/PowerStar comparison](https://gbadev.net/forum-archive/thread/17/2609.html).
+- [SimonB, PowerStar review, 2004-07-28](https://www.gbadev.org/index.php?showinfo=1285).
 
-### Limitations
-- Requires legacy operating systems (Windows XP or older) or USB drivers  
-- No modern OS/macOS support without emulation or VM  
-- Battery degradation results in lost saves if not addressed  
-
----
-
-### Legacy Value
-Despite being outdated, the EZ-Flash Advance represents the early generation of handheld modding tools and is part of flashcart history.
-
----
-
-### Related Guides
-None currently - this is a legacy device. Preservation or hobbyist use only.
-
-> Not recommended for new users - this model is considered obsolete.
+Reviewed 2026-12-29. Exact early launch days, complete PCB inventory and writer interoperability remain gaps. This disambiguation URL is excluded from the distinct-model page count.

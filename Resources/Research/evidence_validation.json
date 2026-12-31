@@ -1,0 +1,26 @@
+{
+  "generated_at_utc": "2026-12-30T17:34:12+00:00",
+  "scope": "Claim JSON structure, unique IDs, standard evidence labels, source locators, dates and explicit access status",
+  "meaning": "A pass confirms record structure only. It does not verify a source, claim, hardware test, payload, licensing or completeness.",
+  "files": {
+    "community_and_visuals.json": 58,
+    "ds_gb.json": 172,
+    "legacy.json": 298,
+    "modern.json": 185,
+    "torii.json": 19
+  },
+  "claim_count": 732,
+  "classifications": {
+    "Officially Documented": 540,
+    "Independently Verified": 68,
+    "Community Reported": 109,
+    "Unknown": 12,
+    "Unverified": 3
+  },
+  "source_access": {
+    "accessed": 732
+  },
+  "index_only_records": [],
+  "errors": [],
+  "passed": true
+}

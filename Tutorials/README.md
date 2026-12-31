@@ -1,25 +1,17 @@
-# Tutorials
+<a id="0920"></a>
+# [0920] Tutorial directory
 
-This folder contains step-by-step guides for customizing and getting the most out of your EZ-Flash Omega Definitive Edition.
+[Return to Index](../README.md) | [Previous Section](../Docs/README.md) | [Next Section](../Troubleshooting/README.md)
 
-Whether you're a beginner or a flashcart veteran, these tutorials are here to help you unlock the full potential of your device.
+Applicable models: follow the scope of each tutorial. Sources are listed on those pages. Reviewed 2026-12-29.
 
----
+| Task | Tutorial |
+| --- | --- |
+| Export, edit and restore a save | [0710 Editing saves](Editing_Save_Files.md) |
+| NES, GB/GBC and Sega emulation | [0820 Emulator workflows](Emulating%20NES%20and%20SEGA%20Master%20System.md) |
+| Understand supported cheat operations | [0900 Cheats](Cheats.md) |
+| Dump/check/patch a program copy | [0910 Dumping and patching](ROM_Dumping_and_Patching.md) |
+| Build a model-matched theme | [1010 Theme creation](Creating_Themes.md) |
+| Make the correct stock bitmap | [1020 Thumbnails](Creating_Thumbnails.md) |
 
-## Available Tutorials
-
-- [Cheats.md](https://github.com/ChimeraGaming/EZ-Flash_Guide/blob/main/Tutorials/Cheats.md)  
-  Learn how to enable and use cheat codes, including how to import, activate, and manage them on your Omega DE.
-
-- [Creating Themes.md](https://github.com/ChimeraGaming/EZ-Flash_Guide/blob/main/Tutorials/Creating_Themes.md)  
-  A full walkthrough for designing and applying custom `.skn` themes for the Omega DE. Includes tools, templates, and tips.
-
-- [Editing Save Files.md](https://github.com/ChimeraGaming/EZ-Flash_Guide/blob/main/Tutorials/Editing_Save_Files.md)  
-  Safely extract, edit, and restore `.sav` files with tools like PKHeX, A-Save, and more.  
-  Includes backup instructions, PKMDS error fixes, save workflow, and file conversion tips.
-
-> More tutorials coming soon...
-
----
-
-Return to the main guide: [EZ-Flash Guide 2025](https://github.com/ChimeraGaming/EZ-Flash_Guide/blob/main/README.md)
+Before any write, conversion, format or update, preserve the original and complete its [model-specific save backup](../Docs/Save.md). Related: [software directory](../Docs/Recommended_Tools.md), [community projects](../Resources/Community/README.md).

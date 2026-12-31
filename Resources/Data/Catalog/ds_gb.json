@@ -1,0 +1,2418 @@
+{
+  "models": [
+    {
+      "model_id": 21000,
+      "slug": "ez-flash-junior",
+      "aliases": [
+        "EZFlash Junior",
+        "EZ-Flash Jr",
+        "EZ-FLASH Jr.",
+        "EZGB"
+      ],
+      "date": {
+        "sort": "2019-12-12",
+        "display": "2019",
+        "kind": "announcement",
+        "note": "Announced December 12; promised before Christmas. Exact first-sale day Unknown.",
+        "sources": [
+          {
+            "url": "http://web.archive.org/web/20200227163841/http://www.ezflash.cn:80/ez-flash-junior-announced/",
+            "locator": "Original maker announcement December 12, 2019; promised before Christmas, not first-sale proof."
+          }
+        ]
+      },
+      "native_platforms": [
+        "gb",
+        "gbc"
+      ],
+      "hosts": [
+        {
+          "platform": "gb",
+          "relation": "native",
+          "note": "GB/Pocket, subject to monochrome game and mapper compatibility."
+        },
+        {
+          "platform": "gbc",
+          "relation": "native",
+          "note": "GB/GBC software with supported mappers."
+        },
+        {
+          "platform": "gba",
+          "relation": "backward",
+          "note": "GBA/SP run GB/GBC mode; no native GBA games and no Game Boy micro fit."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "GB/GBC cartridge slot"
+        ],
+        "form": [
+          "Game Boy cartridge"
+        ],
+        "shell": [
+          "transparent"
+        ],
+        "colors": [
+          "clear"
+        ],
+        "storage": [
+          "microSDHC"
+        ],
+        "markings": [
+          "EZ-FLASH Junior",
+          "EZGB",
+          "EZFLASH"
+        ],
+        "switch": [
+          "Reset button"
+        ]
+      },
+      "card_image_ids": [
+        "REF-018"
+      ],
+      "availability": {
+        "status": "listed",
+        "note": "Current maker software listing observed; manufacture and stock were not independently established.",
+        "sources": [
+          {
+            "url": "https://www.ezflash.cn/download/",
+            "locator": "Actual maker tabs observed December 30, 2026; listing is not manufacture proof."
+          }
+        ]
+      },
+      "historical": false,
+      "identification_notes": "A GB/GBC cartridge, not a native GBA product. Labels/shells do not identify RAM suffix, holder revision or installed firmware. GBP/GBI and replacement-system success remains version-specific; no universal support inferred.",
+      "source_refs": [
+        {
+          "url": "http://web.archive.org/web/20200202090726/http://www.ezflash.cn:80/product/ezflash-junior/",
+          "locator": "Archived maker product: original targets, GB/GBC mappers and advertised capacities."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/hardware-board.md",
+          "locator": "Original developer board inventory; sample-specific parts, not a manufacturer revision register."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/battery-sram-swap.md",
+          "locator": "Original developer comparison of complete SRAM/pSRAM suffixes and physical capacities."
+        }
+      ],
+      "catalog_type": "cartridge"
+    },
+    {
+      "model_id": 21100,
+      "slug": "ez-flash-parallel",
+      "aliases": [
+        "EZFlash Parallel",
+        "EZP"
+      ],
+      "date": {
+        "sort": "2024-01-22",
+        "display": "2024",
+        "kind": "availability_bound",
+        "note": "Independent account reports January 22 without region; maker first-sale day unresolved. March 4 webpage publication is a separate milestone.",
+        "sources": [
+          {
+            "url": "https://www.lifehacker101.net/homebrew/ez-flash-parallel-and-gpl/",
+            "locator": "Contemporary account reports January 22, 2024 without region; exact maker first-sale day unresolved."
+          },
+          {
+            "url": "http://web.archive.org/web/20240306135104/https://www.ezflash.cn/product/ez-flash-parallel/",
+            "locator": "Archived maker product page; official exteriors, not complete PCB register."
+          }
+        ]
+      },
+      "native_platforms": [
+        "nds"
+      ],
+      "hosts": [
+        {
+          "platform": "nds",
+          "relation": "native",
+          "note": "DS/DS Lite in DS mode."
+        },
+        {
+          "platform": "ndsi",
+          "relation": "conditional",
+          "note": "DS backward-compatible mode, not DSi-exclusive/enhanced feature support."
+        },
+        {
+          "platform": "n3ds",
+          "relation": "conditional",
+          "note": "3DS/2DS family in DS backward-compatible mode, not native 3DS software."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "DS Slot-1"
+        ],
+        "form": [
+          "DS cartridge"
+        ],
+        "shell": [
+          "transparent"
+        ],
+        "colors": [
+          "clear"
+        ],
+        "storage": [
+          "microSDHC"
+        ],
+        "markings": [
+          "EZFLASH",
+          "EZ-FLASH Parallel",
+          "GW1N-LV9"
+        ],
+        "switch": []
+      },
+      "card_image_ids": [
+        "REF-017"
+      ],
+      "availability": {
+        "status": "listed",
+        "note": "Current maker software listing observed; manufacture and stock were not independently established.",
+        "sources": [
+          {
+            "url": "https://www.ezflash.cn/download/",
+            "locator": "Actual maker tabs observed December 30, 2026; listing is not manufacture proof."
+          }
+        ]
+      },
+      "historical": false,
+      "identification_notes": "Clear DS-shaped Parallel, with separate boot flash and SD game saves. No complete factory revision matrix. The modified jumper-wire sample is not a factory revision or identification template.",
+      "source_refs": [
+        {
+          "url": "http://web.archive.org/web/20240304081433/https://www.ezflash.cn/zip/EZP_E.pdf",
+          "locator": "Original maker manual: DS mode; 4–32 GB FAT32 with 32 KB allocation."
+        },
+        {
+          "url": "http://web.archive.org/web/20240306135104/https://www.ezflash.cn/product/ez-flash-parallel/",
+          "locator": "Archived maker product page; official exteriors, not complete PCB register."
+        }
+      ],
+      "catalog_type": "cartridge"
+    },
+    {
+      "model_id": 21200,
+      "slug": "ez-flash-3in1",
+      "aliases": [
+        "EZ-Flash 3in1",
+        "EZ-Flash 3-in-1",
+        "EZFlash 3in1",
+        "3in1 Expansion Pack",
+        "EZ5 3in1"
+      ],
+      "date": {
+        "sort": "2007-02-06",
+        "display": "2007",
+        "kind": "announcement",
+        "note": "February 6 maker announcement; April production chronology and Plus plans are different milestones. First retail day Unknown.",
+        "sources": [
+          {
+            "url": "http://web.archive.org/web/20070219073101/http://www.ezflash.cn:80/en/article.asp?id=45",
+            "locator": "Original maker announcement February 6, 2007; first sale unknown."
+          },
+          {
+            "url": "https://gbatemp.net/threads/how-to-tell-which-version-of-the-3in1-you-have.130659/",
+            "locator": "Photographic C10/C13/C3/C11/C5 examples and source-specific manager labels."
+          }
+        ]
+      },
+      "native_platforms": [
+        "gba"
+      ],
+      "hosts": [
+        {
+          "platform": "nds",
+          "relation": "slot2",
+          "note": "DS Lite intended; original DS needs a fitting shell. A compatible separate Slot-1 manager supplies files and expansion control."
+        },
+        {
+          "platform": "gba",
+          "relation": "conditional",
+          "note": "GBA/SP/micro can boot an already-written NOR game only if shell fits; they cannot run the DS manager."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "DS Slot-2 / GBA cartridge slot"
+        ],
+        "form": [
+          "DS Lite Slot-2 cartridge",
+          "Full GBA-size cartridge"
+        ],
+        "shell": [
+          "opaque"
+        ],
+        "colors": [
+          "black",
+          "white"
+        ],
+        "storage": [
+          "No removable storage"
+        ],
+        "markings": [
+          "ezflash V",
+          "gba game / ram expansion / rumble pack",
+          "EZ5C10",
+          "EZ5C13",
+          "EZ5C3",
+          "EZ5C11",
+          "EZ5C5"
+        ],
+        "switch": []
+      },
+      "card_image_ids": [
+        "REF-016"
+      ],
+      "availability": {
+        "status": "unknown",
+        "note": "Historical documentation retained; no verified current-production or formal discontinuation statement.",
+        "sources": [
+          {
+            "url": "https://www.ezflash.cn/download/",
+            "locator": "Actual maker tabs observed December 30, 2026; listing is not manufacture proof."
+          }
+        ]
+      },
+      "historical": true,
+      "identification_notes": "Separate Slot-2 accessory even when its label says V. No SD slot/own menu. Five documented PCB codes are not a complete five-revision capacity register. C3/color alone does not establish Plus/64 MB. No DSi/3DS Slot-2 host.",
+      "source_refs": [
+        {
+          "url": "http://web.archive.org/web/20070219073101/http://www.ezflash.cn:80/en/article.asp?id=45",
+          "locator": "Original maker announcement February 6, 2007; first sale unknown."
+        },
+        {
+          "url": "https://gbatemp.net/threads/how-to-tell-which-version-of-the-3in1-you-have.130659/",
+          "locator": "Photographic C10/C13/C3/C11/C5 examples and source-specific manager labels."
+        },
+        {
+          "url": "http://web.archive.org/web/20081230075738/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13482",
+          "locator": "Maker representative Plus-era 512/128/4 Mbit specification; not per-PCB physical proof."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/README.md",
+          "locator": "Maintained manager README: revision-aware access and Plus write limitations."
+        }
+      ],
+      "catalog_type": "accessory"
+    },
+    {
+      "model_id": 21300,
+      "slug": "ez-flash-v",
+      "aliases": [
+        "EZFlash V",
+        "EZ5",
+        "EZ-Flash 5"
+      ],
+      "date": {
+        "sort": "2006-12-11",
+        "display": "2006",
+        "kind": "announcement",
+        "note": "Original announcement December 11 at 17:54, timezone unresolved; exact first-sale day Unknown.",
+        "sources": [
+          {
+            "url": "http://web.archive.org/web/20070111133956/http://www.ezflash.cn:80/en/article.asp?id=42",
+            "locator": "Dated original V announcement December 11, 2006; first retail day unknown."
+          }
+        ]
+      },
+      "native_platforms": [
+        "nds"
+      ],
+      "hosts": [
+        {
+          "platform": "nds",
+          "relation": "native",
+          "note": "DS/DS Lite; native GBA needs separate Slot-2 hardware."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "DS Slot-1"
+        ],
+        "form": [
+          "DS cartridge"
+        ],
+        "shell": [
+          "opaque"
+        ],
+        "colors": [
+          "black"
+        ],
+        "storage": [
+          "microSD (non-SDHC)"
+        ],
+        "markings": [
+          "ezflash V",
+          "Actel A3P250"
+        ],
+        "switch": []
+      },
+      "card_image_ids": [
+        "REF-014",
+        "REF-015"
+      ],
+      "availability": {
+        "status": "unknown",
+        "note": "Historical documentation retained; no verified current-production or formal discontinuation statement.",
+        "sources": [
+          {
+            "url": "https://www.ezflash.cn/download/",
+            "locator": "Actual maker tabs observed December 30, 2026; listing is not manufacture proof."
+          }
+        ]
+      },
+      "historical": true,
+      "identification_notes": "Original V/NYE are non-SDHC. V is the small center card in REF-014, surrounded by larger GBA devices; REF-015 is a bundle box. NYE is a commercial edition with disputed electrical differences. Bundled 3in1 functions are not inside V.",
+      "source_refs": [
+        {
+          "url": "http://web.archive.org/web/20070111133956/http://www.ezflash.cn:80/en/article.asp?id=42",
+          "locator": "Dated original V announcement December 11, 2006; first retail day unknown."
+        },
+        {
+          "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+          "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+        },
+        {
+          "url": "http://web.archive.org/web/20071223194741/http://www.ezflash.cn:80/en/article.asp?id=47",
+          "locator": "Maker New Year Edition announcement December 21, 2007; package/accessory changes."
+        },
+        {
+          "url": "https://www.metagames-eu.com/forums/linkers-3ds-ds-i-gba/petit-test-du-flash-ez5-80760.html",
+          "locator": "xavmax January 2007 original-V sample; two PCB views and one readable Actel part."
+        }
+      ],
+      "catalog_type": "cartridge"
+    },
+    {
+      "model_id": 21400,
+      "slug": "ez-flash-v-plus",
+      "aliases": [
+        "EZFlash V Plus",
+        "EZ5 Plus",
+        "EZ-Flash V+"
+      ],
+      "date": {
+        "sort": "2008-06-01",
+        "display": "2008",
+        "kind": "availability_bound",
+        "note": "Maker says early June 2008, no exact day. June 1 is a month-start sorting key only, not claimed release precision.",
+        "sources": [
+          {
+            "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+            "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+          }
+        ]
+      },
+      "native_platforms": [
+        "nds"
+      ],
+      "hosts": [
+        {
+          "platform": "nds",
+          "relation": "native",
+          "note": "DS/DS Lite; not the DSi-compatible Vi product."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "DS Slot-1"
+        ],
+        "form": [
+          "DS cartridge"
+        ],
+        "shell": [
+          "opaque"
+        ],
+        "colors": [
+          "black"
+        ],
+        "storage": [
+          "microSD",
+          "microSDHC"
+        ],
+        "markings": [
+          "EZFLASH V Plus",
+          "A3P250"
+        ],
+        "switch": []
+      },
+      "card_image_ids": [
+        "CATIMG-HIST-002",
+        "DSGB-IMG-052"
+      ],
+      "availability": {
+        "status": "unknown",
+        "note": "Historical documentation retained; no verified current-production or formal discontinuation statement.",
+        "sources": [
+          {
+            "url": "https://www.ezflash.cn/download/",
+            "locator": "Actual maker tabs observed December 30, 2026; listing is not manufacture proof."
+          }
+        ]
+      },
+      "historical": true,
+      "identification_notes": "Plus inscription and SDHC support distinguish the product. Bundle/Standard/Express change sales contents, not three proven PCBs. The collection-photo detail shows the Plus front label; no board revision is inferred.",
+      "source_refs": [
+        {
+          "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+          "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+        },
+        {
+          "url": "http://web.archive.org/web/20080828041642/http://www.ezflash.cn:80/news.htm",
+          "locator": "August 2008 Bundle/Standard/Express descriptions; not three PCB revisions."
+        },
+        {
+          "url": "http://web.archive.org/web/20080903105805/http://www.ezflash.cn:80/news1.htm",
+          "locator": "Maker launch names A3P250; family-name wording is not accepted uncritically."
+        }
+      ],
+      "catalog_type": "cartridge",
+      "card_view": {
+        "image_id": "CATIMG-HIST-002",
+        "rect": [
+          1010,
+          1040,
+          360,
+          270
+        ],
+        "alt": "Gray-label EZ-FLASH V Plus cartridge, detail from the original collection photograph",
+        "label": "V Plus detail from collection photograph"
+      }
+    },
+    {
+      "model_id": 21500,
+      "slug": "ez-flash-vi",
+      "aliases": [
+        "EZFlash Vi",
+        "EZ5i",
+        "EZ-Flash 5i",
+        "EZ-Flash V i"
+      ],
+      "date": {
+        "sort": "2008-12-31",
+        "display": "By 2008",
+        "kind": "availability_bound",
+        "note": "Maker lists Vi by December 31, 2008. Exact announcement/first sale Unknown; stable 2009_ path is not a release-date source.",
+        "sources": [
+          {
+            "url": "http://web.archive.org/web/20081231024537/http://www.ezflash.cn:80/products.htm",
+            "locator": "Actual December 31, 2008 maker capture already lists Vi; not first-sale proof."
+          },
+          {
+            "url": "http://web.archive.org/web/20090225194543/http://www.ezflash.cn:80/news.htm",
+            "locator": "February 25, 2009 capture contains Vi notice and Standard/Express packages."
+          }
+        ]
+      },
+      "native_platforms": [
+        "nds"
+      ],
+      "hosts": [
+        {
+          "platform": "nds",
+          "relation": "native",
+          "note": "DS/DS Lite baseline."
+        },
+        {
+          "platform": "ndsi",
+          "relation": "conditional",
+          "note": "Host-system/card-firmware dependent boot compatibility; games remain DS mode."
+        },
+        {
+          "platform": "n3ds",
+          "relation": "conditional",
+          "note": "3DS/2DS-family host-version/card-firmware dependence; no native 3DS game support."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "DS Slot-1"
+        ],
+        "form": [
+          "DS cartridge"
+        ],
+        "shell": [
+          "opaque"
+        ],
+        "colors": [
+          "black"
+        ],
+        "storage": [
+          "microSD",
+          "microSDHC"
+        ],
+        "markings": [
+          "EZ-FLASH Vi",
+          "EZ5i",
+          "EZ5081",
+          "H705",
+          "H805"
+        ],
+        "switch": []
+      },
+      "card_image_ids": [
+        "CATIMG-HIST-002",
+        "DSGB-IMG-060"
+      ],
+      "availability": {
+        "status": "unknown",
+        "note": "Historical documentation retained; no verified current-production or formal discontinuation statement.",
+        "sources": [
+          {
+            "url": "https://www.ezflash.cn/download/",
+            "locator": "Actual maker tabs observed December 30, 2026; listing is not manufacture proof."
+          }
+        ]
+      },
+      "historical": true,
+      "identification_notes": "White/gray and dark/orange labels do not establish H705/H805. HELP hardware ID, installed firmware and PCB silkscreen are separate. EZ5081/2009/04 is unpaired with either ID. Old/new firmware language does not identify a third hardware family. The collection-photo detail shows a gold-label exterior, not an H705/H805 pairing.",
+      "source_refs": [
+        {
+          "url": "http://web.archive.org/web/20081231024537/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual December 31, 2008 maker capture already lists Vi; not first-sale proof."
+        },
+        {
+          "url": "http://web.archive.org/web/20100312202253/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13991",
+          "locator": "Original support: v14/705, v15/805, separate hardware ID and installed firmware."
+        },
+        {
+          "url": "http://web.archive.org/web/20111210020135/http://www.ezflash.cn/zip/EZVi_kernelV3_OB1_Firmware_V101.7z",
+          "locator": "Authentic v101 bundle: v12+ source, unified 705/805; no universal safe ladder."
+        },
+        {
+          "url": "https://gbatemp.net/threads/ez5i-long-term-review.239947/",
+          "locator": "FAST6191 credits yuye PCB photos: EZ5081/2009/04/XC3S50A, unpaired with HELP hardware ID."
+        }
+      ],
+      "catalog_type": "cartridge",
+      "card_view": {
+        "image_id": "CATIMG-HIST-002",
+        "rect": [
+          0,
+          660,
+          320,
+          240
+        ],
+        "alt": "Black-and-gold EZ-FLASH Vi cartridge, detail from the original collection photograph",
+        "label": "Vi detail from collection photograph"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "3in1-original-c10",
+      "number": 43000,
+      "name": "3in1 original Lite / EZ5C10",
+      "model_id": 21200,
+      "kind": "pcb_revision",
+      "period": "Documented 2007 family; pictured 1/2007 is a silkscreen, not retail date",
+      "identification": {
+        "pcb_marking": "EZ5C10",
+        "source_manager_label": "3in1",
+        "shell": "DS Lite form in source example",
+        "battery": "CR1220 family example documented; exact cell marking not established for every pictured code"
+      },
+      "differences": [
+        "Original Lite-form example in the photographic guide."
+      ],
+      "image_ids": [
+        "DSGB-IMG-013",
+        "DSGB-IMG-014"
+      ],
+      "technical_overrides": {
+        "native": "Identified 3in1-family GBA expansion; DS-side manager software is separate, not native DS game storage.",
+        "cartridge_slot": "GBA/Slot-2 connector in the source-identified DS Lite-form example.",
+        "kernel": "Requires a compatible revision-aware host manager; the expansion itself has no ordinary standalone microSD kernel.",
+        "storage": "Program/save files reside on the host card; expansion NOR/PSRAM is not a removable SD volume.",
+        "filesystem": "Not applicable as an expansion-owned filesystem. Follow the host card and compatible manager requirements.",
+        "save_location": "Original ExpLoader documentation defaults to /GBA_SAVE, configurable through SaveDir. V-integrated /GBASAVE is a different manager workflow.",
+        "save_format": "Original ExpLoader: .SAV plus .SV1 through .SV5. SRAM.BIN backs up the whole SRAM; it is not one game save.",
+        "update_file": "No ordinary onboard kernel-update file. GBA_ExpLoader.NDS and its configuration run from the compatible host card.",
+        "issues": "ExpLoader documents a different SRAM layout from 3in1_ExpPack_Tool. Preserve pending SRAM before changing managers and choose a build supporting this revision.",
+        "consoles": "Source identifies a DS Lite-form example. Use a physically fitting Slot-2 host and compatible manager; a PCB code alone does not establish standalone GBA use.",
+        "manufacturing_status": "3in1 family listed among current maker products by March 29, 2009. The listing does not date this PCB/manager variant, production end or present stock."
+      },
+      "firmware_scope": "No normal onboard firmware installation. Compatible revision-aware host manager required; numeric revision and tool labels differ across sources.",
+      "save_scope": "Back up pending SRAM through the existing working manager before changing game, manager, software or host save files. Physical per-PCB SRAM remains incompletely mapped.",
+      "limitations": "A photograph/silkscreen is not a first-sale date, complete capacity register or every-loader detection test. Launch 2 Mbit versus later 4 Mbit SRAM specifications remain distinct.",
+      "sources": [
+        {
+          "url": "https://gbatemp.net/threads/how-to-tell-which-version-of-the-3in1-you-have.130659/",
+          "locator": "Photographic C10/C13/C3/C11/C5 examples and source-specific manager labels."
+        },
+        {
+          "url": "http://web.archive.org/web/20081230075738/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13482",
+          "locator": "Maker representative Plus-era 512/128/4 Mbit specification; not per-PCB physical proof."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/README.md",
+          "locator": "Maintained manager README: revision-aware access and Plus write limitations."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/GBA_ExpLoader/Readme_EN_UTF-16.txt",
+          "locator": "Original retained V0.57 documentation: Introduction/SaveDir, SRAM-layout warning, six save choices and whole-SRAM backup; not per-PCB density proof."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/README.md",
+          "locator": "Maintained fork restores Plus support and distinguishes 64 MB writing from unsupported GBA Video playback. The original 0.57 source alone does not supply Plus support."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        }
+      ]
+    },
+    {
+      "id": "3in1-new-c13",
+      "number": 43010,
+      "name": "New3in1 / EZ5C13",
+      "model_id": 21200,
+      "kind": "hardware_revision",
+      "period": "Pictured 01/2008 silkscreen; first sale Unknown",
+      "identification": {
+        "pcb_marking": "EZ5C13",
+        "source_manager_label": "New3in1",
+        "shell": "DS Lite form in source example",
+        "battery": "CR1220 family example documented; exact cell marking not established for every pictured code"
+      },
+      "differences": [
+        "Source-documented component substitution affects manager detection/initialization."
+      ],
+      "image_ids": [
+        "DSGB-IMG-015",
+        "DSGB-IMG-016"
+      ],
+      "technical_overrides": {
+        "native": "Identified 3in1-family GBA expansion; DS-side manager software is separate, not native DS game storage.",
+        "cartridge_slot": "GBA/Slot-2 connector in the source-identified DS Lite-form example.",
+        "kernel": "Requires a compatible revision-aware host manager; the expansion itself has no ordinary standalone microSD kernel.",
+        "storage": "Program/save files reside on the host card; expansion NOR/PSRAM is not a removable SD volume.",
+        "filesystem": "Not applicable as an expansion-owned filesystem. Follow the host card and compatible manager requirements.",
+        "save_location": "Original ExpLoader documentation defaults to /GBA_SAVE, configurable through SaveDir. V-integrated /GBASAVE is a different manager workflow.",
+        "save_format": "Original ExpLoader: .SAV plus .SV1 through .SV5. SRAM.BIN backs up the whole SRAM; it is not one game save.",
+        "update_file": "No ordinary onboard kernel-update file. GBA_ExpLoader.NDS and its configuration run from the compatible host card.",
+        "issues": "ExpLoader documents a different SRAM layout from 3in1_ExpPack_Tool. Preserve pending SRAM before changing managers and choose a build supporting this revision.",
+        "consoles": "Source identifies a DS Lite-form example. Use a physically fitting Slot-2 host and compatible manager; a PCB code alone does not establish standalone GBA use.",
+        "manufacturing_status": "3in1 family listed among current maker products by March 29, 2009. The listing does not date this PCB/manager variant, production end or present stock.",
+        "save_memory": "A May 2020 C13 owner reports Wood’s whole-SRAM backup as 512 KB, separate from a current game save. This is a manager/file-size report, not an inspected dump, fitted-chip density or per-game maximum."
+      },
+      "firmware_scope": "No normal onboard firmware installation. Compatible revision-aware host manager required; numeric revision and tool labels differ across sources.",
+      "save_scope": "Back up pending SRAM through the existing working manager before changing game, manager, software or host save files. Physical per-PCB SRAM remains incompletely mapped.",
+      "limitations": "A photograph/silkscreen is not a first-sale date, complete capacity register or every-loader detection test. Launch 2 Mbit versus later 4 Mbit SRAM specifications remain distinct.",
+      "sources": [
+        {
+          "url": "https://gbatemp.net/threads/how-to-tell-which-version-of-the-3in1-you-have.130659/",
+          "locator": "Photographic C10/C13/C3/C11/C5 examples and source-specific manager labels."
+        },
+        {
+          "url": "http://web.archive.org/web/20081230075738/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13482",
+          "locator": "Maker representative Plus-era 512/128/4 Mbit specification; not per-PCB physical proof."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/README.md",
+          "locator": "Maintained manager README: revision-aware access and Plus write limitations."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/GBA_ExpLoader/Readme_EN_UTF-16.txt",
+          "locator": "Original retained V0.57 documentation: Introduction/SaveDir, SRAM-layout warning, six save choices and whole-SRAM backup; not per-PCB density proof."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/README.md",
+          "locator": "Maintained fork restores Plus support and distinguishes 64 MB writing from unsupported GBA Video playback. The original 0.57 source alone does not supply Plus support."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        },
+        {
+          "url": "https://gbatemp.net/threads/gba-saves-getting-lost-r4-ds-ez-flash-3-in-1.562020/",
+          "locator": "eddebaby, May 6, 2020 post 2: explicitly identifies EZ5C13 and describes whole 512 KB backup; Wood version not supplied."
+        }
+      ]
+    },
+    {
+      "id": "3in1-plus",
+      "number": 43020,
+      "name": "3in1 Plus",
+      "model_id": 21200,
+      "kind": "capacity_variant",
+      "period": "December 2008 developer announcement; exact first sale Unknown",
+      "identification": {
+        "pcb_marking": "EZ5C3 on one source-attributed Plus example",
+        "source_manager_label": "3in1Pls",
+        "shell": "DS Lite form in source example",
+        "battery": "CR1220 family example documented; exact cell marking not established for every pictured code"
+      },
+      "differences": [
+        "Plus family game NOR rises to 512 Mbit = 64 MB; PSRAM remains 128 Mbit = 16 MB."
+      ],
+      "image_ids": [
+        "DSGB-IMG-017",
+        "DSGB-IMG-018"
+      ],
+      "technical_overrides": {
+        "nor": "Maker Plus-era 512 Mbit = 64 MB; C3 code alone does not establish it.",
+        "psram": "Maker Plus-era 128 Mbit = 16 MB.",
+        "save_memory": "Maker Plus-era 4 Mbit SRAM; software banks and each physical PCB remain separate questions.",
+        "native": "Identified 3in1-family GBA expansion; DS-side manager software is separate, not native DS game storage.",
+        "cartridge_slot": "GBA/Slot-2 connector in the source-identified DS Lite-form example.",
+        "kernel": "Requires a compatible revision-aware host manager; the expansion itself has no ordinary standalone microSD kernel.",
+        "storage": "Program/save files reside on the host card; expansion NOR/PSRAM is not a removable SD volume.",
+        "filesystem": "Not applicable as an expansion-owned filesystem. Follow the host card and compatible manager requirements.",
+        "save_location": "Original ExpLoader documentation defaults to /GBA_SAVE, configurable through SaveDir. V-integrated /GBASAVE is a different manager workflow.",
+        "save_format": "Original ExpLoader: .SAV plus .SV1 through .SV5. SRAM.BIN backs up the whole SRAM; it is not one game save.",
+        "update_file": "No ordinary onboard kernel-update file. GBA_ExpLoader.NDS and its configuration run from the compatible host card.",
+        "issues": "ExpLoader documents a different SRAM layout from 3in1_ExpPack_Tool. Preserve pending SRAM before changing managers and choose a build supporting this revision.",
+        "consoles": "Source identifies a DS Lite-form example. Use a physically fitting Slot-2 host and compatible manager; a PCB code alone does not establish standalone GBA use.",
+        "capacity": "Maker Plus specification: 512 Mbit NOR, 128 Mbit PSRAM, 4 Mbit SRAM. Maintained-manager 64 MB writing does not qualify 64 MB GBA Video playback or prove every C3 board.",
+        "manufacturing_status": "3in1 family listed among current maker products by March 29, 2009. The listing does not date this PCB/manager variant, production end or present stock."
+      },
+      "firmware_scope": "No normal onboard firmware installation. Compatible revision-aware host manager required; numeric revision and tool labels differ across sources.",
+      "save_scope": "Back up pending SRAM through the existing working manager before changing game, manager, software or host save files. Physical per-PCB SRAM remains incompletely mapped.",
+      "limitations": "Blue C3 is attributed Plus by the photographic guide. A separate green C3 has a readable 512 KB SRAM package, but C3/color alone must not attach that sample to this 64 MB variant. Main-NOR marking plus same-unit manager pairing remains unresolved.",
+      "sources": [
+        {
+          "url": "https://gbatemp.net/threads/how-to-tell-which-version-of-the-3in1-you-have.130659/",
+          "locator": "Photographic C10/C13/C3/C11/C5 examples and source-specific manager labels."
+        },
+        {
+          "url": "http://web.archive.org/web/20081230075738/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13482",
+          "locator": "Maker representative Plus-era 512/128/4 Mbit specification; not per-PCB physical proof."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/README.md",
+          "locator": "Maintained manager README: revision-aware access and Plus write limitations."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/GBA_ExpLoader/Readme_EN_UTF-16.txt",
+          "locator": "Original retained V0.57 documentation: Introduction/SaveDir, SRAM-layout warning, six save choices and whole-SRAM backup; not per-PCB density proof."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/README.md",
+          "locator": "Maintained fork restores Plus support and distinguishes 64 MB writing from unsupported GBA Video playback. The original 0.57 source alone does not supply Plus support."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        }
+      ]
+    },
+    {
+      "id": "3in1-later-c11",
+      "number": 43030,
+      "name": "3in1 later non-Plus / EZ5C11",
+      "model_id": 21200,
+      "kind": "pcb_revision",
+      "period": "Source calls it later production; pictured 7/2007 does not establish revision order or first sale",
+      "identification": {
+        "pcb_marking": "EZ5C11",
+        "source_manager_label": "Often 3in1",
+        "shell": "DS Lite form in source example",
+        "battery": "CR1220 family example documented; exact cell marking not established for every pictured code"
+      },
+      "differences": [
+        "Non-Plus design in the source taxonomy; older managers can mishandle expansion mode."
+      ],
+      "image_ids": [
+        "DSGB-IMG-019",
+        "DSGB-IMG-020",
+        "DSGB-IMG-088",
+        "DSGB-IMG-089",
+        "DSGB-IMG-090"
+      ],
+      "technical_overrides": {
+        "native": "Identified 3in1-family GBA expansion; DS-side manager software is separate, not native DS game storage.",
+        "cartridge_slot": "GBA/Slot-2 connector in the source-identified DS Lite-form example.",
+        "kernel": "Requires a compatible revision-aware host manager; the expansion itself has no ordinary standalone microSD kernel.",
+        "storage": "Program/save files reside on the host card; expansion NOR/PSRAM is not a removable SD volume.",
+        "filesystem": "Not applicable as an expansion-owned filesystem. Follow the host card and compatible manager requirements.",
+        "save_location": "Original ExpLoader documentation defaults to /GBA_SAVE, configurable through SaveDir. V-integrated /GBASAVE is a different manager workflow.",
+        "save_format": "Original ExpLoader: .SAV plus .SV1 through .SV5. SRAM.BIN backs up the whole SRAM; it is not one game save.",
+        "update_file": "No ordinary onboard kernel-update file. GBA_ExpLoader.NDS and its configuration run from the compatible host card.",
+        "issues": "ExpLoader documents a different SRAM layout from 3in1_ExpPack_Tool. Preserve pending SRAM before changing managers and choose a build supporting this revision.",
+        "consoles": "Source identifies a DS Lite-form example. Use a physically fitting Slot-2 host and compatible manager; a PCB code alone does not establish standalone GBA use.",
+        "manufacturing_status": "3in1 family listed among current maker products by March 29, 2009. The listing does not date this PCB/manager variant, production end or present stock.",
+        "repair": "Apache Thunder reports a case-specific C11 resistor-layout change resolving power-cycle save corruption in June 2024. A second owner with different symptoms reported failure in February 2025. Match the actual fault and board; this is not a universal repair recipe.",
+        "save_memory": "A September 2017 reply describes SRAM.BIN as a full 512 KB save/configuration dump in an identified C11 case. Replacing that file did not establish a hardware fix. Logical backup size is not a measured fitted-chip density or per-game allowance.",
+        "psram": "An owner-attributed C11 Rim diagnostic screenshot reports 16,384 KiB in Slot-2. This is an accessible RAM-window report, not an independently established fitted memory type, die density or manager test matrix.",
+        "capacity": "Owner-attributed C11 diagnostic context: 16,384 KiB (16 MiB) accessible Slot-2 RAM. This establishes neither the game-NOR library capacity nor the complete fitted memory density; no raw diagnostic file was retained."
+      },
+      "firmware_scope": "No normal onboard firmware installation. Compatible revision-aware host manager required; numeric revision and tool labels differ across sources.",
+      "save_scope": "Back up pending SRAM through the existing working manager before changing game, manager, software or host save files. Physical per-PCB SRAM remains incompletely mapped.",
+      "limitations": "A photograph/silkscreen is not a first-sale date, complete capacity register or every-loader detection test. Launch 2 Mbit versus later 4 Mbit SRAM specifications remain distinct.",
+      "sources": [
+        {
+          "url": "https://gbatemp.net/threads/how-to-tell-which-version-of-the-3in1-you-have.130659/",
+          "locator": "Photographic C10/C13/C3/C11/C5 examples and source-specific manager labels."
+        },
+        {
+          "url": "http://web.archive.org/web/20081230075738/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13482",
+          "locator": "Maker representative Plus-era 512/128/4 Mbit specification; not per-PCB physical proof."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/README.md",
+          "locator": "Maintained manager README: revision-aware access and Plus write limitations."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/GBA_ExpLoader/Readme_EN_UTF-16.txt",
+          "locator": "Original retained V0.57 documentation: Introduction/SaveDir, SRAM-layout warning, six save choices and whole-SRAM backup; not per-PCB density proof."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/README.md",
+          "locator": "Maintained fork restores Plus support and distinguishes 64 MB writing from unsupported GBA Video playback. The original 0.57 source alone does not supply Plus support."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        },
+        {
+          "url": "https://gbatemp.net/threads/possible-fix-for-defective-ezflash-3in1-sram.657475/",
+          "locator": "Apache Thunder posts 1/3/4, June–July 2024; ShadowOS posts 5/7 and author response 8, February 25, 2025."
+        },
+        {
+          "url": "https://gbatemp.net/threads/back-up-sram-bin-of-ez-3in1-please.483299/",
+          "locator": "MetalMarZ identifies C11; Gyron_Oldvic September 7, 2017 post 6 explains whole 512 KB /4 Mbit SRAM.BIN; edited OP reports donated data did not fix the fault."
+        },
+        {
+          "url": "https://gbatemp.net/threads/back-up-sram-bin-of-ez-3in1-please.483299/",
+          "locator": "MetalMarZ first post, attachment 98060: a separate guide researcher actually viewed the original Rim diagnostic with Found EZ-Flash of 16384 KiB in SLOT-2; C11 identity comes from owner text."
+        },
+        {
+          "url": "https://gbatemp.net/attachments/21441396_1653974891288576_1483305056_o-jpg.98060/",
+          "locator": "MetalMarZ attachment 98060, actually displayed/read by a separate guide researcher in the ordinary source gallery; no retained bytes or independent second pixel inspection."
+        },
+        {
+          "url": "https://gbatemp.net/threads/back-up-sram-bin-of-ez-3in1-please.483299/",
+          "locator": "MetalMarZ first-post Rim diagnostic attachment 98060, read by a separate guide researcher in the ordinary browser; source text names C11."
+        }
+      ]
+    },
+    {
+      "id": "3in1-full-size-c5",
+      "number": 43040,
+      "name": "3in1 full GBA-size / EZ5C5",
+      "model_id": 21200,
+      "kind": "pcb_revision",
+      "period": "Pictured 07/03 meaning and first sale unestablished",
+      "identification": {
+        "pcb_marking": "EZ5C5",
+        "source_manager_label": "Unknown for pictured sample",
+        "shell": "Full GBA-size",
+        "battery": "CR1220 family example documented; exact cell marking not established for every pictured code"
+      },
+      "differences": [
+        "Full GBA-size/DS-original physical form differs from the Lite shell."
+      ],
+      "image_ids": [
+        "DSGB-IMG-021"
+      ],
+      "technical_overrides": {
+        "consoles": "Full-size/DS-original form; standalone GBA-family use still needs physical fit and a game already written to NOR.",
+        "native": "Identified 3in1-family GBA expansion; DS-side manager software is separate, not native DS game storage.",
+        "cartridge_slot": "GBA/Slot-2 connector in the source-identified full GBA-size example.",
+        "kernel": "Requires a compatible revision-aware host manager; the expansion itself has no ordinary standalone microSD kernel.",
+        "storage": "Program/save files reside on the host card; expansion NOR/PSRAM is not a removable SD volume.",
+        "filesystem": "Not applicable as an expansion-owned filesystem. Follow the host card and compatible manager requirements.",
+        "save_location": "Original ExpLoader documentation defaults to /GBA_SAVE, configurable through SaveDir. V-integrated /GBASAVE is a different manager workflow.",
+        "save_format": "Original ExpLoader: .SAV plus .SV1 through .SV5. SRAM.BIN backs up the whole SRAM; it is not one game save.",
+        "update_file": "No ordinary onboard kernel-update file. GBA_ExpLoader.NDS and its configuration run from the compatible host card.",
+        "issues": "ExpLoader documents a different SRAM layout from 3in1_ExpPack_Tool. Preserve pending SRAM before changing managers and choose a build supporting this revision.",
+        "manufacturing_status": "3in1 family listed among current maker products by March 29, 2009. The listing does not date this PCB/manager variant, production end or present stock."
+      },
+      "firmware_scope": "No normal onboard firmware installation. Compatible revision-aware host manager required; numeric revision and tool labels differ across sources.",
+      "save_scope": "Back up pending SRAM through the existing working manager before changing game, manager, software or host save files. Physical per-PCB SRAM remains incompletely mapped.",
+      "limitations": "A photograph/silkscreen is not a first-sale date, complete capacity register or every-loader detection test. Launch 2 Mbit versus later 4 Mbit SRAM specifications remain distinct.",
+      "sources": [
+        {
+          "url": "https://gbatemp.net/threads/how-to-tell-which-version-of-the-3in1-you-have.130659/",
+          "locator": "Photographic C10/C13/C3/C11/C5 examples and source-specific manager labels."
+        },
+        {
+          "url": "http://web.archive.org/web/20081230075738/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13482",
+          "locator": "Maker representative Plus-era 512/128/4 Mbit specification; not per-PCB physical proof."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/README.md",
+          "locator": "Maintained manager README: revision-aware access and Plus write limitations."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/GBA_ExpLoader/Readme_EN_UTF-16.txt",
+          "locator": "Original retained V0.57 documentation: Introduction/SaveDir, SRAM-layout warning, six save choices and whole-SRAM backup; not per-PCB density proof."
+        },
+        {
+          "url": "https://github.com/ApacheThunder/GBA-Exploader/blob/99a3df27bf3349a139aa7a1ca7a6cad88bc1b6bf/README.md",
+          "locator": "Maintained fork restores Plus support and distinguishes 64 MB writing from unsupported GBA Video playback. The original 0.57 source alone does not supply Plus support."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        }
+      ]
+    },
+    {
+      "id": "v-new-year-edition",
+      "number": 43050,
+      "name": "V New Year Edition",
+      "model_id": 21300,
+      "kind": "marketed_variant",
+      "period": "Official announcement December 21, 2007",
+      "identification": {
+        "packaging": "Blue radial NYE box and changed carrying case/accessories",
+        "pcb_mapping": "Unknown; no identified bare NYE board pair"
+      },
+      "differences": [
+        "Official description emphasizes box/case/gifts; community electrical/card-save reports do not establish a universal redesign.",
+        "Remains original-V non-SDHC family, not V Plus."
+      ],
+      "image_ids": [
+        "DSGB-IMG-023",
+        "DSGB-IMG-048",
+        "DSGB-IMG-049",
+        "DSGB-IMG-050",
+        "DSGB-IMG-051"
+      ],
+      "technical_overrides": {
+        "native": "Original-V DS-card family; New Year Edition names packaging/gift changes rather than native GBA storage.",
+        "kernel": "Original-V kernel branch; the edition name does not select a V Plus or Vi updater. Installed early/later generation still matters.",
+        "consoles": "Historical V/NYE documentation covers original DS/DS Lite use. The edition/bundle name supplies no later-host or installed-version guarantee.",
+        "storage": "Original-V standard microSD family. Maker identifies SDHC as the V Plus change; a NYE/bundle name does not add SDHC or internal expansion memory.",
+        "filesystem": "Historical 1.60–1.90OB11 V/NYE guide specifies FAT/FAT16. Retain exact installed-package requirements; this is not an every-generation formatting rule.",
+        "save_location": "Historical 1.60–1.90OB11 guide uses /SAVE for DS and /GBASAVE for integrated expansion. Kernel/manager generation still governs backup timing and later paths.",
+        "update_file": "Historical guide separates original V/NYE ez5upldr.bin bootloader from later ez5sys.bin card kernel. Keep matching resources; this does not select a safe arbitrary update.",
+        "issues": "Early deferred backup and later direct-to-card saving are different generations. Preserve installed software and pending saves before changes; the package name does not resolve prerequisites.",
+        "cartridge_slot": "Original V/NYE Slot-1 card; any bundled 3in1 remains a separate Slot-2 device.",
+        "manufacturing_status": "V / New Year Edition explicitly listed among current maker products by March 29, 2009. Exact edition production period, end date and present stock remain unestablished.",
+        "save_format": "Dated V/Plus guide, top kernel 2.0 RC20: /SAVE/<program-basename>.sav. Filename/layout documentation, not a verified raw encoding or every-kernel test.",
+        "capacity": "Flashcart Archive’s original-V maintenance note recommends microSD of 2 GB or less with FAT16 for that legacy setup. NYE remains the original non-SDHC V branch; no edition-specific card test follows. This is curator guidance, not a maker or every-kernel/card qualification."
+      },
+      "firmware_scope": "Original-V/NYE branch only; edition/bundle name does not select a V Plus or Vi updater.",
+      "save_scope": "Original-V save behavior depends on kernel generation: early deferred backup and later direct-to-SD behavior must remain distinct.",
+      "limitations": "Closed cases, illustrations and gifts do not establish a PCB/BOM revision. Exact first-sale day and complete component mapping Unknown.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20071223194741/http://www.ezflash.cn:80/en/article.asp?id=47",
+          "locator": "Maker New Year Edition announcement December 21, 2007; package/accessory changes."
+        },
+        {
+          "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+          "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+        },
+        {
+          "url": "https://gbatemp.net/threads/please-tell-me-about-the-ez-flash-v-in-its-current-state.81093/",
+          "locator": "Contemporary NYE electrical/card-save reports; incomplete corroborated PCB mapping."
+        },
+        {
+          "url": "https://wiki.bibanon.org/EZ_Flash/V",
+          "locator": "Explicit 1.60–1.90OB11 warning, V/NYE bootloader scope, FAT/FAT16 and SAVE/GBASAVE; old deferred-save text is not universal later behavior."
+        },
+        {
+          "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+          "locator": "Maker identifies V/NYE box/gift changes and V Plus SDHC distinction; no component capacity inferred."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        },
+        {
+          "url": "https://www.metagames-eu.com/forums/les-tutoriaux-linkers-ds-gba/le-ez-flash-5-et-5-plus-3in1-pour-les-nuls-122157.html",
+          "locator": "ccosmos first post 1591903, revised February 13, 2015 at 14:39: branch download block and section 4, automatic SAVE directory / matching basename / .sav."
+        },
+        {
+          "url": "https://archive.flashcarts.net/EZ-Flash/",
+          "locator": "Visible README, NOTE FOR EZ FLASH V USERS, media-precondition sentence. Only capacity/filesystem guidance read; linked kernels were not acquired."
+        }
+      ]
+    },
+    {
+      "id": "vi-h705",
+      "number": 43060,
+      "name": "Vi hardware ID H705",
+      "model_id": 21500,
+      "kind": "hardware_revision",
+      "period": "Documented original support identifier; exact first-sale period Unknown",
+      "identification": {
+        "help_hardware_field": "H705",
+        "pcb_mapping": "Unknown; EZ5081 photograph is unpaired",
+        "shell_label": "Insufficient to determine numerical hardware ID"
+      },
+      "differences": [
+        "Historical v14 support is assigned to 705.",
+        "v101 unifies 705/805; installed firmware generation remains an independent kernel-selection condition."
+      ],
+      "image_ids": [],
+      "technical_overrides": {
+        "kernel": "The authenticated v101 bundle changes the Vi card kernel to ez5isys.bin and retains EZ5Shell/. Hardware ID alone does not establish the installed pre-/post-v101 branch.",
+        "consoles": "Maker 2026 listing groups v108a under Vi 705/805 and advertises DSi 1.4.4/3DS 4.0.0-7. Historical host bounds do not qualify current consoles or arbitrary updates.",
+        "storage": "Review quotes Vi-family microSD/microSDHC support. A package or numerical hardware ID does not establish every card/PCB combination.",
+        "capacity": "Review quotes advertised Vi-family microSD capacity up to 32 GB; not a per-H705/H805 or package-specific capacity test.",
+        "filesystem": "Review quotes FAT/FAT32 support for Vi. That advertisement does not qualify exFAT or every installed-kernel/card combination.",
+        "save_location": "Legacy 1.60–1.90OB11 guide documents /SAVE and separate expansion /GBASAVE, including EZ5i owners. A universal post-v101/3.0OB8 normal-save path remains unestablished here.",
+        "update_file": "Actual v108a payload: ez5firmwreUP_V108a.nds. Notes require v101 minimum and make v107 a special case; separate Unbricker-on-Vi use has a 3.0OB8 host-kernel warning.",
+        "issues": "Keep hardware ID separate from installed pre-/post-v101 software. The v108a white-screen/v107 exceptions and tool-host conditions are not a universal recovery/downgrade ladder.",
+        "native": "Vi runs DS software; compatible DSi/3DS hosts do not make it native DSi/3DS software. Numerical ID is separate from firmware generation.",
+        "cartridge_slot": "Vi DS-card/Slot-1 connector. Standard/Express and H705/H805 do not identify a separate slot or native DSi mode.",
+        "manufacturing_status": "Vi family listed among current maker products by March 29, 2009. The listing does not date H705/H805 or individual packages, production end or present stock.",
+        "save_format": "Dated Vi guide, top kernel 3.0 OB8: /SAVE/<program-basename>.sav. Filename/layout documentation, not a verified raw encoding or per-hardware-ID test."
+      },
+      "firmware_scope": "Authentic v101 bundle documents v12+ source. Historical v14 association is not a universal safe transition ladder; pre-/post-v101 kernel filenames differ.",
+      "save_scope": "Ordinary DS save files on microSD; separate 3in1 pending SRAM has separate backup needs.",
+      "limitations": "Documented numerical hardware compatibility ID, not a mapped PCB revision count. No label, camera filename, shell-color or full-BOM mapping claimed.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20100312202253/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13991",
+          "locator": "Original support: v14/705, v15/805, separate hardware ID and installed firmware."
+        },
+        {
+          "url": "http://web.archive.org/web/20111210020135/http://www.ezflash.cn/zip/EZVi_kernelV3_OB1_Firmware_V101.7z",
+          "locator": "Authentic v101 bundle: v12+ source, unified 705/805; no universal safe ladder."
+        },
+        {
+          "url": "https://gbatemp.net/threads/ez5i-long-term-review.239947/",
+          "locator": "FAST6191 credits yuye PCB photos: EZ5081/2009/04/XC3S50A, unpaired with HELP hardware ID."
+        },
+        {
+          "url": "https://www.beyondconsoles.tk/2017/11/ez-flash-vi-review-ezflashcn.html",
+          "locator": "Actual review feature list quotes SD/SDHC up to 32 GB, FAT/FAT32 and direct-card saving; no normal-save path/format or per-ID test follows."
+        },
+        {
+          "url": "http://web.archive.org/web/20260602225210/https://www.ezflash.cn/download/",
+          "locator": "Actual June 2, 2026 maker capture groups v108a/3.0OB8/recovery under Vi 705/805, with historical host labels and separate 3.0OB8 tool-host warning."
+        },
+        {
+          "url": "http://web.archive.org/web/20120708032815/http://www.ezflash.cn/zip/V108a.rar",
+          "locator": "Actual original-host member/changelog: v101 minimum, v107/white-screen exceptions; no tested safe ladder."
+        },
+        {
+          "url": "https://wiki.bibanon.org/EZ_Flash/V",
+          "locator": "Legacy 1.60–1.90OB11 source explicitly addresses EZ5i owners; SAVE/GBASAVE do not establish all later paths."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        },
+        {
+          "url": "https://www.metagames-eu.com/forums/ez-flash/le-ez-flash-5i-3in1-pour-les-nuls-85381.html",
+          "locator": "ccosmos first post 971361, revised February 13, 2015 at 14:40: Vi introduction, branch download block and section 4 automatic SAVE / basename / .sav."
+        }
+      ]
+    },
+    {
+      "id": "vi-h805",
+      "number": 43070,
+      "name": "Vi hardware ID H805",
+      "model_id": 21500,
+      "kind": "hardware_revision",
+      "period": "Documented original support identifier; exact first-sale period Unknown",
+      "identification": {
+        "help_hardware_field": "H805",
+        "pcb_mapping": "Unknown; EZ5081 photograph is unpaired",
+        "shell_label": "Insufficient to determine numerical hardware ID"
+      },
+      "differences": [
+        "Historical v15 support is assigned to 805.",
+        "v101 unifies 705/805; installed firmware generation remains an independent kernel-selection condition."
+      ],
+      "image_ids": [],
+      "technical_overrides": {
+        "kernel": "The authenticated v101 bundle changes the Vi card kernel to ez5isys.bin and retains EZ5Shell/. Hardware ID alone does not establish the installed pre-/post-v101 branch.",
+        "consoles": "Maker 2026 listing groups v108a under Vi 705/805 and advertises DSi 1.4.4/3DS 4.0.0-7. Historical host bounds do not qualify current consoles or arbitrary updates.",
+        "storage": "Review quotes Vi-family microSD/microSDHC support. A package or numerical hardware ID does not establish every card/PCB combination.",
+        "capacity": "Review quotes advertised Vi-family microSD capacity up to 32 GB; not a per-H705/H805 or package-specific capacity test.",
+        "filesystem": "Review quotes FAT/FAT32 support for Vi. That advertisement does not qualify exFAT or every installed-kernel/card combination.",
+        "save_location": "Legacy 1.60–1.90OB11 guide documents /SAVE and separate expansion /GBASAVE, including EZ5i owners. A universal post-v101/3.0OB8 normal-save path remains unestablished here.",
+        "update_file": "Actual v108a payload: ez5firmwreUP_V108a.nds. Notes require v101 minimum and make v107 a special case; separate Unbricker-on-Vi use has a 3.0OB8 host-kernel warning.",
+        "issues": "Keep hardware ID separate from installed pre-/post-v101 software. The v108a white-screen/v107 exceptions and tool-host conditions are not a universal recovery/downgrade ladder.",
+        "native": "Vi runs DS software; compatible DSi/3DS hosts do not make it native DSi/3DS software. Numerical ID is separate from firmware generation.",
+        "cartridge_slot": "Vi DS-card/Slot-1 connector. Standard/Express and H705/H805 do not identify a separate slot or native DSi mode.",
+        "manufacturing_status": "Vi family listed among current maker products by March 29, 2009. The listing does not date H705/H805 or individual packages, production end or present stock.",
+        "save_format": "Dated Vi guide, top kernel 3.0 OB8: /SAVE/<program-basename>.sav. Filename/layout documentation, not a verified raw encoding or per-hardware-ID test.",
+        "repair": "An October 2009 owner reports an H805 replacement supplied at v11 stopped freezing after v12. Historical maintenance anecdote only; it is not a current update recommendation, accepted-source range or hardware-repair guarantee."
+      },
+      "firmware_scope": "Authentic v101 bundle documents v12+ source. Historical v15 association is not a universal safe transition ladder; pre-/post-v101 kernel filenames differ.",
+      "save_scope": "Ordinary DS save files on microSD; separate 3in1 pending SRAM has separate backup needs.",
+      "limitations": "Documented numerical hardware compatibility ID, not a mapped PCB revision count. No label, camera filename, shell-color or full-BOM mapping claimed.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20100312202253/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13991",
+          "locator": "Original support: v14/705, v15/805, separate hardware ID and installed firmware."
+        },
+        {
+          "url": "http://web.archive.org/web/20111210020135/http://www.ezflash.cn/zip/EZVi_kernelV3_OB1_Firmware_V101.7z",
+          "locator": "Authentic v101 bundle: v12+ source, unified 705/805; no universal safe ladder."
+        },
+        {
+          "url": "https://gbatemp.net/threads/ez5i-long-term-review.239947/",
+          "locator": "FAST6191 credits yuye PCB photos: EZ5081/2009/04/XC3S50A, unpaired with HELP hardware ID."
+        },
+        {
+          "url": "https://www.beyondconsoles.tk/2017/11/ez-flash-vi-review-ezflashcn.html",
+          "locator": "Actual review feature list quotes SD/SDHC up to 32 GB, FAT/FAT32 and direct-card saving; no normal-save path/format or per-ID test follows."
+        },
+        {
+          "url": "http://web.archive.org/web/20260602225210/https://www.ezflash.cn/download/",
+          "locator": "Actual June 2, 2026 maker capture groups v108a/3.0OB8/recovery under Vi 705/805, with historical host labels and separate 3.0OB8 tool-host warning."
+        },
+        {
+          "url": "http://web.archive.org/web/20120708032815/http://www.ezflash.cn/zip/V108a.rar",
+          "locator": "Actual original-host member/changelog: v101 minimum, v107/white-screen exceptions; no tested safe ladder."
+        },
+        {
+          "url": "https://wiki.bibanon.org/EZ_Flash/V",
+          "locator": "Legacy 1.60–1.90OB11 source explicitly addresses EZ5i owners; SAVE/GBASAVE do not establish all later paths."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        },
+        {
+          "url": "https://www.metagames-eu.com/forums/ez-flash/le-ez-flash-5i-3in1-pour-les-nuls-85381.html",
+          "locator": "ccosmos first post 971361, revised February 13, 2015 at 14:40: Vi introduction, branch download block and section 4 automatic SAVE / basename / .sav."
+        },
+        {
+          "url": "https://www.elotrolado.net/hilo_ez-flash-vi-me-da-problemas-los-juegos-se-quedan-pillados_1291667",
+          "locator": "m3dssimply, October 10, 2009 at 10:37 final owner post: H805/v11 identification and v12 result; earlier media/cart replacements had not solved the problem."
+        }
+      ]
+    },
+    {
+      "id": "junior-71gl064a08",
+      "number": 43080,
+      "name": "Junior 71GL064A08 save-store variant",
+      "model_id": 21000,
+      "kind": "component_variant",
+      "period": "Reported/photographed substitution; production start/end Unknown",
+      "identification": {
+        "component_marking": "71GL064A08",
+        "ram": "True SRAM; 8 Mbit = 1 MB physical",
+        "sample_scope": "Daid survey board; prefix readable in paired original photographs."
+      },
+      "differences": [
+        "Retention RAM technology differs; full suffix matters and a NOR-density prefix does not identify the RAM die."
+      ],
+      "image_ids": [
+        "DSGB-IMG-001",
+        "DSGB-IMG-002"
+      ],
+      "technical_overrides": {
+        "save_memory": "True SRAM; 8 Mbit = 1 MB physical; kernel-addressable 256 KB and maximum 128 KB per game remain separate limits.",
+        "native": "Junior family specification: native GB/GBC software. This U4 suffix identifies save memory, not native GBA support.",
+        "consoles": "Maker lists GB, Pocket, Color and Advance/SP in backward-compatible GB/GBC operation. No component-specific SGB/GBP or current-firmware qualification is established.",
+        "cartridge_slot": "GB/GBC cartridge connector; Advance/SP use GB/GBC cartridge mode. A save-component suffix does not identify another connector.",
+        "storage": "Family documentation uses removable microSD. U4 is the battery-backed save store, not the SD card or an independent game library.",
+        "capacity": "Maker family limits: 64 Mbit ROM and 1 Mbit per-game save; FAT32 media 4–32 GB. These documentary limits are separate from this U4 die capacity.",
+        "filesystem": "Stock 1.04 readme: FAT32/32 KB clusters. Affected November 2026 FW6 needs 16 KB-or-smaller clusters before updater loading; no FW7 fix or per-part compatibility is inferred.",
+        "psram": "This U4 save-store variant is true SRAM, not pSRAM. It does not identify a separate game-working-memory package.",
+        "battery": "The coin cell retains the clock and pending U4 saves. The suffix does not establish holder size, exact fitted cell, measured lifetime or replacement chemistry.",
+        "save_location": "Developer stock documentation gives /SAVER/PKMRED.sav as an example. Installed kernel governs the path; this is not a reproduced 1.07 test for every U4 variant.",
+        "save_format": "Developer 1.05-era documentation describes .sav with conditional 48-byte RTC metadata; preserve complete files. The U4 suffix does not select a format or qualify public 1.07.",
+        "kernel": "Stock card kernel filename: ezgb.dat. Current public 1.07 binaries and retained official 1.06 source remain separate; no U4-to-firmware qualification matrix is established.",
+        "update_file": "Current listed public updater: Update_FW7_20261225.gb, separate from ezgb.dat. A filename identifies a package, not a safe source version or component-specific update.",
+        "issues": "Developer comparison distinguishes SRAM/pSRAM standby behavior. It is not measured lifetime for this unit or qualification of arbitrary stock/community firmware combinations.",
+        "manufacturing_status": "Junior family product page retained by February 2, 2020; this U4 suffix has no established production period or current-stock status. Spansion had stopped offering the A08 MCP by its September 2007 datasheet; that is component status, not cartridge discontinuation.",
+        "nor": "Specified 71GL064A08 MCP: 64 Mbit (8 MiB) nominal NOR die. This is not a qualified GB-visible NOR library capacity.",
+        "fram": "Specified U4 MCP contains NOR and SRAM/pSRAM, rather than FRAM. A complete-board FRAM inventory remains unverified.",
+        "repair": "Mancore reports a reworked Junior fitted with 71GL064A08 and a fresh battery in November 2026, with retention still reported December 16. This is a replacement-target example, not a factory-A08 defect or universal repair qualification."
+      },
+      "firmware_scope": "No maker component-to-firmware compatibility matrix or matching public 1.07 source established; do not infer pairing from a chip suffix.",
+      "save_scope": "Battery retains pending save until kernel backup to microSD. Part standby specifications/calculations are not measured lifetime for every cartridge.",
+      "limitations": "Component variant, not manufacturer-numbered PCB revision or dated retail model. Holder, complete BOM, date and measured drain cannot be transferred from another board.",
+      "sources": [
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/battery-sram-swap.md",
+          "locator": "Original developer comparison of complete SRAM/pSRAM suffixes and physical capacities."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/psram-map.md",
+          "locator": "Kernel-addressable RAM map distinct from physical die capacity."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/hardware-board.md",
+          "locator": "Original developer board inventory; sample-specific parts, not a manufacturer revision register."
+        },
+        {
+          "url": "http://web.archive.org/web/20200202090726/http://www.ezflash.cn:80/product/ezflash-junior/",
+          "locator": "Maker family features: GB/GBC, named host families, 64-Mbit ROM/1-Mbit save and FAT32 media 4–32 GB; not a component-specific test matrix."
+        },
+        {
+          "url": "http://web.archive.org/web/20200607002830id_/http://www.ezflash.cn/zip/juniorkernel20200310.zip",
+          "locator": "Actual readme.txt FAT32/32-KB recommendation; version-scoped and not a waiver of affected FW6 loading precautions."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/battery-sram-swap.md",
+          "locator": "Developer complete-suffix RAM table; physical save-store types/capacities and retention role, without measured lifetime inference."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/psram-map.md",
+          "locator": "Plain stock-save path example /SAVER/PKMRED.sav and card-backup description; no implementation analysis in this pass."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/kernel-versions.md",
+          "locator": "Documented 1.05-era normal-save output includes conditional 48-byte RTC metadata; no public 1.07 equivalence."
+        },
+        {
+          "url": "https://www.ezflash.cn/download/",
+          "locator": "Actual current public filename listing is separate from source reproducibility and component compatibility."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/stage0/docs/fw6.md",
+          "locator": "Previously inspected user-facing large-cluster loading warning only; no implementation/protection analysis in this pass."
+        },
+        {
+          "url": "http://web.archive.org/web/20200202090726/http://www.ezflash.cn:80/product/ezflash-junior/",
+          "locator": "Actual 2020 maker family product listing. The page does not identify a U4 suffix, production period or current stock."
+        },
+        {
+          "url": "https://datasheet.datasheetarchive.com/originals/library/Datasheet-024/DSA00425641.pdf",
+          "locator": "Spansion S71GL064A_00_A4, September 6, 2007, PDF pages 3 and 8: density table and A08 BFW 0B/0F valid combinations; page 3 component end-of-offer footnote."
+        },
+        {
+          "url": "https://datasheet.datasheetarchive.com/originals/library/Datasheet-024/DSA00425641.pdf",
+          "locator": "S71GL064A_00_A4, PDF page 3 composition table and page 8 A08 SRAM valid combinations; other packages not surveyed."
+        },
+        {
+          "url": "https://datasheet.datasheetarchive.com/originals/library/Datasheet-024/DSA00425641.pdf",
+          "locator": "S71GL064A_00_A4 page 3 footnote: A08 MCP no longer offered; component lifecycle is not Junior cartridge status."
+        },
+        {
+          "url": "https://gbatemp.net/threads/rapid-battery-drain-ez-flash-junior.620759/page-2",
+          "locator": "Mancore posts 33/35/37: November 9, 2026 target part/fresh battery; 1.05e-0918 plus mod description; December 16 follow-up."
+        }
+      ]
+    },
+    {
+      "id": "junior-71gl032a08",
+      "number": 43090,
+      "name": "Junior 71GL032A08 save-store variant",
+      "model_id": 21000,
+      "kind": "component_variant",
+      "period": "Reported/photographed substitution; production start/end Unknown",
+      "identification": {
+        "component_marking": "71GL032A08",
+        "ram": "True SRAM; 8 Mbit = 1 MB physical",
+        "sample_scope": "Separate review photo reads 71GL032A08BFW0B; not later 40-suffix sample."
+      },
+      "differences": [
+        "Retention RAM technology differs; full suffix matters and a NOR-density prefix does not identify the RAM die."
+      ],
+      "image_ids": [
+        "DSGB-IMG-043",
+        "DSGB-IMG-044"
+      ],
+      "technical_overrides": {
+        "save_memory": "True SRAM; 8 Mbit = 1 MB physical; kernel-addressable 256 KB and maximum 128 KB per game remain separate limits.",
+        "native": "Junior family specification: native GB/GBC software. This U4 suffix identifies save memory, not native GBA support.",
+        "consoles": "Maker lists GB, Pocket, Color and Advance/SP in backward-compatible GB/GBC operation. No component-specific SGB/GBP or current-firmware qualification is established.",
+        "cartridge_slot": "GB/GBC cartridge connector; Advance/SP use GB/GBC cartridge mode. A save-component suffix does not identify another connector.",
+        "storage": "Family documentation uses removable microSD. U4 is the battery-backed save store, not the SD card or an independent game library.",
+        "capacity": "Maker family limits: 64 Mbit ROM and 1 Mbit per-game save; FAT32 media 4–32 GB. These documentary limits are separate from this U4 die capacity.",
+        "filesystem": "Stock 1.04 readme: FAT32/32 KB clusters. Affected November 2026 FW6 needs 16 KB-or-smaller clusters before updater loading; no FW7 fix or per-part compatibility is inferred.",
+        "psram": "This U4 save-store variant is true SRAM, not pSRAM. It does not identify a separate game-working-memory package.",
+        "battery": "The coin cell retains the clock and pending U4 saves. The suffix does not establish holder size, exact fitted cell, measured lifetime or replacement chemistry.",
+        "save_location": "Developer stock documentation gives /SAVER/PKMRED.sav as an example. Installed kernel governs the path; this is not a reproduced 1.07 test for every U4 variant.",
+        "save_format": "Developer 1.05-era documentation describes .sav with conditional 48-byte RTC metadata; preserve complete files. The U4 suffix does not select a format or qualify public 1.07.",
+        "kernel": "Stock card kernel filename: ezgb.dat. Current public 1.07 binaries and retained official 1.06 source remain separate; no U4-to-firmware qualification matrix is established.",
+        "update_file": "Current listed public updater: Update_FW7_20261225.gb, separate from ezgb.dat. A filename identifies a package, not a safe source version or component-specific update.",
+        "issues": "Developer comparison distinguishes SRAM/pSRAM standby behavior. It is not measured lifetime for this unit or qualification of arbitrary stock/community firmware combinations.",
+        "manufacturing_status": "Junior family product page retained by February 2, 2020; this U4 suffix has no established production period or current-stock status.",
+        "nor": "Specified 71GL032A MCP: 32 Mbit (4 MiB) nominal NOR die. This is not a qualified GB-visible NOR library capacity.",
+        "fram": "Specified U4 MCP contains NOR and SRAM/pSRAM, rather than FRAM. A complete-board FRAM inventory remains unverified."
+      },
+      "firmware_scope": "No maker component-to-firmware compatibility matrix or matching public 1.07 source established; do not infer pairing from a chip suffix.",
+      "save_scope": "Battery retains pending save until kernel backup to microSD. Part standby specifications/calculations are not measured lifetime for every cartridge.",
+      "limitations": "Component variant, not manufacturer-numbered PCB revision or dated retail model. Holder, complete BOM, date and measured drain cannot be transferred from another board.",
+      "sources": [
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/battery-sram-swap.md",
+          "locator": "Original developer comparison of complete SRAM/pSRAM suffixes and physical capacities."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/psram-map.md",
+          "locator": "Kernel-addressable RAM map distinct from physical die capacity."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/hardware-board.md",
+          "locator": "Original developer board inventory; sample-specific parts, not a manufacturer revision register."
+        },
+        {
+          "url": "http://web.archive.org/web/20200202090726/http://www.ezflash.cn:80/product/ezflash-junior/",
+          "locator": "Maker family features: GB/GBC, named host families, 64-Mbit ROM/1-Mbit save and FAT32 media 4–32 GB; not a component-specific test matrix."
+        },
+        {
+          "url": "http://web.archive.org/web/20200607002830id_/http://www.ezflash.cn/zip/juniorkernel20200310.zip",
+          "locator": "Actual readme.txt FAT32/32-KB recommendation; version-scoped and not a waiver of affected FW6 loading precautions."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/battery-sram-swap.md",
+          "locator": "Developer complete-suffix RAM table; physical save-store types/capacities and retention role, without measured lifetime inference."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/psram-map.md",
+          "locator": "Plain stock-save path example /SAVER/PKMRED.sav and card-backup description; no implementation analysis in this pass."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/kernel-versions.md",
+          "locator": "Documented 1.05-era normal-save output includes conditional 48-byte RTC metadata; no public 1.07 equivalence."
+        },
+        {
+          "url": "https://www.ezflash.cn/download/",
+          "locator": "Actual current public filename listing is separate from source reproducibility and component compatibility."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/stage0/docs/fw6.md",
+          "locator": "Previously inspected user-facing large-cluster loading warning only; no implementation/protection analysis in this pass."
+        },
+        {
+          "url": "http://web.archive.org/web/20200202090726/http://www.ezflash.cn:80/product/ezflash-junior/",
+          "locator": "Actual 2020 maker family product listing. The page does not identify a U4 suffix, production period or current stock."
+        },
+        {
+          "url": "https://dtsheet.com/doc/314821/spansion-s71gl064a08bfw0f2",
+          "locator": "Actual body S71GL032A_00_A0, March 31, 2005: General Description, 32-Mbit selector and A08/A40 valid combinations. The host title incorrectly says GL064."
+        },
+        {
+          "url": "https://dtsheet.com/doc/314821/spansion-s71gl064a08bfw0f2",
+          "locator": "Actual S71GL032A_00_A0 body: General Description defines flash plus SRAM/pSRAM; A08 and A40 selector rows, not the misleading host title."
+        }
+      ]
+    },
+    {
+      "id": "junior-71pl032j80",
+      "number": 43100,
+      "name": "Junior 71PL032J80 save-store variant",
+      "model_id": 21000,
+      "kind": "component_variant",
+      "period": "Reported/photographed substitution; production start/end Unknown",
+      "identification": {
+        "component_marking": "71PL032J80",
+        "ram": "pSRAM; 8 Mbit = 1 MB physical",
+        "sample_scope": "Developer table reports 0822/1022-coded boards; no corresponding complete inspected photo in this catalog."
+      },
+      "differences": [
+        "Retention RAM technology differs; full suffix matters and a NOR-density prefix does not identify the RAM die."
+      ],
+      "image_ids": [],
+      "technical_overrides": {
+        "save_memory": "pSRAM; 8 Mbit = 1 MB physical; kernel-addressable 256 KB and maximum 128 KB per game remain separate limits.",
+        "native": "Junior family specification: native GB/GBC software. This U4 suffix identifies save memory, not native GBA support.",
+        "consoles": "Maker lists GB, Pocket, Color and Advance/SP in backward-compatible GB/GBC operation. No component-specific SGB/GBP or current-firmware qualification is established.",
+        "cartridge_slot": "GB/GBC cartridge connector; Advance/SP use GB/GBC cartridge mode. A save-component suffix does not identify another connector.",
+        "storage": "Family documentation uses removable microSD. U4 is the battery-backed save store, not the SD card or an independent game library.",
+        "capacity": "Maker family limits: 64 Mbit ROM and 1 Mbit per-game save; FAT32 media 4–32 GB. These documentary limits are separate from this U4 die capacity.",
+        "filesystem": "Stock 1.04 readme: FAT32/32 KB clusters. Affected November 2026 FW6 needs 16 KB-or-smaller clusters before updater loading; no FW7 fix or per-part compatibility is inferred.",
+        "psram": "U4 save-store pSRAM; 8 Mbit = 1 MB physical; separate from loaded-game storage, kernel-addressable memory and per-game limits.",
+        "battery": "The coin cell retains the clock and pending U4 saves. The suffix does not establish holder size, exact fitted cell, measured lifetime or replacement chemistry.",
+        "save_location": "Developer stock documentation gives /SAVER/PKMRED.sav as an example. Installed kernel governs the path; this is not a reproduced 1.07 test for every U4 variant.",
+        "save_format": "Developer 1.05-era documentation describes .sav with conditional 48-byte RTC metadata; preserve complete files. The U4 suffix does not select a format or qualify public 1.07.",
+        "kernel": "Stock card kernel filename: ezgb.dat. Current public 1.07 binaries and retained official 1.06 source remain separate; no U4-to-firmware qualification matrix is established.",
+        "update_file": "Current listed public updater: Update_FW7_20261225.gb, separate from ezgb.dat. A filename identifies a package, not a safe source version or component-specific update.",
+        "issues": "Developer comparison distinguishes SRAM/pSRAM standby behavior. It is not measured lifetime for this unit or qualification of arbitrary stock/community firmware combinations.",
+        "manufacturing_status": "Junior family product page retained by February 2, 2020; this U4 suffix has no established production period or current-stock status.",
+        "nor": "Specified 71PL032J80 MCP: 32 Mbit (4 MiB) nominal NOR die. This is not a qualified GB-visible NOR library capacity.",
+        "fram": "Specified U4 MCP contains NOR and SRAM/pSRAM, rather than FRAM. A complete-board FRAM inventory remains unverified.",
+        "repair": "moon_rabbit reports replacing 71PL032J80 with 71PL032J08, functional checks in November 2022 and year-plus retention in April 2024. This is one attributed rework result, not a universal procedure or firmware fix."
+      },
+      "firmware_scope": "No maker component-to-firmware compatibility matrix or matching public 1.07 source established; do not infer pairing from a chip suffix.",
+      "save_scope": "Battery retains pending save until kernel backup to microSD. Part standby specifications/calculations are not measured lifetime for every cartridge.",
+      "limitations": "Component variant, not manufacturer-numbered PCB revision or dated retail model. Holder, complete BOM, date and measured drain cannot be transferred from another board.",
+      "sources": [
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/battery-sram-swap.md",
+          "locator": "Original developer comparison of complete SRAM/pSRAM suffixes and physical capacities."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/psram-map.md",
+          "locator": "Kernel-addressable RAM map distinct from physical die capacity."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/hardware-board.md",
+          "locator": "Original developer board inventory; sample-specific parts, not a manufacturer revision register."
+        },
+        {
+          "url": "http://web.archive.org/web/20200202090726/http://www.ezflash.cn:80/product/ezflash-junior/",
+          "locator": "Maker family features: GB/GBC, named host families, 64-Mbit ROM/1-Mbit save and FAT32 media 4–32 GB; not a component-specific test matrix."
+        },
+        {
+          "url": "http://web.archive.org/web/20200607002830id_/http://www.ezflash.cn/zip/juniorkernel20200310.zip",
+          "locator": "Actual readme.txt FAT32/32-KB recommendation; version-scoped and not a waiver of affected FW6 loading precautions."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/battery-sram-swap.md",
+          "locator": "Developer complete-suffix RAM table; physical save-store types/capacities and retention role, without measured lifetime inference."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/psram-map.md",
+          "locator": "Plain stock-save path example /SAVER/PKMRED.sav and card-backup description; no implementation analysis in this pass."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/kernel-versions.md",
+          "locator": "Documented 1.05-era normal-save output includes conditional 48-byte RTC metadata; no public 1.07 equivalence."
+        },
+        {
+          "url": "https://www.ezflash.cn/download/",
+          "locator": "Actual current public filename listing is separate from source reproducibility and component compatibility."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/stage0/docs/fw6.md",
+          "locator": "Previously inspected user-facing large-cluster loading warning only; no implementation/protection analysis in this pass."
+        },
+        {
+          "url": "http://web.archive.org/web/20200202090726/http://www.ezflash.cn:80/product/ezflash-junior/",
+          "locator": "Actual 2020 maker family product listing. The page does not identify a U4 suffix, production period or current stock."
+        },
+        {
+          "url": "https://dtsheet.com/doc/406976/spansion-s71pl254jb0bfw0z0",
+          "locator": "Actual S71PL-J_00_B3 family body, March 17, 2006: 32-Mbit flash / S71PL032J80 selector and density ordering key."
+        },
+        {
+          "url": "https://dtsheet.com/doc/406976/spansion-s71pl254jb0bfw0z0",
+          "locator": "S71PL-J_00_B3, General Description and S71PL032J80 row: flash plus pSRAM; not a complete cartridge BOM."
+        },
+        {
+          "url": "https://gbatemp.net/threads/rapid-battery-drain-ez-flash-junior.620759/",
+          "locator": "moon_rabbit posts 2/7/8/16: corrected PL032J80 identity; November 2, 2022 replacement; December 10 follow-up; April 17, 2024 year-plus report."
+        }
+      ]
+    },
+    {
+      "id": "junior-71gl032a40",
+      "number": 43110,
+      "name": "Junior 71GL032A40 save-store variant",
+      "model_id": 21000,
+      "kind": "component_variant",
+      "period": "Reported/photographed substitution; production start/end Unknown",
+      "identification": {
+        "component_marking": "71GL032A40",
+        "ram": "pSRAM; 4 Mbit = 512 KB physical",
+        "sample_scope": "Developer inventory plus JoepVK corrected photograph; source right edge cut off, no opposite pair."
+      },
+      "differences": [
+        "Retention RAM technology differs; full suffix matters and a NOR-density prefix does not identify the RAM die."
+      ],
+      "image_ids": [
+        "DSGB-IMG-082"
+      ],
+      "technical_overrides": {
+        "save_memory": "pSRAM; 4 Mbit = 512 KB physical; kernel-addressable 256 KB and maximum 128 KB per game remain separate limits.",
+        "native": "Junior family specification: native GB/GBC software. This U4 suffix identifies save memory, not native GBA support.",
+        "consoles": "Maker lists GB, Pocket, Color and Advance/SP in backward-compatible GB/GBC operation. No component-specific SGB/GBP or current-firmware qualification is established.",
+        "cartridge_slot": "GB/GBC cartridge connector; Advance/SP use GB/GBC cartridge mode. A save-component suffix does not identify another connector.",
+        "storage": "Family documentation uses removable microSD. U4 is the battery-backed save store, not the SD card or an independent game library.",
+        "capacity": "Maker family limits: 64 Mbit ROM and 1 Mbit per-game save; FAT32 media 4–32 GB. These documentary limits are separate from this U4 die capacity.",
+        "filesystem": "Stock 1.04 readme: FAT32/32 KB clusters. Affected November 2026 FW6 needs 16 KB-or-smaller clusters before updater loading; no FW7 fix or per-part compatibility is inferred.",
+        "psram": "U4 save-store pSRAM; 4 Mbit = 512 KB physical; separate from loaded-game storage, kernel-addressable memory and per-game limits.",
+        "battery": "The coin cell retains the clock and pending U4 saves. The suffix does not establish holder size, exact fitted cell, measured lifetime or replacement chemistry.",
+        "save_location": "Developer stock documentation gives /SAVER/PKMRED.sav as an example. Installed kernel governs the path; this is not a reproduced 1.07 test for every U4 variant.",
+        "save_format": "Developer 1.05-era documentation describes .sav with conditional 48-byte RTC metadata; preserve complete files. The U4 suffix does not select a format or qualify public 1.07.",
+        "kernel": "Stock card kernel filename: ezgb.dat. Current public 1.07 binaries and retained official 1.06 source remain separate; no U4-to-firmware qualification matrix is established.",
+        "update_file": "Current listed public updater: Update_FW7_20261225.gb, separate from ezgb.dat. A filename identifies a package, not a safe source version or component-specific update.",
+        "issues": "Developer comparison distinguishes SRAM/pSRAM standby behavior. It is not measured lifetime for this unit or qualification of arbitrary stock/community firmware combinations.",
+        "manufacturing_status": "Junior family product page retained by February 2, 2020; this U4 suffix has no established production period or current-stock status.",
+        "nor": "Specified 71GL032A MCP: 32 Mbit (4 MiB) nominal NOR die. This is not a qualified GB-visible NOR library capacity.",
+        "fram": "Specified U4 MCP contains NOR and SRAM/pSRAM, rather than FRAM. A complete-board FRAM inventory remains unverified."
+      },
+      "firmware_scope": "No maker component-to-firmware compatibility matrix or matching public 1.07 source established; do not infer pairing from a chip suffix.",
+      "save_scope": "Battery retains pending save until kernel backup to microSD. Part standby specifications/calculations are not measured lifetime for every cartridge.",
+      "limitations": "Component variant, not manufacturer-numbered PCB revision or dated retail model. Holder, complete BOM, date and measured drain cannot be transferred from another board.",
+      "sources": [
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/battery-sram-swap.md",
+          "locator": "Original developer comparison of complete SRAM/pSRAM suffixes and physical capacities."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/psram-map.md",
+          "locator": "Kernel-addressable RAM map distinct from physical die capacity."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/hardware-board.md",
+          "locator": "Original developer board inventory; sample-specific parts, not a manufacturer revision register."
+        },
+        {
+          "url": "http://web.archive.org/web/20200202090726/http://www.ezflash.cn:80/product/ezflash-junior/",
+          "locator": "Maker family features: GB/GBC, named host families, 64-Mbit ROM/1-Mbit save and FAT32 media 4–32 GB; not a component-specific test matrix."
+        },
+        {
+          "url": "http://web.archive.org/web/20200607002830id_/http://www.ezflash.cn/zip/juniorkernel20200310.zip",
+          "locator": "Actual readme.txt FAT32/32-KB recommendation; version-scoped and not a waiver of affected FW6 loading precautions."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/battery-sram-swap.md",
+          "locator": "Developer complete-suffix RAM table; physical save-store types/capacities and retention role, without measured lifetime inference."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/psram-map.md",
+          "locator": "Plain stock-save path example /SAVER/PKMRED.sav and card-backup description; no implementation analysis in this pass."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/docs/kernel-versions.md",
+          "locator": "Documented 1.05-era normal-save output includes conditional 48-byte RTC metadata; no public 1.07 equivalence."
+        },
+        {
+          "url": "https://www.ezflash.cn/download/",
+          "locator": "Actual current public filename listing is separate from source reproducibility and component compatibility."
+        },
+        {
+          "url": "https://github.com/lukesau/ezgb/blob/9a64907d4bb87f920e54e891362352f251dde84e/stage0/docs/fw6.md",
+          "locator": "Previously inspected user-facing large-cluster loading warning only; no implementation/protection analysis in this pass."
+        },
+        {
+          "url": "http://web.archive.org/web/20200202090726/http://www.ezflash.cn:80/product/ezflash-junior/",
+          "locator": "Actual 2020 maker family product listing. The page does not identify a U4 suffix, production period or current stock."
+        },
+        {
+          "url": "https://dtsheet.com/doc/314821/spansion-s71gl064a08bfw0f2",
+          "locator": "Actual body S71GL032A_00_A0, March 31, 2005: General Description, 32-Mbit selector and A08/A40 valid combinations. The host title incorrectly says GL064."
+        },
+        {
+          "url": "https://dtsheet.com/doc/314821/spansion-s71gl064a08bfw0f2",
+          "locator": "Actual S71GL032A_00_A0 body: General Description defines flash plus SRAM/pSRAM; A08 and A40 selector rows, not the misleading host title."
+        }
+      ]
+    },
+    {
+      "id": "v-plus-bundle",
+      "number": 43120,
+      "name": "V Plus Bundle package",
+      "model_id": 21400,
+      "kind": "marketed_variant",
+      "period": "Maker August 2008 package notice; original V Plus market availability early June 2008",
+      "identification": {
+        "package_name": "Bundle",
+        "documented_contents": "V Plus, accessories and separate 3in1."
+      },
+      "differences": [
+        "Sales contents change; no separate PCB established."
+      ],
+      "image_ids": [
+        "DSGB-IMG-024"
+      ],
+      "technical_overrides": {
+        "native": "DS software via the packaged V Plus card; any included 3in1 is a separate GBA expansion.",
+        "cartridge_slot": "Packaged V Plus is the Slot-1 card; Bundle additionally includes a separate Slot-2 3in1.",
+        "storage": "MicroSDHC support belongs to the V Plus card documented by the maker. Bundle accessories do not become onboard card memory.",
+        "kernel": "V Plus card-family kernel; package contents do not identify a different kernel or PCB revision.",
+        "consoles": "Documented DS/DS Lite card-family use; the 2008 review uses DS Lite. Bundle/Standard/Express do not qualify later hosts or identify a PCB.",
+        "capacity": "The 2008 reviewed sample used 2 GB Kingston microSD and 4 GB AData microSDHC. This is sample evidence, not a maximum-capacity or every-package test.",
+        "save_location": "Historical 1.60–1.90OB11 V-family guide uses /SAVE for DS and /GBASAVE for integrated expansion. Exact later kernel/manager paths remain version-dependent.",
+        "update_file": "Actual 2.0RC20 card package: root ez5sys.bin plus EZ5Shell/. Older 1.90 uses moonshl/. The original-V ez5upldr.bin bootloader is not a V Plus updater.",
+        "issues": "The 2008 reviewer reported soft-reset freezes and beta expansion-save issues in that sample. Those reports do not establish failure in every later kernel or package.",
+        "manufacturing_status": "V Plus family listed among current maker products by March 29, 2009. Package contents are separately documented; exact package production period and present stock remain unestablished.",
+        "save_format": "Dated V/Plus guide, top kernel 2.0 RC20: /SAVE/<program-basename>.sav. Filename/layout documentation, not a verified raw encoding or every-kernel test.",
+        "filesystem": "V Plus 1.86 support thread recommends FAT16 for standard microSD up to 2 GB, FAT32 for SDHC. Reported FAT32 initialization was followed by a boot failure."
+      },
+      "firmware_scope": "V Plus family software; package is not an updater or PCB identifier.",
+      "save_scope": "V Plus microSD saving; any included 3in1 has separate pending-SRAM/battery requirements.",
+      "limitations": "Description/photo does not prove every retailer sale had identical contents. Unknown-rights photographs remain source links.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20080828041642/http://www.ezflash.cn:80/news.htm",
+          "locator": "August 2008 Bundle/Standard/Express descriptions; not three PCB revisions."
+        },
+        {
+          "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+          "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+        },
+        {
+          "url": "https://dsdatabase.org/ezvplus.html",
+          "locator": "Actual 2008 review Functionality: named 2-GB/4-GB cards and dated sample reset/expansion findings; no maximum or filesystem inferred."
+        },
+        {
+          "url": "https://wiki.bibanon.org/EZ_Flash/V",
+          "locator": "Explicit 1.60–1.90OB11 range and SAVE/GBASAVE; original-V-only bootloader warning separately names Plus owners."
+        },
+        {
+          "url": "http://web.archive.org/web/20110605040235/http://www.ezflash.cn/zip/2.0RC20.rar",
+          "locator": "Actual original-host 2.0RC20 static manifest: ez5sys.bin and EZ5Shell; not a source-minimum or recovery guarantee."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        },
+        {
+          "url": "https://www.metagames-eu.com/forums/les-tutoriaux-linkers-ds-gba/le-ez-flash-5-et-5-plus-3in1-pour-les-nuls-122157.html",
+          "locator": "ccosmos first post 1591903, revised February 13, 2015 at 14:39: branch download block and section 4, automatic SAVE directory / matching basename / .sav."
+        },
+        {
+          "url": "https://www.elotrolado.net/hilo_problemas-ezflash-v-plus_1089009",
+          "locator": "GUSERRA0207 names kernel 1.86 on September 7, 2008 at 15:50; tomate 19:25 filesystem advice; OP 19:49 reports FAT32 initialization then failure opening ez5sys.bin."
+        }
+      ]
+    },
+    {
+      "id": "v-plus-standard",
+      "number": 43130,
+      "name": "V Plus Standard package",
+      "model_id": 21400,
+      "kind": "marketed_variant",
+      "period": "Maker August 2008 package notice; original V Plus market availability early June 2008",
+      "identification": {
+        "package_name": "Standard",
+        "documented_contents": "V Plus with accessories; separate 3in1 not implied."
+      },
+      "differences": [
+        "Sales contents change; no separate PCB established."
+      ],
+      "image_ids": [],
+      "technical_overrides": {
+        "native": "DS software via the packaged V Plus card; any included 3in1 is a separate GBA expansion.",
+        "cartridge_slot": "Packaged V Plus Slot-1 card; this package does not establish an included Slot-2 expansion.",
+        "storage": "MicroSDHC support belongs to the V Plus card documented by the maker. Bundle accessories do not become onboard card memory.",
+        "kernel": "V Plus card-family kernel; package contents do not identify a different kernel or PCB revision.",
+        "consoles": "Documented DS/DS Lite card-family use; the 2008 review uses DS Lite. Bundle/Standard/Express do not qualify later hosts or identify a PCB.",
+        "capacity": "The 2008 reviewed sample used 2 GB Kingston microSD and 4 GB AData microSDHC. This is sample evidence, not a maximum-capacity or every-package test.",
+        "save_location": "Historical 1.60–1.90OB11 V-family guide uses /SAVE for DS and /GBASAVE for integrated expansion. Exact later kernel/manager paths remain version-dependent.",
+        "update_file": "Actual 2.0RC20 card package: root ez5sys.bin plus EZ5Shell/. Older 1.90 uses moonshl/. The original-V ez5upldr.bin bootloader is not a V Plus updater.",
+        "issues": "The 2008 reviewer reported soft-reset freezes and beta expansion-save issues in that sample. Those reports do not establish failure in every later kernel or package.",
+        "manufacturing_status": "V Plus family listed among current maker products by March 29, 2009. Package contents are separately documented; exact package production period and present stock remain unestablished.",
+        "save_format": "Dated V/Plus guide, top kernel 2.0 RC20: /SAVE/<program-basename>.sav. Filename/layout documentation, not a verified raw encoding or every-kernel test.",
+        "filesystem": "V Plus 1.86 support thread recommends FAT16 for standard microSD up to 2 GB, FAT32 for SDHC. Reported FAT32 initialization was followed by a boot failure."
+      },
+      "firmware_scope": "V Plus family software; package is not an updater or PCB identifier.",
+      "save_scope": "V Plus microSD saving; any included 3in1 has separate pending-SRAM/battery requirements.",
+      "limitations": "Description/photo does not prove every retailer sale had identical contents. Unknown-rights photographs remain source links.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20080828041642/http://www.ezflash.cn:80/news.htm",
+          "locator": "August 2008 Bundle/Standard/Express descriptions; not three PCB revisions."
+        },
+        {
+          "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+          "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+        },
+        {
+          "url": "https://dsdatabase.org/ezvplus.html",
+          "locator": "Actual 2008 review Functionality: named 2-GB/4-GB cards and dated sample reset/expansion findings; no maximum or filesystem inferred."
+        },
+        {
+          "url": "https://wiki.bibanon.org/EZ_Flash/V",
+          "locator": "Explicit 1.60–1.90OB11 range and SAVE/GBASAVE; original-V-only bootloader warning separately names Plus owners."
+        },
+        {
+          "url": "http://web.archive.org/web/20110605040235/http://www.ezflash.cn/zip/2.0RC20.rar",
+          "locator": "Actual original-host 2.0RC20 static manifest: ez5sys.bin and EZ5Shell; not a source-minimum or recovery guarantee."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        },
+        {
+          "url": "https://www.metagames-eu.com/forums/les-tutoriaux-linkers-ds-gba/le-ez-flash-5-et-5-plus-3in1-pour-les-nuls-122157.html",
+          "locator": "ccosmos first post 1591903, revised February 13, 2015 at 14:39: branch download block and section 4, automatic SAVE directory / matching basename / .sav."
+        },
+        {
+          "url": "https://www.elotrolado.net/hilo_problemas-ezflash-v-plus_1089009",
+          "locator": "GUSERRA0207 names kernel 1.86 on September 7, 2008 at 15:50; tomate 19:25 filesystem advice; OP 19:49 reports FAT32 initialization then failure opening ez5sys.bin."
+        }
+      ]
+    },
+    {
+      "id": "v-plus-express",
+      "number": 43140,
+      "name": "V Plus Express package",
+      "model_id": 21400,
+      "kind": "marketed_variant",
+      "period": "Maker August 2008 package notice; original V Plus market availability early June 2008",
+      "identification": {
+        "package_name": "Express",
+        "documented_contents": "V Plus Slot-1 card only in maker description."
+      },
+      "differences": [
+        "Sales contents change; no separate PCB established."
+      ],
+      "image_ids": [
+        "DSGB-IMG-025",
+        "DSGB-IMG-026",
+        "DSGB-IMG-027"
+      ],
+      "technical_overrides": {
+        "native": "DS software via the packaged V Plus card; any included 3in1 is a separate GBA expansion.",
+        "cartridge_slot": "Packaged V Plus Slot-1 card; this package does not establish an included Slot-2 expansion.",
+        "storage": "MicroSDHC support belongs to the V Plus card documented by the maker. Bundle accessories do not become onboard card memory.",
+        "kernel": "V Plus card-family kernel; package contents do not identify a different kernel or PCB revision.",
+        "consoles": "Documented DS/DS Lite card-family use; the 2008 review uses DS Lite. Bundle/Standard/Express do not qualify later hosts or identify a PCB.",
+        "capacity": "The 2008 reviewed sample used 2 GB Kingston microSD and 4 GB AData microSDHC. This is sample evidence, not a maximum-capacity or every-package test.",
+        "save_location": "Historical 1.60–1.90OB11 V-family guide uses /SAVE for DS and /GBASAVE for integrated expansion. Exact later kernel/manager paths remain version-dependent.",
+        "update_file": "Actual 2.0RC20 card package: root ez5sys.bin plus EZ5Shell/. Older 1.90 uses moonshl/. The original-V ez5upldr.bin bootloader is not a V Plus updater.",
+        "issues": "The 2008 reviewer reported soft-reset freezes and beta expansion-save issues in that sample. Those reports do not establish failure in every later kernel or package.",
+        "manufacturing_status": "V Plus family listed among current maker products by March 29, 2009. Package contents are separately documented; exact package production period and present stock remain unestablished.",
+        "save_format": "Dated V/Plus guide, top kernel 2.0 RC20: /SAVE/<program-basename>.sav. Filename/layout documentation, not a verified raw encoding or every-kernel test.",
+        "filesystem": "V Plus 1.86 support thread recommends FAT16 for standard microSD up to 2 GB, FAT32 for SDHC. Reported FAT32 initialization was followed by a boot failure."
+      },
+      "firmware_scope": "V Plus family software; package is not an updater or PCB identifier.",
+      "save_scope": "V Plus microSD saving; any included 3in1 has separate pending-SRAM/battery requirements.",
+      "limitations": "Description/photo does not prove every retailer sale had identical contents. Unknown-rights photographs remain source links.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20080828041642/http://www.ezflash.cn:80/news.htm",
+          "locator": "August 2008 Bundle/Standard/Express descriptions; not three PCB revisions."
+        },
+        {
+          "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+          "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+        },
+        {
+          "url": "https://dsdatabase.org/ezvplus.html",
+          "locator": "Actual 2008 review Functionality: named 2-GB/4-GB cards and dated sample reset/expansion findings; no maximum or filesystem inferred."
+        },
+        {
+          "url": "https://wiki.bibanon.org/EZ_Flash/V",
+          "locator": "Explicit 1.60–1.90OB11 range and SAVE/GBASAVE; original-V-only bootloader warning separately names Plus owners."
+        },
+        {
+          "url": "http://web.archive.org/web/20110605040235/http://www.ezflash.cn/zip/2.0RC20.rar",
+          "locator": "Actual original-host 2.0RC20 static manifest: ez5sys.bin and EZ5Shell; not a source-minimum or recovery guarantee."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        },
+        {
+          "url": "https://www.metagames-eu.com/forums/les-tutoriaux-linkers-ds-gba/le-ez-flash-5-et-5-plus-3in1-pour-les-nuls-122157.html",
+          "locator": "ccosmos first post 1591903, revised February 13, 2015 at 14:39: branch download block and section 4, automatic SAVE directory / matching basename / .sav."
+        },
+        {
+          "url": "https://www.elotrolado.net/hilo_problemas-ezflash-v-plus_1089009",
+          "locator": "GUSERRA0207 names kernel 1.86 on September 7, 2008 at 15:50; tomate 19:25 filesystem advice; OP 19:49 reports FAT32 initialization then failure opening ez5sys.bin."
+        }
+      ]
+    },
+    {
+      "id": "vi-standard",
+      "number": 43150,
+      "name": "Vi Standard package",
+      "model_id": 21500,
+      "kind": "marketed_variant",
+      "period": "Notice present by February 25, 2009 capture; exact package announcement date Unknown",
+      "identification": {
+        "package_name": "Standard",
+        "hardware_ID_mapping": "Unknown"
+      },
+      "differences": [
+        "Commercial packaging distinction, not proof of H705/H805 or a separate PCB."
+      ],
+      "image_ids": [
+        "DSGB-IMG-028",
+        "DSGB-IMG-029"
+      ],
+      "technical_overrides": {
+        "native": "DS software via the packaged Vi card; a later compatible console does not turn it into native DSi/3DS software.",
+        "kernel": "Vi card-family software. The 2009 shared-kernel notice is historical; installed pre-/post-v101 generation controls the later file branch.",
+        "consoles": "Maker 2026 listing groups v108a under Vi 705/805 and advertises DSi 1.4.4/3DS 4.0.0-7. Historical host bounds do not qualify current consoles or arbitrary updates.",
+        "storage": "Review quotes Vi-family microSD/microSDHC support. A package or numerical hardware ID does not establish every card/PCB combination.",
+        "capacity": "Review quotes advertised Vi-family microSD capacity up to 32 GB; not a per-H705/H805 or package-specific capacity test.",
+        "filesystem": "Review quotes FAT/FAT32 support for Vi. That advertisement does not qualify exFAT or every installed-kernel/card combination.",
+        "save_location": "Legacy 1.60–1.90OB11 guide documents /SAVE and separate expansion /GBASAVE, including EZ5i owners. A universal post-v101/3.0OB8 normal-save path remains unestablished here.",
+        "update_file": "Actual v108a payload: ez5firmwreUP_V108a.nds. Notes require v101 minimum and make v107 a special case; separate Unbricker-on-Vi use has a 3.0OB8 host-kernel warning.",
+        "issues": "Keep hardware ID separate from installed pre-/post-v101 software. The v108a white-screen/v107 exceptions and tool-host conditions are not a universal recovery/downgrade ladder.",
+        "cartridge_slot": "Vi DS-card/Slot-1 connector. Standard/Express and H705/H805 do not identify a separate slot or native DSi mode.",
+        "manufacturing_status": "Vi family listed among current maker products by March 29, 2009. The listing does not date H705/H805 or individual packages, production end or present stock.",
+        "save_format": "Dated Vi guide, top kernel 3.0 OB8: /SAVE/<program-basename>.sav. Filename/layout documentation, not a verified raw encoding or per-hardware-ID test."
+      },
+      "firmware_scope": "Numerical hardware ID and installed firmware determine branch; package/color does not.",
+      "save_scope": "Ordinary DS microSD saving; separate Slot-2 accessory behavior must not be inherited.",
+      "limitations": "No complete per-package parts matrix or universal retailer-contents proof; image capture can be later than referring page.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20090225194543/http://www.ezflash.cn:80/news.htm",
+          "locator": "February 25, 2009 capture contains Vi notice and Standard/Express packages."
+        },
+        {
+          "url": "http://web.archive.org/web/20081231024537/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual December 31, 2008 maker capture already lists Vi; not first-sale proof."
+        },
+        {
+          "url": "https://www.beyondconsoles.tk/2017/11/ez-flash-vi-review-ezflashcn.html",
+          "locator": "Actual review feature list quotes SD/SDHC up to 32 GB, FAT/FAT32 and direct-card saving; no normal-save path/format or per-ID test follows."
+        },
+        {
+          "url": "http://web.archive.org/web/20260602225210/https://www.ezflash.cn/download/",
+          "locator": "Actual June 2, 2026 maker capture groups v108a/3.0OB8/recovery under Vi 705/805, with historical host labels and separate 3.0OB8 tool-host warning."
+        },
+        {
+          "url": "http://web.archive.org/web/20120708032815/http://www.ezflash.cn/zip/V108a.rar",
+          "locator": "Actual original-host member/changelog: v101 minimum, v107/white-screen exceptions; no tested safe ladder."
+        },
+        {
+          "url": "https://wiki.bibanon.org/EZ_Flash/V",
+          "locator": "Legacy 1.60–1.90OB11 source explicitly addresses EZ5i owners; SAVE/GBASAVE do not establish all later paths."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        },
+        {
+          "url": "https://www.metagames-eu.com/forums/ez-flash/le-ez-flash-5i-3in1-pour-les-nuls-85381.html",
+          "locator": "ccosmos first post 971361, revised February 13, 2015 at 14:40: Vi introduction, branch download block and section 4 automatic SAVE / basename / .sav."
+        }
+      ]
+    },
+    {
+      "id": "vi-express",
+      "number": 43160,
+      "name": "Vi Express package",
+      "model_id": 21500,
+      "kind": "marketed_variant",
+      "period": "Notice present by February 25, 2009 capture; exact package announcement date Unknown",
+      "identification": {
+        "package_name": "Express",
+        "hardware_ID_mapping": "Unknown"
+      },
+      "differences": [
+        "Commercial packaging distinction, not proof of H705/H805 or a separate PCB."
+      ],
+      "image_ids": [
+        "DSGB-IMG-030"
+      ],
+      "technical_overrides": {
+        "native": "DS software via the packaged Vi card; a later compatible console does not turn it into native DSi/3DS software.",
+        "kernel": "Vi card-family software. The 2009 shared-kernel notice is historical; installed pre-/post-v101 generation controls the later file branch.",
+        "consoles": "Maker 2026 listing groups v108a under Vi 705/805 and advertises DSi 1.4.4/3DS 4.0.0-7. Historical host bounds do not qualify current consoles or arbitrary updates.",
+        "storage": "Review quotes Vi-family microSD/microSDHC support. A package or numerical hardware ID does not establish every card/PCB combination.",
+        "capacity": "Review quotes advertised Vi-family microSD capacity up to 32 GB; not a per-H705/H805 or package-specific capacity test.",
+        "filesystem": "Review quotes FAT/FAT32 support for Vi. That advertisement does not qualify exFAT or every installed-kernel/card combination.",
+        "save_location": "Legacy 1.60–1.90OB11 guide documents /SAVE and separate expansion /GBASAVE, including EZ5i owners. A universal post-v101/3.0OB8 normal-save path remains unestablished here.",
+        "update_file": "Actual v108a payload: ez5firmwreUP_V108a.nds. Notes require v101 minimum and make v107 a special case; separate Unbricker-on-Vi use has a 3.0OB8 host-kernel warning.",
+        "issues": "Keep hardware ID separate from installed pre-/post-v101 software. The v108a white-screen/v107 exceptions and tool-host conditions are not a universal recovery/downgrade ladder.",
+        "cartridge_slot": "Vi DS-card/Slot-1 connector. Standard/Express and H705/H805 do not identify a separate slot or native DSi mode.",
+        "manufacturing_status": "Vi family listed among current maker products by March 29, 2009. The listing does not date H705/H805 or individual packages, production end or present stock.",
+        "save_format": "Dated Vi guide, top kernel 3.0 OB8: /SAVE/<program-basename>.sav. Filename/layout documentation, not a verified raw encoding or per-hardware-ID test."
+      },
+      "firmware_scope": "Numerical hardware ID and installed firmware determine branch; package/color does not.",
+      "save_scope": "Ordinary DS microSD saving; separate Slot-2 accessory behavior must not be inherited.",
+      "limitations": "No complete per-package parts matrix or universal retailer-contents proof; image capture can be later than referring page.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20090225194543/http://www.ezflash.cn:80/news.htm",
+          "locator": "February 25, 2009 capture contains Vi notice and Standard/Express packages."
+        },
+        {
+          "url": "http://web.archive.org/web/20081231024537/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual December 31, 2008 maker capture already lists Vi; not first-sale proof."
+        },
+        {
+          "url": "https://www.beyondconsoles.tk/2017/11/ez-flash-vi-review-ezflashcn.html",
+          "locator": "Actual review feature list quotes SD/SDHC up to 32 GB, FAT/FAT32 and direct-card saving; no normal-save path/format or per-ID test follows."
+        },
+        {
+          "url": "http://web.archive.org/web/20260602225210/https://www.ezflash.cn/download/",
+          "locator": "Actual June 2, 2026 maker capture groups v108a/3.0OB8/recovery under Vi 705/805, with historical host labels and separate 3.0OB8 tool-host warning."
+        },
+        {
+          "url": "http://web.archive.org/web/20120708032815/http://www.ezflash.cn/zip/V108a.rar",
+          "locator": "Actual original-host member/changelog: v101 minimum, v107/white-screen exceptions; no tested safe ladder."
+        },
+        {
+          "url": "https://wiki.bibanon.org/EZ_Flash/V",
+          "locator": "Legacy 1.60–1.90OB11 source explicitly addresses EZ5i owners; SAVE/GBASAVE do not establish all later paths."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        },
+        {
+          "url": "https://www.metagames-eu.com/forums/ez-flash/le-ez-flash-5i-3in1-pour-les-nuls-85381.html",
+          "locator": "ccosmos first post 971361, revised February 13, 2015 at 14:40: Vi introduction, branch download block and section 4 automatic SAVE / basename / .sav."
+        }
+      ]
+    },
+    {
+      "id": "v-bundle",
+      "number": 43170,
+      "name": "V Bundle Edition",
+      "model_id": 21300,
+      "kind": "marketed_variant",
+      "period": "Photographed retail bundle; introduction/first-sale date Unknown",
+      "identification": {
+        "package_name": "Bundle Edition",
+        "pictured_contents": "Original Slot-1 V and separate Slot-2 expansion in tray"
+      },
+      "differences": [
+        "Sales kit combines two devices with distinct functions and save/battery requirements."
+      ],
+      "image_ids": [
+        "DSGB-IMG-031",
+        "DSGB-IMG-056",
+        "DSGB-IMG-057"
+      ],
+      "technical_overrides": {
+        "native": "Original V supplies DS-card software; the separately pictured expansion is the GBA accessory.",
+        "cartridge_slot": "Original V Slot-1 card and a separate Slot-2 expansion in this bundle context.",
+        "kernel": "Original-V kernel generation; expansion-manager requirements remain separate.",
+        "consoles": "Historical V/NYE documentation covers original DS/DS Lite use. The edition/bundle name supplies no later-host or installed-version guarantee.",
+        "storage": "Original-V standard microSD family. Maker identifies SDHC as the V Plus change; a NYE/bundle name does not add SDHC or internal expansion memory.",
+        "filesystem": "Historical 1.60–1.90OB11 V/NYE guide specifies FAT/FAT16. Retain exact installed-package requirements; this is not an every-generation formatting rule.",
+        "save_location": "Historical 1.60–1.90OB11 guide uses /SAVE for DS and /GBASAVE for integrated expansion. Kernel/manager generation still governs backup timing and later paths.",
+        "update_file": "Historical guide separates original V/NYE ez5upldr.bin bootloader from later ez5sys.bin card kernel. Keep matching resources; this does not select a safe arbitrary update.",
+        "issues": "Early deferred backup and later direct-to-card saving are different generations. Preserve installed software and pending saves before changes; the package name does not resolve prerequisites.",
+        "save_format": "January 2 original-V manual: matching program basename with .sav replacing .nds. It does not establish headers, padding or every later bundled-kernel format.",
+        "manufacturing_status": "V family listed among current maker products by March 29, 2009. That does not establish this pictured Bundle kit production period, end date or present stock.",
+        "capacity": "Flashcart Archive’s original-V maintenance note recommends microSD of 2 GB or less with FAT16 for that legacy setup. This concerns the Slot-1 V, not an included 3in1 expansion’s memory. This is curator guidance, not a maker or every-kernel/card qualification."
+      },
+      "firmware_scope": "Original V kernel and expansion manager remain distinct.",
+      "save_scope": "Expansion SRAM retention does not imply a cell inside the Slot-1 V.",
+      "limitations": "Box/tray photographs do not establish all retail kits, a PCB revision or NYE identity.",
+      "sources": [
+        {
+          "url": "https://gbasp.ru/ezflashv-en.html",
+          "locator": "Original Bundle Edition box/tray photos; publisher conditional noncommercial photograph permission."
+        },
+        {
+          "url": "https://wiki.bibanon.org/EZ_Flash/V",
+          "locator": "Explicit 1.60–1.90OB11 warning, V/NYE bootloader scope, FAT/FAT16 and SAVE/GBASAVE; old deferred-save text is not universal later behavior."
+        },
+        {
+          "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+          "locator": "Maker identifies V/NYE box/gift changes and V Plus SDHC distinction; no component capacity inferred."
+        },
+        {
+          "url": "http://web.archive.org/web/20070117005431id_/http://www.ezflash.cn:80/zip/EZ5Manual2.rar",
+          "locator": "January 2 printed original-V manual, page 4 section 7: matching .sav basename; not every later edition/kernel."
+        },
+        {
+          "url": "http://web.archive.org/web/20090329003043id_/http://www.ezflash.cn:80/products.htm",
+          "locator": "Actual maker current-products page, March 29, 2009 capture: Vi, V Plus, 3in1 and V / New Year Edition named. Reached through the observed products2.htm current-products link."
+        },
+        {
+          "url": "https://archive.flashcarts.net/EZ-Flash/",
+          "locator": "Visible README, NOTE FOR EZ FLASH V USERS, media-precondition sentence. Only capacity/filesystem guidance read; linked kernels were not acquired."
+        }
+      ]
+    }
+  ],
+  "accessories": [
+    {
+      "id": "ezpass",
+      "name": "EZPASS",
+      "number": 43800,
+      "period": "Documented by November 2005; first announcement/sale Unknown",
+      "date": {
+        "sort": "2005-11-23",
+        "display": "By November 2005",
+        "kind": "availability_bound",
+        "note": "Maker FAQ recommends original EZPASS beside separately named EZPASS2; this is not first-sale proof.",
+        "sources": [
+          {
+            "url": "http://web.archive.org/web/20060222131436id_/http://www.ezflash.cn:80/en/article.asp?id=16",
+            "locator": "Maker FAQ dated November 23, 2005 separately names EZPASS and EZPASS2; identity/history only, no operating procedure reproduced."
+          }
+        ]
+      },
+      "description": "Historical Nintendo DS accessory associated with the earlier Slot-2 EZ-Flash ecosystem, separate from storage cartridges and USB writers.",
+      "identification": {
+        "names": [
+          "EZPASS",
+          "EZPass",
+          "EZPass 1 (historical shorthand)"
+        ],
+        "photographed_form": "Black projecting accessory labeled EZ PASS in the article’s original-EZPass section.",
+        "physical_limit": "Exterior does not distinguish every EZPASS/EZPASS2 board or establish host operation."
+      },
+      "related_models": [
+        20100,
+        20200,
+        20300
+      ],
+      "image_ids": [
+        "CAT-DSGB-EZPASS"
+      ],
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20060222131436id_/http://www.ezflash.cn:80/en/article.asp?id=16",
+          "locator": "Maker FAQ dated November 23, 2005 separately names EZPASS and EZPASS2; identity/history only, no operating procedure reproduced."
+        },
+        {
+          "url": "https://gbasp.ru/ezflashhistory2-en.html",
+          "locator": "Historical accessory-identification sections and actual inspected photographs; chronology not substituted for maker dates."
+        }
+      ],
+      "limitations": "Historical identity only. No complete host/revision matrix, exact first-sale date, internal inventory, operating or console-protection procedure. Photographed DS Lite is context rather than a compatibility test; generic PassMe photos are not automatically this product.",
+      "technical_overrides": {
+        "native": "Historical Nintendo DS accessory, not an independent GBA/DS game-storage cartridge.",
+        "storage": "Not applicable as a standalone game-library device. The separate Slot-2 cartridge provides its own program storage.",
+        "capacity": "No independent game-library capacity is specified; an accompanying cartridge capacity is not an accessory rating.",
+        "filesystem": "Not applicable to an accessory-owned removable-card volume. The external cartridge or PC client determines its own filesystem.",
+        "psram": "No fitted accessory PSRAM specification established; external cartridge RAM must not be inherited.",
+        "nor": "No fitted accessory NOR specification established; external cartridge flash must not be inherited.",
+        "sram": "No fitted accessory SRAM specification established; external cartridge save RAM must not be inherited.",
+        "fram": "No fitted accessory FRAM specification established; external cartridge memory must not be inherited.",
+        "rtc": "No documented RTC feature; a complete fitted-component inventory remains Unknown.",
+        "battery": "No accessory cell specification or measured power budget established. A separate cartridge save battery is not an accessory specification.",
+        "save_memory": "No accessory-owned game-save capacity established. Any external cartridge save store remains separate.",
+        "save_behavior": "No standalone accessory save-file workflow documented; external cartridge/client save behavior remains separate.",
+        "save_backup_requirements": "External cartridge/client-specific. No accessory-specific save-export procedure is established by these sources.",
+        "save_location": "Not applicable as an accessory-owned save-file directory; external cartridge/client paths remain separate.",
+        "save_format": "No accessory-wide save-file format established; external cartridge/client formats must not be inherited.",
+        "kernel": "No standalone removable-card kernel identified for this accessory; the external cartridge loader is separate.",
+        "firmware": "Exact accessory logic/firmware revision remains Unknown; cartridge loaders and PC-client version numbers are separate.",
+        "update_file": "No standalone accessory firmware-update file identity established; an external cartridge updater is not interchangeable.",
+        "consoles": "Historical original-DS ecosystem. Complete console/revision compatibility remains unqualified; the DS Lite photograph is context, not a test.",
+        "cartridge_slot": "DS card-slot accessory with a projecting DS-card receptacle in the identified exterior photo; separate Slot-2 cartridge remains external.",
+        "repair": "The reviewed sources do not establish a complete accessory parts/replacement map or authenticated device-recovery procedure; external cartridge repairs are separate.",
+        "issues": "The identified photograph shows a projecting adapter. A complete accessory-specific fault and host-revision matrix is not established by the reviewed sources."
+      },
+      "native_platforms": [
+        "nds"
+      ],
+      "hosts": [
+        {
+          "platform": "nds",
+          "relation": "conditional",
+          "note": "Historical DS-family accessory; exact model, console and installed-version scope follows the cited record rather than a universal host claim."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "DS card slot / Slot-1 accessory"
+        ],
+        "form": [
+          "Projecting pass-through accessory"
+        ],
+        "shell": [],
+        "colors": [],
+        "storage": [],
+        "markings": [],
+        "switch": []
+      }
+    },
+    {
+      "id": "ezpass2",
+      "name": "EZPASS2",
+      "number": 43810,
+      "period": "Original maker support notices November 2005; exact first sale Unknown",
+      "date": {
+        "sort": "2005-11-22",
+        "display": "November 2005",
+        "kind": "publication",
+        "note": "Support notice explicitly anticipates later on-sale instructions; not proof of completed sales on November 22.",
+        "sources": [
+          {
+            "url": "http://web.archive.org/web/20060222131419id_/http://www.ezflash.cn:80/en/article.asp?id=13",
+            "locator": "Maker EZClient 3.22 notice November 22, 2005 mentions EZPASS2 support and anticipates later on-sale instructions."
+          },
+          {
+            "url": "http://web.archive.org/web/20060222131436id_/http://www.ezflash.cn:80/en/article.asp?id=16",
+            "locator": "Maker FAQ dated November 23, 2005 separately names EZPASS and EZPASS2; identity/history only, no operating procedure reproduced."
+          }
+        ]
+      },
+      "description": "Second-named EZPASS accessory in the historical DS/Slot-2 ecosystem, distinct from EZPASS and later DS-cartridge-size EZPASS3.",
+      "identification": {
+        "names": [
+          "EZPASS2",
+          "EZPass2",
+          "EZPass 2"
+        ],
+        "complete_physical_mapping": "Unknown. Do not substitute other makers’ generic PassMe2 photographs or infer a board revision from resemblance."
+      },
+      "related_models": [
+        20100,
+        20200,
+        20300
+      ],
+      "image_ids": [
+        "CATIMG-DSGB-EZPASS2-OWNER"
+      ],
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20060222131419id_/http://www.ezflash.cn:80/en/article.asp?id=13",
+          "locator": "Maker EZClient 3.22 notice November 22, 2005 mentions EZPASS2 support and anticipates later on-sale instructions."
+        },
+        {
+          "url": "http://web.archive.org/web/20060222131436id_/http://www.ezflash.cn:80/en/article.asp?id=16",
+          "locator": "Maker FAQ dated November 23, 2005 separately names EZPASS and EZPASS2; identity/history only, no operating procedure reproduced."
+        },
+        {
+          "url": "https://gbasp.ru/ezflashhistory2-en.html",
+          "locator": "Historical accessory-identification sections and actual inspected photographs; chronology not substituted for maker dates."
+        },
+        {
+          "url": "https://gbasp.ru/news-en-365-passme",
+          "locator": "December 12, 2023 first-person purchase post and original photograph; this pictured unit is identified as PassMe2-class, not every generic EZ PASS shell."
+        },
+        {
+          "url": "https://gbatemp.net/threads/ez-pass-2-review.30093/",
+          "locator": "Puck The Joker, January 31, 2006: Introduction test equipment and physical Pros/Cons only; no configuration or operating procedure reproduced."
+        }
+      ],
+      "limitations": "Maker notices and the owner-context photograph establish identity/history, not every board or host. The owner detail remains a collection-photo crop, not an independently type-marked isolated unit. Exact fitted memory, PC OS requirements, firmware revision and complete host matrix remain unresolved. No operating or console-protection procedure is supplied.",
+      "card_view": {
+        "image_id": "CATIMG-DSGB-EZPASS2-OWNER",
+        "rect": [
+          190,
+          355,
+          640,
+          480
+        ],
+        "alt": "EZ PASS adapter identified by its owner as PassMe2-class, detail from the original photograph",
+        "label": "Owner-reported EZPASS2 unit; photograph detail"
+      },
+      "photo_scope_note": "Owner-identified PassMe2-class unit",
+      "technical_overrides": {
+        "native": "Historical Nintendo DS accessory, not an independent GBA/DS game-storage cartridge.",
+        "storage": "Not applicable as a standalone game-library device. The separate Slot-2 cartridge provides its own program storage.",
+        "capacity": "No independent game-library capacity is specified; an accompanying cartridge capacity is not an accessory rating.",
+        "filesystem": "Not applicable to an accessory-owned removable-card volume. The external cartridge or PC client determines its own filesystem.",
+        "psram": "No fitted accessory PSRAM specification established; external cartridge RAM must not be inherited.",
+        "nor": "No fitted accessory NOR specification established; external cartridge flash must not be inherited.",
+        "sram": "No fitted accessory SRAM specification established; external cartridge save RAM must not be inherited.",
+        "fram": "No fitted accessory FRAM specification established; external cartridge memory must not be inherited.",
+        "rtc": "No documented RTC feature; a complete fitted-component inventory remains Unknown.",
+        "battery": "No accessory cell specification or measured power budget established. A separate cartridge save battery is not an accessory specification.",
+        "save_memory": "No accessory-owned game-save capacity established. Any external cartridge save store remains separate.",
+        "save_behavior": "No standalone accessory save-file workflow documented; external cartridge/client save behavior remains separate.",
+        "save_backup_requirements": "External cartridge/client-specific. No accessory-specific save-export procedure is established by these sources.",
+        "save_location": "Not applicable as an accessory-owned save-file directory; external cartridge/client paths remain separate.",
+        "save_format": "No accessory-wide save-file format established; external cartridge/client formats must not be inherited.",
+        "kernel": "EZClient 3.22 is the maker PC-client support notice, not a numbered accessory kernel. The external cartridge loader remains separate.",
+        "firmware": "The November 22, 2005 EZClient 3.22 notice does not identify a numbered accessory firmware. Exact logic/revision and supported PC OS matrix remain unqualified.",
+        "update_file": "No standalone accessory firmware-update file identity established; an external cartridge updater is not interchangeable.",
+        "consoles": "Puck The Joker reviewed one US red original DS with a Supercard SD. That sample is not a complete console/firmware compatibility matrix.",
+        "cartridge_slot": "DS card-slot accessory with a projecting DS-card receptacle; the reviewed physical form lets the console sit flat.",
+        "repair": "The reviewed sources do not establish a complete accessory parts/replacement map or authenticated device-recovery procedure; external cartridge repairs are separate.",
+        "issues": "Puck The Joker notes the projecting unit and inserted card as a physical handling concern in one sample; this is not a measured breakage rate or universal defect."
+      },
+      "native_platforms": [
+        "nds"
+      ],
+      "hosts": [
+        {
+          "platform": "nds",
+          "relation": "conditional",
+          "note": "Historical DS-family accessory; exact model, console and installed-version scope follows the cited record rather than a universal host claim."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "DS card slot / Slot-1 accessory"
+        ],
+        "form": [
+          "Projecting pass-through accessory"
+        ],
+        "shell": [],
+        "colors": [],
+        "storage": [],
+        "markings": [],
+        "switch": []
+      }
+    },
+    {
+      "id": "ezpass3",
+      "name": "EZPASS3",
+      "number": 43820,
+      "period": "Reviewed August 5, 2006; maker Deluxe bundle announcement October 9, 2006; standalone first sale Unknown",
+      "date": {
+        "sort": "2006-08-05",
+        "display": "Reviewed August 5, 2006",
+        "kind": "publication",
+        "note": "shaunj66 review publication bounds a supplied sample; not first announcement or completed retail sale. A separate maker bundle announcement is dated October 9, 2006.",
+        "sources": [
+          {
+            "url": "https://gbatemp.net/threads/ez-pass-3-review.35470/",
+            "locator": "Review byline August 5, 2006; separate September 25, 2007 reevaluation."
+          },
+          {
+            "url": "http://web.archive.org/web/20061121210344id_/http://www.ezflash.cn:80/en/article.asp?id=41",
+            "locator": "October 9, 2006 Deluxe/EZPASS3 bundle notice."
+          }
+        ]
+      },
+      "description": "Historical DS-slot accessory sold in matching-color IV Lite Deluxe bundles; not the Deluxe storage cartridge itself.",
+      "identification": {
+        "bundle_colors": [
+          "Crystal White",
+          "Enamel Navy",
+          "Noble Pink",
+          "Jet Black",
+          "Ice Blue"
+        ],
+        "retail_warning": "Maker limits pictured color/sticker to Bundle pack, not retail version.",
+        "photograph_limit": "Inspected white front reads ezpass Bundle Edition, without numeral3; identity comes from source section and maker bundle context.",
+        "component_revision_mapping": "Unknown",
+        "reviewed_label": "One later published review photo clearly reads EZPASS 3 and For Nintendo DS and DSLite; distinct from the white Bundle Edition label.",
+        "pcb_marking": "NDS03 on one Beyond Consoles review board; complete IC part numbers remain unreadable.",
+        "storage_interface": "No memory-card socket in the reviewed unit; separate Slot-2 storage must not be assigned to this accessory."
+      },
+      "related_models": [
+        22200
+      ],
+      "image_ids": [
+        "CAT-DSGB-EZPASS3",
+        "LEG-IMG-OFFICIAL-BUNDLE-white",
+        "LEG-IMG-OFFICIAL-BUNDLE-navy",
+        "LEG-IMG-OFFICIAL-BUNDLE-pink",
+        "LEG-IMG-OFFICIAL-BUNDLE-black",
+        "LEG-IMG-OFFICIAL-BUNDLE-iceblue",
+        "DSGB-IMG-085",
+        "DSGB-IMG-086",
+        "DSGB-IMG-087"
+      ],
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20061121210344id_/http://www.ezflash.cn:80/en/article.asp?id=41",
+          "locator": "Maker Deluxe/EZPASS3 bundle announcement October 9, 2006: five named colors and bundle-only color/sticker warning."
+        },
+        {
+          "url": "https://gbasp.ru/ezflashhistory2-en.html",
+          "locator": "Historical accessory-identification sections and actual inspected photographs; chronology not substituted for maker dates."
+        },
+        {
+          "url": "https://gbatemp.net/threads/ez-pass-3-review.35470/",
+          "locator": "shaunj66, August 5, 2006: Hardware and Design 64 Kbit EEPROM; scoped console/adapter test paragraph; separate 2007 reevaluation."
+        },
+        {
+          "url": "https://www.beyondconsoles.tk/2017/11/ezpass-3-review-ezflashcn.html",
+          "locator": "November 2, 2017 review: physical description, actually linked shell/PCB photographs, no memory-card socket; one identified review unit."
+        }
+      ],
+      "limitations": "Cosmetic bundle colors do not establish PCB revisions. The 64 Kbit EEPROM is a review report, not measured chip identification; NDS03 is one photographed marking, not a production-wide revision map. No raw save format, exact firmware, complete host matrix or operating/security procedure is established. Photo rights remain Unknown; new photographs are source links only.",
+      "technical_overrides": {
+        "native": "Historical Nintendo DS accessory, not an independent GBA/DS game-storage cartridge.",
+        "storage": "The reviewed unit has no memory-card socket. Game-library storage belongs to the separate cartridge; reported EEPROM is a limited save store.",
+        "capacity": "No independent game-library rating. Reviewer-reported 64 Kbit EEPROM equals 8 KiB and is a save capacity, not a ROM capacity.",
+        "filesystem": "Not applicable to an accessory-owned removable-card volume. The external cartridge or PC client determines its own filesystem.",
+        "psram": "No fitted accessory PSRAM specification established; external cartridge RAM must not be inherited.",
+        "nor": "No fitted accessory NOR specification established; external cartridge flash must not be inherited.",
+        "sram": "No fitted accessory SRAM specification established; external cartridge save RAM must not be inherited.",
+        "fram": "No fitted accessory FRAM specification established; external cartridge memory must not be inherited.",
+        "rtc": "No documented RTC feature; a complete fitted-component inventory remains Unknown.",
+        "battery": "No accessory cell specification or measured power budget established. A separate cartridge save battery is not an accessory specification.",
+        "save_memory": "Reviewer-reported 64 Kbit (8 KiB) EEPROM; fitted part number and electrical capacity were not independently measured.",
+        "save_behavior": "Review reports limited legacy-kit use of onboard EEPROM; newer kits discussed there use their own save stores. This is not universal cartridge behavior.",
+        "save_backup_requirements": "External cartridge/client-specific. No accessory-specific save-export procedure is established by these sources.",
+        "save_location": "Reported EEPROM is an onboard store, not a directory. Any external cartridge/client export path remains separate.",
+        "save_format": "Raw EEPROM/export layout is unestablished; no universal .sav format follows from the reported capacity.",
+        "kernel": "No standalone removable-card kernel identified for this accessory; the external cartridge loader is separate.",
+        "firmware": "Exact accessory logic/firmware revision remains Unknown; cartridge loaders and PC-client version numbers are separate.",
+        "update_file": "No standalone accessory firmware-update file identity established; an external cartridge updater is not interchangeable.",
+        "consoles": "shaunj66 reports original DS and DS Lite tests; iQue DS was advertised but not personally tested. Later hosts are not qualified by that review.",
+        "cartridge_slot": "Regular DS-card-size Slot-1 accessory; reviewed separately from the external GBA-slot cartridge.",
+        "repair": "The reviewed sources do not establish a complete accessory parts/replacement map or authenticated device-recovery procedure; external cartridge repairs are separate.",
+        "issues": "Reported 64 Kbit EEPROM is a limited legacy save store, not the capacity or save behavior of every companion cartridge."
+      },
+      "native_platforms": [
+        "nds"
+      ],
+      "hosts": [
+        {
+          "platform": "nds",
+          "relation": "conditional",
+          "note": "Historical DS-family accessory; exact model, console and installed-version scope follows the cited record rather than a universal host claim."
+        }
+      ],
+      "traits": {
+        "slot": [
+          "DS card slot / Slot-1 accessory"
+        ],
+        "form": [
+          "Regular DS game-card size"
+        ],
+        "shell": [],
+        "colors": [],
+        "storage": [],
+        "markings": [
+          "EZPASS 3 on one blue-label example",
+          "NDS03 on one pictured board"
+        ],
+        "switch": []
+      }
+    }
+  ],
+  "timeline_events": [
+    {
+      "id": "v-nye-announced",
+      "date": {
+        "sort": "2007-12-21",
+        "display": "December 21, 2007",
+        "kind": "announcement",
+        "note": "Maker dated article; exact first retail day Unknown."
+      },
+      "title": "V New Year Edition announced",
+      "model_ids": [
+        21300
+      ],
+      "description": "Changed box/case/gifts under original V; maker packaging-only description and community electrical reports remain distinct.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20071223194741/http://www.ezflash.cn:80/en/article.asp?id=47",
+          "locator": "Maker New Year Edition announcement December 21, 2007; package/accessory changes."
+        },
+        {
+          "url": "http://web.archive.org/web/20080828040711/http://www.ezflash.cn:80/products.htm",
+          "locator": "Official V/NYE description and V Plus early-June 2008 market availability."
+        }
+      ]
+    },
+    {
+      "id": "3in1-plus-developer-announcement",
+      "date": {
+        "sort": "2008-12-01",
+        "display": "December 1, 2008",
+        "kind": "publication",
+        "note": "Original developer-source announcement, separate from later expected retail timing."
+      },
+      "title": "3in1 Plus developer interface announced",
+      "model_ids": [
+        21200
+      ],
+      "description": "Plus-era 512/128/4 Mbit NOR/PSRAM/SRAM specification is not a complete per-PCB physical map or manager allocation.",
+      "sources": [
+        {
+          "url": "https://gbatemp.net/threads/ezflash-3-in-1-source-code-updated.119667/",
+          "locator": "December 1, 2008 developer-source announcement; planned retail dates are not first-sale proof."
+        },
+        {
+          "url": "http://web.archive.org/web/20081230075738/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13482",
+          "locator": "Maker representative Plus-era 512/128/4 Mbit specification; not per-PCB physical proof."
+        }
+      ]
+    },
+    {
+      "id": "vi-v101-branch-listed",
+      "date": {
+        "sort": "2010-07-22",
+        "display": "By July 22, 2010",
+        "kind": "availability_bound",
+        "note": "Actual maker software-page capture, not exact first firmware-publication day."
+      },
+      "title": "Unified Vi v101 branch documented",
+      "model_ids": [
+        21500
+      ],
+      "description": "Maker lists 3.0OB1/v101 for 705/805. Authentic bundle requires v12+ source; numerical hardware ID and installed firmware remain separate.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/web/20100722094305/http://www.ezflash.cn:80/software.htm",
+          "locator": "Original maker software capture: 3.0OB1/v101 for 705/805."
+        },
+        {
+          "url": "http://web.archive.org/web/20111210020135/http://www.ezflash.cn/zip/EZVi_kernelV3_OB1_Firmware_V101.7z",
+          "locator": "Authentic v101 bundle: v12+ source, unified 705/805; no universal safe ladder."
+        }
+      ]
+    },
+    {
+      "id": "junior-public-fw7-observed",
+      "date": {
+        "sort": "2026-12-30",
+        "display": "December 30, 2026",
+        "kind": "publication",
+        "note": "Actual public listing/acquired pair observed this date; exact first-publication time Unknown."
+      },
+      "title": "Public Junior K1.07/FW7 pair observed",
+      "model_ids": [
+        21000
+      ],
+      "description": "Separate December 25-named public updater and language-specific 1.07 kernels. No private-build equality, universal transition, matching 1.07 source or arbitrary mod compatibility inferred.",
+      "sources": [
+        {
+          "url": "https://www.ezflash.cn/download/",
+          "locator": "Actual maker tabs observed December 30, 2026; listing is not manufacture proof."
+        },
+        {
+          "url": "https://www.ezflash.cn/zip/juniorkernel20261230.zip",
+          "locator": "Actual publisher archive and recomputed members already recorded in package ledger."
+        }
+      ]
+    }
+  ]
+}

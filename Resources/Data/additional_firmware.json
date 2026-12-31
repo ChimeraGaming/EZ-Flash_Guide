@@ -1,0 +1,18 @@
+[
+  {
+    "model": "EZ-FLASH Redux",
+    "kernel": "Historical Launcher 1.0 listing",
+    "firmware": "Product advertises upgradability; exact low-level version inventory Unknown",
+    "date": "Product page published November 2, 2016; December 2016 launcher/review signals are different events",
+    "filename": "Historical EZR Launcher 1.0 package label; internal files not inspected in this hardware-history review",
+    "hardware": "Redux 3DS cartridge only; not Vi or Parallel; historical host-software constraints apply",
+    "download": "https://www.ezflash.cn/download/",
+    "changelog": "Actual archived manufacturer download page retains Launcher 1.0 in LEGACY; no complete official changelog recovered",
+    "installation": "Operational console configuration and launcher installation were not evaluated; this entry documents hardware/history only",
+    "known_issues": "Historical host-version limitations; no basis for universal present-day support",
+    "recovery": "No authenticated universal recovery or downgrade procedure established in this review",
+    "archived_versions": "Launcher 1.0 listing preserved in actual June 2, 2026 manufacturer snapshot; payload not downloaded or executed",
+    "verified": "2026-12-29",
+    "status": "Listing and archived product metadata inspected; no package, hardware or console-security bypass testing"
+  }
+]

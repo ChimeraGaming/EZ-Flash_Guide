@@ -1,0 +1,346 @@
+{
+  "generated_at_utc": "2026-12-31T00:42:08+00:00",
+  "status": "passed",
+  "scope": "Complete comparison display inventory, source-qualified accessory/revision follow-up, source-photo identification, generated-output checks and selected actual desktop/mobile review. Technical research remains active.",
+  "guide": {
+    "markdown_files": 176,
+    "parsed_links": 14404,
+    "tables": 259,
+    "numbered_headings": 2122,
+    "models": 19,
+    "model_categories_evaluated": 893,
+    "model_datasets": {
+      "legacy": 8,
+      "modern": 4,
+      "ds_gb": 6,
+      "additional": 1
+    },
+    "firmware_datasets": {
+      "legacy": 8,
+      "modern": 4,
+      "ds_gb": 6,
+      "additional": 1
+    },
+    "errors": 0,
+    "warnings": 0
+  },
+  "claims": {
+    "claim_count": 781,
+    "ledgers": {
+      "community_and_visuals.json": 76,
+      "ds_gb.json": 182,
+      "legacy.json": 313,
+      "modern.json": 191,
+      "torii.json": 19
+    },
+    "structural_errors": [],
+    "meaning": "A pass confirms record structure only. It does not verify a source, claim, hardware test, payload, licensing or completeness."
+  },
+  "hardware": {
+    "family_inputs": {
+      "legacy": {
+        "models": 8,
+        "variants": 22,
+        "accessories": 3,
+        "timeline_events": 8
+      },
+      "modern": {
+        "models": 4,
+        "variants": 2,
+        "accessories": 3,
+        "timeline_events": 5
+      },
+      "ds_gb": {
+        "models": 6,
+        "variants": 18,
+        "accessories": 3,
+        "timeline_events": 4
+      },
+      "additional": {
+        "models": 1,
+        "variants": 0,
+        "accessories": 0,
+        "timeline_events": 0
+      }
+    },
+    "parent_products": 19,
+    "parent_accessories": 1,
+    "typed_entries": 42,
+    "typed_classes": {
+      "hardware_revision": 12,
+      "capacity_variant": 12,
+      "marketed_variant": 9,
+      "pcb_revision": 5,
+      "component_variant": 4
+    },
+    "additional_accessories": 9,
+    "source_image_records": 218,
+    "local_original_records": 38,
+    "package_acquisition_observations": 99,
+    "runtime_image_records_including_aliases": 51,
+    "runtime_json_bytes": 760913,
+    "hardware_markdown_files": 82,
+    "hardware_numeric_anchors": 456,
+    "consolidated_image_records": 256,
+    "timeline_entries": 36,
+    "generated_parent_accessories": 1
+  },
+  "comparison_audit": {
+    "baseline": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 1202,
+      "generic_unknown_cells": 915,
+      "accessory_generic_unknown_cells": 114
+    },
+    "current": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 620,
+      "generic_unknown_cells": 281,
+      "accessory_generic_unknown_cells": 0
+    },
+    "generic_placeholders_replaced": 634,
+    "accessory_generic_placeholders_replaced": 114,
+    "meaning": "Displayed cells and unresolved-wording matches are not independent missing or resolved physical facts. Specific text can contain both a documented value and a remaining limit.",
+    "inventory": "Resources/Research/Unknown_Field_Audit.json",
+    "baseline_proof_queue_cells": 1202,
+    "later_followup_cells": 519,
+    "current_generic_cells_with_specific_proof_needs": 281,
+    "feature_convention": "No means no listed/documented capability for that entry. Unspecified fitted parts, firmware and measurements retain honest research limits."
+  },
+  "source_preservation": {
+    "unchanged_original_and_navigation_image_files": 114,
+    "changed_or_missing_images": [],
+    "modern_package_observations_preserved": 29,
+    "preexisting_package_value_changes": [],
+    "documentary_pairing_annotations_added": 10,
+    "meaning": "Publisher-history pairings are separate annotations, not newly identified embedded firmware. Original archive/member keys and recorded identities remain unchanged."
+  },
+  "source_followups": [
+    "Original English host manual and exact Chinese writer-type notice distinguish all three USB writer roles, PC clients, shared driver and mode selector without inventing standalone writer firmware.",
+    "EZPASS3 reviewer-reported 64 Kbit / 8 KiB EEPROM and three inspected original photographs retain component/reuse limits; NDS03 is a photographed board marking, not a production-wide map.",
+    "Legacy and DS/GB remaining-cell passes retain per-entry documentary scope and explicit physical proof needs instead of universal parent inheritance.",
+    "Original-DE maker notice and current download page support shared features/kernel with revision-specific firmware; fitted parts remain sample/batch qualified.",
+    "Maker IV/Reform comparison and no-RTC statement remain separate pixel/documentary evidence. All 18 final-page posts were read, with only the already retained comparison and an emoticon exposed.",
+    "Original Air HELP-screen photograph identifies displayed FW3/K1.04/Rev.Air. It is an owner-version example, not a PCB, fault diagnosis, current-release qualification or original-container proof.",
+    "Fresh Writer3 owner, Flickr/blog, sale and dealer avenues do not supply a qualified type-labelled Writer3 photograph; the Flickr lead is affirmatively EZ-Flash V.",
+    "Original Air 1.02 cloud-folder transfer reached Save attempted, but no saved file path was obtained; this is not a publisher-file absence or barrier finding."
+  ],
+  "local_reference_preview": {
+    "images": [
+      {
+        "image_id": "LEG-IMG-DSDB-1242",
+        "sha256": "a9fdffda61857a0d1350345e08f8d0d362012868302d1cd2611791df19d6987f",
+        "bytes": 322828,
+        "local_path": "Assets/LocalReference/leg-img-dsdb-1242.jpg"
+      },
+      {
+        "image_id": "LEG-IMG-OPIUM-WRITER",
+        "sha256": "ee3478be44a6469bfa96c1c7d0b3c57e66c1c4799ba214a4b50e7a22ce1c8acc",
+        "bytes": 15202,
+        "local_path": "Assets/LocalReference/leg-img-opium-writer.jpg"
+      },
+      {
+        "image_id": "DSGB-IMG-085",
+        "sha256": "efd994a1f9b94eb666c38d1e2de7a2177cee039008490e0f9f713b21bf215374",
+        "bytes": 103731,
+        "local_path": "Assets/LocalReference/dsgb-img-085.jpg",
+        "pages": [
+          "Hardware/Accessories/ezpass3/index.html"
+        ]
+      },
+      {
+        "image_id": "DSGB-IMG-086",
+        "sha256": "e5ef2b6d00322b95ed1e21a0e9b3d5226d1a5a9db71ef9ddb665ca252b9a8b66",
+        "bytes": 321527,
+        "local_path": "Assets/LocalReference/dsgb-img-086.jpg",
+        "pages": [
+          "Hardware/Accessories/ezpass3/index.html"
+        ]
+      },
+      {
+        "image_id": "DSGB-IMG-087",
+        "sha256": "6b55b6152c7b9f7b107569011806f1d308e9fb8f96ffb6c6045dc829fbc29c78",
+        "bytes": 376775,
+        "local_path": "Assets/LocalReference/dsgb-img-087.jpg",
+        "pages": [
+          "Hardware/Accessories/ezpass3/index.html"
+        ]
+      },
+      {
+        "image_id": "COMM-REFORM-MAKER-COMPARISON",
+        "sha256": "20512b1c9c804c19e77d4f2983563e279e5ab95fed51b6645037ac86ad7cb17d",
+        "bytes": 86158,
+        "local_path": "Assets/LocalReference/comm-reform-maker-comparison.jpg",
+        "pages": [
+          "Hardware/Galleries/ez-flash-reform/index.html",
+          "Hardware/Galleries/ez-flash-iv/index.html"
+        ]
+      },
+      {
+        "image_id": "air_pasanik_help_fw3_k104",
+        "sha256": "683351e633148000ae0c4536a1e3fc14db29e80e6598fc7c2851a1615fc8e050",
+        "bytes": 777996,
+        "local_path": "Assets/LocalReference/air_pasanik_help_fw3_k104.jpg",
+        "pages": [
+          "Hardware/Galleries/ez-flash-air/index.html"
+        ]
+      }
+    ],
+    "count": 7,
+    "scope": "Selected unchanged source photographs displayed only in the requested generated local preview with credits and unknown-rights labels. Canonical 38 permission-recorded originals and 76 navigation renditions are unchanged; no new reuse grant asserted."
+  },
+  "rendered_review": {
+    "status": "passed",
+    "checked_on": "2026-12-31",
+    "method": "Actual in-app-browser DOM geometry, manual screenshots and real pointer/form navigation. Selected pages only; no external browser test runner or hardware test.",
+    "viewport_widths": [
+      320,
+      390,
+      1280,
+      1440
+    ],
+    "checks": [
+      "Desktop two-writer comparison: both source references, 14 labelled identification pairs and no generic accessory fallback. Document client/scroll widths 1265/1265.",
+      "Writer3 phone technical reference: 19 definition-list pairs, readable labels and 375/375 document widths at 390.",
+      "PowerStar-first/A12 narrow-phone comparison: qualified documented RTC retained, A12 No on its own line with separate parent link;305/305 at 320.",
+      "III 1/8 Gbit phone feature rows: game/client conditions, mutually exclusive 1 Gbit reset/state and distinct 8 Gbit NDS-cheat limitation visible;375/375.",
+      "3in1 Plus/C11 phone save rows: configurable /GBA_SAVE, separate V /GBASAVE, per-game .SAV/.SV1-.SV5 and whole SRAM.BIN distinctions readable;375/375.",
+      "Actual hide-identical filter reduced the selected 3in1 comparison from 40 to 15 body rows, including the generated shortcut rows; restored unchecked.",
+      "All three new EZPASS3 source images opened and loaded at their recorded natural dimensions: 1000x385, 1084x1176, 1076x1172.",
+      "Air HELP reference opened at 2880x2160, displayed 325.390625x244.03125 on a 390-wide phone, with visible FW3/K1.04/Rev.Air caption and source/rights limits.",
+      "IV/Reform reference opened at 1024x588, displayed 325.390625x186.84375 on a 390-wide phone, with complete composition and no fixed-height blank band.",
+      "Original-DE RevA/B desktop comparison preserves shared K1.06, firmware 5/7 and distinct sample-qualified SRAM values;1425/1425 document widths at 1440.",
+      "OMEGA 50691 five-column table initially required sideways scrolling. Maintained renderer now labels mobile fields; all 40 cell values and eight rows retained. Table/client widths 351/351 at 390, 281/281 at 320 and 966/966 at 1440; all five desktop headers visible.",
+      "Homepage screenshots inspected at 1440 and320, with branding/search/cards readable and no outer main-page box. Narrow document widths 305/305.",
+      "Light/dark control used in real UI; light phone archive table and dark homepage/comparisons inspected.",
+      "Actual EZ_MODE.exe form search now leads with directly matching I/II/III references rather than unrelated history headings. Fullwidth filename query gives the same direct references in the actual phone worker flow.",
+      "Actual NDS03 search returns 14 sections. Following the gallery result exposed and then verified the repaired canonical photo anchor; after normal scroll settlement the heading was 86.234375px below viewport top and the NDS03 source photograph was visible.",
+      "Actual V1.31 source search includes the original V Sources section as its second result, with partial-source/no-implementation limits visible.",
+      "Research index exposes accessory 40601, typed-entry 40602 and the complete field-audit link.",
+      "Final browser error log contains no entries. Search cleared, theme dark, explicit viewport override reset; settled final width 1280/client 1265/scroll 1265. Homepage tab retained as local deliverable."
+    ],
+    "issues_found_and_corrected": [
+      "Five-column historical archive table lacked mobile labels; added narrowly scoped existing package-table treatment.",
+      "Filename components could outrank a complete filename; added complete normalized filename scoring without changing eligibility, excerpts, pagination or facets.",
+      "Local photo replacements omitted canonical heading anchors; existing anchors are preserved or recovered from the actual canonical search index, not guessed."
+    ],
+    "limits": "This is selected current-build verification, not a fresh every-page/every-browser visual audit, physical qualification or claim that all research gaps are resolved."
+  },
+  "filename_search": {
+    "status": "passed",
+    "ordinary_queries_unchanged": 125,
+    "prepared_index_unchanged": true,
+    "filename_result_sets_unchanged": true,
+    "normalized_unicode_filename_cases": [
+      "ＥＺ＿ＭＯＤＥ．ｅｘｅ",
+      "éz_mode.exe"
+    ],
+    "pagination_and_facets_preserved": true,
+    "results": [
+      {
+        "query": "EZ_MODE.exe",
+        "total": 294,
+        "complete_filename_documents": 29,
+        "previous_first": "[50600] EZ-Flash Omega Firmware and Kernel History",
+        "first": "EZ-Flash I",
+        "location": "Models/GBA/2002_EZ-Flash_I/"
+      },
+      {
+        "query": "ez_mode.EXE",
+        "total": 294,
+        "complete_filename_documents": 29,
+        "previous_first": "[50600] EZ-Flash Omega Firmware and Kernel History",
+        "first": "EZ-Flash I",
+        "location": "Models/GBA/2002_EZ-Flash_I/"
+      },
+      {
+        "query": "ezkernelnew.bin",
+        "total": 63,
+        "complete_filename_documents": 63,
+        "previous_first": "[20644] Frequently Asked Questions",
+        "first": "[20644] Frequently Asked Questions",
+        "location": "Models/GBA/2018_EZ-Flash_Omega/#section-20644-frequently-asked-questions"
+      },
+      {
+        "query": "air20250802.zip",
+        "total": 13,
+        "complete_filename_documents": 13,
+        "previous_first": "air20250802.zip (observation 5f252792fc7b)",
+        "first": "air20250802.zip (observation 5f252792fc7b)",
+        "location": "Docs/Firmware_Packages/#air20250802zip-observation-5f252792fc7b"
+      },
+      {
+        "query": "ez5sys.bin",
+        "total": 63,
+        "complete_filename_documents": 63,
+        "previous_first": "[21316] Firmware History",
+        "first": "[21316] Firmware History",
+        "location": "Models/GBA_NDS/2006_EZ-Flash_V/#section-21316-firmware-history"
+      },
+      {
+        "query": "USRCHEAT.DAT",
+        "total": 19,
+        "complete_filename_documents": 19,
+        "previous_first": "[22329] Cheat Support",
+        "first": "[22329] Cheat Support",
+        "location": "Models/3DS/2016_EZ-Flash_Redux/#section-22329-cheat-support"
+      }
+    ],
+    "core_sha256": "22ece74fadf62d4ec883f7d860ecf5f2e3826cf01f611d3fa78a8dd64b7edd6d",
+    "index_sha256": "676039b60a242fcd4db99d50bee350f8e697aeb24c3ed6bd3379f9104f34e38a"
+  },
+  "website_build": {
+    "status": "passed",
+    "method": "Strict MkDocs build and site decorators; subsequent canonical search JavaScript copied identically to staging/site and separately regression/browser checked.",
+    "html_files": 175,
+    "plain_text": {
+      "canonical_pages": 170,
+      "sections": 2105,
+      "lines": 76223
+    },
+    "generated_reference_image_and_banner_checks": "passed",
+    "preview_url": "http://127.0.0.1:8000/",
+    "committed_pushed_deployed": false,
+    "checked_at_utc": "2026-12-31T00:22:03.487493+00:00",
+    "verified_at_utc": "2026-12-31T00:42:07.385941+00:00",
+    "site_builder_sha256": "d24c8232db7823c169a9e7249928def381c305479b4434f365ded2bec893826c",
+    "post_build_static_asset": {
+      "path": "Assets/guide-search-core.js",
+      "sha256": "22ece74fadf62d4ec883f7d860ecf5f2e3826cf01f611d3fa78a8dd64b7edd6d",
+      "canonical_staged_built_equal": true,
+      "node_syntax_check": "passed"
+    },
+    "local_reference_overlay": "Both helpers applied in order; additional helper repeat changed zero HTML pages."
+  },
+  "independent_review": [
+    "Source-preserving comparison overrides, original package metadata, photograph pixels and source/date limitations reviewed separately from structural checks.",
+    "Normalized field registry accepts documented comparison keys while rejecting unknown keys; existing generated-source equality guards remain active.",
+    "New Air image and append-only claim/image records independently verified against all 190 prior modern claims and 46 prior modern image records.",
+    "Legacy (94 fields) and DS/GB (150 fields) source batches independently reviewed with earlier claim objects, source fields and research-log prefixes preserved.",
+    "Five new photo records across six local gallery instances retain unique canonical search anchors, unchanged source/copy hashes and unknown-rights status. The OMEGA table retains all 40 values and eight source URLs.",
+    "Filename-ranking Unicode correction independently verified with ordered results, excerpts, pagination and facet results preserved for six equivalent spellings."
+  ],
+  "remaining_research": [
+    "A physically type-labelled Writer3 image and its fitted-component register.",
+    "Original-DE EZODE/LX16 paired board faces and full MCP markings; Deluxe fitted SRAM/cell; full component and production-revision registers.",
+    "Original Air 1.02 complete publisher-ZIP identity and 1.01/1.02 firmware pairing; distinct original OMEGA 1.08/FW9 container; remaining historical III provenance.",
+    "Version/revision-specific physical firmware transitions, rollback/recovery bounds, current-host qualification and quantitative electrical measurements."
+  ],
+  "restrictions_observed": {
+    "commit": false,
+    "push": false,
+    "deploy": false,
+    "publish": false,
+    "outbound_contact": false,
+    "historical_executable_or_driver_run": false,
+    "firmware_execution_or_hardware_write": false,
+    "security_or_crypto_analysis": false
+  },
+  "limitations": [
+    "A passed structural or rendered check is not source authentication, licensing certification, hardware testing or proof that every source or production batch has been exhausted.",
+    "The complete display inventory and baseline triage are distinct from independent source verification of every cell.",
+    "Older dated validation reports retain their original counts and scopes. This report describes the current pass only."
+  ]
+}

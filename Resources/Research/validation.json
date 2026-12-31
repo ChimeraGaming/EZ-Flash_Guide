@@ -1,0 +1,190 @@
+{
+  "generated_at_utc": "2026-12-30T17:34:15+00:00",
+  "status": "passed",
+  "scope": "Active repository Markdown and model/firmware datasets; no technical source verification or hardware testing",
+  "counts": {
+    "markdown_files": 91,
+    "parsed_links": 10566,
+    "tables": 244,
+    "numbered_headings": 1629,
+    "models": 19,
+    "model_categories_evaluated": 893,
+    "model_datasets": {
+      "legacy": 8,
+      "modern": 4,
+      "ds_gb": 6,
+      "additional": 1
+    },
+    "firmware_datasets": {
+      "legacy": 8,
+      "modern": 4,
+      "ds_gb": 6,
+      "additional": 1
+    },
+    "errors": 0,
+    "warnings": 0
+  },
+  "model_coverage": [
+    {
+      "name": "EZ-Flash I",
+      "path": "Models/GBA/2002_EZ-Flash_I.md",
+      "id": 20100,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 35
+    },
+    {
+      "name": "EZ-Flash II",
+      "path": "Models/GBA/2003_EZ-Flash_II.md",
+      "id": 20200,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 30
+    },
+    {
+      "name": "EZ-Flash III",
+      "path": "Models/GBA/2005_EZ-Flash_III.md",
+      "id": 20300,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 25
+    },
+    {
+      "name": "EZ-Flash IV",
+      "path": "Models/GBA/2005_EZ-Flash_IV.md",
+      "id": 20400,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 20
+    },
+    {
+      "name": "EZ-Flash Reform",
+      "path": "Models/GBA/2017_EZ-Flash_Reform.md",
+      "id": 20500,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 14
+    },
+    {
+      "name": "EZ-Flash IV Lite",
+      "path": "Models/GBA/2006_EZ-Flash_IV_Lite.md",
+      "id": 22000,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 21
+    },
+    {
+      "name": "EZ-Flash IV Lite Compact",
+      "path": "Models/GBA/2006_EZ-Flash_IV_Lite_Compact.md",
+      "id": 22100,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 15
+    },
+    {
+      "name": "EZ-Flash IV Lite Deluxe",
+      "path": "Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md",
+      "id": 22200,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 18
+    },
+    {
+      "name": "EZ-FLASH OMEGA",
+      "path": "Models/GBA/2018_EZ-Flash_Omega.md",
+      "id": 20600,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 17
+    },
+    {
+      "name": "EZ-FLASH OMEGA Definitive Edition",
+      "path": "Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition.md",
+      "id": 20700,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 28
+    },
+    {
+      "name": "EZ-FLASH Air",
+      "path": "Models/GBA/2025_EZ-Flash_Air.md",
+      "id": 20800,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 18
+    },
+    {
+      "name": "EZ-FLASH OMEGA Definitive Edition B",
+      "path": "Models/GBA/2026_EZ-Flash_Omega_Definitive_Edition_B.md",
+      "id": 20900,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 22
+    },
+    {
+      "name": "EZ-FLASH Junior",
+      "path": "Models/GB/2019_EZ-Flash_Junior.md",
+      "id": 21000,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 45
+    },
+    {
+      "name": "EZ-FLASH Parallel",
+      "path": "Models/All_DS/2023_EZ-Flash_Parallel.md",
+      "id": 21100,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 16
+    },
+    {
+      "name": "EZ-FLASH 3in1 Expansion Pack",
+      "path": "Models/GBA_NDS/2007_EZ-Flash_3in1.md",
+      "id": 21200,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 22
+    },
+    {
+      "name": "EZ-FLASH V",
+      "path": "Models/GBA_NDS/2006_EZ-Flash_V.md",
+      "id": 21300,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 39
+    },
+    {
+      "name": "EZ-FLASH V Plus",
+      "path": "Models/GBA_NDS/2008_EZ-Flash_V_Plus.md",
+      "id": 21400,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 34
+    },
+    {
+      "name": "EZ-FLASH Vi",
+      "path": "Models/GBA_NDS/2009_EZ-Flash_Vi.md",
+      "id": 21500,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 50
+    },
+    {
+      "name": "EZ-FLASH Redux",
+      "path": "Models/3DS/2016_EZ-Flash_Redux.md",
+      "id": 22300,
+      "categories": 47,
+      "contents_ids_present": 47,
+      "source_urls_in_dataset": 5
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "parser_limitations": [
+    "Parses ordinary inline links, images, reference links/definitions, autolinks, and quoted HTML href/src attributes; it is not a full CommonMark renderer.",
+    "Fenced code and inline code are ignored for links. Indented code blocks, HTML block parsing, Liquid templates, and dynamically generated links are not fully interpreted.",
+    "Fragments are checked for Markdown files using explicit HTML anchors and permissive GitHub/Python-Markdown heading slugs; PDF/image fragment semantics are not checked.",
+    "Tables are checked structurally; escaped pipes and pipes inside code spans are treated as cell content. Renderer-specific handling can differ.",
+    "Reachable links, a populated model category, and a reviewed date do not establish technical accuracy or completed hardware testing."
+  ]
+}

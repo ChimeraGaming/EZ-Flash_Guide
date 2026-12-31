@@ -1,0 +1,39 @@
+[
+  {
+    "part": "M6MGT321S4TP",
+    "manufacturer": "Renesas",
+    "source_page": "https://www.radioradar.net/en/datasheets_search/M/6/M/M6MGT321S4TP_Renesas.pdf.html",
+    "document_url": "https://www.radioradar.net/en/files.html?fid=547937",
+    "source_access": "accessed",
+    "checked_on": "2026-12-29",
+    "bytes": 95025,
+    "sha256": "334dbb1caf024af770482243e0e73947b7030f727369c32578d42b1b80ff5070",
+    "revision": "Rev.4.0_48a_abbz",
+    "inspection": "Downloaded through observed public PDF link; rendered and visually inspected page1. Text/specification inspected; no programming commands executed.",
+    "limitations": "Mirror of original manufacturer document. Exact photographed suffix must match before assigning density. No measurement of actual board bus wiring."
+  },
+  {
+    "part": "M6MGT321S8TP",
+    "manufacturer": "Renesas",
+    "source_page": "https://www.radioradar.net/en/datasheets_search/M/6/M/M6MGT321S8TP_Renesas.pdf.html",
+    "document_url": "https://www.radioradar.net/en/files.html?fid=547939",
+    "source_access": "accessed",
+    "checked_on": "2026-12-29",
+    "bytes": 95098,
+    "sha256": "bc6fd91f02c00b636a814b0d6d61a291071a4d56dbcffa41de17c4a458dd6481",
+    "revision": "Rev.3.0_48a_abbz",
+    "inspection": "Downloaded through observed public PDF link; rendered and visually inspected page1. Text/specification inspected; no programming commands executed.",
+    "limitations": "Mirror of original manufacturer document. Exact photographed suffix must match before assigning density. No measurement of actual board bus wiring."
+  },
+  {
+    "part": "S71GL032A / S71GL064A08 comparison",
+    "manufacturer": "Spansion",
+    "source_page": "https://dtsheet.com/doc/314821/spansion-s71gl064a08bfw0f2",
+    "document_url": "https://dtsheet.com/doc/314821/spansion-s71gl064a08bfw0f2",
+    "source_access": "accessed",
+    "checked_on": "2026-12-29",
+    "revision": "Body: S71GL032A_00_A0, March 31, 2005",
+    "inspection": "Read mirrored manufacturer document body: ordering page 10 and combinations page 11 distinguish 08 (8 Mbit SRAM) from 40 (pSRAM).",
+    "limitations": "Mirror page title incorrectly labels GL064A; document body is GL032A. Correct GL064A selector PDF indexed at pdf.dzsc.com, but ordinary HTTP/HTTPS retrieval timed out and CDX had no capture. Alldatasheet/ManualLib PDF requests returned403. No unqualified substitute PDF used."
+  }
+]

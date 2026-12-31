@@ -1,0 +1,112 @@
+name: Publish guide to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Read the committed source
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Select Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-docs.txt
+      - name: Install the documentation dependency
+        run: python -m pip install --disable-pip-version-check -r requirements-docs.txt
+      - name: Check maintained source and generated references
+        run: |
+          python scripts/build_image_catalog.py --check
+          python scripts/build_reference.py --check
+          python scripts/build_firmware_packages.py --check
+          python scripts/add_banners.py --check
+          python scripts/build_plain_text.py --check
+          python scripts/validate_guide.py --output .guide-tools/ci/guide-validation.json
+          python scripts/validate_hardware_catalog.py --no-pillow --output .guide-tools/ci/hardware-validation.json
+          python - <<'PY'
+          import runpy
+          import shutil
+          from pathlib import Path
+          claims = Path('.guide-tools/ci/evidence/Claims')
+          shutil.copytree('Resources/Research/Claims', claims)
+          namespace = runpy.run_path('scripts/validate_evidence.py')
+          namespace['main'].__globals__['FOLDER'] = claims
+          raise SystemExit(namespace['main']())
+          PY
+      - name: Check generated Hardware page text
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import runpy
+          import sys
+          sys.path.insert(0, 'scripts')
+          hardware = runpy.run_path('scripts/build_hardware_catalog.py')
+          database = json.loads(Path('Resources/Data/hardware.json').read_text(encoding='utf-8'))
+          expected_pages = hardware['pages'](database)
+          stale = [name for name, expected in expected_pages.items()
+                   if not Path(name).is_file()
+                   or Path(name).read_text(encoding='utf-8') != expected]
+          if stale:
+              raise SystemExit('Stale generated Hardware pages: ' + ', '.join(stale))
+          print(f'Checked {len(expected_pages)} generated Hardware page bodies.')
+          PY
+      - name: Read Pages metadata
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - name: Build the ordinary production site
+        run: python scripts/build_site.py
+      - name: Verify the publication boundary
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import yaml
+          site = Path('.site-build/site')
+          assert (site / 'index.html').is_file()
+          assert yaml.safe_load(Path('.site-build/mkdocs.yml').read_text())['site_url'] == 'https://chimeragaming.github.io/EZ-Flash_Guide/'
+          assert not (site / 'Assets/LocalReference').exists()
+          assert not (site / '.guide-tools').exists()
+          assert not (site / '.git').exists()
+          assert not any(path.is_symlink() for path in site.rglob('*'))
+          ui = json.loads((site / 'Resources/Data/hardware-ui.json').read_text())
+          assert 'local_reference_preview' not in ui
+          assert not any(row.get('local_reference_only') for row in ui['images'])
+          assert (site / 'Resources/Data/hardware-ui.json').read_bytes() == Path('Resources/Data/hardware-ui.json').read_bytes()
+          assert (site / 'output/pdf/Chimera_EZ_Flash_Photo_Reference.pdf').read_bytes() == Path('output/pdf/Chimera_EZ_Flash_Photo_Reference.pdf').read_bytes()
+          print('Fresh site boundary verified; local-only source overlays excluded.')
+          PY
+      - name: Package only the generated site
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: .site-build/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish the validated artifact
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
