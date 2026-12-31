@@ -100,13 +100,18 @@ def read_models() -> list[dict]:
     return sorted(models, key=lambda item: item["id"])
 
 
+def source_order_key(path: Path) -> tuple[str, ...]:
+    """Keep the established page order on both Windows and case-sensitive hosts."""
+    return tuple(part.casefold() for part in path.relative_to(ROOT).parts)
+
+
 def source_paths() -> list[Path]:
     models = read_models()
     names = ["README.md", "Models/README.md", "Models/GBA/2001_EZ-Flash_Advance.md",
              "Models/GBA_NDS/2007_2010_EZ-Flash_V_Vi.md"]
     names.extend(model["path"] for model in models)
     names.extend(["Docs/Comparisons.md", "Docs/Setup.md", "Docs/README.md", "Docs/Firmware.md", "Docs/Firmware_Packages.md"])
-    names.extend(path.relative_to(ROOT).as_posix() for path in sorted((ROOT / "Models/GBA/Kernel_Updates").glob("*.md")))
+    names.extend(path.relative_to(ROOT).as_posix() for path in sorted((ROOT / "Models/GBA/Kernel_Updates").glob("*.md"), key=source_order_key))
     names.extend([
         "Docs/Directory_Structure.md", "Docs/Save.md", "Tutorials/Editing_Save_Files.md",
         "Docs/Gameplay.md", "Docs/Homebrew.md", "Tutorials/Emulating NES and SEGA Master System.md",
@@ -137,7 +142,7 @@ def source_paths() -> list[Path]:
                 continue
             if path not in paths and re.search(r"^#{1,6}\s+\[\d+\]", path.read_text(encoding="utf-8"), re.MULTILINE):
                 extras.append(path)
-    paths.extend(sorted(extras))
+    paths.extend(sorted(extras, key=source_order_key))
     if len(set(paths)) != len(paths):
         raise ValueError("The canonical export order contains a duplicate page")
     if any(not path.resolve().is_relative_to(ROOT) or "Archive" in path.parts for path in paths):
