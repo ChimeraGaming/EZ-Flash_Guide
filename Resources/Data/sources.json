@@ -786,6 +786,15 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-bbee5bc033608318",
+    "url": "http://i244.photobucket.com/albums/gg27/mercluke/000_0027.jpg",
+    "referenced_by": [
+      "DSGB-IMG-098",
+      "claim:21500-044"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-2e4e69873c9f691b",
     "url": "http://image.space.rakuten.co.jp/lg01/77/0000782077/12/img78f5d181zik6zj.jpeg",
     "referenced_by": [
@@ -862,6 +871,40 @@
     "url": "http://lajulie.free.fr/channel_mixer_R.jpg",
     "referenced_by": [
       "thumbnail_channel_red"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-766af1d2888533be",
+    "url": "http://merc.chuckstudios.com/reviews/ez5i.htm",
+    "referenced_by": [
+      "DSGB-IMG-098",
+      "claim:21500-044"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-1062764f2c2d6324",
+    "url": "http://mobiles.gx-mod.com/modules/tests/index.php?id=6",
+    "referenced_by": [
+      "LEG-IMG-DELUXE-GXMOD-05",
+      "LEG-IMG-DELUXE-GXMOD-06"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-ecbdabdf4c2757b4",
+    "url": "http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_05.jpg",
+    "referenced_by": [
+      "LEG-IMG-DELUXE-GXMOD-05"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-73a64056f74385f3",
+    "url": "http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_06.jpg",
+    "referenced_by": [
+      "LEG-IMG-DELUXE-GXMOD-06"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -2570,6 +2613,16 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-88de74451c998d6a",
+    "url": "http://web.archive.org/web/20071011214406id_/http://mobiles.gx-mod.com:80/modules/tests/index.php?id=6",
+    "referenced_by": [
+      "LEG-IMG-DELUXE-GXMOD-05",
+      "LEG-IMG-DELUXE-GXMOD-06",
+      "claim:LEG-DELUXE-GXMOD-REVIEW-PAIR"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-58917ebc03bef46c",
     "url": "http://web.archive.org/web/20071012221743/http://ezflash.sosuke.com/about13-0-asc-30.html",
     "referenced_by": [
@@ -2642,6 +2695,22 @@
       "CATIMG-DELUXE-SCORPEI-BACK",
       "LEG-IMG-SCORPEI-EZ414-20071030",
       "claim:LEG-IV-FAMILY-EZ414-PHOTO-FOLLOWUP-20270101"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-e26f7fa6482d9a99",
+    "url": "http://web.archive.org/web/20071031101328id_/http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_05.jpg",
+    "referenced_by": [
+      "LEG-IMG-DELUXE-GXMOD-05"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-e8335183723a920f",
+    "url": "http://web.archive.org/web/20071031101450id_/http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_06.jpg",
+    "referenced_by": [
+      "LEG-IMG-DELUXE-GXMOD-06"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -2858,6 +2927,15 @@
       "product-21500",
       "revision-vi-express",
       "revision-vi-standard"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-814c52629b9c2269",
+    "url": "http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm",
+    "referenced_by": [
+      "DSGB-IMG-098",
+      "claim:21500-044"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -4056,6 +4134,7 @@
     "url": "http://web.archive.org/web/20180916080805/https://gbatemp.net/threads/ez-flash-5i-vi-review.132159/",
     "referenced_by": [
       "claim:21500-019",
+      "claim:21500-044",
       "model-21500"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
@@ -7482,6 +7561,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-b0e6067628a90d5d",
+    "url": "https://gbatemp.net/attachments/1758544167691-png.529204/",
+    "referenced_by": [
+      "air_kobrahcj_update_crc_error_20250922"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-96a9f8864efea27f",
     "url": "https://gbatemp.net/attachments/1774035318156-png.563398/",
     "referenced_by": [
@@ -7802,6 +7889,40 @@
     "referenced_by": [
       "claim:LEG-DELUXE-SDHC-REPORT-20150113",
       "model-22200"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-9a8590d82765358e",
+    "url": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/",
+    "referenced_by": [
+      "claim:AIR-KOBRAHCJ-MENU-FIX-TEAM-20250922",
+      "claim:AIR-KOBRAHCJ-PARTIAL-OUTCOME-20250925"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-fa9b5e3089cd9d49",
+    "url": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10731588",
+    "referenced_by": [
+      "claim:AIR-KOBRAHCJ-MENU-FIX-TEAM-20250922"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-20ca4843c04b0686",
+    "url": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10731644",
+    "referenced_by": [
+      "air_kobrahcj_update_crc_error_20250922",
+      "claim:AIR-KOBRAHCJ-PARTIAL-OUTCOME-20250925"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-9f03280ef95ecaf8",
+    "url": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10733018",
+    "referenced_by": [
+      "claim:AIR-KOBRAHCJ-PARTIAL-OUTCOME-20250925"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

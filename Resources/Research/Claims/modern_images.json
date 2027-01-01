@@ -1092,5 +1092,35 @@
     ],
     "limitations": "A pre-existing annotated crop/derivative, not a full-resolution original or same-unit opposite-face pair. No complete LX16 suffix, fitted memory density, electrical fault, part-removal qualification or successful repair follows from the visible surface. The image is not serial-bound to the original owner's cartridge or replacement. Exact camera/manufacturing date, photographer and original uploaded byte identity remain unestablished. An observed 1199-labelled link redirected to the comment; no larger original pixels were adopted.",
     "inspection_method": "Actual comment image and served preview pixels read in the ordinary browser. No download, source image enhancement, crop, rotation, reconstruction or access bypass performed by the guide; the served crop and annotation were supplied upstream."
+  },
+  {
+    "image_id": "air_kobrahcj_update_crc_error_20250922",
+    "model": "EZ-FLASH Air",
+    "model_ids": [
+      20800
+    ],
+    "revision": "Air source-identified; exact PCB/revision unassigned",
+    "view": "Firmware-update diagnostic interface",
+    "source_page": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10731644",
+    "image_url": "https://gbatemp.net/attachments/1758544167691-png.529204/",
+    "source_author": "kobrahCJ; author-posted attachment, original photographer not independently authenticated",
+    "caption": "Author-posted Air firmware-update screen showing a CRC32 check error and a B-button return instruction. No installed or target version is visible.",
+    "source_locator": "Owner post 5, 2025-09-22T13:34:04+0100 (12:34:04 UTC); actual inline attachment natural dimensions 542 x 396. The owner's surrounding FW3 statement is separate from the pixels.",
+    "source_access": "accessed",
+    "asset_access": "accessed",
+    "checked_on": "2027-01-01",
+    "visual_status": "Actually loaded inline image pixels inspected in one ordinary source-browser review on 2027-01-01; no second reviewer pixel check or original-byte identity established.",
+    "width": 542,
+    "height": 396,
+    "dimension_basis": "Original inline image naturalWidth/naturalHeight reported by the source browser, not a retrieved PNG header.",
+    "image_sha256": null,
+    "image_bytes": null,
+    "license": "Unknown; no affirmative attachment reuse grant located. Source-link reference only, no public local asset.",
+    "reuse_policy": "Source link only; source authorship is not a reuse grant.",
+    "limitations": "An updater error screen, not a PCB photograph, component diagnosis or proved fault cause. Neither installed nor target K/FW version is displayed; FW3 belongs only to the owner's surrounding account. Exact normal attachment GET returned 403 and stopped; original bytes/hash were not acquired. No second image variant, enhancement, execution, update or hardware test.",
+    "image_access": {
+      "status": "accessed in ordinary browser; separate direct GET 403",
+      "method": "Actually loaded source inline image viewed in the ordinary parent-session browser. A separate exact normal attachment GET with default TLS/default headers failed once with 403; no retry, bypass or alternate-size URL."
+    }
   }
 ]

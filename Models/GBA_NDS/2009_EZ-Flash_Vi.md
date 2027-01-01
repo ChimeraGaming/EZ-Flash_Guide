@@ -110,6 +110,8 @@ Record the HELP hardware/firmware display, such as **H[805] F[101]**, separately
 
 Tux's separate July 2010 review names components, but **H805/F101 appears in a conditional setup instruction**, rather than a readable HELP measurement paired with that PCB. Its original board photographs were not recovered in this pass. Keep the text report separate from yuye's photographed PCB; neither establishes a universal mapping between board code, shell/label, numerical hardware ID and installed firmware. [Original review wording][V11].
 
+A separate review by **mercluke** is labelled **January 26, 2009** in an actual **February 6, 2009** archived body. Its linked photograph currently serves a watermarked view of an uncovered blue board printed **`EZ507` / `2008.12`** between the shell halves. Two reviewers independently read those identifiers. The large Groupsy/Photobucket watermark obscures complete component text; no opposite PCB face or numerical H705/H805 HELP screen is paired with it. The current served JPEG is not authenticated as byte-identical to a 2009 image. The printed identifiers do not establish a manufacture date, memory density or new typed revision. [Original review capture][V55], [current watermarked photograph][V56].
+
 <a id="21507"></a>
 ## [21507] Supported Consoles
 
@@ -383,6 +385,7 @@ Inspect dry contacts, shell fit and the microSD connector with power off. No uni
 <a id="21546"></a>
 ## [21546] Sources
 
+- [Mercluke original review, source-labelled January 26 and actually captured February 6, 2009][V55], with its [current watermarked EZ507 photograph][V56]: unmapped board identifiers, not H705/H805 or historical image-byte identity
 - [GameGaz dated owner article and exterior photographs][V53], with its [actual 2019 capture][V54]
 - [Actual 1.90OB11 package, manifest and shipped English help][V52]
 - [Official V launch, December 11, 2006][V16], [original kernel/save workflow][V17] and [1.61 update instructions][V18]
@@ -402,6 +405,8 @@ Archived primary pages and package manifests supersede unsupported generic filen
 ## [21547] Last Verified Date
 
 2027-01-01 for the GameGaz source/date qualification and exterior photographs. The actual 1.90OB11 package, launch chronology, literal PCB photographs and renewed original updater/readme inspection were checked December 30, 2026; earlier package checks retain their December 29 dates in the ledger. No cartridge testing. Original announcements, historical official directory pages and the 2.0RC20/3.0OB8/v108a manifests/readmes were recovered directly. Remaining gaps: a complete PCB/component register, payloads/readmes for every pre-v12 transition, 106A enforcement and complete accepted-source-version bounds, exhaustive downgrade/recovery bounds, precisely verified save paths across every release, and standardized power/game/link/sleep tests.
+
+January 1, 2027 follow-up: the actual original mercluke review body, current watermarked source photograph and literal EZ507 / 2008.12 reading were checked separately; no numerical hardware-ID, manufacture-date or memory mapping is established.
 
 [V1]: https://gbatemp.net/threads/new-ds-flash-kit-ez-flash-v.40536/ "Original 2006 EZ V announcement quoting the team"
 [V2]: https://gbatemp.net/threads/ez-flash-v-new-year-edition.69827/ "EZ V New Year Edition contemporary announcement"
@@ -464,3 +469,6 @@ Archived primary pages and package manifests supersede unsupported generic filen
 
 [V53]: https://gamegaz.com/20090110651/amp/ "Original mamosuke Vi owner article, exterior photographs and current January 10, 2009 metadata label"
 [V54]: http://web.archive.org/web/20190822000847id_/https://gamegaz.com/20090110651/ "Actual August 22, 2019 canonical-article capture retaining the historical date label"
+
+[V55]: http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm "Actual February 6, 2009 original mercluke review capture, retaining January 26 source label; received digest matches CDX"
+[V56]: http://i244.photobucket.com/albums/gg27/mercluke/000_0027.jpg "Current served Groupsy/Photobucket-watermarked Vi board photograph; EZ507 and 2008.12 visibly read; no H705/H805 mapping"

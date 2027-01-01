@@ -88,6 +88,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [next early-inventory and clear-board follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16767) adds two attributed NewWise reports and a licensed, readable Parallel PCB photograph with exact Puya component-family type/density evidence. **141 generic comparison cells remain; all 2,520 comparison texts are unchanged.** The original-I fitted inventory, PowerStar capacity/revision, complete Parallel board inventory and original-OMEGA firmware package retain their proof needs. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_6.json).
 
+- The [next partial-outcome and original-photo follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16768) separates Air menu improvement from continuing NOR/save faults and recovers original Deluxe and Vi photograph chains. **141 generic comparison cells remain; all 2,520 comparison texts are unchanged.** Unnamed later software, combined interventions, faint parts and an unmatched Vi board retain their evidence limits. Four new image records remain original-source links. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_7.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

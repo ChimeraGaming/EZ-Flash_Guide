@@ -338,6 +338,42 @@ Paired original-review Deluxe card-socket/battery side. U8 visibly reads JAPAN /
 
 <!-- hardware-photo:CATIMG-DELUXE-SCORPEI-FRONT:end -->
 
+<!-- hardware-photo:LEG-IMG-DELUXE-GXMOD-05:start -->
+
+### Deluxe review-linked battery/socket-side PCB · LEG-IMG-DELUXE-GXMOD-05
+
+**Source-linked image; no local reuse permission established.** [Original source page](http://web.archive.org/web/20071011214406id_/http://mobiles.gx-mod.com:80/modules/tests/index.php?id=6) · [Original image](http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_05.jpg) · [Recorded archive](http://web.archive.org/web/20071031101328id_/http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_05.jpg)
+
+Review-linked Deluxe battery/socket-side board. Small memory text and the partly covered cell do not establish complete part numbers or cell type.
+
+**View/revision:** White Deluxe review sample; EZ414 / 2006.08 print, complete electrical revision map unestablished.
+
+**Credit:** Le.Schtroumpf.J, signed review author; individual photographer unestablished. **Inspection:** Unchanged original pixels independently inspected. Complete fitted memory suffixes and cell type remain unverified.
+
+**Limits:** Small source dimensions. No complete fitted memory stack, SRAM-density conclusion, cell/charge-circuit prescription, per-color BOM, universal board/loader support or additional physical-specimen count. The article’s client 1.03 / kernel 1.72 wording is a dated review setup, not universal compatibility. Archive captures and board print do not establish first publication, manufacture or launch.
+
+**Reuse:** Unknown; no applicable image-reuse grant identified in the retrieved review. Source-link reference and private retention only.
+
+<!-- hardware-photo:LEG-IMG-DELUXE-GXMOD-05:end -->
+
+<!-- hardware-photo:LEG-IMG-DELUXE-GXMOD-06:start -->
+
+### Deluxe review-linked logic-side PCB · LEG-IMG-DELUXE-GXMOD-06
+
+**Source-linked image; no local reuse permission established.** [Original source page](http://web.archive.org/web/20071011214406id_/http://mobiles.gx-mod.com:80/modules/tests/index.php?id=6) · [Original image](http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_06.jpg) · [Recorded archive](http://web.archive.org/web/20071031101450id_/http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_06.jpg)
+
+Review-linked Deluxe logic-side board with readable EZ414 / 2006.08 and ALTERA / MAX II. Full logic and memory suffixes remain uncertified.
+
+**View/revision:** White Deluxe review sample; EZ414 / 2006.08 print, complete electrical revision map unestablished.
+
+**Credit:** Le.Schtroumpf.J, signed review author; individual photographer unestablished. **Inspection:** Unchanged original pixels independently inspected. Complete fitted memory suffixes and cell type remain unverified.
+
+**Limits:** Small source dimensions. No complete fitted memory stack, SRAM-density conclusion, cell/charge-circuit prescription, per-color BOM, universal board/loader support or additional physical-specimen count. The article’s client 1.03 / kernel 1.72 wording is a dated review setup, not universal compatibility. Archive captures and board print do not establish first publication, manufacture or launch.
+
+**Reuse:** Unknown; no applicable image-reuse grant identified in the retrieved review. Source-link reference and private retention only.
+
+<!-- hardware-photo:LEG-IMG-DELUXE-GXMOD-06:end -->
+
 <!-- hardware-photo:REF-011:start -->
 
 ### Front label and edge connector · REF-011

@@ -2700,5 +2700,47 @@
         "access": "accessed"
       }
     ]
+  },
+  {
+    "claim_id": "AIR-KOBRAHCJ-MENU-FIX-TEAM-20250922",
+    "model": "EZ-FLASH Air",
+    "category": "Manufacturer Compatibility Statement",
+    "statement": "In direct reply to kobrahCJ's Air menu-freezing report, EZ-Flash2 states that the new kernel fixes the issue. The reply does not name that later kernel or a firmware pair.",
+    "evidence_class": "Officially Documented",
+    "source_url": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/",
+    "source_locator": "EZ-Flash2 post 4, post-10731588; DOM 2025-09-22T09:47:34+0100 = 08:47:34 UTC. Full canonical-thread maker reply.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Full canonical thread read through the public web reader and independently through the ordinary in-app browser; all six post bodies exposed. Exact datetime attributes inspected in that browser. Separate ordinary HTML GET and direct permalink/image reader failures retained; no retry/bypass or hardware operation.",
+    "limitations": "A scoped maker statement, not proof of general compatibility, a tested update-source minimum, or a measured power fault. No later version label is inferred from its date.",
+    "supporting_sources": [
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10731588",
+        "locator": "Actually exposed permalink to post 4; body read on the canonical thread, direct permalink inaccessible through the web reader."
+      }
+    ]
+  },
+  {
+    "claim_id": "AIR-KOBRAHCJ-PARTIAL-OUTCOME-20250925",
+    "model": "EZ-FLASH Air",
+    "category": "Reported Maintenance Outcome",
+    "statement": "kobrahCJ initially identifies Kernel 1.02 and reports a frozen Mode A menu on a backlit GBA while a DS works. After the newer kernel, the owner reports restored GBA navigation but continuing NOR-writing/save problems. A September 25 rechargeable-battery change plus that kernel reportedly improves operation, with crashes remaining.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/",
+    "source_locator": "Owner posts 1/2/5/6. Post 1 DOM 2025-09-22T00:36:03+0100 = September 21 23:36:03 UTC; post 5 post-10731644 at September 22 12:34:04 UTC, merged 12:36:41 UTC; post 6 post-10733018 at September 25 01:38:17 UTC.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Full canonical thread read through the public web reader and independently through the ordinary in-app browser; all six post bodies exposed. Exact datetime attributes inspected in that browser. Separate ordinary HTML GET and direct permalink/image reader failures retained; no retry/bypass or hardware operation.",
+    "limitations": "Later kernel label, exact firmware pairs, battery design, console measurements and isolated cause are unestablished. This is a partial owner outcome, not a replacement recommendation, complete repair or supported transition.",
+    "supporting_sources": [
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10731644",
+        "locator": "Post 5; body read on canonical thread, direct permalink open failed."
+      },
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10733018",
+        "locator": "Post 6; body read on canonical thread, direct permalink open failed."
+      }
+    ]
   }
 ]

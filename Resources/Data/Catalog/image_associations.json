@@ -1,7 +1,7 @@
 {
   "reviewed_on": "2027-01-01",
   "ledger": "Resources/Research/Claims/legacy_images.json",
-  "ledger_sha256": "bef9c8331f59e24e46852760338703360ece5f89e35b050be89c70a02dbb9b02",
+  "ledger_sha256": "c756d69d36d30f59bc825f8ebe266168f69a051302c510e82c5014f9cd7e599a",
   "meaning": "Reviewed source-context associations; not extra product, component or variant qualification. Empty associations remain explicit.",
   "records": [
     {
@@ -700,6 +700,22 @@
       ],
       "accessory_ids": [],
       "association_scope": "Manufacturer-identified512Mb PowerStar exterior; parentII context, no first/second chip-count type or A12 association."
+    },
+    {
+      "image_id": "LEG-IMG-DELUXE-GXMOD-05",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Original reviewer explicitly names Deluxe white and pairs these shell-removed views. Parent 22200 only; not the EZPASS3 color bundle, another revision, an independent specimen count or fitted-memory-density qualification."
+    },
+    {
+      "image_id": "LEG-IMG-DELUXE-GXMOD-06",
+      "model_ids": [
+        22200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Original reviewer explicitly names Deluxe white and pairs these shell-removed views. Parent 22200 only; not the EZPASS3 color bundle, another revision, an independent specimen count or fitted-memory-density qualification."
     }
   ]
 }

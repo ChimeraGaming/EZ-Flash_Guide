@@ -1854,6 +1854,8 @@
         "LEG-IMG-DELUXE-DSDB-07",
         "LEG-IMG-SCORPEI-EZ414-20071030",
         "LEG-IMG-DELUXE-SCORPEI-FRONT",
+        "LEG-IMG-DELUXE-GXMOD-05",
+        "LEG-IMG-DELUXE-GXMOD-06",
         "REF-011",
         "CAT-DSGB-EZPASS3",
         "CATIMG-DELUXE-SCORPEI-BACK",
@@ -2570,6 +2572,7 @@
         "official_air_manual_p2_ui",
         "official_air_manual_p5_help",
         "air_pasanik_help_fw3_k104",
+        "air_kobrahcj_update_crc_error_20250922",
         "CATIMG-MOD-003",
         "CATIMG-MOD-011"
       ],
@@ -4329,6 +4332,7 @@
         "DSGB-IMG-094",
         "DSGB-IMG-095",
         "DSGB-IMG-096",
+        "DSGB-IMG-098",
         "CATIMG-HIST-002"
       ],
       "cartridge_slot": "Nintendo DS Slot-1",

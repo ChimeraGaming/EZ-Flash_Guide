@@ -4086,5 +4086,17 @@
     "source_access": "accessed",
     "checked_on": "2027-01-01",
     "limitations": "The compact 256 name is not an expanded unit or measured capacity. No label/PCB photograph authenticates the manufacturer-defined second type, no individual contribution date is supplied, and no full range/all-board capacity or fitted part follows. Do not merge a different contributor’s chip narrative into this specimen."
+  },
+  {
+    "claim_id": "LEG-DELUXE-GXMOD-REVIEW-PAIR",
+    "model": "EZ-Flash IV Lite Deluxe, source-identified white review sample",
+    "category": "Original review-linked board photographs",
+    "statement": "Le.Schtroumpf.J’s original GX-Mod Deluxe review explicitly lists a white Deluxe sample and links two shell-removed board views. The inspected pair includes literal EZ414 / 2006.08 and ALTERA / MAX II. It does not establish complete memory suffixes or fitted SRAM density.",
+    "evidence_class": "Community Reported",
+    "source_url": "http://web.archive.org/web/20071011214406id_/http://mobiles.gx-mod.com:80/modules/tests/index.php?id=6",
+    "source_locator": "Title Test de l’Ez-Flash 4 Deluxe; package list identifies Deluxe white; section 2 caption L’Ez-Flash 4 lite sans sa coque with actual ez4_05.jpg and ez4_06.jpg img srcs; signed Le.Schtroumpf.J.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "limitations": "Actual 2007-10-11 article capture and 2007-10-31 image captures are not first-publication, photography or manufacture dates. Photographer and reuse grant unestablished. The source identifies Deluxe, not the official EZPASS3 color bundle; its package instead includes Passcard 3. No full BOM, fitted SRAM/PSRAM/NOR-stack density, cell replacement, additional independent specimen count or modern-kernel qualification follows."
   }
 ]

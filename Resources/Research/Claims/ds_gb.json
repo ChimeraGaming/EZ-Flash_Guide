@@ -2761,5 +2761,23 @@
     }
   ],
   "limitations": "Component identification/reference only. No universal Parallel BOM, fitted-prefix/package/date/speed authentication, circuit role, contents, usable storage, SD maximum, replacement compatibility or absent-memory inference. P25Q32H is not substituted. Only cover and current product metadata were read; no commands, protection/security mechanisms or implementation analyzed."
+},
+{
+  "claim_id": "21500-044",
+  "model": "EZ-FLASH Vi",
+  "category": "Photographed unmapped board identification",
+  "statement": "The current Groupsy/Photobucket-watermarked rendition at mercluke's source-linked Vi component-face photograph URL visibly reads EZ507 and 2008.12 on its blue board.",
+  "evidence_class": "Independently Verified",
+  "source_url": "http://i244.photobucket.com/albums/gg27/mercluke/000_0027.jpg",
+  "source_locator": "Original review Cart Design href 000_0027.jpg; current received 1024 x 768 JPEG, 69,830 bytes, SHA256 adc8c708864971cfc91a03aeb588b82fe3f7e4891d8ba798ceadfaeefdd951b7. The separate original review HTML was recovered from the actual February 6, 2009 capture with matching CDX digest and Memento-Datetime. Image bytes were received currently; no historical-image byte equality is established.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-01",
+  "access_method": "Actual href exposed by a digest-verified archived original review; one normal original-URL GET redirected from HTTP to HTTPS. Two reviewers independently read the unchanged current watermarked JPEG, and the second also read the original archived review HTML.",
+  "limitations": "Current server-supplied rendition has a large Groupsy/Photobucket watermark that obscures complete chip text. No watermark removal, enhancement or alternate image variant was attempted. This one source-identified Vi board is not paired with a numerical HELP hardware ID or an opposite PCB face. EZ507 and 2008.12 are literal printed identifiers, not proof of H705/H805, manufacture date, fitted memory density, complete BOM, battery role or all production. No new typed revision or comparison-field fill is proposed. Rights Unknown, source link only.",
+  "supporting_sources": [
+    "http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm",
+    "http://merc.chuckstudios.com/reviews/ez5i.htm",
+    "http://web.archive.org/web/20180916080805/https://gbatemp.net/threads/ez-flash-5i-vi-review.132159/"
+  ]
 }
 ]

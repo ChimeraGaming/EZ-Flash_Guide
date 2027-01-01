@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T20:34:33+00:00",
+  "generated_at_utc": "2027-01-01T21:01:45+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -37,7 +37,7 @@
   "later_followup_cells": 519,
   "current_generic_cells_with_specific_proof_needs": 141,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "5fffa5fd886859d297e711c6cbf6eaf1618ccc30accb5bc7f0def1741ca5ba59",
+  "current_hardware_json_sha256": "1302b946de075f54cf8042f30d03b10d3f5ad487d9fa3cdf0578ac6821ebe435",
   "entries": [
     {
       "id": "model-20100",
@@ -88950,7 +88950,7 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "A new attributed Parallel component-face photograph and primary Puya part-density document add sample/document context, while historical NewWise pages add qualified legacy documentary context. The source-ledger and licensed local-photo entries refer to the same original photograph, not two physical specimens. None changes the 2,520 comparison texts or closes the 141 generic proof needs. The original OMEGA archive/backend-tree follow-through recovered no distinct K1.08/FW9 container. All earlier source/proof queues, per-cell assessments and histories remain preserved. The unresolved-wording count is taken from the actual Node rendering audit; no hardware measurement or full BOM is established.",
+  "latest_followup_scope": "Two Air maintenance claims distinguish the maker's scoped menu-fix statement from the owner's partial outcome and continuing NOR/save failures. One source-only CRC32 diagnostic screen provides no installed or target version and no independently retrieved original-byte identity. Two original GX-Mod Deluxe review photo references and one attributed Vi EZ507 watermarked photograph add source/sample context, with one claim for each source group. None changes the 2,520 comparison texts or closes the 141 generic proof needs. All earlier source/proof queues, per-cell assessments and histories remain preserved; no hardware measurement, fitted-memory density, universal repair, complete BOM or production-wide revision mapping is established. The unresolved-wording count comes from the actual Node rendering audit.",
   "latest_followup_cells": 0,
   "latest_followup_changed_display_cells": 0,
   "latest_followup_other_display_changes": 0,
@@ -89053,6 +89053,16 @@
       "other_display_changes": 0,
       "fully_resolved_physical_questions": 0,
       "scope": "A new attributed Parallel component-face photograph and primary Puya part-density document add sample/document context, while historical NewWise pages add qualified legacy documentary context. The source-ledger and licensed local-photo entries refer to the same original photograph, not two physical specimens. None changes the 2,520 comparison texts or closes the 141 generic proof needs. The original OMEGA archive/backend-tree follow-through recovered no distinct K1.08/FW9 container. All earlier source/proof queues, per-cell assessments and histories remain preserved. The unresolved-wording count is taken from the actual Node rendering audit; no hardware measurement or full BOM is established."
+    },
+    {
+      "stage_id": "continuation-2027-01-01-heartbeat7",
+      "baseline_generic_cells": 141,
+      "newly_assessed_generic_cells": 0,
+      "changed_display_cells": 0,
+      "retained_generic_cells": 141,
+      "other_display_changes": 0,
+      "fully_resolved_physical_questions": 0,
+      "scope": "Two Air maintenance claims distinguish the maker's scoped menu-fix statement from the owner's partial outcome and continuing NOR/save failures. One source-only CRC32 diagnostic screen provides no installed or target version and no independently retrieved original-byte identity. Two original GX-Mod Deluxe review photo references and one attributed Vi EZ507 watermarked photograph add source/sample context, with one claim for each source group. None changes the 2,520 comparison texts or closes the 141 generic proof needs. All earlier source/proof queues, per-cell assessments and histories remain preserved; no hardware measurement, fitted-memory density, universal repair, complete BOM or production-wide revision mapping is established. The unresolved-wording count comes from the actual Node rendering audit."
     }
   ],
   "latest_followup_baseline_generic_cells": 141

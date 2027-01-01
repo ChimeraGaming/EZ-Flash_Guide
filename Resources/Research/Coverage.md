@@ -410,7 +410,7 @@ The category map below is a conservative text audit, not an evidence score. “O
 | [Release Date](../../Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md#22203) | Explicit Unknown/Unverified; research remains open |
 | [Hardware Revisions](../../Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md#22204) | Draft entry; consult claim audit before treating as verified |
 | [Cartridge Identification](../../Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md#22205) | Draft entry; consult claim audit before treating as verified |
-| [PCB Identification](../../Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md#22206) | Draft entry; consult claim audit before treating as verified |
+| [PCB Identification](../../Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md#22206) | Explicit Unknown/Unverified; research remains open |
 | [Supported Consoles](../../Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md#22207) | Draft entry; consult claim audit before treating as verified |
 | [Supported Game Systems](../../Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md#22208) | Draft entry; consult claim audit before treating as verified |
 | [Technical Specifications](../../Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md#22209) | Draft entry; consult claim audit before treating as verified |

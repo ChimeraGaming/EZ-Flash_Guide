@@ -208,6 +208,24 @@ GBA displaying the Air HELP panel: FW:3, K:1.04 and Rev.Air are readable in the 
 
 <!-- hardware-photo:air_pasanik_help_fw3_k104:end -->
 
+<!-- hardware-photo:air_kobrahcj_update_crc_error_20250922:start -->
+
+### Firmware-update diagnostic interface · air_kobrahcj_update_crc_error_20250922
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10731644) · [Original image](https://gbatemp.net/attachments/1758544167691-png.529204/)
+
+Author-posted Air firmware-update screen showing a CRC32 check error and a B-button return instruction. No installed or target version is visible.
+
+**View/revision:** Air source-identified; exact PCB/revision unassigned.
+
+**Credit:** kobrahCJ; author-posted attachment, original photographer not independently authenticated. **Inspection:** Actually loaded inline image pixels inspected in one ordinary source-browser review on 2027-01-01; no second reviewer pixel check or original-byte identity established.
+
+**Limits:** An updater error screen, not a PCB photograph, component diagnosis or proved fault cause. Neither installed nor target K/FW version is displayed; FW3 belongs only to the owner's surrounding account. Exact normal attachment GET returned 403 and stopped; original bytes/hash were not acquired. No second image variant, enhancement, execution, update or hardware test.
+
+**Reuse:** Unknown; no affirmative attachment reuse grant located. Source-link reference only, no public local asset.
+
+<!-- hardware-photo:air_kobrahcj_update_crc_error_20250922:end -->
+
 <!-- hardware-photo:CATIMG-MOD-003:start -->
 
 ### Cartridge front and retail box · CATIMG-MOD-003

@@ -1,0 +1,286 @@
+{
+  "generated_at_utc": "2027-01-01T21:05:40+00:00",
+  "status": "passed",
+  "research_status": "Active; fitted-component, firmware, capacity, save-format and maintenance proof needs remain. Writer3 photographs deferred.",
+  "scope": "Air manufacturer statement and partial owner outcome, original GX-Mod Deluxe photo chain and a current source-linked Vi EZ507 photograph. No comparison-text replacements or physical qualification.",
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "baseline_generic_cells": 141,
+    "generic_display_cells_replaced_with_partial_context": 0,
+    "independent_physical_questions_resolved": 0,
+    "qualified_display_changes": 0,
+    "all_current_generic_cells_keep_individual_proof_needs": true,
+    "count_meaning": "All 2,520 comparison texts are unchanged. Unresolved-wording cells are keyword matches, not independent missing facts. An owner menu improvement does not establish complete repair; source-linked board prints do not identify memory density, numerical HELP IDs or manufacture dates."
+  },
+  "evidence": {
+    "claim_counts": {
+      "legacy": 335,
+      "modern": 200,
+      "ds_gb": 205,
+      "community_and_visuals": 82,
+      "torii": 19
+    },
+    "total_claims": 841,
+    "new_claims": 4,
+    "source_image_counts": {
+      "legacy_images": 85,
+      "modern_images": 52,
+      "ds_gb_images": 98,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "total_source_image_records": 254,
+    "consolidated_image_records": 295,
+    "new_source_photo_references": 4,
+    "new_public_image_assets": 0,
+    "local_permission_recorded_originals": 41,
+    "photo_scope": "Two archived original Deluxe JPEGs, one current watermarked Vi JPEG and one browser-inspected Air updater-screen photograph. All remain source links with unknown reuse rights. The current Photobucket rendition is not authenticated as a 2009 image blob; Air browser inspection establishes no original-byte hash. No additional independent specimen count or full BOM. All 152 existing Assets files, 123 raster files, seven permission manifests and the photo PDF are preserved.",
+    "package_observations": {
+      "legacy_packages": 32,
+      "modern_packages": 30,
+      "ds_gb_packages": 38
+    },
+    "total_package_observations": 100,
+    "new_package_observations": 0
+  },
+  "source_changes": [
+    {
+      "topic": "Air scoped new-kernel statement",
+      "source": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10731588",
+      "author": "EZ-Flash2",
+      "result": "Manufacturer reply at 2025-09-22 08:47:34 UTC states the new kernel fixes the reported menu issue. All six canonical-thread posts were read independently through ordinary web reader and browser; live datetime attributes inspected.",
+      "remaining": "No later kernel version, firmware pair, installed-source minimum, general compatibility or isolated power diagnosis supplied."
+    },
+    {
+      "topic": "Air partial owner outcome and updater screen",
+      "source": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/",
+      "author": "kobrahCJ",
+      "result": "Initial owner post names Kernel 1.02; post 5 at September 22 12:34:04 UTC reports menu navigation restored, while NOR writing/save issues remain. Post 6 at September 25 01:38:17 UTC reports combined newer-kernel/rechargeable-battery improvement with continuing crashes. The actually loaded 542x396 source image displays a CRC32 check error and B-button return.",
+      "remaining": "Later software label and isolated cause unknown; no complete repair, replacement recommendation or transition guarantee. FW3 is surrounding owner text, not a pictured version. Direct image GET403 is separate from successful browser pixels; no original bytes/hash or second pixel review claimed."
+    },
+    {
+      "topic": "Original Deluxe review-linked board pair",
+      "source": "http://web.archive.org/web/20071011214406id_/http://mobiles.gx-mod.com:80/modules/tests/index.php?id=6",
+      "author": "Le.Schtroumpf.J / GX-Mod",
+      "result": "Actual article identifies white Deluxe with client 1.03/kernel 1.72, Passcard 3 and a 1 Go card. Exact shell-removed photo hrefs yielded actual October 31, 2007 image captures; received article/images match CDX entity digests. Literal EZ414/2006.08 and ALTERA/MAX II were read independently on the small pair.",
+      "remaining": "Photographer/grant, full memory suffixes, cell type and SRAM density unestablished. Included 1 Go card is not maximum capacity; review kit is not the official EZPASS3 bundle. Capture and board print are not camera/manufacture/first-sale dates; no additional physical specimen count."
+    },
+    {
+      "topic": "Vi original review chain and current EZ507 photograph",
+      "source": "http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm",
+      "author": "mercluke",
+      "result": "Actual 12,683-byte February 6, 2009 review HTML matches the returned CDX digest/Memento. Exact 000_0027.jpg Cart Design href now serves a 1024x768, 69,830-byte watermarked JPEG; two readers confirm EZ507/2008.12. Current SHA256 adc8c708864971cfc91a03aeb588b82fe3f7e4891d8ba798ceadfaeefdd951b7.",
+      "remaining": "No historical image-byte equality, H705/H805 HELP pair, opposite face, fitted memory or manufacture date. Large upstream watermark retained unchanged; rights unknown. Source January 26 label and January 28 thread/blog are distinct from capture; blog replay redirect bound to actual February 8 entity, not requested February 4."
+    }
+  ],
+  "additional_avenues": [
+    "Exact fifth Junior retailer image retrieved and viewed as an unchanged 740x493 JPEG: closed retail box only, no PCB/component/cell/HELP identity. No new claim or hardware-field fill.",
+    "Fresh transparent-I/developer chronology searches yielded no qualifying PCB pair or original first-sale record. All 11 posts of new Pyra thread 12664 read: owner 128M save account has no exact software, board inventory or repair; not promoted into transparent parts or all-board compatibility.",
+    "Repeated Tweakers 942567/7 read was recognized as the already published 3.26 July 2006 citation, not a new recovery. Known NewWise/FlashCartDB/old photo access barriers were not retried; self-indexed guide pages and ASUS BIOS results excluded.",
+    "No new historical package, updater/driver/program execution, protected game/save/music artifact, cryptanalysis, source implementation, device write or third-party contact. Earlier proof histories, source objects, log byte prefixes, reports and all assets retained."
+  ],
+  "validation": {
+    "guide": {
+      "status": "passed",
+      "errors": []
+    },
+    "hardware": {
+      "status": "passed",
+      "errors": []
+    },
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T21:01:46.514698+00:00",
+      "checks": {
+        "frozen": {
+          "frozen_files": 48,
+          "baseline_head": "b84a0a005ff61a8e9c244d202542c05783576562"
+        },
+        "claims": {
+          "claim_counts": {
+            "legacy": 335,
+            "modern": 200,
+            "ds_gb": 205,
+            "community_and_visuals": 82,
+            "torii": 19
+          },
+          "old_claims_preserved": 837,
+          "total_claims": 841,
+          "other_unchanged_ledgers": [
+            "community_images.json",
+            "dssmm_packages.json",
+            "ds_gb_datasheets.json",
+            "ds_gb_packages.json",
+            "junior_community_packages.json",
+            "legacy_packages.json",
+            "modern_packages.json",
+            "official_download_listings.json",
+            "redux_image_candidates.json"
+          ],
+          "package_observations": 100
+        },
+        "images": {
+          "old_source_images_preserved": 250,
+          "source_counts": {
+            "legacy_images": 85,
+            "modern_images": 52,
+            "ds_gb_images": 98,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          },
+          "total_source_records": 254,
+          "registry_total": 295,
+          "new_source_ids": [
+            "LEG-IMG-DELUXE-GXMOD-05",
+            "LEG-IMG-DELUXE-GXMOD-06",
+            "air_kobrahcj_update_crc_error_20250922",
+            "DSGB-IMG-098"
+          ],
+          "new_public_image_assets": 0,
+          "old_associations_preserved": true
+        },
+        "assets": {
+          "all_assets_exact": 152,
+          "original_and_thumbnail_raster_files_unchanged": 123,
+          "permission_manifests_exact": 7,
+          "permission_original_records": 41,
+          "photo_pdf_exact": true
+        },
+        "history": {
+          "old_log_byte_prefixes_preserved": true,
+          "appended_log_bytes": {
+            "Legacy": 3607,
+            "Modern": 3024,
+            "DS_GB": 4245,
+            "Community_and_Visual": 3103
+          },
+          "historical_report_working_bytes_preserved": 15,
+          "scope": "Frozen old working report bytes must agree with committed content after Git line-ending normalization and with current working bytes exactly."
+        },
+        "fields": {
+          "all_comparison_texts_unchanged": 2520,
+          "proof_queue_and_prior_histories_preserved": true,
+          "generic_cells_with_proof_needs": 141,
+          "unresolved_wording_cells": 491,
+          "physical_questions_resolved": 0
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T21:05:39.099287+00:00",
+      "scope": "Selected actual fresh production-preview model passages and reference entries; not every page, device or external source link.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "theme": "dark",
+        "pages": [
+          "Models/GBA/2025_EZ-Flash_Air/#section-20842",
+          "Hardware/Galleries/ez-flash-iv-lite-deluxe/"
+        ],
+        "observed": "New Air evidence appears as three separated readable paragraphs, keeping menu improvement, partial combined-action outcome and screenshot version limits distinct. New paired Deluxe references appear in the existing two-column layout, with source/archive links, literal identifiers, qualified view/revision labels, credits and rights limits legible."
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "themes": [
+          "light",
+          "dark"
+        ],
+        "pages": [
+          "Models/GBA/2025_EZ-Flash_Air/#section-20842",
+          "Models/GBA_NDS/2009_EZ-Flash_Vi/#section-21506",
+          "Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe/#section-22206",
+          "Hardware/Galleries/ez-flash-iv-lite-deluxe/",
+          "Hardware/Galleries/ez-flash-vi/"
+        ],
+        "observed": "Actual screenshots show wrapping Air paragraphs and diagnostic/version limits, Vi source-date/watermark/HELP qualifications, and Deluxe literal-part/reuse limits. Source-only gallery entries stack with clear headings and links. The new Vi Original source page href was actually read from rendered DOM and points to the recovered February 6, 2009 capture. Selected document widths remain375 at viewport390, with no horizontal page overflow."
+      },
+      "formatting_change": "Only the newly inserted Air note was split into three paragraphs; earlier model text and site styles are preserved.",
+      "theme_control": "Actual control switched dark to light; preference persisted across model navigation. Original dark preference restored.",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true
+    },
+    "fresh_production_build": {
+      "checked_at_utc": "2027-01-01T21:02:40.234229+00:00",
+      "status": "passed",
+      "source_files": 418,
+      "source_bytes": 99047364,
+      "python": ".guide-tools\\remaining-188\\clean-env\\Scripts\\python.exe",
+      "scope": "Fresh public-source copy, isolated Python3.12/MkDocs1.6.1 environment without Pillow or private dependency overlay; same maintained checks and boundary as Pages workflow. This Windows run is distinct from the later actual Ubuntu Actions run.",
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0,
+          "log": "clean-build_image_catalog.log"
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0,
+          "log": "clean-build_reference.log"
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0,
+          "log": "clean-build_firmware_packages.log"
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0,
+          "log": "clean-add_banners.log"
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0,
+          "log": "clean-build_plain_text.log"
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0,
+          "log": "clean-validate_guide.log"
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0,
+          "log": "clean-validate_hardware_catalog.log"
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0,
+          "log": "clean-workflow-evidence-and-hardware-pages.log"
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0,
+          "log": "clean-workflow-hardware-page-bodies.log"
+        },
+        {
+          "label": "site",
+          "exit_code": 0,
+          "log": "clean-site.log"
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0,
+          "log": "clean-publication-boundary.log"
+        }
+      ]
+    }
+  },
+  "current_field_inventory": "Unknown_Field_Audit.json",
+  "hardware_json_sha256": "1302b946de075f54cf8042f30d03b10d3f5ad487d9fa3cdf0578ac6821ebe435"
+}

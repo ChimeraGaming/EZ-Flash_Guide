@@ -375,6 +375,12 @@ No PSRAM, stock GBA states, stock sleep or DS RAM expansion. Games require initi
 
 The launch FAQ documents a 100-character filename warning and archive/read-only-attribute filtering. These are **version-scoped diagnostic clues**, not proof that every future kernel has identical limits. Do not modify or format the only source save. Persistent failure across known-good media/consoles warrants hardware assessment, not an invented chip diagnosis. [Full FAQ, page 8][archived-manual].
 
+An early [Air report by kobrahCJ](https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/) distinguishes menu navigation from NOR/save reliability. The owner initially identifies Kernel 1.02 and a frozen Mode A menu on a backlit GBA while a DS works. [EZ-Flash2 replies that the new kernel fixes the issue](https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10731588); the [owner confirms restored GBA menu navigation](https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10731644), with NOR-writing and save problems remaining.
+
+A [later rechargeable-battery change together with that kernel](https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10733018) reportedly improves operation, with crashes still present. The later kernel is unnamed and the combined actions do not isolate a power fault or establish a complete repair.
+
+The author's [diagnostic attachment](https://gbatemp.net/attachments/1758544167691-png.529204/) shows a CRC32 error and B-button return instruction, with no installed/target version; FW3 appears only in the surrounding owner text.
+
 <a id="20843"></a>
 ## [20843] Hardware Repairs
 

@@ -1371,6 +1371,44 @@ Closed translucent EZ-Flash II PowerStar cartridge with EZ-Cart II / 512Mb label
 **Reuse:** Manufacturer image; reuse permission not established. Private retention and source-link reference only.
 
 
+### <a id="image-leg-img-deluxe-gxmod-05"></a>EZ-Flash IV Lite Deluxe: Deluxe review-linked battery/socket-side PCB (`LEG-IMG-DELUXE-GXMOD-05`)
+
+[Source page](http://web.archive.org/web/20071011214406id_/http://mobiles.gx-mod.com:80/modules/tests/index.php?id=6), [image](http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_05.jpg), [actual archived image](http://web.archive.org/web/20071031101328id_/http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_05.jpg)
+
+**Credit:** Le.Schtroumpf.J, signed review author; individual photographer unestablished
+
+Review-linked Deluxe battery/socket-side board. Small memory text and the partly covered cell do not establish complete part numbers or cell type.
+
+**Context:** White Deluxe review sample; EZ414 / 2006.08 print, complete electrical revision map unestablished.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Small source dimensions. No complete fitted memory stack, SRAM-density conclusion, cell/charge-circuit prescription, per-color BOM, universal board/loader support or additional physical-specimen count. The article’s client 1.03 / kernel 1.72 wording is a dated review setup, not universal compatibility. Archive captures and board print do not establish first publication, manufacture or launch.
+
+**Reuse:** Unknown; no applicable image-reuse grant identified in the retrieved review. Source-link reference and private retention only.
+
+
+### <a id="image-leg-img-deluxe-gxmod-06"></a>EZ-Flash IV Lite Deluxe: Deluxe review-linked logic-side PCB (`LEG-IMG-DELUXE-GXMOD-06`)
+
+[Source page](http://web.archive.org/web/20071011214406id_/http://mobiles.gx-mod.com:80/modules/tests/index.php?id=6), [image](http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_06.jpg), [actual archived image](http://web.archive.org/web/20071031101450id_/http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_06.jpg)
+
+**Credit:** Le.Schtroumpf.J, signed review author; individual photographer unestablished
+
+Review-linked Deluxe logic-side board with readable EZ414 / 2006.08 and ALTERA / MAX II. Full logic and memory suffixes remain uncertified.
+
+**Context:** White Deluxe review sample; EZ414 / 2006.08 print, complete electrical revision map unestablished.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Small source dimensions. No complete fitted memory stack, SRAM-density conclusion, cell/charge-circuit prescription, per-color BOM, universal board/loader support or additional physical-specimen count. The article’s client 1.03 / kernel 1.72 wording is a dated review setup, not universal compatibility. Archive captures and board print do not establish first publication, manufacture or launch.
+
+**Reuse:** Unknown; no applicable image-reuse grant identified in the retrieved review. Source-link reference and private retention only.
+
+
 
 <a id="1558"></a>
 ## [1558] Modern GBA sources
@@ -2266,6 +2304,25 @@ Contributor-linked annotated crop shows an EZODE board legend, partial Spartan-6
 **Limits:** A pre-existing annotated crop/derivative, not a full-resolution original or same-unit opposite-face pair. No complete LX16 suffix, fitted memory density, electrical fault, part-removal qualification or successful repair follows from the visible surface. The image is not serial-bound to the original owner's cartridge or replacement. Exact camera/manufacturing date, photographer and original uploaded byte identity remain unestablished. An observed 1199-labelled link redirected to the comment; no larger original pixels were adopted.
 
 **Reuse:** Unknown; no image-specific reuse grant established
+
+
+### <a id="image-air_kobrahcj_update_crc_error_20250922"></a>EZ-FLASH Air: Firmware-update diagnostic interface (`air_kobrahcj_update_crc_error_20250922`)
+
+[Source page](https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/post-10731644), [image](https://gbatemp.net/attachments/1758544167691-png.529204/)
+
+**Credit:** kobrahCJ; author-posted attachment, original photographer not independently authenticated
+
+Author-posted Air firmware-update screen showing a CRC32 check error and a B-button return instruction. No installed or target version is visible.
+
+**Context:** Air source-identified; exact PCB/revision unassigned.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** An updater error screen, not a PCB photograph, component diagnosis or proved fault cause. Neither installed nor target K/FW version is displayed; FW3 belongs only to the owner's surrounding account. Exact normal attachment GET returned 403 and stopped; original bytes/hash were not acquired. No second image variant, enhancement, execution, update or hardware test.
+
+**Reuse:** Unknown; no affirmative attachment reuse grant located. Source-link reference only, no public local asset.
 
 
 
@@ -4029,6 +4086,25 @@ Uncovered Parallel component-face photograph: U1 visibly reads GW1N-LV9 / QN48C6
 **Limits:** One source-identified Parallel sample; no same-unit HELP/hardware-ID screen, opposite-face photograph or production-wide PCB/revision mapping established. Visible part markings do not establish cartridge-accessible memory, microSD capacity, RAM or total console current. No full BOM, exact manufacture date, electrical test, repair procedure or factory-untouched condition inferred. Lower batch/lot lines are not interpreted as dates.
 
 **Reuse:** CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International); publisher work-wide disclosure with no image exclusion observed
+
+
+### <a id="image-dsgb-img-098"></a>EZ-FLASH Vi: Uncovered board between shell halves; current watermarked rendition (`DSGB-IMG-098`)
+
+[Source page](http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm), [image](http://i244.photobucket.com/albums/gg27/mercluke/000_0027.jpg)
+
+**Credit:** mercluke, original reviewer/source album; independent camera authorship unestablished
+
+Mercluke's photographed Vi is open between its shell halves; the blue board visibly reads EZ507 / 2008.12. The current served photograph retains a large Photobucket watermark.
+
+**Context:** Unmapped photographed EZ507 / 2008.12; no numerical H705/H805 pairing.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Current server-supplied rendition has a large Groupsy/Photobucket watermark that obscures complete chip text. No watermark removal, enhancement or alternate image variant was attempted. This one source-identified Vi board is not paired with a numerical HELP hardware ID or an opposite PCB face. EZ507 and 2008.12 are literal printed identifiers, not proof of H705/H805, manufacture date, fitted memory density, complete BOM, battery role or all production. No new typed revision or comparison-field fill is proposed. Rights Unknown, source link only.
+
+**Reuse:** Unknown photograph reuse permission; original review has no established image grant in this pass
 
 
 

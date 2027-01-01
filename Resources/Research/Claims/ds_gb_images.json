@@ -2598,5 +2598,34 @@
   },
   "permission_statement_url": "https://nds.flashcarts.net/license.html",
   "credit_short": "NDS Flashcart Index / flashcarts.net contributors"
+},
+{
+  "image_id": "DSGB-IMG-098",
+  "model": "EZ-FLASH Vi",
+  "model_ids": [
+    21500
+  ],
+  "revision": "Unmapped photographed EZ507 / 2008.12; no numerical H705/H805 pairing",
+  "view": "Uncovered board between shell halves; current watermarked rendition",
+  "source_page": "http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm",
+  "original_source_page": "http://merc.chuckstudios.com/reviews/ez5i.htm",
+  "archive_source_page": "http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm",
+  "image_url": "http://i244.photobucket.com/albums/gg27/mercluke/000_0027.jpg",
+  "source_author": "mercluke, original reviewer/source album; independent camera authorship unestablished",
+  "caption": "Mercluke's photographed Vi is open between its shell halves; the blue board visibly reads EZ507 / 2008.12. The current served photograph retains a large Photobucket watermark.",
+  "license": "Unknown photograph reuse permission; original review has no established image grant in this pass",
+  "reuse_policy": "Source link only; no public local asset or watermark alteration.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-01",
+  "limitations": "Current server-supplied rendition has a large Groupsy/Photobucket watermark that obscures complete chip text. No watermark removal, enhancement or alternate image variant was attempted. This one source-identified Vi board is not paired with a numerical HELP hardware ID or an opposite PCB face. EZ507 and 2008.12 are literal printed identifiers, not proof of H705/H805, manufacture date, fitted memory density, complete BOM, battery role or all production. No new typed revision or comparison-field fill is proposed. Rights Unknown, source link only.",
+  "visual_status": "Current server-supplied watermarked JPEG independently inspected unchanged by two reviewers on 2027-01-01; no watermark removal, enhancement, reconstruction, hardware operation or same-unit numerical-ID proof.",
+  "image_sha256": "adc8c708864971cfc91a03aeb588b82fe3f7e4891d8ba798ceadfaeefdd951b7",
+  "image_bytes": 69830,
+  "width": 1024,
+  "height": 768,
+  "image_access": {
+    "status": "accessed",
+    "method": "Exact original review href followed once through a normal HTTP-to-HTTPS redirect; actual current received JPEG independently inspected unchanged by two reviewers. Empty exact image CDX queries supply no historical byte match."
+  }
 }
 ]

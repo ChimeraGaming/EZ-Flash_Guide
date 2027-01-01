@@ -316,6 +316,24 @@ The owner’s three-card comparison shows original V at left, V Plus at center a
 
 <!-- hardware-photo:DSGB-IMG-096:end -->
 
+<!-- hardware-photo:DSGB-IMG-098:start -->
+
+### Uncovered board between shell halves; current watermarked rendition · DSGB-IMG-098
+
+**Source-linked image; no local reuse permission established.** [Original source page](http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm) · [Original image](http://i244.photobucket.com/albums/gg27/mercluke/000_0027.jpg)
+
+Mercluke's photographed Vi is open between its shell halves; the blue board visibly reads EZ507 / 2008.12. The current served photograph retains a large Photobucket watermark.
+
+**View/revision:** Unmapped photographed EZ507 / 2008.12; no numerical H705/H805 pairing.
+
+**Credit:** mercluke, original reviewer/source album; independent camera authorship unestablished. **Inspection:** Current server-supplied watermarked JPEG independently inspected unchanged by two reviewers on 2027-01-01; no watermark removal, enhancement, reconstruction, hardware operation or same-unit numerical-ID proof.
+
+**Limits:** Current server-supplied rendition has a large Groupsy/Photobucket watermark that obscures complete chip text. No watermark removal, enhancement or alternate image variant was attempted. This one source-identified Vi board is not paired with a numerical HELP hardware ID or an opposite PCB face. EZ507 and 2008.12 are literal printed identifiers, not proof of H705/H805, manufacture date, fitted memory density, complete BOM, battery role or all production. No new typed revision or comparison-field fill is proposed. Rights Unknown, source link only.
+
+**Reuse:** Unknown photograph reuse permission; original review has no established image grant in this pass
+
+<!-- hardware-photo:DSGB-IMG-098:end -->
+
 <!-- hardware-photo:CATIMG-HIST-002:start -->
 
 ### Collection photograph with identifiable V Plus and Vi fronts · CATIMG-HIST-002

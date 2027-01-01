@@ -108,6 +108,8 @@ PharaohsVizier's [Deluxe review](http://web.archive.org/web/20200322145705id_/ht
 
 A comprehensive official PCB marking/revision cross-reference was not located. Preserve clear photographs of both sides, connector, battery, PSRAM and NOR markings. Use the hardware photographs in [yorke, Deluxe/Compact hardware review, 2006-09-15](https://gbatemp.net/threads/review-ez-flash-4-deluxe-compact.37042/). A PCB manufacture date does not establish the family's launch date.
 
+Le.Schtroumpf.J’s [original GX-Mod Deluxe review](http://web.archive.org/web/20071011214406id_/http://mobiles.gx-mod.com:80/modules/tests/index.php?id=6) identifies a white Deluxe sample and links [battery/socket-side](http://web.archive.org/web/20071031101328id_/http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_05.jpg) and [logic-side](http://web.archive.org/web/20071031101450id_/http://mobiles.gx-mod.com/tutoriaux/ds/images/ez-flash4/ez4_06.jpg) board views. **EZ414 / 2006.08** and **ALTERA / MAX II** are readable, but complete memory suffixes and cell type are not reliable at these small source dimensions. This adds source-qualified identification, not a new revision, independent specimen count or SRAM-density result. Reuse rights remain Unknown; these are source links. The article and image capture dates do not date manufacture or first publication. [Research limits](../../Resources/Research/Legacy_Research_Log.md#16365).
+
 <a id="22207"></a>
 ## [22207] Supported Consoles
 
