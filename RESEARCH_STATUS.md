@@ -84,6 +84,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [next bundle and early-board follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16765) adds directly advertised Deluxe-bundle onboard memory and three original 3in1 source-photo views marked **EZ5C1**. **143 generic comparison cells remain** after one partial display improvement; the bundle microSD maximum, fitted components and firmware-package questions stay open. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_4.json).
 
+- The [next capacity, community-software and owner-reference follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16766) adds directly attributed 2 Gbit III advertising, later II Writer Linux test limits, separate DE troubleshooting outcomes and four source-image references. **141 generic comparison cells remain** after two partial contexts; fitted components, exact save paths and unresolved failures retain their proof needs. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_5.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

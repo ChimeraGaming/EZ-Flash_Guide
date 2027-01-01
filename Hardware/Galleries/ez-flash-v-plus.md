@@ -282,6 +282,24 @@ Opposite V PCB face with metal microSD socket, eight-pin U3 package, unpopulated
 
 <!-- hardware-photo:DSGB-IMG-080:end -->
 
+<!-- hardware-photo:DSGB-IMG-096:start -->
+
+### Original V / V Plus / Vi front-label comparison · DSGB-IMG-096
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://gamegaz.com/20090110651/) · [Original image](http://image.space.rakuten.co.jp/lg01/77/0000782077/12/img78f5d181zik6zj.jpeg)
+
+The owner’s three-card comparison shows original V at left, V Plus at center and white-label Vi at right. The literal labels support the parent-model comparison; no NYE, numerical Vi ID or internal revision is assigned.
+
+**View/revision:** Exterior sample only; H705/H805/1111 and internal PCB unassigned.
+
+**Credit:** mamosuke / GameGaz; individual photographer not independently authenticated. **Inspection:** Unchanged publisher-served JPEG pixels actually inspected. No crop, enhancement, rotation or reconstruction; no cartridge test.
+
+**Limits:** Closed-shell exterior only. No readable PCB code, complete memory/cell part, capacity, hardware-ID HELP screen or per-batch BOM. Article publication/date metadata is not a camera, manufacture, exact arrival, shipment or first-sale date. The author describes a card-only purchase without establishing a manufacturer Standard/Express package label. No numerical hardware/revision identity is inferred from white label, shell shade, age or reported compatibility.
+
+**Reuse:** Unknown; no affirmative image-specific reuse grant located in the inspected article. Source links only, no public local asset.
+
+<!-- hardware-photo:DSGB-IMG-096:end -->
+
 <!-- hardware-photo:CATIMG-HIST-002:start -->
 
 ### Collection photograph with identifiable V Plus and Vi fronts · CATIMG-HIST-002

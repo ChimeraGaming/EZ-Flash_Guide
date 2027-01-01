@@ -101,6 +101,8 @@ The photographed `EZ5081` PCB remains unpaired with a HELP hardware number. Shel
 
 Identify the actual printed product name and Slot-1 connector. Record the menu hardware/firmware/kernel fields if available. A bundle with a GBA-shaped expansion contains two devices with separate requirements. Shell color, a DS menu game icon, and seller shorthand such as EZ5 are insufficient to select an updater. [Illustrated operation][V10], [family documentation][V12].
 
+[mamosuke's original owner photographs][V53] show a white-label Vi, its reverse/side microSD opening, and a labelled V / V Plus / Vi comparison. The article carries a **January 10, 2009 metadata label**, also retained in an [actual August 22, 2019 capture][V54]. This dated owner report supplies exterior context, without an earlier 2009 availability bound, a numerical hardware ID or an internal component inventory; the earlier manufacturer listing and unknown first-sale day remain as stated above.
+
 <a id="21506"></a>
 ## [21506] PCB Identification
 
@@ -381,6 +383,7 @@ Inspect dry contacts, shell fit and the microSD connector with power off. No uni
 <a id="21546"></a>
 ## [21546] Sources
 
+- [GameGaz dated owner article and exterior photographs][V53], with its [actual 2019 capture][V54]
 - [Actual 1.90OB11 package, manifest and shipped English help][V52]
 - [Official V launch, December 11, 2006][V16], [original kernel/save workflow][V17] and [1.61 update instructions][V18]
 - [Official New Year Edition announcement, December 21, 2007][V19]
@@ -398,7 +401,7 @@ Archived primary pages and package manifests supersede unsupported generic filen
 <a id="21547"></a>
 ## [21547] Last Verified Date
 
-2026-12-30 for the actual 1.90OB11 package, launch chronology, literal PCB photographs and renewed original updater/readme inspection; earlier package checks retain their December 29 dates in the ledger. No cartridge testing. Original announcements, historical official directory pages and the 2.0RC20/3.0OB8/v108a manifests/readmes were recovered directly. Remaining gaps: a complete PCB/component register, payloads/readmes for every pre-v12 transition, 106A enforcement and complete accepted-source-version bounds, exhaustive downgrade/recovery bounds, precisely verified save paths across every release, and standardized power/game/link/sleep tests.
+2027-01-01 for the GameGaz source/date qualification and exterior photographs. The actual 1.90OB11 package, launch chronology, literal PCB photographs and renewed original updater/readme inspection were checked December 30, 2026; earlier package checks retain their December 29 dates in the ledger. No cartridge testing. Original announcements, historical official directory pages and the 2.0RC20/3.0OB8/v108a manifests/readmes were recovered directly. Remaining gaps: a complete PCB/component register, payloads/readmes for every pre-v12 transition, 106A enforcement and complete accepted-source-version bounds, exhaustive downgrade/recovery bounds, precisely verified save paths across every release, and standardized power/game/link/sleep tests.
 
 [V1]: https://gbatemp.net/threads/new-ds-flash-kit-ez-flash-v.40536/ "Original 2006 EZ V announcement quoting the team"
 [V2]: https://gbatemp.net/threads/ez-flash-v-new-year-edition.69827/ "EZ V New Year Edition contemporary announcement"
@@ -458,3 +461,6 @@ Archived primary pages and package manifests supersede unsupported generic filen
 [V51]: http://web.archive.org/web/20110904075826id_/http://filetrip.net/f25924-EZ5i-firmware-update-106A.html "Actual 2011 FileTrip 106A description; inherited screenshots are not minimum-version evidence"
 
 [V52]: http://web.archive.org/web/20110731093715id_/http://www.ezflash.cn/zip/ez5190ob11.zip "Actual original-host 1.90OB11 ZIP, historical moonshl layout and shipped English help"
+
+[V53]: https://gamegaz.com/20090110651/amp/ "Original mamosuke Vi owner article, exterior photographs and current January 10, 2009 metadata label"
+[V54]: http://web.archive.org/web/20190822000847id_/https://gamegaz.com/20090110651/ "Actual August 22, 2019 canonical-article capture retaining the historical date label"

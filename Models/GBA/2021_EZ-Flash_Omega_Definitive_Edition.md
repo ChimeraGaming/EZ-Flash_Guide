@@ -406,10 +406,14 @@ The official history records revoked firmware 2, S71 EEPROM fixes, and a small a
 
 Back up before filesystem repair or formatting. Persistent failure across known-good cards/consoles warrants repair assessment, not a guessed component replacement. [Troubleshooting index](../../Troubleshooting/README.md).
 
+An [author-dated August 2023 account by BG6TNB](https://bg6tnb.github.io/gba-follow-up.html) describes failures that persisted after software/card changes and dealer replacement of the DE, while another refurbished GBA reportedly ran the games successfully. Exact cartridge revision, software versions and a controlled test matrix are unspecified. This supports an attributed alternate-console troubleshooting example, not a failed DE part or a qualified cartridge repair.
+
 <a id="20743"></a>
 ## [20743] Hardware Repairs
 
 RTC-cell replacement is holder-based; FRAM saves do not rely on the cell. Missing Nintendo-logo problems have a manufacturer-team repair discussion, but clock frequency and parts must match the exact board. There is no universal "replace the oscillator" diagnosis. [Repair discussion][repairs], [RTC instructions][manual].
+
+In a separate [original-DE discussion](https://www.reddit.com/r/Gameboy/comments/1kdx4gu/), InfiniteAir [reports a replacement working in May 2025](https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/mulj8tk/) and [reconfirms its operation in March 2026](https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/o90tqbn/). No specific failed part or qualified component repair is established. Another contributor's [annotated EZODE preview](https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/p7bjs5e/) remains a source-only derivative; it is not paired to the owner's unit or a complete Rev.B component inventory.
 
 <a id="20744"></a>
 ## [20744] Frequently Asked Questions

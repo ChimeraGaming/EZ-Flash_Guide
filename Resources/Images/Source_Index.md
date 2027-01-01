@@ -2249,6 +2249,25 @@ Owner-linked original Omega angled logic/component face; blue board with Omega s
 **Reuse:** Unknown; no image-specific reuse grant found
 
 
+### <a id="image-de_richb10169_ezode_annotated_preview"></a>Original OMEGA Definitive Edition: Annotated partial logic/component face, served 320-pixel derivative (`de_richb10169_ezode_annotated_preview`)
+
+[Source page](https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/p7bjs5e/), [image](https://preview.redd.it/ez-flash-omega-de-woes-please-help-games-freezing-crashing-v0-kq380y5li1nh1.jpeg?width=320&crop=smart&auto=webp&s=e9379c9035d763040ad071f27d5b2f0e014f6873)
+
+**Credit:** Shared by richb10169 in the original Reddit comment; individual photographer and copyright holder unestablished
+
+Contributor-linked annotated crop shows an EZODE board legend, partial Spartan-6 branding and a right-side memory package. Full FPGA/MCP markings and the opposite board face are not established.
+
+**Context:** EZODE legend visible in a served annotated crop; complete LX16 variant and relationship to the original complainant's unit unestablished.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** A pre-existing annotated crop/derivative, not a full-resolution original or same-unit opposite-face pair. No complete LX16 suffix, fitted memory density, electrical fault, part-removal qualification or successful repair follows from the visible surface. The image is not serial-bound to the original owner's cartridge or replacement. Exact camera/manufacturing date, photographer and original uploaded byte identity remain unestablished. An observed 1199-labelled link redirected to the comment; no larger original pixels were adopted.
+
+**Reuse:** Unknown; no image-specific reuse grant established
+
+
 
 <a id="1559"></a>
 ## [1559] Game Boy and DS sources
@@ -3934,6 +3953,63 @@ Paired logic-side review photograph visibly marked EZ5C1 and 1/2007; Altera MAX 
 **Limits:** Parent 21200 family reference only; no typed revision or production-wide BOM mapping. No complete U3 part, fitted memory density/cell specification, measured fault, completed repair or first-sale/camera date follows. Review blemishes and bridge are author observations; damaged/pre-production remains a contributor hypothesis, not an authenticated factory class.
 
 **Reuse:** Unknown; no affirmative image-specific reuse grant located. Source links only, no public local asset.
+
+
+### <a id="image-dsgb-img-094"></a>EZ-FLASH Vi: White-label Vi front (`DSGB-IMG-094`)
+
+[Source page](https://gamegaz.com/20090110651/), [image](http://image.space.rakuten.co.jp/lg01/77/0000782077/14/img12da25d2zik6zj.jpeg), [archived source page](http://web.archive.org/web/20190822000847id_/https://gamegaz.com/20090110651/)
+
+**Credit:** mamosuke / GameGaz; individual photographer not independently authenticated
+
+An owner’s white-label EZ-Flash Vi front. The label visibly names Vi and DS/DSL/DSi; it does not display a numerical hardware ID.
+
+**Context:** Exterior sample only; H705/H805/1111 and internal PCB unassigned.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Closed-shell exterior only. No readable PCB code, complete memory/cell part, capacity, hardware-ID HELP screen or per-batch BOM. Article publication/date metadata is not a camera, manufacture, exact arrival, shipment or first-sale date. The author describes a card-only purchase without establishing a manufacturer Standard/Express package label. No numerical hardware/revision identity is inferred from white label, shell shade, age or reported compatibility.
+
+**Reuse:** Unknown; no affirmative image-specific reuse grant located in the inspected article. Source links only, no public local asset.
+
+
+### <a id="image-dsgb-img-095"></a>EZ-FLASH Vi: Paired Vi shell reverse (`DSGB-IMG-095`)
+
+[Source page](https://gamegaz.com/20090110651/), [image](http://image.space.rakuten.co.jp/lg01/77/0000782077/15/imgd6592056zik9zj.jpeg), [archived source page](http://web.archive.org/web/20190822000847id_/https://gamegaz.com/20090110651/)
+
+**Credit:** mamosuke / GameGaz; individual photographer not independently authenticated
+
+The same owner’s Vi shell reverse and side microSD opening, with exposed contact fingers. No bare PCB, complete part or cell is visible.
+
+**Context:** Exterior sample only; H705/H805/1111 and internal PCB unassigned.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Closed-shell exterior only. No readable PCB code, complete memory/cell part, capacity, hardware-ID HELP screen or per-batch BOM. Article publication/date metadata is not a camera, manufacture, exact arrival, shipment or first-sale date. The author describes a card-only purchase without establishing a manufacturer Standard/Express package label. No numerical hardware/revision identity is inferred from white label, shell shade, age or reported compatibility.
+
+**Reuse:** Unknown; no affirmative image-specific reuse grant located in the inspected article. Source links only, no public local asset.
+
+
+### <a id="image-dsgb-img-096"></a>V / V Plus / Vi comparison: Original V / V Plus / Vi front-label comparison (`DSGB-IMG-096`)
+
+[Source page](https://gamegaz.com/20090110651/), [image](http://image.space.rakuten.co.jp/lg01/77/0000782077/12/img78f5d181zik6zj.jpeg), [archived source page](http://web.archive.org/web/20190822000847id_/https://gamegaz.com/20090110651/)
+
+**Credit:** mamosuke / GameGaz; individual photographer not independently authenticated
+
+The owner’s three-card comparison shows original V at left, V Plus at center and white-label Vi at right. The literal labels support the parent-model comparison; no NYE, numerical Vi ID or internal revision is assigned.
+
+**Context:** Exterior sample only; H705/H805/1111 and internal PCB unassigned.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Closed-shell exterior only. No readable PCB code, complete memory/cell part, capacity, hardware-ID HELP screen or per-batch BOM. Article publication/date metadata is not a camera, manufacture, exact arrival, shipment or first-sale date. The author describes a card-only purchase without establishing a manufacturer Standard/Express package label. No numerical hardware/revision identity is inferred from white label, shell shade, age or reported compatibility.
+
+**Reuse:** Unknown; no affirmative image-specific reuse grant located in the inspected article. Source links only, no public local asset.
 
 
 

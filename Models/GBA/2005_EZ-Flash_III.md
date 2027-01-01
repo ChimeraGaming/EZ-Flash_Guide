@@ -147,6 +147,8 @@ The [manufacturer's 2005-11-23 FAQ](http://web.archive.org/web/20060222131426id_
 
 The GBA loader actually extracted from [the captured 2.22 package](http://web.archive.org/web/20110605040242/http://www.ezflash.cn/zip/ez3manager222.rar) also describes **2 Mbit SRAM** in its embedded help. This independently checks another manufacturer artifact against the FAQ, without measuring fitted chips. The same help retains old 1 Gbit example wording; it must not be read as an exhaustive capacity/revision specification.
 
+For the explicitly named **EZ3-2G** SKU, a [Kick Trading retailer listing captured October 23, 2005](http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38) advertises a **256 Mbit standard-flash region** and separate **32 Mbit loader flash**. Its SMS description places save copies within EZ-Disk, selectable before launch and deletable on GBA. This is retailer-advertised context for the 2G listing, not a fitted NOR specification or completed backup. It names no save directory or raw format. The displayed July 18 catalog-addition date is not proof of first sale. [Source and remaining limits](../../Resources/Research/Legacy_Research_Log.md#16363).
+
 <a id="20312"></a>
 ## [20312] Storage Compatibility
 

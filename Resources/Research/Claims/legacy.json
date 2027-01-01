@@ -4031,5 +4031,29 @@
     "source_access": "accessed",
     "checked_on": "2027-01-01",
     "limitations": "Advertised nominal internal figures only. No per-color BOM, card maximum, fitted-chip/density or hardware test. No saver/loader-memory value is supplied in these two features."
+  },
+  {
+    "claim_id": "LEG-III-2G-KICKTRADING-ADVERTISED-MEMORY-20051023",
+    "model": "EZ-Flash III 2G retail configuration",
+    "category": "Memory Specifications",
+    "statement": "The original Kick Trading page for SKU EZ3-2G advertises a 256 Mbit standard-flash region and separately 32 Mbit loader flash. These are retailer-stated nominal regions, not fitted NOR/PSRAM/SRAM identification.",
+    "evidence_class": "Community Reported",
+    "source_url": "http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38",
+    "source_locator": "Product title/SKU \"EZ-Flash III (2G) Flash Set [EZ3-2G]\"; Product Information paragraph dividing memory into 256Mbit standard flash and EZ-Disk, plus Features loader item naming additional 32 Mbit flash.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "limitations": "Primary commercial listing, not maker documentation or a physical test. It says standard flash, not a complete NOR part/type. No usable allocation, whole-memory sum, component absence or SRAM density follows."
+  },
+  {
+    "claim_id": "LEG-III-2G-KICKTRADING-SMS-20051023",
+    "model": "EZ-Flash III 2G retail configuration",
+    "category": "Save Location",
+    "statement": "The same explicit EZ3-2G retailer listing describes SMS save copies within EZ-Disk capacity, selectable before game start and deletable on GBA. No folder or extension is named.",
+    "evidence_class": "Community Reported",
+    "source_url": "http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38",
+    "source_locator": "Same explicit EZ3-2G product title/SKU; Feature Details / SMS (Saver Manage System), save copies within EZ-Disk capacity, selectable before start and deletable on GBA.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "limitations": "Advertised capacity-specific storage-layer context only. No raw save format, file/state path, source-to-installed loader mapping, latest-pending-save export order or completed physical backup is established."
   }
 ]

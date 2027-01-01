@@ -226,6 +226,24 @@ Beyond Consoles, March 2022 review: Original DE FPGA side: OMEGA DE board silksc
 
 <!-- hardware-photo:beyondconsoles_de_2022_fpga_side:end -->
 
+<!-- hardware-photo:de_richb10169_ezode_annotated_preview:start -->
+
+### Annotated partial logic/component face, served 320-pixel derivative · de_richb10169_ezode_annotated_preview
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/p7bjs5e/) · [Source preview (320 px derivative)](https://preview.redd.it/ez-flash-omega-de-woes-please-help-games-freezing-crashing-v0-kq380y5li1nh1.jpeg?width=320&crop=smart&auto=webp&s=e9379c9035d763040ad071f27d5b2f0e014f6873)
+
+Contributor-linked annotated crop shows an EZODE board legend, partial Spartan-6 branding and a right-side memory package. Full FPGA/MCP markings and the opposite board face are not established.
+
+**View/revision:** EZODE legend visible in a served annotated crop; complete LX16 variant and relationship to the original complainant's unit unestablished.
+
+**Credit:** Shared by richb10169 in the original Reddit comment; individual photographer and copyright holder unestablished. **Inspection:** Browser-served annotated 320×282 crop inspected; original uploaded pixels not retrieved
+
+**Limits:** A pre-existing annotated crop/derivative, not a full-resolution original or same-unit opposite-face pair. No complete LX16 suffix, fitted memory density, electrical fault, part-removal qualification or successful repair follows from the visible surface. The image is not serial-bound to the original owner's cartridge or replacement. Exact camera/manufacturing date, photographer and original uploaded byte identity remain unestablished. An observed 1199-labelled link redirected to the comment; no larger original pixels were adopted.
+
+**Reuse:** Unknown; no image-specific reuse grant established
+
+<!-- hardware-photo:de_richb10169_ezode_annotated_preview:end -->
+
 <!-- hardware-photo:REF-012:start -->
 
 ### PCB battery-side comparison · REF-012

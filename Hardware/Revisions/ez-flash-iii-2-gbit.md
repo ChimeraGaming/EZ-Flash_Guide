@@ -62,6 +62,10 @@ This is an identified distinction within the parent model. Missing attributes re
 
 **Issues:** Tac 21 identifies a 2 Gbit III in the October 2015 thread and reports detection, save/clock and EZ-Manager 2.22/2.08 formatting failures. This is one previously repaired owner unit; no universal defect, safe battery procedure or recommendation to format/change versions follows.
 
+**NOR:** Retailer-advertised EZ3-2G configuration: a 256 Mbit (32 MiB) "standard flash" region, plus separately advertised 32 Mbit (4 MiB) loader flash. The page does not identify NOR technology, a fitted part or the exact usable layout; the physical NOR specification remains unverified.
+
+**Save location:** For its EZ3-2G listing, the retailer describes SMS save copies held within on-cart EZ-Disk, selectable before game launch and deletable on GBA. No ordinary-save folder name, numbered-slot/state path or pending-save export order is given. This is advertised workflow context, not a verified same-unit backup.
+
 **Entry type:** Capacity variant
 
 **Accessory fit:** Parent product: EZ-Flash III
@@ -94,4 +98,5 @@ Capacity labels are not four proven electrical generations. Current images do no
 - [EZ-FLASH 3 Usage.mht, Software Usage 2b/2c and Console Usage 3a. FAT16/8.3 example explicitly names 1 Gbit NAND. Read exports selected EZ-Disk files; Format erases all data including Saver. Identical manual hash is observed through several 2.10-era packages, not in 2.22.](http://web.archive.org/web/20060113153042/http://www.ezflash.cn:80/zip/ez3manager205.zip)
 - [Tac 21 October 4/6, 2015 posts 1/7. The author explicitly identifies2Gbit, reports detection/save trouble and failure of EZ-Manager2.22/2.08 formatting. Original seven-post body actually read; no failed unit procedure or universal version rule inferred.](http://web.archive.org/web/20180831093533id_/https://gbatemp.net/threads/ez-flash-iii-yeah-i-know-its-old-but-i-need-help-reviving-it-again.398847/)
 - [Message 49356/genetik, displayed July 29, 2005; attributed receipt report in a later read-only Wayback-salvaged forum mirror, not authenticated first sale.](https://gbadev.net/forum-archive/thread/13/3303.html)
+- [Kick Trading, explicit EZ-Flash III (2G) Flash Set [EZ3-2G], captured October 23, 2005. Product Information advertises 256 Mbit standard flash; the loader feature separately advertises 32 Mbit flash. Feature Details / SMS describes save copies within EZ-Disk, with no folder or extension. Retailer advertisement, not fitted NOR identification or completed backup. Its displayed July 18 catalog-addition date is not a verified first sale.](http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38)
 

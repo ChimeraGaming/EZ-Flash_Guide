@@ -1095,5 +1095,38 @@
         "access": "accessed"
       }
     ]
+  },
+  {
+    "claim_id": "COMM-EZ2WRITER-LINUX-BETA-0710-20270101",
+    "model": "Community / EZ-Flash II Writer",
+    "category": "Version-specific Linux reading qualification",
+    "statement": "The original 0.7.10 release is explicitly a beta, published December 31, 2026. In issue 15 the developer reports a read-only Kubuntu test with his writer/EZ-Flash II; the independent Arch Linux reporter still reports cartridge-read failures on January 1 with 0.7.10 and a 256 Mb EZ-Cart that works in a GBA. This later report narrows the main README’s older Linux-untested wording without establishing broad read/write compatibility.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://github.com/tinaut1986/ezflash2-writer/issues/15",
+    "source_locator": "doragasu original issue December 31 and all three current comments; tinaut1986 comment 8267990576 at 2026-12-31T23:27:29Z; doragasu comment 8287912661 at 2027-01-01T18:27:27Z. Exact beta tag release published 23:26:38Z December 31, prerelease=true.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Connected GitHub fetch of original issue listing, all issue 15 comments, current main README, latest stable release and exact author-linked beta release metadata/notes. Only narrative outcomes used; no firmware/driver/program or diagnostic execution.",
+    "limitations": "Developer reports reading only and could not reproduce the incomplete-read cause. Independent reporter supplies no authenticated PCB/chip/writer revision. Cleaning did not resolve that report; log contact labels do not diagnose fitted components. No successful Linux write, save restoration, durable repair, larger-capacity qualification or byte-tested release artifact inferred. Stable 0.7.9 and beta 0.7.10 remain separate.",
+    "supporting_sources": [
+      {
+        "url": "https://github.com/tinaut1986/ezflash2-writer/releases/tag/v0.7.10",
+        "locator": "Beta banner, Linux fixes and Kubuntu read-only qualification; public asset sizes/digests inspected as metadata only.",
+        "access": "accessed"
+      }
+    ]
+  },
+  {
+    "claim_id": "COMM-EZ2WRITER-UNRESOLVED-CASE-16-20270101",
+    "model": "Community / EZ-Flash II Writer",
+    "category": "Unresolved author-relayed cartridge detection failure",
+    "statement": "In the original January 1, 2027 issue 16, tinaut1986 relays Clementis’s report of a different cartridge that stopped being detected and also stopped working in a GBA. The author says the 0.7.8 write-related change had not been confirmed on that unit before the failure, requests logs and has not ruled out the application. No successful recovery or established cause follows.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://github.com/tinaut1986/ezflash2-writer/issues/16",
+    "source_locator": "Original author-created issue body, created/updated 2027-01-01T08:59:22Z; no comments at access.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Connected GitHub fetch of the current public issue body/metadata in the actual 16-entry original-repository list. Original linked Discord correspondence not accessed; no outreach.",
+    "limitations": "Secondhand public issue account, not an independently inspected unit or original private exchange. Exact capacity/PCB, actual writes, complete log, electrical diagnosis, cause and durable outcome remain unknown. Recognition/attempted fix versions do not establish successful writing, recovery or software-caused damage. No physical test performed."
   }
 ]

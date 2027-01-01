@@ -2650,5 +2650,55 @@
         "access": "accessed"
       }
     ]
+  },
+  {
+    "claim_id": "DE-BG6TNB-CONSOLE-COMPARISON-20230822",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "category": "Reported Troubleshooting Outcome",
+    "statement": "BG6TNB's author-dated August 22, 2023 account reports several games failing on a refurbished GBA despite a kernel/firmware update, multiple microSD cards and dealer replacement of the original Omega Definitive Edition. The author then obtained a different refurbished GBA and reports the games working there. This is an attributed alternate-console outcome, not a diagnosed or repaired DE component.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://bg6tnb.github.io/gba-follow-up.html",
+    "source_locator": "Section 一些奇怪的问题; pinned original source posts/gba-follow-up.md lines 31-41 contains the software/card changes, dealer replacement, alternate GBA result and explicit unknown underlying cause. Date 2023/08/22 is author front matter at line 2. Earlier posts/gba.md lines 95-99 explicitly names EZ-FLASH OMEGA Definitive Edition and the EZODE abbreviation.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Original public article HTML retrieved and read using one ordinary exact default-TLS GET. Author-linked GitHub repository tree exposed the actual Markdown paths; relevant texts were independently read at commit a0b0635fa19b3f7e81adc4a53429495542f2124c and matched the current document Git blob identities. No site scripts or source build executed.",
+    "limitations": "No Rev.A/Rev.B PCB identifier, exact kernel/firmware labels or updater identity, game-by-game/hash comparison, serial-bound cart/card/console test matrix, electrical measurement or long-term observation period is supplied. The account does not isolate which GBA component caused the failures or qualify a cartridge repair, universal GBA fault or current firmware compatibility. The author-assigned source date is not authenticated exact first publication or camera/manufacturing time. No image pixels, game/save payload or hardware operation was inspected or performed for this finding.",
+    "supporting_sources": [
+      {
+        "url": "https://github.com/BG6TNB/BG6TNB.github.io/blob/a0b0635fa19b3f7e81adc4a53429495542f2124c/posts/gba-follow-up.md#L31-L41",
+        "locator": "Original author source at commit a0b0635fa19b3f7e81adc4a53429495542f2124c, blob 847ef8de6b68cd1ecb1b4b43b5a7c209079a73dd; follow-up diagnostics and alternate-console result.",
+        "access": "accessed"
+      },
+      {
+        "url": "https://github.com/BG6TNB/BG6TNB.github.io/blob/a0b0635fa19b3f7e81adc4a53429495542f2124c/posts/gba.md#L95-L99",
+        "locator": "Earlier original article explicitly identifies the DE purchase; blob 67fa57b9d87e1bf8da251aea9785c2c57567daf9. No revision or component photo is supplied.",
+        "access": "accessed"
+      }
+    ]
+  },
+  {
+    "claim_id": "DE-INFINITEAIR-REPLACEMENT-OUTCOME-20250527",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "category": "Reported Maintenance Outcome",
+    "statement": "InfiniteAir's May 3, 2025 original-DE discussion reports freezing and crashes. In a May 27 follow-up, the same author says a replacement cartridge is working, and a March 6, 2026 reply reconfirms the replacement's operation. This is an attributed replacement outcome; no failed component or completed board-level repair is identified.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/mulj8tk/",
+    "source_locator": "Original InfiniteAir post 2025-05-03T16:37:25.234Z; same-author replacement outcome mulj8tk, 2025-05-27T22:27:19.847Z; later confirmation o90tqbn, 2026-03-06T19:50:56.020Z. Original post and all 17 loaded comments read.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Original public post and all 17 loaded comments read in the ordinary in-app browser, with author and exact datetime attributes. Earlier text-reader inaccessibility remains separate. No alternate host/API, challenge action or hardware operation.",
+    "limitations": "The thread's Rev.B/EZODE description is owner-reported, not independently paired to readable LX16/components. No serial-bound original/replacement inventory, exact kernel/firmware labels, package identity, electrical measurement, controlled comparison or uninterrupted long-term test is supplied. The later confirmation is a second reported observation, not a measured durability or repair-success rate. Separate contributors' unsuccessful PSRAM replacement, version-unspecified SimpleDE operation and relayed supplier/manufacturer part-removal advice are not merged into this owner's outcome. No particular component diagnosis, removal instruction or universal repair follows.",
+    "supporting_sources": [
+      {
+        "url": "https://www.reddit.com/r/Gameboy/comments/1kdx4gu/",
+        "locator": "Original discussion and separate owners/contributors; no source-to-payload or paired Rev.B part qualification.",
+        "access": "accessed"
+      },
+      {
+        "url": "https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/o90tqbn/",
+        "locator": "Same-author March 6, 2026 replacement-operation confirmation.",
+        "access": "accessed"
+      }
+    ]
   }
 ]

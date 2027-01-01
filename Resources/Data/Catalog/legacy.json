@@ -2326,7 +2326,9 @@
         "update_file": "Observed family-package layouts differ: the captured 2.05 bundle has sysbin/loader.bin; the package labelled 2.22 has sysbin/loader_GBA.bin and sysbin/loader_NDS.bin. These are manager-side members, not SD-root files or a verified upgrade pair for this exact capacity/PCB.",
         "repair": "In a supported matching-manager workflow, the old manual’s Read command exports selected EZ-Disk files; Format EZ-DISK erases everything including Saver. Complete pending backup and preserve exports before maintenance. This documents software precautions, not a qualified cell/board repair or universal manager pairing.",
         "filesystem": "An identified 2 Gbit owner reports using EZ-Manager 2.22 and 2.08 to format the cartridge library, with formatting failing on that unit. This is manager-controlled storage context; it does not identify FAT16/FAT32 or authorize formatting it as a removable SD card.",
-        "issues": "Tac 21 identifies a 2 Gbit III in the October 2015 thread and reports detection, save/clock and EZ-Manager 2.22/2.08 formatting failures. This is one previously repaired owner unit; no universal defect, safe battery procedure or recommendation to format/change versions follows."
+        "issues": "Tac 21 identifies a 2 Gbit III in the October 2015 thread and reports detection, save/clock and EZ-Manager 2.22/2.08 formatting failures. This is one previously repaired owner unit; no universal defect, safe battery procedure or recommendation to format/change versions follows.",
+        "nor": "Retailer-advertised EZ3-2G configuration: a 256 Mbit (32 MiB) \"standard flash\" region, plus separately advertised 32 Mbit (4 MiB) loader flash. The page does not identify NOR technology, a fitted part or the exact usable layout; the physical NOR specification remains unverified.",
+        "save_location": "For its EZ3-2G listing, the retailer describes SMS save copies held within on-cart EZ-Disk, selectable before game launch and deletable on GBA. No ordinary-save folder name, numbered-slot/state path or pending-save export order is given. This is advertised workflow context, not a verified same-unit backup."
       },
       "firmware_scope": "Matched EZ3Manager/GBA OS/writer driver; NDS loader and manager labels are separate. Missing original 2.06 and retailer 2.21 containers remain gaps.",
       "save_scope": "Finish pending SRAM-to-NAND backup before manager export. Preserve normal/numbered/state data, including root-level state examples. NAND size does not enlarge PSRAM.",
@@ -2371,6 +2373,10 @@
         {
           "url": "https://gbadev.net/forum-archive/thread/13/3303.html",
           "locator": "Message 49356/genetik, displayed July 29, 2005; attributed receipt report in a later read-only Wayback-salvaged forum mirror, not authenticated first sale."
+        },
+        {
+          "url": "http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38",
+          "locator": "Kick Trading, explicit EZ-Flash III (2G) Flash Set [EZ3-2G], captured October 23, 2005. Product Information advertises 256 Mbit standard flash; the loader feature separately advertises 32 Mbit flash. Feature Details / SMS describes save copies within EZ-Disk, with no folder or extension. Retailer advertisement, not fitted NOR identification or completed backup. Its displayed July 18 catalog-addition date is not a verified first sale."
         }
       ]
     },

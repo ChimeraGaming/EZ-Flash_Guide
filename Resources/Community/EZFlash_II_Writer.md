@@ -3,7 +3,7 @@
 
 [Return to Index](../../README.md#0000) | [Community Directory](README.md) | [EZ-Flash II](../../Models/GBA/2003_EZ-Flash_II.md) | [Legacy software history](../../Models/GBA/Kernel_Updates/2001_EZ-Flash_Advance.md)
 
-Applicable hardware: EZ-Flash II with its compatible AN2131-based EZ-Writer. General review 2026-12-29; original-repository compatibility and restore follow-up 2026-12-30. This is an unofficial replacement application, writer firmware and GBA menu. It is not an EZ-FLASH manufacturer release.
+Applicable hardware: EZ-Flash II with its compatible AN2131-based EZ-Writer. General review 2026-12-29; compatibility/restore follow-up 2026-12-30; additional release and original-issue review 2027-01-01. This is an unofficial replacement application, writer firmware and GBA menu. It is not an EZ-FLASH manufacturer release.
 
 [EZ-Flash II USB Flasher by YoshKoz](EZFlash_II_USB_Flasher.md) is a different project using vendor writer firmware. Its hardware reports, write limits and Goomba extraction are documented separately.
 
@@ -16,6 +16,7 @@ Applicable hardware: EZ-Flash II with its compatible AN2131-based EZ-Writer. Gen
 | --- | --- |
 | Author/source | [tinaut1986/ezflash2-writer](https://github.com/tinaut1986/ezflash2-writer) |
 | Reviewed release | [v0.7.9](https://github.com/tinaut1986/ezflash2-writer/releases/tag/v0.7.9), published 2026-12-26 09:37 UTC |
+| Separate beta | [v0.7.10](https://github.com/tinaut1986/ezflash2-writer/releases/tag/v0.7.10), published 2026-12-31 23:26:38 UTC; explicitly a prerelease from an unmerged release branch |
 | Original purpose | Modern replacement for EZClient using the existing II USB writer; source credits J. Panczyk's Free EZ Tool for protocol research |
 | Components changed | PC application, RAM-loaded open EZ-Writer firmware, and optionally the cart's original EZLoader/GBA menu |
 | Current instructions/downloads | Original [README](https://github.com/tinaut1986/ezflash2-writer/blob/main/README.md) and [release directory](https://github.com/tinaut1986/ezflash2-writer/releases) |
@@ -35,12 +36,16 @@ The project uses its own firmware for the AN2131-based USB writer. Its README sa
 | EZ-Link | Unsupported |
 | EZ-Flash I, III, IV, 3-in-1, Omega, Junior | No compatibility inferred from the project name or shared historical client |
 | Windows 10/11 x64 | Build physically tested with writer by author |
-| Linux x86-64 | Build offered; physical writer operation untested in reviewed README |
+| Linux x86-64 | Main README still has its earlier untested label. The separate 0.7.10 beta has an author-reported read-only Kubuntu test; another owner's Arch Linux cartridge reads still fail. See the scoped reports below |
 | macOS Apple Silicon / Intel | README still says not author-tested with writer; v0.7.9 release separately records one user's successful cartridge read, not full write/save qualification |
 
 The project's simulator checks are valuable implementation evidence, but do not qualify an untested physical board. Before a first write to an untested cart, v0.7.9 warns and requires a successful full backup. The author says a failed write can lose games and saves; this guide has not tested its recovery routines.
 
 The author's [December 3 capacity clarification](https://github.com/tinaut1986/ezflash2-writer/issues/13#issuecomment-7393827650) distinguishes the PC application from its custom GBA menu: the app detects 256 Mbit, 512 Mbit or 1 Gbit and backs up the whole detected cartridge, while the menu's first-32-MiB limit remains. That is documented software behavior, not a successful physical 512-Mbit/1-Gbit backup or write test. The same comment explicitly leaves those larger boards untested.
+
+The [0.7.10 beta notes](https://github.com/tinaut1986/ezflash2-writer/releases/tag/v0.7.10) address a misleading permission message, a writer left busy after a failed read, and one retry of an incomplete read. In [issue 15](https://github.com/tinaut1986/ezflash2-writer/issues/15#issuecomment-8267990576), the author reports successfully **reading only** with his writer and an EZ-Flash II on Kubuntu. The underlying incomplete-read fault was not reproduced there. This later, version-specific report is narrower than full Linux write/save qualification and does not silently replace the main README's older platform statement.
+
+The [independent Arch Linux reporter](https://github.com/tinaut1986/ezflash2-writer/issues/15#issuecomment-8287912661) still reports failed reads with 0.7.10 and a 256 Mb EZ-Cart, including after contact cleaning, while saying the existing compilation works in a GBA. The report has no identified PCB or complete fitted-part inventory. Diagnostic contact warnings alone do not establish a damaged pin, a universally incompatible cartridge, or a successful repair.
 
 <a id="16603"></a>
 ## [16603] Features, memory and saves
@@ -70,9 +75,13 @@ The original source explains interrupted-write detection and offers snapshot res
 
 In [issue 8's December 3 reply](https://github.com/tinaut1986/ezflash2-writer/issues/8#issuecomment-7384810956), the author reports testing **full-backup restoration on the real cartridge**. The README's physical test record identifies only the 256-Mbit PowerStar. This is an author-scoped restore report; independently repeated tests and larger-board restoration remain unverified. Reloading RAM-resident writer firmware after disconnection does not itself undo cartridge game/save writes; those require the appropriate retained backup or snapshot.
 
+The author's [January 1 issue 16](https://github.com/tinaut1986/ezflash2-writer/issues/16) separately relays a contributor's cartridge that stopped being detected and also stopped working in a GBA. Earlier 0.7.7 recognition and the 0.7.8 write-related fix are not a confirmed successful write or recovery for that unit. The author was awaiting logs and explicitly had not ruled out an application problem. The original Discord exchange was not inspected; the cartridge model, cause and outcome remain unresolved. This is a reason to preserve backups and investigate the actual unit, not a diagnosis of every EZ-Flash II or a proven software-caused failure.
+
 <a id="16605"></a>
 ## [16605] Evidence and unresolved limits
 
 Primary project evidence: [README and compatibility table](https://github.com/tinaut1986/ezflash2-writer), [v0.7.9 notes](https://github.com/tinaut1986/ezflash2-writer/releases/tag/v0.7.9), [protocol notes](https://github.com/tinaut1986/ezflash2-writer/blob/main/docs/protocol.md) and [EZLoader notes](https://github.com/tinaut1986/ezflash2-writer/blob/main/docs/ezloader-notes.md). The December 30 follow-up read the current README (blob `d32b8a05f780fb591982f9f8ec3b42863faa669b`), latest release metadata and the original author's capacity/restore replies. Version 0.7.9 remained the latest observed release; the host-platform test limits above were unchanged. Earlier source review was December 29. No executable was installed or run, no driver changed and no cartridge tested for this guide.
+
+The January 1 follow-up read the current README, stable-release metadata, the exact 0.7.10 prerelease metadata/notes, issue 15 and all three current comments, and issue 16's original author body. Version 0.7.9 remains the latest stable release observed; 0.7.10 is a separate beta. Release-asset sizes and publisher digests are metadata only: no installer, AppImage, firmware or diagnostic was acquired or run. The later Kubuntu reading report does not establish successful Arch Linux operation, writes, every writer revision or a durable hardware repair.
 
 Open questions include complete non-256-Mbit physical qualification, large-capacity menu handling, independently repeated restore tests, Linux writer qualification and exact compatibility with each writer revision. The project's explicit untested labels remain in force even where an algorithm matches EZClient in simulation.

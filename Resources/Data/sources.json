@@ -786,6 +786,30 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-2e4e69873c9f691b",
+    "url": "http://image.space.rakuten.co.jp/lg01/77/0000782077/12/img78f5d181zik6zj.jpeg",
+    "referenced_by": [
+      "DSGB-IMG-096"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-fe5808f0347f10f5",
+    "url": "http://image.space.rakuten.co.jp/lg01/77/0000782077/14/img12da25d2zik6zj.jpeg",
+    "referenced_by": [
+      "DSGB-IMG-094"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-1ce55bd812aca8b2",
+    "url": "http://image.space.rakuten.co.jp/lg01/77/0000782077/15/imgd6592056zik9zj.jpeg",
+    "referenced_by": [
+      "DSGB-IMG-095"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-bb5ad2de81c847ca",
     "url": "http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board1.jpg",
     "referenced_by": [
@@ -1748,6 +1772,16 @@
     "url": "http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp",
     "referenced_by": [
       "claim:LEG-III-206-CN-INDEX"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-127a639fcba1e5c2",
+    "url": "http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38",
+    "referenced_by": [
+      "claim:LEG-III-2G-KICKTRADING-ADVERTISED-MEMORY-20051023",
+      "claim:LEG-III-2G-KICKTRADING-SMS-20051023",
+      "revision-ez-flash-iii-2-gbit"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -4137,6 +4171,16 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-d573fbeb46b1bc41",
+    "url": "http://web.archive.org/web/20190822000847id_/https://gamegaz.com/20090110651/",
+    "referenced_by": [
+      "DSGB-IMG-094",
+      "DSGB-IMG-095",
+      "DSGB-IMG-096"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-6b46340aff214392",
     "url": "http://web.archive.org/web/20200119035211id_/http://www.ezflash.cn/zip/omegakernel20190412.zip",
     "referenced_by": [
@@ -6163,6 +6207,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-31a2d93eaf5e7417",
+    "url": "https://bg6tnb.github.io/gba-follow-up.html",
+    "referenced_by": [
+      "claim:DE-BG6TNB-CONSOLE-COMPARISON-20230822"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-b3e6f8a1b8b1be1a",
     "url": "https://blog.bzl-web.com/entry/2024/04/12/002944",
     "referenced_by": [
@@ -6590,6 +6642,17 @@
     "url": "https://energy.panasonic.com/dam/master/pdf/en/datasheet/coin-rechargeable/VL2020_Datasheet_EN.pdf",
     "referenced_by": [
       "claim:LEG-I-CELL-003"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-1eccd58349fa4a2f",
+    "url": "https://gamegaz.com/20090110651/",
+    "referenced_by": [
+      "DSGB-IMG-094",
+      "DSGB-IMG-095",
+      "DSGB-IMG-096",
+      "claim:21500-043"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -8350,6 +8413,22 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-c64d57ef76bf16c1",
+    "url": "https://github.com/BG6TNB/BG6TNB.github.io/blob/a0b0635fa19b3f7e81adc4a53429495542f2124c/posts/gba-follow-up.md#L31-L41",
+    "referenced_by": [
+      "claim:DE-BG6TNB-CONSOLE-COMPARISON-20230822"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-c2046b0813b77da2",
+    "url": "https://github.com/BG6TNB/BG6TNB.github.io/blob/a0b0635fa19b3f7e81adc4a53429495542f2124c/posts/gba.md#L95-L99",
+    "referenced_by": [
+      "claim:DE-BG6TNB-CONSOLE-COMPARISON-20230822"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-e04ca24a980a1f7f",
     "url": "https://github.com/ChimeraGaming/EZ-Flash_Guide/blob/02446fd/Models/GBA/Kernel_Updates/2005_EZ-Flash_III.md",
     "referenced_by": [
@@ -9621,10 +9700,34 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-a87b11aef02db2fb",
+    "url": "https://github.com/tinaut1986/ezflash2-writer/issues/15",
+    "referenced_by": [
+      "claim:COMM-EZ2WRITER-LINUX-BETA-0710-20270101"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-5991b1fa6367f7cb",
+    "url": "https://github.com/tinaut1986/ezflash2-writer/issues/16",
+    "referenced_by": [
+      "claim:COMM-EZ2WRITER-UNRESOLVED-CASE-16-20270101"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-aee23d6bf05dbd08",
     "url": "https://github.com/tinaut1986/ezflash2-writer/issues/8#issuecomment-7384810956",
     "referenced_by": [
       "claim:COM-IIWRITER-002"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-18756a97bf9493af",
+    "url": "https://github.com/tinaut1986/ezflash2-writer/releases/tag/v0.7.10",
+    "referenced_by": [
+      "claim:COMM-EZ2WRITER-LINUX-BETA-0710-20270101"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -9906,6 +10009,14 @@
       "claim:21100-016",
       "claim:21100-017",
       "model-21100"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-d1eff4848567f1a5",
+    "url": "https://preview.redd.it/ez-flash-omega-de-woes-please-help-games-freezing-crashing-v0-kq380y5li1nh1.jpeg?width=320&crop=smart&auto=webp&s=e9379c9035d763040ad071f27d5b2f0e014f6873",
+    "referenced_by": [
+      "de_richb10169_ezode_annotated_preview"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -11459,6 +11570,38 @@
     "url": "https://www.reddit.com/r/EzFlash/comments/1ytd7xv/comment/19uq66iyqhl50/?context=1&screen_view_count=4",
     "referenced_by": [
       "claim:COM-SAT-007"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-68f72c5a02a43507",
+    "url": "https://www.reddit.com/r/Gameboy/comments/1kdx4gu/",
+    "referenced_by": [
+      "claim:DE-INFINITEAIR-REPLACEMENT-OUTCOME-20250527"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-988eec35ba53b127",
+    "url": "https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/mulj8tk/",
+    "referenced_by": [
+      "claim:DE-INFINITEAIR-REPLACEMENT-OUTCOME-20250527"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-f7405b6f86829bbe",
+    "url": "https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/o90tqbn/",
+    "referenced_by": [
+      "claim:DE-INFINITEAIR-REPLACEMENT-OUTCOME-20250527"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-51ae726e83d9472d",
+    "url": "https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/p7bjs5e/",
+    "referenced_by": [
+      "de_richb10169_ezode_annotated_preview"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

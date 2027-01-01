@@ -1621,6 +1621,18 @@ Generated from the original source ledgers and permission-backed local photo man
 
 **Limits:** All three photographs show the same component face at different angles, not an opposite-side pair or three revisions. Exact camera date, complete board code, memory suffixes, solder-joint condition and same-unit after-repair photographs unestablished. The album date is not a manufacturing date. No component-density, failure-cause or successful-repair proof follows from surface pixels. The linked URL is the inspected served derivative, not an authenticated original upload.
 
+### de_richb10169_ezode_annotated_preview · Original OMEGA Definitive Edition
+
+[Annotated partial logic/component face, served 320-pixel derivative](https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/p7bjs5e/) · [Source preview (320 px derivative)](https://preview.redd.it/ez-flash-omega-de-woes-please-help-games-freezing-crashing-v0-kq380y5li1nh1.jpeg?width=320&crop=smart&auto=webp&s=e9379c9035d763040ad071f27d5b2f0e014f6873) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Shared by richb10169 in the original Reddit comment; individual photographer and copyright holder unestablished. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown; no image-specific reuse grant established
+
+**Verification:** Browser-served annotated 320×282 crop inspected; original uploaded pixels not retrieved. **Access date:** 2027-01-01.
+
+**Limits:** A pre-existing annotated crop/derivative, not a full-resolution original or same-unit opposite-face pair. No complete LX16 suffix, fitted memory density, electrical fault, part-removal qualification or successful repair follows from the visible surface. The image is not serial-bound to the original owner's cartridge or replacement. Exact camera/manufacturing date, photographer and original uploaded byte identity remain unestablished. An observed 1199-labelled link redirected to the comment; no larger original pixels were adopted.
+
 ### DSGB-IMG-001 · EZ-FLASH Junior
 
 [PCB front](https://github.com/daid/ezflashjr/blob/master/hardware/README.md) · [Original image](https://raw.githubusercontent.com/daid/ezflashjr/master/hardware/photos/front.jpg) · Publisher or community-hosted source; see posting account and credit below
@@ -2746,6 +2758,42 @@ Generated from the original source ledgers and permission-backed local photo man
 **Verification:** Unchanged original JPEG pixels actually inspected; no enhancement, crop, rotation or reconstruction; no physical cartridge test.. **Access date:** 2027-01-01.
 
 **Limits:** Parent 21200 family reference only; no typed revision or production-wide BOM mapping. No complete U3 part, fitted memory density/cell specification, measured fault, completed repair or first-sale/camera date follows. Review blemishes and bridge are author observations; damaged/pre-production remains a contributor hypothesis, not an authenticated factory class.
+
+### DSGB-IMG-094 · EZ-FLASH Vi
+
+[White-label Vi front](https://gamegaz.com/20090110651/) · [Original image](http://image.space.rakuten.co.jp/lg01/77/0000782077/14/img12da25d2zik6zj.jpeg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** mamosuke / GameGaz; individual photographer not independently authenticated. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown; no affirmative image-specific reuse grant located in the inspected article. Source links only, no public local asset.
+
+**Verification:** Unchanged publisher-served JPEG pixels actually inspected. No crop, enhancement, rotation or reconstruction; no cartridge test.. **Access date:** 2027-01-01.
+
+**Limits:** Closed-shell exterior only. No readable PCB code, complete memory/cell part, capacity, hardware-ID HELP screen or per-batch BOM. Article publication/date metadata is not a camera, manufacture, exact arrival, shipment or first-sale date. The author describes a card-only purchase without establishing a manufacturer Standard/Express package label. No numerical hardware/revision identity is inferred from white label, shell shade, age or reported compatibility.
+
+### DSGB-IMG-095 · EZ-FLASH Vi
+
+[Paired Vi shell reverse](https://gamegaz.com/20090110651/) · [Original image](http://image.space.rakuten.co.jp/lg01/77/0000782077/15/imgd6592056zik9zj.jpeg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** mamosuke / GameGaz; individual photographer not independently authenticated. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown; no affirmative image-specific reuse grant located in the inspected article. Source links only, no public local asset.
+
+**Verification:** Unchanged publisher-served JPEG pixels actually inspected. No crop, enhancement, rotation or reconstruction; no cartridge test.. **Access date:** 2027-01-01.
+
+**Limits:** Closed-shell exterior only. No readable PCB code, complete memory/cell part, capacity, hardware-ID HELP screen or per-batch BOM. Article publication/date metadata is not a camera, manufacture, exact arrival, shipment or first-sale date. The author describes a card-only purchase without establishing a manufacturer Standard/Express package label. No numerical hardware/revision identity is inferred from white label, shell shade, age or reported compatibility.
+
+### DSGB-IMG-096 · V / V Plus / Vi comparison
+
+[Original V / V Plus / Vi front-label comparison](https://gamegaz.com/20090110651/) · [Original image](http://image.space.rakuten.co.jp/lg01/77/0000782077/12/img78f5d181zik6zj.jpeg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** mamosuke / GameGaz; individual photographer not independently authenticated. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown; no affirmative image-specific reuse grant located in the inspected article. Source links only, no public local asset.
+
+**Verification:** Unchanged publisher-served JPEG pixels actually inspected. No crop, enhancement, rotation or reconstruction; no cartridge test.. **Access date:** 2027-01-01.
+
+**Limits:** Closed-shell exterior only. No readable PCB code, complete memory/cell part, capacity, hardware-ID HELP screen or per-batch BOM. Article publication/date metadata is not a camera, manufacture, exact arrival, shipment or first-sale date. The author describes a card-only purchase without establishing a manufacturer Standard/Express package label. No numerical hardware/revision identity is inferred from white label, shell shade, age or reported compatibility.
 
 ### REDUX-IMG-001 · EZ-FLASH Redux
 

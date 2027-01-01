@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T19:29:35+00:00",
+  "generated_at_utc": "2027-01-01T19:59:59+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -12,8 +12,8 @@
   "current_counts": {
     "entries": 70,
     "cells": 2520,
-    "cells_containing_unresolved_text": 492,
-    "generic_unknown_cells": 143,
+    "cells_containing_unresolved_text": 491,
+    "generic_unknown_cells": 141,
     "accessory_generic_unknown_cells": 0
   },
   "generic_placeholders_replaced": 771,
@@ -35,9 +35,9 @@
   },
   "later_followup_scope": "All 519 generic cells after the initial source pass were assessed individually. Applied documentary context and exact remaining evidence requirements are attached to the matching current fields, with source references and no private cache paths.",
   "later_followup_cells": 519,
-  "current_generic_cells_with_specific_proof_needs": 143,
+  "current_generic_cells_with_specific_proof_needs": 141,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "67329a3dd4e42efcd865a7bfc9f2df5e08def924a169a8777e06abc3555b0d8f",
+  "current_hardware_json_sha256": "1d7b47b76fb1fe30440de5ef34ae93175f97b0bd06c7a88edb15d51961af30a9",
   "entries": [
     {
       "id": "model-20100",
@@ -18269,6 +18269,10 @@
         {
           "url": "https://gbadev.net/forum-archive/thread/13/3303.html",
           "locator": "Message 49356/genetik, displayed July 29, 2005; attributed receipt report in a later read-only Wayback-salvaged forum mirror, not authenticated first sale."
+        },
+        {
+          "url": "http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38",
+          "locator": "Kick Trading, explicit EZ-Flash III (2G) Flash Set [EZ3-2G], captured October 23, 2005. Product Information advertises 256 Mbit standard flash; the loader feature separately advertises 32 Mbit flash. Feature Details / SMS describes save copies within EZ-Disk, with no folder or extension. Retailer advertisement, not fitted NOR identification or completed backup. Its displayed July 18 catalog-addition date is not a verified first sale."
         }
       ],
       "fields": [
@@ -18603,43 +18607,35 @@
         {
           "key": "nor",
           "label": "NOR",
-          "text": "Unknown for this revision; see parent model.",
-          "parent_id": 20300,
+          "text": "Retailer-advertised EZ3-2G configuration: a 256 Mbit (32 MiB) \"standard flash\" region, plus separately advertised 32 Mbit (4 MiB) loader flash. The page does not identify NOR technology, a fitted part or the exact usable layout; the physical NOR specification remains unverified.",
+          "parent_id": null,
           "text_changed": false,
-          "generic_placeholder": true,
+          "generic_placeholder": false,
           "followup_assessment": {
             "assessment": "unresolved_fitted_evidence",
             "proof_group": "fitted_component",
             "proof_needed": "Need a qualified NOR specification or readable fitted part/capacity for this entry. A family-common chip or a different labeled unit is not a complete variant mapping.",
             "source_references": []
           },
-          "changed_in_latest_followup": false,
+          "changed_in_latest_followup": true,
           "latest_followup_assessment": {
-            "status": "unresolved_fitted_evidence",
+            "status": "source_qualified_partial_retailer_context",
             "kind": "fitted_component",
             "proofs": [
               {
-                "url": "https://gbatemp.net/threads/ez-flash-iii-1gbit-review.24569/",
-                "locator": "Opium, March 13, 2005, reviewed 1 Gbit III architecture and GBA operation.",
-                "review_scope": "Existing own-entry source scope considered; it does not supply the missing exact fitted-part fact."
-              },
-              {
-                "url": "https://dsdatabase.org/ezflashiii.html",
-                "locator": "PharaohsVizier, December 25, 2007, reviewed 8 Gbit kit; packaging lists 1/2/4/8 Gbit options.",
-                "review_scope": "Existing own-entry source scope considered; it does not supply the missing exact fitted-part fact."
-              },
-              {
-                "url": "https://wiki.gbatemp.net/wiki/EZ-Flash_III",
-                "locator": "Community revision notes including EZ395 2005.12; not a factory revision register.",
-                "review_scope": "Existing own-entry source scope considered; it does not supply the missing exact fitted-part fact."
+                "url": "http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38",
+                "locator": "Product title/SKU \"EZ-Flash III (2G) Flash Set [EZ3-2G]\"; Product Information paragraph dividing memory into 256Mbit standard flash and EZ-Disk, plus Features loader item naming additional 32Mbit flash.",
+                "review_scope": "Primary retailer advertisement for its own named SKU; Community Reported hardware/workflow context, not manufacturer documentation or a measurement. No fitted NOR part/technology, capacity-qualified primary component measurement or PSRAM/SRAM/FRAM inventory."
               }
             ],
             "source_group": "legacy",
-            "assessment_pass": "Remaining 188 comparison cells, December 31, 2026",
-            "assessment_id": "remaining-188-2026-12-31",
-            "applied": false,
-            "assessment_outcome": "generic_value_retained",
-            "proof_needed": "Need a readable fitted NOR/combined-memory part or exact capacity/PCB manufacturer statement, distinguishing program NOR, loader area and library capacity. An exterior capacity label is not a full component inventory."
+            "assessment_pass": "Continuation heartbeat 5, January 1, 2027",
+            "assessment_id": "continuation-2027-01-01-heartbeat5",
+            "applied": true,
+            "assessment_outcome": "generic_placeholder_replaced_with_partial_retailer_context",
+            "proof_needed": "Need a readable fitted NOR/combined-memory part or exact capacity/PCB manufacturer statement, distinguishing program NOR, loader area and library capacity. An exterior capacity label is not a full component inventory. No fitted NOR part/technology, capacity-qualified primary component measurement or PSRAM/SRAM/FRAM inventory.",
+            "physical_question_resolved": false,
+            "underlying_proof_need_retained": true
           },
           "followup_assessment_history": [
             {
@@ -18692,6 +18688,25 @@
               "applied": false,
               "assessment_outcome": "generic_value_retained",
               "proof_needed": "Need a readable fitted NOR/combined-memory part or exact capacity/PCB manufacturer statement, distinguishing program NOR, loader area and library capacity. An exterior capacity label is not a full component inventory."
+            },
+            {
+              "status": "source_qualified_partial_retailer_context",
+              "kind": "fitted_component",
+              "proofs": [
+                {
+                  "url": "http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38",
+                  "locator": "Product title/SKU \"EZ-Flash III (2G) Flash Set [EZ3-2G]\"; Product Information paragraph dividing memory into 256Mbit standard flash and EZ-Disk, plus Features loader item naming additional 32Mbit flash.",
+                  "review_scope": "Primary retailer advertisement for its own named SKU; Community Reported hardware/workflow context, not manufacturer documentation or a measurement. No fitted NOR part/technology, capacity-qualified primary component measurement or PSRAM/SRAM/FRAM inventory."
+                }
+              ],
+              "source_group": "legacy",
+              "assessment_pass": "Continuation heartbeat 5, January 1, 2027",
+              "assessment_id": "continuation-2027-01-01-heartbeat5",
+              "applied": true,
+              "assessment_outcome": "generic_placeholder_replaced_with_partial_retailer_context",
+              "proof_needed": "Need a readable fitted NOR/combined-memory part or exact capacity/PCB manufacturer statement, distinguishing program NOR, loader area and library capacity. An exterior capacity label is not a full component inventory. No fitted NOR part/technology, capacity-qualified primary component measurement or PSRAM/SRAM/FRAM inventory.",
+              "physical_question_resolved": false,
+              "underlying_proof_need_retained": true
             }
           ]
         },
@@ -19020,43 +19035,35 @@
         {
           "key": "save_location",
           "label": "Save directory",
-          "text": "Unknown for this revision; see parent model.",
-          "parent_id": 20300,
+          "text": "For its EZ3-2G listing, the retailer describes SMS save copies held within on-cart EZ-Disk, selectable before game launch and deletable on GBA. No ordinary-save folder name, numbered-slot/state path or pending-save export order is given. This is advertised workflow context, not a verified same-unit backup.",
+          "parent_id": null,
           "text_changed": false,
-          "generic_placeholder": true,
+          "generic_placeholder": false,
           "followup_assessment": {
             "assessment": "remaining_scoped_proof_need",
             "proof_group": "documentary_workflow_or_identification",
             "proof_needed": "Need capacity/PCB/loader-specific directory/export evidence. Do not project reviewed 1 Gbit Saver or generic manual state paths onto 8 Gbit/2 Gbit/4 Gbit/EZ395.",
             "source_references": []
           },
-          "changed_in_latest_followup": false,
+          "changed_in_latest_followup": true,
           "latest_followup_assessment": {
-            "status": "unresolved_documentary_scope",
+            "status": "source_qualified_partial_retailer_context",
             "kind": "documentary_workflow_or_identification",
             "proofs": [
               {
-                "url": "https://gbatemp.net/threads/ez-flash-iii-1gbit-review.24569/",
-                "locator": "Opium, March 13, 2005, reviewed 1 Gbit III architecture and GBA operation.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
-              },
-              {
-                "url": "https://dsdatabase.org/ezflashiii.html",
-                "locator": "PharaohsVizier, December 25, 2007, reviewed 8 Gbit kit; packaging lists 1/2/4/8 Gbit options.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
-              },
-              {
-                "url": "https://wiki.gbatemp.net/wiki/EZ-Flash_III",
-                "locator": "Community revision notes including EZ395 2005.12; not a factory revision register.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
+                "url": "http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38",
+                "locator": "Same explicit EZ3-2G product title/SKU; Feature Details / SMS (Saver Manage System), save copies within EZ-Disk capacity, selectable before start and deletable on GBA.",
+                "review_scope": "Primary retailer advertisement for its own named SKU; Community Reported hardware/workflow context, not manufacturer documentation or a measurement. No literal directory, extension/wrapper, numbered-slot/state metadata or completed export result. Do not transfer 1G manual paths to 2G silently."
               }
             ],
             "source_group": "legacy",
-            "assessment_pass": "Remaining 188 comparison cells, December 31, 2026",
-            "assessment_id": "remaining-188-2026-12-31",
-            "applied": false,
-            "assessment_outcome": "generic_value_retained",
-            "proof_needed": "Neither the option listing nor a newly qualified 2G owner source establishes the ordinary/state directories. The 1G manual/review cannot silently validate the 2G layout."
+            "assessment_pass": "Continuation heartbeat 5, January 1, 2027",
+            "assessment_id": "continuation-2027-01-01-heartbeat5",
+            "applied": true,
+            "assessment_outcome": "generic_placeholder_replaced_with_partial_retailer_context",
+            "proof_needed": "Neither the option listing nor a newly qualified 2G owner source establishes the ordinary/state directories. The 1G manual/review cannot silently validate the 2G layout. No literal directory, extension/wrapper, numbered-slot/state metadata or completed export result. Do not transfer 1G manual paths to 2G silently.",
+            "physical_question_resolved": false,
+            "underlying_proof_need_retained": true
           },
           "followup_assessment_history": [
             {
@@ -19109,6 +19116,25 @@
               "applied": false,
               "assessment_outcome": "generic_value_retained",
               "proof_needed": "Neither the option listing nor a newly qualified 2G owner source establishes the ordinary/state directories. The 1G manual/review cannot silently validate the 2G layout."
+            },
+            {
+              "status": "source_qualified_partial_retailer_context",
+              "kind": "documentary_workflow_or_identification",
+              "proofs": [
+                {
+                  "url": "http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38",
+                  "locator": "Same explicit EZ3-2G product title/SKU; Feature Details / SMS (Saver Manage System), save copies within EZ-Disk capacity, selectable before start and deletable on GBA.",
+                  "review_scope": "Primary retailer advertisement for its own named SKU; Community Reported hardware/workflow context, not manufacturer documentation or a measurement. No literal directory, extension/wrapper, numbered-slot/state metadata or completed export result. Do not transfer 1G manual paths to 2G silently."
+                }
+              ],
+              "source_group": "legacy",
+              "assessment_pass": "Continuation heartbeat 5, January 1, 2027",
+              "assessment_id": "continuation-2027-01-01-heartbeat5",
+              "applied": true,
+              "assessment_outcome": "generic_placeholder_replaced_with_partial_retailer_context",
+              "proof_needed": "Neither the option listing nor a newly qualified 2G owner source establishes the ordinary/state directories. The 1G manual/review cannot silently validate the 2G layout. No literal directory, extension/wrapper, numbered-slot/state metadata or completed export result. Do not transfer 1G manual paths to 2G silently.",
+              "physical_question_resolved": false,
+              "underlying_proof_need_retained": true
             }
           ]
         },
@@ -24808,7 +24834,7 @@
             "proof_needed": "Need an identified target unit or explicit capacity-to-branch/PCB mapping. Branch, color or chip-count type is not automatically a single storage rating.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_qualified_partial_context",
             "kind": "documentary_workflow_or_identification",
@@ -88924,11 +88950,11 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "One Deluxe color-matched bundle capacity placeholder gains directly advertised onboard 384 Mbit NOR / 256 Mbit PSRAM context. The removable-card maximum, usable allocation, per-color BOM and fitted-memory questions remain unestablished. All 2,519 other comparison texts, earlier per-cell assessments and frozen proof/source histories are preserved. New 3in1 source photographs are not assigned to C10/C5/C13 or used to infer fitted capacity. The unresolved-wording count comes from the actual Node rendering audit and is a keyword inventory, not an independent fact count.",
-  "latest_followup_cells": 1,
-  "latest_followup_changed_display_cells": 1,
+  "latest_followup_scope": "Two named EZ3-2G retailer contexts replace generic NOR and save-location placeholders. The advertised standard-flash and separate loader areas do not identify NOR technology, fitted parts or a measured usable layout. Advertised SMS copies within EZ-Disk do not establish the ordinary/numbered/state paths or export order. All 2,518 other comparison texts, earlier per-cell assessments and frozen proof/source histories are preserved. No physical question is resolved. New owner/retailer/source-photo evidence stays attributed and sample-specific. The unresolved-wording count comes from the actual Node rendering audit and is a keyword inventory, not an independent fact count.",
+  "latest_followup_cells": 2,
+  "latest_followup_changed_display_cells": 2,
   "latest_followup_other_display_changes": 0,
-  "latest_followup_retained_generic_cells": 143,
+  "latest_followup_retained_generic_cells": 141,
   "latest_followup_count_meaning": "Changed display cells can contain partial documentary context with remaining proof needs; they are not independently resolved physical facts.",
   "followup_stage_history": [
     {
@@ -89007,7 +89033,17 @@
       "other_display_changes": 0,
       "fully_resolved_physical_questions": 0,
       "scope": "One Deluxe color-matched bundle capacity placeholder gains directly advertised onboard 384 Mbit NOR / 256 Mbit PSRAM context. The removable-card maximum, usable allocation, per-color BOM and fitted-memory questions remain unestablished. All 2,519 other comparison texts, earlier per-cell assessments and frozen proof/source histories are preserved. New 3in1 source photographs are not assigned to C10/C5/C13 or used to infer fitted capacity. The unresolved-wording count comes from the actual Node rendering audit and is a keyword inventory, not an independent fact count."
+    },
+    {
+      "stage_id": "continuation-2027-01-01-heartbeat5",
+      "baseline_generic_cells": 143,
+      "newly_assessed_generic_cells": 2,
+      "changed_display_cells": 2,
+      "retained_generic_cells": 141,
+      "other_display_changes": 0,
+      "fully_resolved_physical_questions": 0,
+      "scope": "Two named EZ3-2G retailer contexts replace generic NOR and save-location placeholders. The advertised standard-flash and separate loader areas do not identify NOR technology, fitted parts or a measured usable layout. Advertised SMS copies within EZ-Disk do not establish the ordinary/numbered/state paths or export order. All 2,518 other comparison texts, earlier per-cell assessments and frozen proof/source histories are preserved. No physical question is resolved. New owner/retailer/source-photo evidence stays attributed and sample-specific. The unresolved-wording count comes from the actual Node rendering audit and is a keyword inventory, not an independent fact count."
     }
   ],
-  "latest_followup_baseline_generic_cells": 144
+  "latest_followup_baseline_generic_cells": 143
 }

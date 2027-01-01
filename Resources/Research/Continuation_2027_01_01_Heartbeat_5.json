@@ -1,0 +1,370 @@
+{
+  "generated_at_utc": "2027-01-01T20:03:35+00:00",
+  "status": "passed",
+  "research_status": "Active; fitted-component, firmware, capacity, save-format and maintenance proof needs remain. Writer3 photographs deferred.",
+  "scope": "Two source-qualified partial III 2G contexts, later II Writer beta/platform reports, two separately attributed original-DE troubleshooting outcomes and four source-image references. Not a full reassessment or physical qualification of all remaining questions.",
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "baseline_generic_cells": 143,
+    "generic_display_cells_replaced_with_partial_context": 2,
+    "independent_physical_questions_resolved": 0,
+    "qualified_display_changes": 2,
+    "all_current_generic_cells_keep_individual_proof_needs": true,
+    "count_meaning": "Two of 2,520 comparison texts change. Unresolved-wording counts are keyword matches, not independent missing facts. The III 2G NOR technology/fitted part and exact save-directory/format/export questions remain attached to the partially improved entries."
+  },
+  "evidence": {
+    "claim_counts": {
+      "legacy": 332,
+      "modern": 198,
+      "ds_gb": 202,
+      "community_and_visuals": 82,
+      "torii": 19
+    },
+    "total_claims": 833,
+    "new_claims": 7,
+    "source_image_counts": {
+      "legacy_images": 83,
+      "modern_images": 51,
+      "ds_gb_images": 96,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "total_source_image_records": 249,
+    "consolidated_image_records": 289,
+    "new_source_photo_references": 4,
+    "new_public_image_assets": 0,
+    "local_permission_recorded_originals": 40,
+    "photo_scope": "Three unchanged original 640x480 Vi/V/Plus exterior JPEGs independently inspected, plus one browser-served 320x282 annotated EZODE crop. These are exterior/sample context, not complete PCB inventories, numerical Vi hardware IDs, original DE LX16 qualification or fitted density. Unknown rights keep all four as credited source links.",
+    "package_observations": {
+      "legacy_packages": 32,
+      "modern_packages": 30,
+      "ds_gb_packages": 38
+    },
+    "total_package_observations": 100,
+    "new_package_observations": 0
+  },
+  "source_changes": [
+    {
+      "topic": "Capacity-specific III 2G advertisement",
+      "source": "http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38",
+      "author": "Kick Trading",
+      "result": "Actual named EZ3-2G SKU advertises 256 Mbit standard flash, separate 32 Mbit loader and SMS copies within EZ-Disk. Original category distinguishes its 1G and 2G product IDs. Actual source entity matches capture digest.",
+      "remaining": "Retailer advertising, not manufacturer/physical proof. No NOR part/technology, usable memory sum, PSRAM/SRAM/FRAM inventory, exact save folder/raw format or successful same-unit export. Catalog-added date is not first sale."
+    },
+    {
+      "topic": "II Writer separate beta and platform outcomes",
+      "source": "https://github.com/tinaut1986/ezflash2-writer/issues/15",
+      "author": "tinaut1986 and doragasu",
+      "result": "Exact author-linked 0.7.10 is a December 31, 2026 prerelease. Developer reports a read-only Kubuntu hardware test; independent Arch Linux owner still reports failed reads on January 1. Stable 0.7.9 remains separate.",
+      "remaining": "No general Linux read/write/save qualification, exact failed component or durable repair. Release-asset digests/sizes are metadata only, not acquired or executed payloads."
+    },
+    {
+      "topic": "II Writer unresolved author-relayed failure",
+      "source": "https://github.com/tinaut1986/ezflash2-writer/issues/16",
+      "author": "tinaut1986 relaying Clementis",
+      "result": "Original January 1 issue says a cartridge stopped being detected and stopped working in a GBA; developer awaits logs and has not ruled out the application.",
+      "remaining": "No original Discord exchange accessed, confirmed performed write, exact board/capacity, established cause, diagnosis or completed recovery."
+    },
+    {
+      "topic": "Original-DE alternate-console account",
+      "source": "https://bg6tnb.github.io/gba-follow-up.html",
+      "author": "BG6TNB",
+      "result": "Author-dated August 22, 2023 follow-up reports failures after software/card changes and dealer cartridge replacement, then operation on another refurbished GBA. Pinned author manuscripts independently reproduce their Git blob identities; earlier article explicitly identifies original DE.",
+      "remaining": "No serial-bound matrix, exact versions, Rev.A/B or failed component. Alternate-console account is not a cartridge repair or universal console diagnosis."
+    },
+    {
+      "topic": "Original-DE replacement and source-preview context",
+      "source": "https://www.reddit.com/r/Gameboy/comments/1kdx4gu/",
+      "author": "InfiniteAir; separate annotated image shared by richb10169",
+      "result": "Original post and all 17 loaded comments read. Same owner reports replacement operation May 27, 2025 and reconfirms March 6, 2026. A different contributor shares an annotated EZODE crop.",
+      "remaining": "Owner-reported Rev.B is not a paired readable LX16 inventory. No complete component, removal instruction, universal repair, original uploaded image bytes or uninterrupted durability test inferred."
+    },
+    {
+      "topic": "Vi original-owner review and exterior references",
+      "source": "https://gamegaz.com/20090110651/",
+      "author": "mamosuke / GameGaz",
+      "result": "Current article metadata and actual August 22, 2019 capture retain a January 10, 2009 review label. Three inspected original photographs show front/back Vi and V/V Plus/Vi exteriors.",
+      "remaining": "2009 is an attributed publication label, not a 2009 archive capture or stronger first-sale bound. No H705/H805/1111, full PCB/component or battery qualification."
+    }
+  ],
+  "additional_avenues": [
+    "Actual III 2G Download Drivers and Manual link led to a retailer downloads index. It lists familiar software files but no separate III manual; no historical binary was acquired or run. Generic 2G–16G/compression/1M-save marketing is not adopted as physical memory or USB mass-storage proof.",
+    "A fresh 2019 EOL 512 Mb II owner post exposes two exact Drive photo links. Connected metadata returned 404; normal browser shows missing-file pages; two exact original-URL CDX lookups returned empty lists. No pixels, original file metadata or component reading recovered. These failures are not an absence proof.",
+    "FlashCartDB remained indexed-only after reader failure, one ordinary 403 and normal browser verification page. No challenge bypass or guessed detail/image URL.",
+    "Earlier claims, proof histories, log byte prefixes, dated reports, original photos, PDF and approved CSS/JS/ASCII controls preserved. No historical program, driver, updater, protected game/music file, device write or third-party contact."
+  ],
+  "validation": {
+    "guide": {
+      "status": "passed",
+      "errors": []
+    },
+    "hardware": {
+      "status": "passed",
+      "errors": []
+    },
+    "claim_schema_passed": true,
+    "preservation": {
+      "checked_at_utc": "2027-01-01T20:00:00+00:00",
+      "status": "passed",
+      "checks": {
+        "frozen_baseline": {
+          "baseline_head": "0caf6ef74b7c560a08b1b4f025140a33a6a90748",
+          "frozen_file_hashes_verified": 48
+        },
+        "old_claims_packages": {
+          "old_claim_objects_preserved": 826,
+          "total_claims": 833,
+          "family_counts": {
+            "legacy": {
+              "before": 330,
+              "after": 332,
+              "appended_ids": [
+                "LEG-III-2G-KICKTRADING-ADVERTISED-MEMORY-20051023",
+                "LEG-III-2G-KICKTRADING-SMS-20051023"
+              ]
+            },
+            "modern": {
+              "before": 196,
+              "after": 198,
+              "appended_ids": [
+                "DE-BG6TNB-CONSOLE-COMPARISON-20230822",
+                "DE-INFINITEAIR-REPLACEMENT-OUTCOME-20250527"
+              ]
+            },
+            "ds_gb": {
+              "before": 201,
+              "after": 202,
+              "appended_ids": [
+                "21500-043"
+              ]
+            },
+            "community_and_visuals": {
+              "before": 80,
+              "after": 82,
+              "appended_ids": [
+                "COMM-EZ2WRITER-LINUX-BETA-0710-20270101",
+                "COMM-EZ2WRITER-UNRESOLVED-CASE-16-20270101"
+              ]
+            },
+            "torii": {
+              "before": 19,
+              "after": 19,
+              "appended_ids": []
+            }
+          },
+          "unchanged_other_ledgers": [
+            "community_images.json",
+            "dssmm_packages.json",
+            "ds_gb_datasheets.json",
+            "ds_gb_packages.json",
+            "junior_community_packages.json",
+            "legacy_images.json",
+            "legacy_packages.json",
+            "modern_packages.json",
+            "official_download_listings.json",
+            "redux_image_candidates.json"
+          ],
+          "package_observations": {
+            "legacy": 32,
+            "modern": 30,
+            "ds_gb": 38
+          },
+          "total_package_observations": 100,
+          "count_limit": "Acquisition observations are not unique versions or byte identities."
+        },
+        "images_associations": {
+          "source_image_counts": {
+            "legacy_images": 83,
+            "modern_images": 51,
+            "ds_gb_images": 96,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          },
+          "source_image_total": 249,
+          "consolidated_registry_total": 289,
+          "appended_source_ids": [
+            "de_richb10169_ezode_annotated_preview",
+            "DSGB-IMG-094",
+            "DSGB-IMG-095",
+            "DSGB-IMG-096"
+          ],
+          "old_image_objects_and_association_prefix_preserved": true,
+          "new_association_scope": "Three observed GameGaz Vi/V-family views and one original-DE served crop; no new local asset or complete fitted-part qualification."
+        },
+        "assets_pdf": {
+          "unchanged_raster_assets": 120,
+          "new_raster_assets": 0,
+          "permission_photo_records_unchanged": 40,
+          "old_permission_manifest_objects_and_LF_content_preserved": true,
+          "unchanged_asset_script_style_ascii_files": 28,
+          "photo_reference_pdf_unchanged": true
+        },
+        "logs_historical_reports": {
+          "old_log_byte_prefixes": {
+            "Resources/Research/Legacy_Research_Log.md": {
+              "old_bytes_preserved": 195183,
+              "appended_bytes": 3209
+            },
+            "Resources/Research/DS_GB_Research_Log.md": {
+              "old_bytes_preserved": 142827,
+              "appended_bytes": 3479
+            },
+            "Resources/Research/Modern_Research_Log.md": {
+              "old_bytes_preserved": 166189,
+              "appended_bytes": 3043
+            },
+            "Resources/Research/Community_and_Visual_Research_Log.md": {
+              "old_bytes_preserved": 141867,
+              "appended_bytes": 2803
+            }
+          },
+          "historical_report_bytes_unchanged": [
+            "Resources/Research/Accessory_Unknowns_Validation.json",
+            "Resources/Research/Continuation_2027_01_01.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_1.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_2.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_3.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_4.json",
+            "Resources/Research/Followup_Validation.json",
+            "Resources/Research/Further_Gap_Validation.json",
+            "Resources/Research/Remaining_188_Validation.json",
+            "Resources/Research/Remaining_281_Validation.json",
+            "Resources/Research/Writer_Reference_Validation.json",
+            "Resources/Research/evidence_validation.json",
+            "Resources/Research/validation.json"
+          ],
+          "report_baseline": "0caf6ef74b7c560a08b1b4f025140a33a6a90748"
+        },
+        "comparison_proof_history": {
+          "frozen_proof_queue_preserved": 1202,
+          "prior_stages_and_per_cell_history_preserved": true,
+          "comparison_cells": 2520,
+          "unchanged_display_cells": 2518,
+          "source_qualified_partial_retailer_contexts": [
+            {
+              "id": "revision-ez-flash-iii-2-gbit",
+              "field": "nor"
+            },
+            {
+              "id": "revision-ez-flash-iii-2-gbit",
+              "field": "save_location"
+            }
+          ],
+          "generic_cells_before": 143,
+          "generic_cells_after": 141,
+          "unresolved_wording_cells": 491,
+          "actual_node_audit_checked": true,
+          "underlying_nor_technology_and_save_path_proof_needs_preserved": true,
+          "physical_questions_resolved": 0
+        }
+      },
+      "errors": [],
+      "scope": "Read-only source preservation; git tree/show reads only. No network, generator, source build, historical execution or hardware operation. Only private preservation.json is written."
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T20:03:35.427713+00:00",
+      "scope": "Selected actual fresh production-preview passages; not every page or device.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "page": "Hardware/Revisions/ez-flash-iii-2-gbit/",
+        "theme": "dark",
+        "observed": "New NOR and save-location paragraphs are readable in the existing text column, with advertised-memory/technology/save-path limits visible and clear spacing."
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "theme": "light",
+        "pages": [
+          "Hardware/Revisions/ez-flash-iii-2-gbit/",
+          "Resources/Community/EZFlash_II_Writer/",
+          "Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition/#section-20743",
+          "Hardware/Galleries/ez-flash-omega-de/"
+        ],
+        "observed": "III paragraphs wrap without horizontal overflow. II Writer compatibility becomes labelled stacked rows; the Linux beta/Kubuntu/Arch limits remain readable. Both separate DE outcome paragraphs and their source links are legible. The new gallery entry visibly labels a320px derivative, not original uploaded pixels, and keeps source/credit/reuse/sample limits."
+      },
+      "theme_control": "Actual Dark mode button toggled dark to light and persisted across navigation. Original dark preference restored.",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true
+    },
+    "fresh_production_build": {
+      "checked_at_utc": "2027-01-01T20:01:24.401952+00:00",
+      "status": "passed",
+      "source_files": 412,
+      "source_bytes": 98541415,
+      "python": ".guide-tools\\remaining-188\\clean-env\\Scripts\\python.exe",
+      "scope": "Fresh public-source copy, isolated Python3.12/MkDocs1.6.1 environment without Pillow or private dependency overlay; same maintained checks and boundary as Pages workflow. This Windows run is distinct from the later actual Ubuntu Actions run.",
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0,
+          "log": "clean-build_image_catalog.log"
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0,
+          "log": "clean-build_reference.log"
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0,
+          "log": "clean-build_firmware_packages.log"
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0,
+          "log": "clean-add_banners.log"
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0,
+          "log": "clean-build_plain_text.log"
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0,
+          "log": "clean-validate_guide.log"
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0,
+          "log": "clean-validate_hardware_catalog.log"
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0,
+          "log": "clean-workflow-evidence-and-hardware-pages.log"
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0,
+          "log": "clean-workflow-hardware-page-bodies.log"
+        },
+        {
+          "label": "site",
+          "exit_code": 0,
+          "log": "clean-site.log"
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0,
+          "log": "clean-publication-boundary.log"
+        }
+      ]
+    }
+  },
+  "current_field_inventory": "Unknown_Field_Audit.json",
+  "hardware_json_sha256": "1d7b47b76fb1fe30440de5ef34ae93175f97b0bd06c7a88edb15d51961af30a9"
+}

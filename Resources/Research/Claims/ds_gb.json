@@ -2712,5 +2712,17 @@
     "source_access": "accessed",
     "checked_on": "2027-01-01",
     "limitations": "Static original-source/pixel verification, not a physical test or universal fault. No new typed revision, C10/C5/C13 mapping, fitted memory/cell density, complete BOM, completed repair, authenticated prototype, manufacture/first-sale or camera date inferred. The reviewer reports some functional tests and saving problems; neither those tests nor a later unpaired battery diagnosis resolves this sample’s component inventory."
+  },
+  {
+    "claim_id": "21500-043",
+    "model": "EZ-FLASH Vi",
+    "category": "Dated owner review and exterior identification",
+    "statement": "mamosuke’s original GameGaz review carries a January 10, 2009 publication label and reports that a purchased card-only Vi had arrived. Its current original article metadata gives 2009-01-10T09:51:32+09:00, and an actual August 22, 2019 capture retains the equivalent date. Original photographs visibly compare V, V Plus and white-label Vi. The owner reports DSi and Colors! operation, without a numerical hardware ID or bare-board identification.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://gamegaz.com/20090110651/",
+    "source_locator": "Opening owner statement; physical image captions カード表, カード裏 and EZ5三兄弟; limited DSi/Colors! observations; current original AMP JSON-LD/time and actual canonical-page capture 20190822000847.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "limitations": "The owner’s account and historical date label are attributed, not an independent hardware test or an authenticated exact arrival/sale day. The earliest returned exact canonical-URL CDX capture is 2019, not 2009. This adds a separately dated review label while preserving the earlier December 31, 2008 manufacturer listing and unknown announcement/first-sale days. No H705/H805/1111 mapping, package equivalence, complete part/BOM, fitted memory/cell capacity or broad current-host qualification follows."
   }
 ]
