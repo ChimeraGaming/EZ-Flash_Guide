@@ -160,6 +160,7 @@ All canonical guide pages remain available alongside the visual tools. Generated
 - [[1520] SimpleLight and SimpleDE](Community/Simple.md)
 - [[1536] Community tools and legacy projects](Community/Tools_and_Legacy.md)
 - [[16900] Torii for the original Omega Definitive Edition](Community/Torii.md)
+- [[17200] ZaindORp's enhanced original-DE kernel](Community/ZaindORp.md)
 - [[1590] Game Boy and Nintendo DS visual references](Images/GB_DS.md)
 - [[1560] Legacy GBA visual references](Images/Legacy.md)
 - [[1570] Modern GBA visual references](Images/Modern.md)

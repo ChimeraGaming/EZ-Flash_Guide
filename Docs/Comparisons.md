@@ -423,7 +423,7 @@ These rows are not a power-efficiency ranking. Whole-system current, a cartridge
 | [EZ-FLASH Junior](../Models/GB/2019_EZ-Flash_Junior.md) ([Evidence](../Models/GB/2019_EZ-Flash_Junior.md#21017)) | Public K1.07e English and K1.07c Chinese binaries inspected December 30, 2026; different kernel bytes/sizes, separate official K1.06e/c source |
 | [EZ-FLASH OMEGA Definitive Edition](../Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition.md) ([Evidence](../Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition.md#20717)) | 1.06 current; three distinct K1.03 updater archives labelled FW4/FW5/FW6 plus original 1.04/1.05 publisher archives inspected |
 | [EZ-FLASH Parallel](../Models/All_DS/2023_EZ-Flash_Parallel.md) ([Evidence](../Models/All_DS/2023_EZ-Flash_Parallel.md#21117)) | 1.06 live official ZIP inspected; byte-identical to archived May 2024 copy |
-| [EZ-FLASH Air](../Models/GBA/2025_EZ-Flash_Air.md) ([Evidence](../Models/GBA/2025_EZ-Flash_Air.md#20817)) | 1.06 current; historical 1.01, community 1.02, 1.04 and 1.05 archives inspected with distinct kernel hashes; 1.02 kernel matches the original maker checksum |
+| [EZ-FLASH Air](../Models/GBA/2025_EZ-Flash_Air.md) ([Evidence](../Models/GBA/2025_EZ-Flash_Air.md#20817)) | 1.06 current; historical 1.01, 1.02, 1.04 and 1.05 archives inspected with distinct kernel hashes; actual publisher 1.02 ZIP equals the previously acquired community container |
 | [EZ-FLASH OMEGA Definitive Edition B](../Models/GBA/2026_EZ-Flash_Omega_Definitive_Edition_B.md) ([Evidence](../Models/GBA/2026_EZ-Flash_Omega_Definitive_Edition_B.md#20917)) | 1.02 current; actual historical K1.00/K1.01 payloads inspected; official source-content commit dated 2026-11-10 |
 
 <a id="0316"></a>

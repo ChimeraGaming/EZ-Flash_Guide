@@ -2565,5 +2565,25 @@
     "checked_on": "2027-01-01",
     "access_method": "Original primary Products page read in an ordinary browser on January 1, 2027. A separate independent text-reader attempt was inaccessible and one ordinary exact HTTPS GET returned 403; those failures are retained separately and are not represented as successful independent retrieval.",
     "limitations": "The label does not establish an exact final production day, software-support end date, remaining manufacturer or retailer stock, or the status of every shell/revision/batch. It does not identify a physical board or change the original-DE, Air or BLUE records. No access barrier bypass, software execution or hardware test was performed."
+  },
+  {
+    "claim_id": "AIR-102-PUBLISHER-CONTAINER-20270101",
+    "model": "EZ-FLASH Air",
+    "category": "Historical Package Identity",
+    "statement": "The actual manufacturer-linked Chinese Air folder supplied air20250802.zip on January 1, 2027: 559272 bytes, SHA256 0f35b39878952638103b450a5ba0a3bccd48e879b36ae4c341a34ea9606c6ce1. Its complete received bytes equal the earlier sam2895 community ZIP, not only its kernel member.",
+    "evidence_class": "Independently Verified",
+    "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d",
+    "source_locator": "Air folder file row air20250802.zip / 546.16 KB / 2025-08-02; ordinary Browser download, completed transfer and Save manually control. All three ZIP members and full container compared with the retained community original.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Original browser download with automatic human verification only; exact files read and hashed locally without execution. The bilingual texts and existing manufacturer member SHA1 are separately recorded.",
+    "limitations": "Static artifact identity, not a physical update test, immutable original-release provenance, exact first-publication date, 1.02 firmware pairing or a safe transition/recovery qualification. No updater/source build/device operation performed.",
+    "supporting_sources": [
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-air-save-problem.675309/post-10840690",
+        "locator": "sam2895 post 20, original community acquisition already retained in the earlier ledger.",
+        "access": "accessed"
+      }
+    ]
   }
 ]

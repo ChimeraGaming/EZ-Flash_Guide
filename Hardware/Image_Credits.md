@@ -933,6 +933,30 @@ Generated from the original source ledgers and permission-backed local photo man
 
 **Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
 
+### LEG-IMG-III-OWNER-20260320-A · EZ-Flash III
+
+[Two opened 1Gb-labelled III examples, battery sides](https://gbatemp.net/threads/ez-flash-iii-3-help.680511/) · [Original image](https://gbatemp.net/attachments/1774035318156-png.563398/) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** GBAtemp posting account perkydwarff; individual photographer not separately authenticated.. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** No affirmative image-specific reuse grant found. Credited original-source links only; no public local asset.
+
+**Verification:** Unchanged original independently viewed by two researchers; no reconstruction or enhancement.. **Access date:** 2027-01-01.
+
+**Limits:** The second image is not an opposite PCB side. Owner-reported 2005 origin and rechargeable-cell behavior are not verified manufacture/purchase dates or measured circuit tests. Full cell type/chemistry, memory identifiers/density and a successful repair are unestablished; suggested repairs are not completed outcomes.
+
+### LEG-IMG-III-OWNER-20260320-B · EZ-Flash III
+
+[Close-up of one 1Gb-context battery-side PCB](https://gbatemp.net/threads/ez-flash-iii-3-help.680511/) · [Original image](https://gbatemp.net/attachments/1774035332497-png.563399/) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** GBAtemp posting account perkydwarff; individual photographer not separately authenticated.. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** No affirmative image-specific reuse grant found. Credited original-source links only; no public local asset.
+
+**Verification:** Unchanged original independently viewed by two researchers; no reconstruction or enhancement.. **Access date:** 2027-01-01.
+
+**Limits:** The second image is not an opposite PCB side. Owner-reported 2005 origin and rechargeable-cell behavior are not verified manufacture/purchase dates or measured circuit tests. Full cell type/chemistry, memory identifiers/density and a successful repair are unestablished; suggested repairs are not completed outcomes.
+
 ### image_air_1 · Air
 
 [Packaging and cartridge](http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/) · [Original image](https://www.ezflash.cn/wp-content/uploads/2025/07/air01.jpg) · Manufacturer-hosted source

@@ -3,7 +3,7 @@
 
 [Return to Index](../README.md#0000) | [Previous Section: firmware directory](Firmware.md) | [Next Section: storage](Directory_Structure.md) | [Related Guides: models](../Models/README.md)
 
-This index makes 99 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
+This index makes 100 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
 
 Observation IDs provide stable navigation locators; file comparisons use the separate full Archive SHA-256 recorded below.
 
@@ -1356,6 +1356,28 @@ The detailed ledger retains all 19 recorded member names and any per-member fing
 **Limit:** The source posts display May 15, 2018; member DOS time May 15, 2018 10:26:30 has no timezone; capture is September 6, 2018. These are distinct and do not authenticate untouched original-release bytes.
 
 **Limit:** Received raw-body SHA1 differs from the observed CDX digest; no causal explanation, untouched indexed/first-release identity or long-run efficacy inferred. No modern recommendation, universal source/revision transition matrix or interrupted-write/dead-card recovery qualification.
+
+### `air20250802.zip` (observation d4fecb2384ff)
+
+**Recorded target:** EZ-FLASH Air
+
+**Recorded version labels:** kernel 1.02; firmware Not separately identified in the bundled technical texts or literal kernel label.
+
+[Original address](https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d) | [Source page](https://cn.ezflash.cn/)
+
+**Recorded archive size:** 559,272 bytes.
+
+**Archive SHA-256:** `0f35b39878952638103b450a5ba0a3bccd48e879b36ae4c341a34ea9606c6ce1`
+
+**Record checked:** 2027-01-01.
+
+**File highlights:** `ezairkernel.bin`; `changelog.txt`; `更新履历.txt`.
+
+**Inspection:** Unchanged complete publisher ZIP and all three members hashed, CRC-checked and byte-compared with the previously acquired sam2895 community container. Both bundled technical texts read. No execution, source build or hardware test.
+
+**Limit:** Current file listing observed January 1, 2027. Displayed folder/file dates and ZIP timestamps have no authenticated publication timezone and do not prove immutable first-release bytes or the first upload day.
+
+**Limit:** Whole current publisher/community ZIP identity is established for these two received artifacts. Low-level firmware pairing for 1.02, exact installed-source minimum, revision transitions and safe downgrade/recovery remain unqualified by the bundled texts. Earlier community-only access observations remain preserved as dated history.
 
 <a id="0533"></a>
 ## [0533] Game Boy and DS packages

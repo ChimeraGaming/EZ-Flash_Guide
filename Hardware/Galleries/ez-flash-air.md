@@ -253,6 +253,6 @@ Clear-shell Air and blue AIR box beside green, blue and red full-height replacem
 <a id="45072"></a>
 ## [45072] Missing views and revision limits
 
-Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairing and whole original publisher 1.02 ZIP identity remain unestablished
+Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairings remain unestablished; current publisher/community 1.02 ZIP equality is established, without immutable first-release provenance
 
 [Revision discussion](../../Models/GBA/2025_EZ-Flash_Air.md#20804) | [PCB identification](../../Models/GBA/2025_EZ-Flash_Air.md#20806)

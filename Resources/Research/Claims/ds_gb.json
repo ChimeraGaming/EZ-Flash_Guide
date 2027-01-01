@@ -2687,5 +2687,18 @@
     "checked_on": "2027-01-01",
     "access_method": "Original issue and all eleven current comments read through connected GitHub tools; only the attributed version/card/outcome passages used. No attached test kernel downloaded or run.",
     "limitations": "Original setup names kernel 1.06 mod 1.3 and FW6 mod 1.2, with GBA SP and DMG; it does not identify the fitted Junior RAM suffix or PCB. Timing is the user's estimate. The successful attachment is a test build, not independently byte-matched to published mod 1.4. No physical diagnosis, full save persistence, arbitrary card/cluster compatibility, official K1.07/FW7 qualification or safe updater path is inferred."
+  },
+  {
+    "model": "EZ-FLASH 3in1 Expansion Pack",
+    "category": "Reported software identification limits",
+    "statement": "Original December 2010 diagnostic reports identify C10 and C11 boards while reporting the same 227e and 2218 values in the legacy test's 256M sections. A quoted C13 example instead reports 2202 in the revision section. These are attributed software-output examples, not unique PCB identifiers or independently established fitted memory parts or densities.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://projectpokemon.org/home/forums/topic/11330-a-tool-to-backup-hgss-saves/page/2/",
+    "source_locator": "Pokedoc, December 20, 2010, reply quoting C13/C11 results; kuronot, December 29, 2010, explicitly identifies EZ5C10 and reports the 256M test values. The author's own C11-working statement is separate from the quoted results.",
+    "source_access": "accessed",
+    "access_method": "Original page2 text actually read through the web tool. A subsequent attempt to expose the per-post permalink returned a tool-internal500; the working original page URL and author/date locators are retained instead of inventing comment IDs.",
+    "limitations": "Board codes are reported by contributors, not independently paired PCB photographs. No hardware test implementation, test binary, save attachment, manufacturer-ID table or fitted memory datasheet was inspected. The 256M label is the test's label, not a measured capacity or a chip-density proof. The finding does not map all C10/C11/C13 hardware or establish repair, update or loader compatibility.",
+    "claim_id": "3IN1-REPORTED-SOFTWARE-ID-AMBIGUITY-20270101",
+    "checked_on": "2027-01-01"
   }
 ]

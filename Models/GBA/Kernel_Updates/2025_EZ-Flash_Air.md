@@ -109,7 +109,7 @@ The community ZIP is **559,272 bytes**, SHA256 `0f35b39878952638103b450a5ba0a3bc
 
 Both texts give the ordinary kernel procedure: place `ezairkernel.bin` at the card root, hold R at power-on, follow the A prompt and verify the last-page kernel version. They do not separately identify the low-level firmware or an installed-source minimum.
 
-The kernel checksum match does not prove complete original publisher-ZIP identity or qualify a downgrade. Earlier access failures remain in the dated [access audit](../../../Resources/Research/Modern_Research_Log.md#16450), followed by the [successful community acquisition](../../../Resources/Research/Modern_Research_Log.md#16458). No updater was executed or physically tested.
+On **January 1, 2027**, the actual [manufacturer-linked Air folder](https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d) supplied the complete `air20250802.zip`. It is **identical in complete bytes to the earlier community container**, including all three members. This resolves the current whole-container comparison; immutable first-release provenance, the separate firmware pairing and safe downgrade bounds remain unestablished. See the [publisher acquisition](../../../Resources/Research/Modern_Research_Log.md#16467). Earlier access failures remain in the dated [access audit](../../../Resources/Research/Modern_Research_Log.md#16450), followed by the [successful community acquisition](../../../Resources/Research/Modern_Research_Log.md#16458). No updater was executed or physically tested.
 
 <a id="50810"></a>
 ### [50810] Kernel 1.01
@@ -205,23 +205,23 @@ Keep the revoked release in the chronology. It is not an installation or downgra
 - [Official EZ-Flash Air User Manual](https://www.ezflash.cn/air.pdf)
 
 
-Last verified: 2026-12-30 historical-package follow-up; documentation and static bytes only, no physical update testing. Recovery: Normal R updater; complete Air loader-image recovery and downgrade matrix Unknown. Archived versions: actual 1.01, 1.04/FW3, 1.05/FW4 and current 1.06/FW5 ZIPs inspected; 1.01 firmware pairing remains unestablished. A community 1.02 ZIP was also inspected and its kernel matches the original maker checksum; whole original publisher-container identity and 1.02 firmware pairing remain unestablished. Cumulative changelogs also identify revoked 1.03/FW2. Exact historical publication dates and accepted source-version bounds remain unestablished.
+Last verified: 2027-01-01 focused publisher 1.02 comparison; earlier source checks retain their own dates; documentation and static bytes only, no physical update testing. Recovery: Normal R updater; complete Air loader-image recovery and downgrade matrix Unknown. Archived versions: actual 1.01, 1.04/FW3, 1.05/FW4 and current 1.06/FW5 ZIPs inspected; 1.01 firmware pairing remains unestablished. The received publisher 1.02 ZIP equals the earlier community container in complete bytes, and its kernel matches the original maker checksum; the 1.02 firmware pairing remains unestablished. Cumulative changelogs also identify revoked 1.03/FW2. Exact historical publication dates and accepted source-version bounds remain unestablished.
 
 
 <a id="50890"></a>
 ## [50890] Package and source audit
 
-Five release archives were inspected without execution, including the community-supplied 1.02 copy. The intermediate archive was acquired separately from the manufacturer-linked Chinese folder and the actual retailer href. These are six acquisition observations of five complete archive identities; for the community 1.02 copy, the kernel member matches the manufacturer checksum while whole publisher-ZIP identity remains unestablished:
+Five complete release-archive identities were inspected without execution. Both the intermediate 1.05 archive and historical 1.02 archive were acquired from two separate sources. These are **seven acquisition observations of five complete archive identities**; the received publisher 1.02 ZIP and earlier community copy are identical in complete bytes:
 
 | Package | Updater | Bytes | SHA-1 |
 | --- | --- | --- | --- |
 | Early `air20250729.zip`, 1.01; firmware pairing unestablished | `ezairkernel.bin` | 2,123,424 | `a88b42c35534432f522368c69daf49318429d4d2` |
-| Community `air20250802.zip`, 1.02; firmware pairing unestablished | `ezairkernel.bin` | 2,123,424 | `04ee0f2085fe7ee45d093f5901492f446edad9e0` |
+| Publisher/community `air20250802.zip`, 1.02; whole ZIP identical, firmware pairing unestablished | `ezairkernel.bin` | 2,123,424 | `04ee0f2085fe7ee45d093f5901492f446edad9e0` |
 | Historical `air20250922.zip`, 1.04/FW3 | `ezairkernel.bin` | 2,123,424 | `dd3c9e089d8142193d08b71555ba3cec68cbc03f` |
 | Intermediate `air20260630.zip`, 1.05/FW4 | `ezairkernel.bin` | 2,123,424 | `d8c0b28890958fabc7ef52af281ef919cd5599e6` |
 | Current `air20260929.zip`, 1.06/FW5 | `ezairkernel.bin` | 2,123,424 | `facf8094914bb23bf19f4d9a45c7f81547230c61` |
 
-The current digest matches the live manufacturer listing. All five archives include English/Chinese technical changelogs; the community 1.02 archive retains its distinct source/provenance limits above. The earliest ZIP is 559,044 bytes, SHA256 `9802f19d54c4c767850ffde32fd43c470b37d97b6ecef4ddf60be2ffee64f9cb`; its complete SHA1 matches the actual CDX payload digest. Its updater's ZIP timestamp is July 28, 2025 at 20:34:44, while both changelogs have July 29 timestamps and the actual capture is July 30. These metadata do not establish first publication, sale or an update route. Its three members contain no manual/readme or update prerequisites. [Recovered original 1.01 ZIP](http://web.archive.org/web/20250730234527id_/https://www.ezflash.cn/zip/air20250729.zip).
+The current digest matches the live manufacturer listing. All five archives include English/Chinese technical changelogs; the two received 1.02 containers match, with first-publication and firmware-pairing limits retained above. The earliest ZIP is 559,044 bytes, SHA256 `9802f19d54c4c767850ffde32fd43c470b37d97b6ecef4ddf60be2ffee64f9cb`; its complete SHA1 matches the actual CDX payload digest. Its updater's ZIP timestamp is July 28, 2025 at 20:34:44, while both changelogs have July 29 timestamps and the actual capture is July 30. These metadata do not establish first publication, sale or an update route. Its three members contain no manual/readme or update prerequisites. [Recovered original 1.01 ZIP](http://web.archive.org/web/20250730234527id_/https://www.ezflash.cn/zip/air20250729.zip).
 
 The current changelog confirms all six historical rows, the revoked 1.03/FW2 and the FW5 complete NOR erase/delete requirement before reinstallation. The intermediate archive's own changelogs separately require FORMAT or complete NOR ROM deletion before first rewrite after FW4/K1.05, and give the prompted root-file/R/A update instructions without an explicit source-version minimum. No universal accepted-source range, downgrade or interrupted-write repair follows from those notes.
 

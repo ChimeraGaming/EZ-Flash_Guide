@@ -1252,6 +1252,40 @@ The device root listing contains GBA filenames and a TXT item; it does not expos
 **Reuse:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
 
 
+### <a id="image-leg-img-iii-owner-20260320-a"></a>EZ-Flash III: Two opened 1Gb-labelled III examples, battery sides (`LEG-IMG-III-OWNER-20260320-A`)
+
+[Source page](https://gbatemp.net/threads/ez-flash-iii-3-help.680511/), [image](https://gbatemp.net/attachments/1774035318156-png.563398/)
+
+**Credit:** GBAtemp posting account perkydwarff; individual photographer not separately authenticated.
+
+Matching labels read EZ-FLASH III, FOR GBA/GBA SP and 1Gb. Both boards are shown from the battery side.
+
+**Image review:** Image inspection not established in this record; source reference only.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** The second image is not an opposite PCB side. Owner-reported 2005 origin and rechargeable-cell behavior are not verified manufacture/purchase dates or measured circuit tests. Full cell type/chemistry, memory identifiers/density and a successful repair are unestablished; suggested repairs are not completed outcomes.
+
+**Reuse:** No affirmative image-specific reuse grant found. Credited original-source links only; no public local asset.
+
+
+### <a id="image-leg-img-iii-owner-20260320-b"></a>EZ-Flash III: Close-up of one 1Gb-context battery-side PCB (`LEG-IMG-III-OWNER-20260320-B`)
+
+[Source page](https://gbatemp.net/threads/ez-flash-iii-3-help.680511/), [image](https://gbatemp.net/attachments/1774035332497-png.563399/)
+
+**Credit:** GBAtemp posting account perkydwarff; individual photographer not separately authenticated.
+
+The tabbed cell visibly reads Panasonic, 3V, JAPAN and plus polarity. The complete cell code and large IC suffix are not reliably legible.
+
+**Image review:** Image inspection not established in this record; source reference only.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** The second image is not an opposite PCB side. Owner-reported 2005 origin and rechargeable-cell behavior are not verified manufacture/purchase dates or measured circuit tests. Full cell type/chemistry, memory identifiers/density and a successful repair are unestablished; suggested repairs are not completed outcomes.
+
+**Reuse:** No affirmative image-specific reuse grant found. Credited original-source links only; no public local asset.
+
+
 
 <a id="1558"></a>
 ## [1558] Modern GBA sources

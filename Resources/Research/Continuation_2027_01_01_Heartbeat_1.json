@@ -1,0 +1,353 @@
+{
+  "generated_at_utc": "2027-01-01T17:39:24+00:00",
+  "status": "passed",
+  "research_status": "Active. 144 generic comparison cells remain; other qualified physical, firmware and documentary questions remain explicit. Writer3 photos stay deferred.",
+  "scope": "Focused follow-up after the previous January 1 checkpoint: actual Air 1.02 publisher container, two owner III board photographs, original ZaindORp community documentation and a 3in1 identification caution. Not an individual reassessment of all 144 generic cells.",
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 493,
+      "generic_unknown_cells": 144,
+      "accessory_generic_unknown_cells": 0
+    },
+    "baseline_generic_cells": 144,
+    "generic_cells_resolved": 0,
+    "qualified_display_changes": 3,
+    "all_current_generic_cells_keep_individual_proof_needs": true,
+    "specific_documentary_question_resolved": "Complete received current manufacturer-linked Air 1.02 ZIP is byte-identical to the earlier community container.",
+    "count_meaning": "The 493 cells containing unresolved wording are keyword matches, not 493 independent missing facts. An added explicit battery qualification increases that count without creating a newly discovered component problem."
+  },
+  "evidence": {
+    "claim_counts": {
+      "legacy": 325,
+      "modern": 193,
+      "ds_gb": 200,
+      "community_and_visuals": 80,
+      "torii": 19
+    },
+    "total_claims": 817,
+    "source_image_counts": {
+      "legacy_images": 78,
+      "modern_images": 47,
+      "ds_gb_images": 90,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "total_source_image_records": 234,
+    "consolidated_image_records": 272,
+    "new_source_photo_references": 2,
+    "photo_scope": "Unchanged originals independently inspected; two 1Gb-labelled III samples and closer view of one battery side, not a matched opposite-side pair. No public new photo bytes or reuse grant.",
+    "package_observations": {
+      "legacy_packages": 32,
+      "modern_packages": 30,
+      "ds_gb_packages": 38
+    },
+    "total_package_observations": 100,
+    "new_package_observations": 1,
+    "new_unique_release_archive_identities": 0
+  },
+  "source_changes": [
+    {
+      "topic": "Air 1.02 publisher container",
+      "claim_id": "AIR-102-PUBLISHER-CONTAINER-20270101",
+      "result": "559272-byte ZIP, SHA256 0f35b39878952638103b450a5ba0a3bccd48e879b36ae4c341a34ea9606c6ce1, complete-byte equality and all three members verified.",
+      "remaining": "No immutable first-release proof, exact1.02 firmware pairing, accepted-source minimum or safe downgrade qualification."
+    },
+    {
+      "topic": "III owner hardware photographs",
+      "claim_id": "LEG-III-1GB-OWNER-PHOTOS-20270101",
+      "result": "Two original PNGs,611x1323, inspected unchanged; Panasonic/3V/JAPAN/plus markings readable.",
+      "remaining": "Full cell and IC identifiers, PCB revision, opposite-side pair, measured circuit behavior and completed repair remain unestablished."
+    },
+    {
+      "topic": "ZaindORp community kernel",
+      "claim_ids": [
+        "COM-ZAINDORP-001",
+        "COM-ZAINDORP-002",
+        "COM-ZAINDORP-003",
+        "COM-ZAINDORP-004"
+      ],
+      "result": "Original-DE-only version8 documentation, BLUE exclusion, author NOR/save cautions and historical settings issue scoped separately.",
+      "remaining": "A bounded version-tag source follow-up defines /SAVER/BACKUP and built-in .ezodetheme recognition, narrowing forum wording discrepancies. No received compiled-payload equivalence, physical revision/firmware or return-to-other-NOR-layout qualification is established."
+    },
+    {
+      "topic": "3in1 software identification",
+      "claim_id": "3IN1-REPORTED-SOFTWARE-ID-AMBIGUITY-20270101",
+      "result": "Original reported C10/C11 diagnostic examples share software values; they do not uniquely identify printed PCB codes.",
+      "remaining": "No fitted-component/density inference or generic physical cell resolution."
+    }
+  ],
+  "validation": {
+    "guide": {
+      "status": "passed",
+      "errors": []
+    },
+    "hardware": {
+      "status": "passed",
+      "errors": []
+    },
+    "claim_schema_passed": true,
+    "preservation": {
+      "checked_at_utc": "2027-01-01T17:39:23+00:00",
+      "status": "passed",
+      "checks": {
+        "frozen_baseline": {
+          "frozen_baseline_file_hashes_verified": 92
+        },
+        "old_claim_objects_packages": {
+          "old_claim_objects_preserved": 810,
+          "claim_counts": {
+            "legacy": 325,
+            "modern": 193,
+            "ds_gb": 200,
+            "community_and_visuals": 80,
+            "torii": 19
+          },
+          "total_claims": 817,
+          "package_observation_counts": {
+            "legacy": 32,
+            "modern": 30,
+            "ds_gb": 38
+          },
+          "total_package_observations": 100,
+          "ledger_boundaries": {
+            "community_and_visuals.json": {
+              "old_objects_preserved": 76,
+              "appended_objects": 4
+            },
+            "community_images.json": {
+              "old_objects_preserved": 8,
+              "appended_objects": 0
+            },
+            "dssmm_packages.json": {
+              "old_objects_preserved": 4,
+              "appended_objects": 0
+            },
+            "ds_gb.json": {
+              "old_objects_preserved": 199,
+              "appended_objects": 1
+            },
+            "ds_gb_datasheets.json": {
+              "old_objects_preserved": 3,
+              "appended_objects": 0
+            },
+            "ds_gb_images.json": {
+              "old_objects_preserved": 90,
+              "appended_objects": 0
+            },
+            "ds_gb_packages.json": {
+              "old_objects_preserved": 38,
+              "appended_objects": 0
+            },
+            "junior_community_packages.json": {
+              "old_object_unchanged": true
+            },
+            "legacy.json": {
+              "old_objects_preserved": 324,
+              "appended_objects": 1
+            },
+            "legacy_images.json": {
+              "old_objects_preserved": 76,
+              "appended_objects": 2
+            },
+            "legacy_packages.json": {
+              "old_objects_preserved": 32,
+              "appended_objects": 0
+            },
+            "modern.json": {
+              "old_objects_preserved": 192,
+              "appended_objects": 1
+            },
+            "modern_images.json": {
+              "old_objects_preserved": 47,
+              "appended_objects": 0
+            },
+            "modern_packages.json": {
+              "old_objects_preserved": 29,
+              "appended_objects": 1
+            },
+            "official_download_listings.json": {
+              "old_object_unchanged": true
+            },
+            "redux_image_candidates.json": {
+              "old_objects_preserved": 11,
+              "appended_objects": 0
+            },
+            "torii.json": {
+              "old_objects_preserved": 19,
+              "appended_objects": 0
+            }
+          },
+          "count_limit": "Acquisition observations are not unique releases; the appended publisher Air ZIP duplicates the earlier received community ZIP identity."
+        },
+        "images_assets_pdf": {
+          "source_image_counts": {
+            "legacy_images": 78,
+            "modern_images": 47,
+            "ds_gb_images": 90,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          },
+          "source_image_total": 234,
+          "consolidated_registry_total": 272,
+          "appended_source_ids": [
+            "LEG-IMG-III-OWNER-20260320-A",
+            "LEG-IMG-III-OWNER-20260320-B"
+          ],
+          "prior_associations_prefix_preserved": true,
+          "unchanged_photo_assets": 114,
+          "unchanged_asset_script_style_ascii_files": 28,
+          "photo_reference_pdf_unchanged": true
+        },
+        "logs_historical_reports": {
+          "old_log_byte_prefixes": {
+            "Resources/Research/Legacy_Research_Log.md": {
+              "old_bytes_preserved": 186802,
+              "appended_bytes": 1528
+            },
+            "Resources/Research/DS_GB_Research_Log.md": {
+              "old_bytes_preserved": 137715,
+              "appended_bytes": 1164
+            },
+            "Resources/Research/Modern_Research_Log.md": {
+              "old_bytes_preserved": 159262,
+              "appended_bytes": 1304
+            },
+            "Resources/Research/Community_and_Visual_Research_Log.md": {
+              "old_bytes_preserved": 135911,
+              "appended_bytes": 2371
+            }
+          },
+          "historical_validation_reports_byte_unchanged": [
+            "Accessory_Unknowns_Validation.json",
+            "Continuation_2027_01_01.json",
+            "Followup_Validation.json",
+            "Further_Gap_Validation.json",
+            "Remaining_188_Validation.json",
+            "Remaining_281_Validation.json",
+            "Writer_Reference_Validation.json"
+          ]
+        },
+        "proof_queue_stages": {
+          "frozen_queue_preserved": 1202,
+          "prior_stages_and_per_cell_history_preserved": true,
+          "generic_cell_set_unchanged": 144,
+          "cells_containing_unresolved_wording": 493,
+          "meaning": "The additional explicit unqualified wording is not a newly discovered independent unknown.",
+          "actual_node_audit_checked": true
+        },
+        "corrected_ZaindORp_scope": {
+          "backup_path_unspecified_not_falsely_contradictory": true,
+          "version_tag_source_path_and_classifier_checked": true,
+          "real_theme_extension_conflict_retained": true,
+          "target_and_no_payload_test_limits_preserved": true,
+          "new_source_claim_reviewed": "COM-ZAINDORP-004"
+        }
+      },
+      "errors": [],
+      "scope": "Read-only source preservation and corrected documentary-scope review; no network, generator, source build, historical execution or hardware operation. Only this private JSON receipt is written."
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T17:34:06.209822+00:00",
+      "scope": "Selected actual production-preview pages; not every page or device.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "page": "Resources/Community/ZaindORp/",
+        "theme": "light",
+        "observed": "Title, source links, table and prose readable with clear spacing; original-DE target and BLUE exclusion visible."
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "pages": [
+          "Resources/Community/ZaindORp/",
+          "Models/GBA/Kernel_Updates/2025_EZ-Flash_Air/#section-50809"
+        ],
+        "document_width": 375,
+        "observed": "Stacked Field/Reviewed record rows, title/prose/code wrapping and Air1.02 provenance paragraphs readable, no page-level horizontal overflow. Section50809 reached correctly after normal fragment navigation settled."
+      },
+      "theme_persistence": "Actual dark-mode control clicked and observed checked; following navigation retained moon control and dark page colors.",
+      "viewport_override_reset": true,
+      "temporary_tab_closed": true
+    },
+    "fresh_production_build": {
+      "checked_at_utc": "2027-01-01T17:31:48.469934+00:00",
+      "status": "passed",
+      "source_files": 401,
+      "source_bytes": 97536323,
+      "python": ".guide-tools\\remaining-188\\clean-env\\Scripts\\python.exe",
+      "scope": "Fresh public-source copy, isolated Python3.12/MkDocs1.6.1 environment without Pillow or private dependency overlay; same maintained checks and boundary as Pages workflow. This Windows run is distinct from the later actual Ubuntu Actions run.",
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0,
+          "log": "clean-build_image_catalog.log"
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0,
+          "log": "clean-build_reference.log"
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0,
+          "log": "clean-build_firmware_packages.log"
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0,
+          "log": "clean-add_banners.log"
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0,
+          "log": "clean-build_plain_text.log"
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0,
+          "log": "clean-validate_guide.log"
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0,
+          "log": "clean-validate_hardware_catalog.log"
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0,
+          "log": "clean-workflow-evidence-and-hardware-pages.log"
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0,
+          "log": "clean-workflow-hardware-page-bodies.log"
+        },
+        {
+          "label": "site",
+          "exit_code": 0,
+          "log": "clean-site.log"
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0,
+          "log": "clean-publication-boundary.log"
+        }
+      ]
+    }
+  },
+  "current_field_inventory": "Unknown_Field_Audit.json",
+  "hardware_json_sha256": "f7bded580780248309474a5dae2969d65a7cef19acba650b0c6ac3503d608220",
+  "limits": [
+    "Dated earlier source/validation reports and all prior claims/proof stages remain preserved; current focused findings do not rewrite previous failed access into successful historical retrieval.",
+    "A manufacturer-linked current artifact comparison establishes those received bytes, not universal hardware behavior or immutable first publication.",
+    "No historical program, updater, driver, source build, protected game/music payload or hardware write was executed."
+  ]
+}

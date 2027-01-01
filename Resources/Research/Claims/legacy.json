@@ -3941,5 +3941,18 @@
     "source_access": "accessed",
     "checked_on": "2027-01-01",
     "limitations": "Maker lifecycle classification as observed, including the later MicroSD presentation; it does not date the original status change, last manufacturing day, every internal PCB, software support end or remaining dealer stock. The separately labelled old-white-miniSD upgrade notice does not define the whole page."
+  },
+  {
+    "claim_id": "LEG-III-1GB-OWNER-PHOTOS-20270101",
+    "model": "EZ-Flash III",
+    "category": "Hardware Identification Photographs",
+    "statement": "perkydwarff posted two original photographs on March 20, 2026: two opened amber III cartridges beside 1Gb labels, then a closer battery-side view of one. Panasonic, 3V, JAPAN and plus polarity are readable on the tabbed cell; a complete cell type and large IC suffix are not reliably readable.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://gbatemp.net/threads/ez-flash-iii-3-help.680511/",
+    "source_locator": "Post 2 / 10834210, original attachments 563398 and 563399; unchanged PNGs, each 611 by 1323. Independent visual review of both files.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Actual original thread and attachment pixels opened in ordinary browser, saved unchanged through browser media/asset controls and independently viewed. Earlier direct-request 403 remains a separate failed method.",
+    "limitations": "No opposite-side PCB pair, readable revision code, verified full memory/cell identifier, measured charging/retention test or completed repair. 1Gb is a label, not a measured capacity. Owner-reported 2005 origin is not an authenticated manufacture date. No replacement prescription or chemistry inference follows."
   }
 ]

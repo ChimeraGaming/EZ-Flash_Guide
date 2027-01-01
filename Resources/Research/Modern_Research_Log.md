@@ -811,3 +811,11 @@ The label establishes neither an exact production-end day nor a software-support
 
 A separate independent text-reader attempt could not access the Products page, and one ordinary exact HTTPS request returned **403**. Those failures remain separately recorded; the primary passage above is the successful ordinary-browser reading, not a claimed static retrieval. No authentication, challenge or TLS barrier was bypassed. One claim, **20600-038**, was appended; earlier claims and log text remain unchanged. No package/image record, asset, generated output, commit or deployment was changed.
 
+
+
+<a id="16467"></a>
+## [16467] Actual publisher Air 1.02 container recovered
+
+Checked **2027-01-01 UTC**. The ordinary [manufacturer-linked Air folder](https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d) successfully supplied `air20250802.zip` after its normal browser transfer and actual **Save manually** control. The file is **559,272 bytes**, SHA256 `0f35b39878952638103b450a5ba0a3bccd48e879b36ae4c341a34ea9606c6ce1`. A complete byte comparison with the previously retained sam2895 community ZIP is equal; all three members and CRCs match. This resolves the **current publisher/community whole-container identity** question, beyond the earlier matching kernel-member SHA1. It is one additional acquisition observation of an already known ZIP identity, not a new release.
+
+The two bundled changelogs retain Kernel 1.02 and its rare ADDON correction, with the ordinary R/A kernel method. They still provide no explicit low-level firmware pairing or accepted installed-source minimum. Displayed August 2 listing dates and ZIP timestamps do not establish immutable first-release bytes or first publication. Historical failures remain dated observations rather than being rewritten as successful access. No updater, source build or hardware operation was executed.

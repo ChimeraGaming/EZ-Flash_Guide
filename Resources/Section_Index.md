@@ -384,6 +384,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16356](Research/Legacy_Research_Log.md#16356) | Remaining legacy documentary cells and original MicroSD IV advertising evidence | Resources/Research/Legacy_Research_Log.md |
 | [16357](Research/Legacy_Research_Log.md#16357) | Identified native-MicroSD IV components and the remaining 89-cell pass | Resources/Research/Legacy_Research_Log.md |
 | [16358](Research/Legacy_Research_Log.md#16358) | Capacity-identified III menu originals and later IV lifecycle classification | Resources/Research/Legacy_Research_Log.md |
+| [16359](Research/Legacy_Research_Log.md#16359) | Original owner 1Gb III battery-side photographs | Resources/Research/Legacy_Research_Log.md |
 | [16400](Research/Modern_Research_Log.md#16400) | Modern GBA primary-source audit | Resources/Research/Modern_Research_Log.md |
 | [16401](Research/Modern_Research_Log.md#16401) | What was examined | Resources/Research/Modern_Research_Log.md |
 | [16402](Research/Modern_Research_Log.md#16402) | Recovered manufacturer publication records | Resources/Research/Modern_Research_Log.md |
@@ -451,6 +452,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16464](Research/Modern_Research_Log.md#16464) | BLUE owner photograph follow-through | Resources/Research/Modern_Research_Log.md |
 | [16465](Research/Modern_Research_Log.md#16465) | Air owner HELP photograph and original-container follow-up | Resources/Research/Modern_Research_Log.md |
 | [16466](Research/Modern_Research_Log.md#16466) | Original OMEGA manufacturer discontinuation label | Resources/Research/Modern_Research_Log.md |
+| [16467](Research/Modern_Research_Log.md#16467) | Actual publisher Air 1.02 container recovered | Resources/Research/Modern_Research_Log.md |
 | [16500](Research/DS_GB_Research_Log.md#16500) | DS and GB research log | Resources/Research/DS_GB_Research_Log.md |
 | [16501](Research/DS_GB_Research_Log.md#16501) | Scope and evidence handling | Resources/Research/DS_GB_Research_Log.md |
 | [16502](Research/DS_GB_Research_Log.md#16502) | Archive transport and actual capture discovery | Resources/Research/DS_GB_Research_Log.md |
@@ -505,6 +507,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16551](Research/DS_GB_Research_Log.md#16551) | Component specifications, dated save documentation and remaining physical proof | Resources/Research/DS_GB_Research_Log.md |
 | [16552](Research/DS_GB_Research_Log.md#16552) | Named maintenance outcomes and the remaining matched-hardware boundary | Resources/Research/DS_GB_Research_Log.md |
 | [16553](Research/DS_GB_Research_Log.md#16553) | Junior community 1.4 release, limited tests and unchanged official-source bound | Resources/Research/DS_GB_Research_Log.md |
+| [16554](Research/DS_GB_Research_Log.md#16554) | Shared reported software IDs are not unique PCB identity | Resources/Research/DS_GB_Research_Log.md |
 | [16600](Community/EZFlash_II_Writer.md#16600) | EZ-Flash II Writer by tinaut1986 | Resources/Community/EZFlash_II_Writer.md |
 | [16601](Community/EZFlash_II_Writer.md#16601) | Original project and release record | Resources/Community/EZFlash_II_Writer.md |
 | [16602](Community/EZFlash_II_Writer.md#16602) | Exact compatibility and test boundaries | Resources/Community/EZFlash_II_Writer.md |
@@ -602,6 +605,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16759](Research/Community_and_Visual_Research_Log.md#16759) | Remaining comparison cells, primary MicroSD-IV evidence and Writer3 follow-through | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16760](Research/Community_and_Visual_Research_Log.md#16760) | All 188 remaining comparison cells reviewed; new board and diagnostic references | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16761](Research/Community_and_Visual_Research_Log.md#16761) | January 1 source continuation: exact menu views, lifecycle labels and community release | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16762](Research/Community_and_Visual_Research_Log.md#16762) | Original Air container equality, III owner photos and another community kernel | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |
@@ -626,6 +630,12 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [17103](Community/Oxygen.md#17103) | Save layout and return to stock | Resources/Community/Oxygen.md |
 | [17104](Community/Oxygen.md#17104) | Features and qualification limits | Resources/Community/Oxygen.md |
 | [17105](Community/Oxygen.md#17105) | Sources and remaining gaps | Resources/Community/Oxygen.md |
+| [17200](Community/ZaindORp.md#17200) | ZaindORp's enhanced original-DE kernel | Resources/Community/ZaindORp.md |
+| [17201](Community/ZaindORp.md#17201) | Project and release identity | Resources/Community/ZaindORp.md |
+| [17202](Community/ZaindORp.md#17202) | Exact files and hardware qualification | Resources/Community/ZaindORp.md |
+| [17203](Community/ZaindORp.md#17203) | Save layout and return to another kernel | Resources/Community/ZaindORp.md |
+| [17204](Community/ZaindORp.md#17204) | Themes, plugins and source conflicts | Resources/Community/ZaindORp.md |
+| [17205](Community/ZaindORp.md#17205) | Sources and remaining limits | Resources/Community/ZaindORp.md |
 | [20000](../Models/GBA/2001_EZ-Flash_Advance.md#20000) | EZ-Flash Advance: identify the cartridge first | Models/GBA/2001_EZ-Flash_Advance.md |
 | [20001](../Models/GBA/2001_EZ-Flash_Advance.md#20001) | Choose the correct reference | Models/GBA/2001_EZ-Flash_Advance.md |
 | [20002](../Models/GBA/2001_EZ-Flash_Advance.md#20002) | Corrections and related guides | Models/GBA/2001_EZ-Flash_Advance.md |

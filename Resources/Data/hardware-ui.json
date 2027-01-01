@@ -738,6 +738,8 @@
         "LEG-IMG-III-8G-MENU-02",
         "LEG-IMG-III-8G-MENU-03",
         "LEG-IMG-III-8G-MENU-04",
+        "LEG-IMG-III-OWNER-20260320-A",
+        "LEG-IMG-III-OWNER-20260320-B",
         "REF-007",
         "CATIMG-HIST-003",
         "CAT-DSGB-EZPASS"
@@ -2378,7 +2380,7 @@
       "storage": "microSD",
       "filesystem": "FAT32/exFAT",
       "capacity": "Official 4-128 GB",
-      "kernel": "1.06 current; historical 1.01, community 1.02, 1.04 and 1.05 archives inspected with distinct kernel hashes; 1.02 kernel matches the original maker checksum",
+      "kernel": "1.06 current; historical 1.01, 1.02, 1.04 and 1.05 archives inspected with distinct kernel hashes; actual publisher 1.02 ZIP equals the previously acquired community container",
       "firmware": "5 (K1.06), package/source corroborated. Complete pending SRAM-to-SD backup and preserve saves/program copies externally before updating or erasing; this upgrade requires NOR FORMAT or complete deletion of NOR ROMs before first rewrite.",
       "update_file": "ezairkernel.bin",
       "save_behavior": "SRAM during play; kernel SD backup; finish before mode changes",
@@ -2398,7 +2400,7 @@
       "issues": "FW2/K1.03 revoked in the original 1.04 changelog; NOR/save reports remain configuration-specific; intermediate retailer 1.05 checksum text is stale, actual payload now matched to manufacturer-linked ZIP",
       "repair": "Back up SRAM, then replace holder-mounted CR1220; validated board repair parts remain unknown",
       "tools": "Air stock update; TheMechanix's model-specific fix with its documented FW5 prerequisite; DSSMM Air is experimental, with physical installation, boot, saves, plugins and NOR unverified. Oxygen beta-1 is a separate prerelease: one author-used FW3/K1.04 unit; FW5/K1.06 build untested, with its own Prepare handoff before stock rollback.",
-      "gaps": "Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairing and whole original publisher 1.02 ZIP identity remain unestablished",
+      "gaps": "Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairings remain unestablished; current publisher/community 1.02 ZIP equality is established, without immutable first-release provenance",
       "sources": [
         "https://www.ezflash.cn/air.pdf",
         "https://www.ezflashomega.com/pages/EZ-Flash-Air-Downloads.html",
@@ -6089,7 +6091,9 @@
         "128 MiB nominal NAND library, reduced by system/save reservations."
       ],
       "image_ids": [
-        "REF-007"
+        "REF-007",
+        "LEG-IMG-III-OWNER-20260320-A",
+        "LEG-IMG-III-OWNER-20260320-B"
       ],
       "technical_overrides": {
         "storage": "1 Gbit NAND / 128 MiB nominal; no memory card.",
@@ -6112,6 +6116,7 @@
         "update_file": "Observed family-package layouts differ: the captured 2.05 bundle has sysbin/loader.bin; the package labelled 2.22 has sysbin/loader_GBA.bin and sysbin/loader_NDS.bin. These are manager-side members, not SD-root files or a verified upgrade pair for this exact capacity/PCB.",
         "sram": "The manufacturer’s November 2005 FAQ names EZ3 among cartridges with 2 Mbit / 256 KiB SRAM. This is historical III specification context for the documented 1 Gbit era, not a measured chip or a blanket statement about every later capacity/PCB.",
         "save_memory": "Historical manufacturer documentation specifies 2 Mbit / 256 KiB active save SRAM for EZ3. The 1 Gbit library’s reserved NAND save space is a separate quantity; it does not enlarge active SRAM or establish the length of each game export.",
+        "battery": "Two owner-photographed 1Gb-labelled samples show tabbed cells; one close-up visibly reads Panasonic / 3V / JAPAN / +. Full cell code, chemistry, terminals and charge circuit remain unqualified; owner charging and boot-failure anecdotes are not a measured circuit test or completed repair.",
         "entry_type": "Capacity variant",
         "accessory_fit": "Parent product: EZ-Flash III",
         "save_backup_requirements": "Finish pending SRAM-to-NAND backup before manager export. Preserve normal/numbered/state data, including root-level state examples. NAND size does not enlarge PSRAM.",
@@ -6172,6 +6177,10 @@
         {
           "url": "http://web.archive.org/web/20060222131426id_/http://www.ezflash.cn:80/en/article.asp?id=15",
           "locator": "Only the benign memory clause naming EZ1 128/256, EZ2 128/256 and EZ3 among 2 Mb SRAM carts. Manufacturer historical specification; unrelated console-start instructions are not used."
+        },
+        {
+          "url": "https://gbatemp.net/threads/ez-flash-iii-3-help.680511/",
+          "locator": "perkydwarff, March 20, 2026, posts 1/2 and actual PNG attachments 563398/563399; two 1Gb labels, battery-side views. No opposite side or completed repair."
         }
       ],
       "catalog_id": "revision-ez-flash-iii-1-gbit",

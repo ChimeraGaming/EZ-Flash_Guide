@@ -31,7 +31,7 @@ Maintenance observations are dated. A repository not marked archived is not a pr
 | Exact hardware | Community starting points | Important boundary |
 | --- | --- | --- |
 | Original Omega | [SimpleLight](Simple.md#1521), [DS Style](DS_Style.md#1525), slot. advance | Original-Omega build only; DSSMM's original-Omega port is separately experimental |
-| Original Omega DE Rev A/B | [SimpleDE](Simple.md#1522), [DS Style](DS_Style.md#1525), [DSSMM DE](DSSMM.md#1529), slot. advance | These are the original DE revisions, not blue `EZODE-B` |
+| Original Omega DE Rev A/B | [SimpleDE](Simple.md#1522), [DS Style](DS_Style.md#1525), [DSSMM DE](DSSMM.md#1529), [ZaindORp](ZaindORp.md), slot. advance | These are the original DE revisions, not blue `EZODE-B` |
 | Original Omega DE Rev B / LX16 / firmware 7 | [Torii](Torii.md) | Author-tested combination only; Rev A has a black-screen report and current hold-off notice; blue DE B is unsupported |
 | Separate Omega DE B / BLUE | [Separate DS Style BLUE port](DS_Style.md#1525), [DSSMM BLUE](DSSMM.md#1529), [Robert1991 RTS patch](BLUE_RTS_Fix.md) | The BLUE launcher ports remain experimental; the RTS patch has a narrow author-tested SD/addon path. Original Omega/DE DS Style and SimpleDE binaries are not BLUE builds |
 | Air | [Oxygen beta](Oxygen.md), [DSSMM Air](DSSMM.md#1529) | Oxygen reports one FW3/K1.04 unit; its FW5/K1.06 build is untested and stock rollback requires its own Prepare handoff. DSSMM Air remains a separate experimental image |
@@ -56,6 +56,7 @@ Maintenance observations are dated. A repository not marked archived is not a pr
 | [SGB Enabler, nitro2k01](Junior.md#1534) | Historical Junior 1.04e kernel modification | Original 2021 beta instructions reviewed; does not update FPGA firmware |
 | [SuperFW-EZ4, kaleb112494](Tools_and_Legacy.md#1538) | Unofficial port of David Guillen Fandos's SuperFW | beta 1.2 dated 2026-12-27; non-flashing Launcher available; board/feature test limits apply |
 | [BLUE RTS loading patch, Robert1991](BLUE_RTS_Fix.md) | Manufacturer BLUE K1.02/FW3 fork with a specific state-loading patch | `k1.02-fw3-rts1`, December 4, 2026; author-tested SD/addon path, unresolved NOR/sleep cases |
+| [ZaindORp enhanced original-DE kernel](ZaindORp.md) | Original-DE stock-layout derivative; optional backup, NOR and theme features | `Stable_v8_k1.06`, June 14, 2026; BLUE excluded, exact backup/theme wording and return from its optional NOR layout remain qualified |
 | [Torii, Erik Båvenstrand](Torii.md) | Original DE 1.06 derivative with its own library, save slots, backups and artwork | v1.0.0 published November 15, 2026; later compatibility warnings distinguish original Rev A, Rev B and blue DE B |
 | [Oxygen, CouchCoOpRedux](Oxygen.md) | Separate Air custom kernel/menu using model-specific stock components | beta-1 prerelease published December 6, 2026; exact firmware build, pending-save handling and Prepare requirements apply |
 

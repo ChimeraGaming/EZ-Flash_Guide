@@ -246,6 +246,42 @@ The device root listing contains GBA filenames and a TXT item; it does not expos
 
 <!-- hardware-photo:LEG-IMG-III-8G-MENU-04:end -->
 
+<!-- hardware-photo:LEG-IMG-III-OWNER-20260320-A:start -->
+
+### Two opened 1Gb-labelled III examples, battery sides · LEG-IMG-III-OWNER-20260320-A
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://gbatemp.net/threads/ez-flash-iii-3-help.680511/) · [Original image](https://gbatemp.net/attachments/1774035318156-png.563398/)
+
+Matching labels read EZ-FLASH III, FOR GBA/GBA SP and 1Gb. Both boards are shown from the battery side.
+
+**View/revision:** Unknown.
+
+**Credit:** GBAtemp posting account perkydwarff; individual photographer not separately authenticated.. **Inspection:** Unchanged original independently viewed by two researchers; no reconstruction or enhancement.
+
+**Limits:** The second image is not an opposite PCB side. Owner-reported 2005 origin and rechargeable-cell behavior are not verified manufacture/purchase dates or measured circuit tests. Full cell type/chemistry, memory identifiers/density and a successful repair are unestablished; suggested repairs are not completed outcomes.
+
+**Reuse:** No affirmative image-specific reuse grant found. Credited original-source links only; no public local asset.
+
+<!-- hardware-photo:LEG-IMG-III-OWNER-20260320-A:end -->
+
+<!-- hardware-photo:LEG-IMG-III-OWNER-20260320-B:start -->
+
+### Close-up of one 1Gb-context battery-side PCB · LEG-IMG-III-OWNER-20260320-B
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://gbatemp.net/threads/ez-flash-iii-3-help.680511/) · [Original image](https://gbatemp.net/attachments/1774035332497-png.563399/)
+
+The tabbed cell visibly reads Panasonic, 3V, JAPAN and plus polarity. The complete cell code and large IC suffix are not reliably legible.
+
+**View/revision:** Unknown.
+
+**Credit:** GBAtemp posting account perkydwarff; individual photographer not separately authenticated.. **Inspection:** Unchanged original independently viewed by two researchers; no reconstruction or enhancement.
+
+**Limits:** The second image is not an opposite PCB side. Owner-reported 2005 origin and rechargeable-cell behavior are not verified manufacture/purchase dates or measured circuit tests. Full cell type/chemistry, memory identifiers/density and a successful repair are unestablished; suggested repairs are not completed outcomes.
+
+**Reuse:** No affirmative image-specific reuse grant found. Credited original-source links only; no public local asset.
+
+<!-- hardware-photo:LEG-IMG-III-OWNER-20260320-B:end -->
+
 <!-- hardware-photo:CATIMG-HIST-003:start -->
 
 ### Complete III 8 Gb kit, including amber USB writer · CATIMG-HIST-003

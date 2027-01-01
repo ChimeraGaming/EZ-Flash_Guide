@@ -160,7 +160,7 @@
     "storage": "microSD",
     "filesystem": "FAT32/exFAT",
     "capacity": "Official 4-128 GB",
-    "kernel": "1.06 current; historical 1.01, community 1.02, 1.04 and 1.05 archives inspected with distinct kernel hashes; 1.02 kernel matches the original maker checksum",
+    "kernel": "1.06 current; historical 1.01, 1.02, 1.04 and 1.05 archives inspected with distinct kernel hashes; actual publisher 1.02 ZIP equals the previously acquired community container",
     "firmware": "5 (K1.06), package/source corroborated. Complete pending SRAM-to-SD backup and preserve saves/program copies externally before updating or erasing; this upgrade requires NOR FORMAT or complete deletion of NOR ROMs before first rewrite.",
     "update_file": "ezairkernel.bin",
     "save_behavior": "SRAM during play; kernel SD backup; finish before mode changes",
@@ -180,7 +180,7 @@
     "issues": "FW2/K1.03 revoked in the original 1.04 changelog; NOR/save reports remain configuration-specific; intermediate retailer 1.05 checksum text is stale, actual payload now matched to manufacturer-linked ZIP",
     "repair": "Back up SRAM, then replace holder-mounted CR1220; validated board repair parts remain unknown",
     "tools": "Air stock update; TheMechanix's model-specific fix with its documented FW5 prerequisite; DSSMM Air is experimental, with physical installation, boot, saves, plugins and NOR unverified. Oxygen beta-1 is a separate prerelease: one author-used FW3/K1.04 unit; FW5/K1.06 build untested, with its own Prepare handoff before stock rollback.",
-    "gaps": "Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairing and whole original publisher 1.02 ZIP identity remain unestablished",
+    "gaps": "Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairings remain unestablished; current publisher/community 1.02 ZIP equality is established, without immutable first-release provenance",
     "sources": [
       "https://www.ezflash.cn/air.pdf",
       "https://www.ezflashomega.com/pages/EZ-Flash-Air-Downloads.html",

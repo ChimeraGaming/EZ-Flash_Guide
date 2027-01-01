@@ -80,6 +80,8 @@ This is an identified distinction within the parent model. Missing attributes re
 
 **Save memory:** Historical manufacturer documentation specifies 2 Mbit / 256 KiB active save SRAM for EZ3. The 1 Gbit library’s reserved NAND save space is a separate quantity; it does not enlarge active SRAM or establish the length of each game export.
 
+**Battery:** Two owner-photographed 1Gb-labelled samples show tabbed cells; one close-up visibly reads Panasonic / 3V / JAPAN / +. Full cell code, chemistry, terminals and charge circuit remain unqualified; owner charging and boot-failure anecdotes are not a measured circuit test or completed repair.
+
 **Entry type:** Capacity variant
 
 **Accessory fit:** Parent product: EZ-Flash III
@@ -92,6 +94,8 @@ This is an identified distinction within the parent model. Missing attributes re
 ## [41144] Photographic references
 
 - [Cartridge and packaging (REF-007)](https://gbasp.ru/img/ezflashhistory1/image18.webp): The label is 1 Gbit, not 1 GB. No board chips are exposed in this view.
+- [Two opened 1Gb-labelled III examples, battery sides (LEG-IMG-III-OWNER-20260320-A)](https://gbatemp.net/attachments/1774035318156-png.563398/): The second image is not an opposite PCB side. Owner-reported 2005 origin and rechargeable-cell behavior are not verified manufacture/purchase dates or measured circuit tests. Full cell type/chemistry, memory identifiers/density and a successful repair are unestablished; suggested repairs are not completed outcomes.
+- [Close-up of one 1Gb-context battery-side PCB (LEG-IMG-III-OWNER-20260320-B)](https://gbatemp.net/attachments/1774035332497-png.563399/): The second image is not an opposite PCB side. Owner-reported 2005 origin and rechargeable-cell behavior are not verified manufacture/purchase dates or measured circuit tests. Full cell type/chemistry, memory identifiers/density and a successful repair are unestablished; suggested repairs are not completed outcomes.
 
 [Parent gallery](../Galleries/ez-flash-iii.md). A gallery includes other samples; use the image IDs assigned above for this entry.
 
@@ -116,4 +120,5 @@ Capacity labels are not four proven electrical generations. Current images do no
 - [Acquired package manifest, sysbin/loader.bin. Static package layout only; not exact-capacity or source-OS upgrade authorization.](http://web.archive.org/web/20060113153042/http://www.ezflash.cn:80/zip/ez3manager205.zip)
 - [Acquired package labelled 2.22, manifest sysbin/loader_GBA.bin and sysbin/loader_NDS.bin. No equivalent usage manual member; container label/loader names do not establish a universal hardware pairing.](http://web.archive.org/web/20110605040242/http://www.ezflash.cn/zip/ez3manager222.rar)
 - [Only the benign memory clause naming EZ1 128/256, EZ2 128/256 and EZ3 among 2 Mb SRAM carts. Manufacturer historical specification; unrelated console-start instructions are not used.](http://web.archive.org/web/20060222131426id_/http://www.ezflash.cn:80/en/article.asp?id=15)
+- [perkydwarff, March 20, 2026, posts 1/2 and actual PNG attachments 563398/563399; two 1Gb labels, battery-side views. No opposite side or completed repair.](https://gbatemp.net/threads/ez-flash-iii-3-help.680511/)
 

@@ -89,7 +89,7 @@ Complete Rev.B batch parts, global retail arrivals, broader power tests, periphe
 
 ### EZ-FLASH Air
 
-Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairing and whole original publisher 1.02 ZIP identity remain unestablished
+Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairings remain unestablished; current publisher/community 1.02 ZIP equality is established, without immutable first-release provenance
 
 **Image gaps:** [Gallery and missing views](Galleries/ez-flash-air.md). **Production status:** Listed on English/Chinese manufacturer pages inspected December 30, 2026; not a guarantee of every dealer stock or production schedule.
 

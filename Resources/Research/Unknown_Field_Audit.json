@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T17:01:29+00:00",
+  "generated_at_utc": "2027-01-01T17:39:22+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -12,7 +12,7 @@
   "current_counts": {
     "entries": 70,
     "cells": 2520,
-    "cells_containing_unresolved_text": 492,
+    "cells_containing_unresolved_text": 493,
     "generic_unknown_cells": 144,
     "accessory_generic_unknown_cells": 0
   },
@@ -37,7 +37,7 @@
   "later_followup_cells": 519,
   "current_generic_cells_with_specific_proof_needs": 144,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "97ea9c28d426296e33aac48708fdcc387ceaf5976d6669937e0ca2f973c494eb",
+  "current_hardware_json_sha256": "f7bded580780248309474a5dae2969d65a7cef19acba650b0c6ac3503d608220",
   "entries": [
     {
       "id": "model-20100",
@@ -1437,7 +1437,7 @@
           "parent_id": null,
           "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_previous_display_text": "Unknown. Historical hardware. No model-specific official production-end date or current-production commitment was established. A preserved software download is not current hardware manufacture."
         },
         {
@@ -3184,7 +3184,7 @@
           "parent_id": null,
           "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_previous_display_text": "Unknown. GBASP reports production discontinued and replacement by Air in mid-2025. A manufacturer production-end notice and exact final-production day are not established here; official software remains listed."
         },
         {
@@ -3821,11 +3821,46 @@
         {
           "key": "kernel",
           "label": "Kernel or client",
-          "text": "1.06 current; historical 1.01, community 1.02, 1.04 and 1.05 archives inspected with distinct kernel hashes; 1.02 kernel matches the original maker checksum",
+          "text": "1.06 current; historical 1.01, 1.02, 1.04 and 1.05 archives inspected with distinct kernel hashes; actual publisher 1.02 ZIP equals the previously acquired community container",
           "parent_id": null,
-          "text_changed": false,
+          "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": false
+          "changed_in_latest_followup": true,
+          "latest_previous_display_text": "1.06 current; historical 1.01, community 1.02, 1.04 and 1.05 archives inspected with distinct kernel hashes; 1.02 kernel matches the original maker checksum",
+          "latest_followup_assessment": {
+            "assessment_id": "continuation-2027-01-01-heartbeat1",
+            "assessment_pass": "Focused January1 publisher-container and owner-photo follow-up",
+            "source_group": "modern",
+            "applied": true,
+            "assessment_outcome": "specific_container_identity_resolved_with_other_limits_retained",
+            "value": "1.06 current; historical 1.01, 1.02, 1.04 and 1.05 archives inspected with distinct kernel hashes; actual publisher 1.02 ZIP equals the previously acquired community container",
+            "physical_question_resolved": false,
+            "proof_needed": "Current received publisher/community Air1.02 ZIP identity is established. Need separate exact firmware-pairing, accepted-source and first-publication evidence before those broader questions can close.",
+            "sources": [
+              {
+                "url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d",
+                "locator": "Actual air20250802.zip Browser download and Save manually transfer; full bytes compared against retained community original."
+              }
+            ]
+          },
+          "followup_assessment_history": [
+            {
+              "assessment_id": "continuation-2027-01-01-heartbeat1",
+              "assessment_pass": "Focused January1 publisher-container and owner-photo follow-up",
+              "source_group": "modern",
+              "applied": true,
+              "assessment_outcome": "specific_container_identity_resolved_with_other_limits_retained",
+              "value": "1.06 current; historical 1.01, 1.02, 1.04 and 1.05 archives inspected with distinct kernel hashes; actual publisher 1.02 ZIP equals the previously acquired community container",
+              "physical_question_resolved": false,
+              "proof_needed": "Current received publisher/community Air1.02 ZIP identity is established. Need separate exact firmware-pairing, accepted-source and first-publication evidence before those broader questions can close.",
+              "sources": [
+                {
+                  "url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d",
+                  "locator": "Actual air20250802.zip Browser download and Save manually transfer; full bytes compared against retained community original."
+                }
+              ]
+            }
+          ]
         },
         {
           "key": "firmware",
@@ -3893,11 +3928,46 @@
         {
           "key": "gaps",
           "label": "Documentation gaps",
-          "text": "Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairing and whole original publisher 1.02 ZIP identity remain unestablished",
+          "text": "Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairings remain unestablished; current publisher/community 1.02 ZIP equality is established, without immutable first-release provenance",
           "parent_id": null,
-          "text_changed": false,
+          "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": false
+          "changed_in_latest_followup": true,
+          "latest_previous_display_text": "Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairing and whole original publisher 1.02 ZIP identity remain unestablished",
+          "latest_followup_assessment": {
+            "assessment_id": "continuation-2027-01-01-heartbeat1",
+            "assessment_pass": "Focused January1 publisher-container and owner-photo follow-up",
+            "source_group": "modern",
+            "applied": true,
+            "assessment_outcome": "specific_container_identity_resolved_with_other_limits_retained",
+            "value": "Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairings remain unestablished; current publisher/community 1.02 ZIP equality is established, without immutable first-release provenance",
+            "physical_question_resolved": false,
+            "proof_needed": "Current received publisher/community Air1.02 ZIP identity is established. Need separate exact firmware-pairing, accepted-source and first-publication evidence before those broader questions can close.",
+            "sources": [
+              {
+                "url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d",
+                "locator": "Actual air20250802.zip Browser download and Save manually transfer; full bytes compared against retained community original."
+              }
+            ]
+          },
+          "followup_assessment_history": [
+            {
+              "assessment_id": "continuation-2027-01-01-heartbeat1",
+              "assessment_pass": "Focused January1 publisher-container and owner-photo follow-up",
+              "source_group": "modern",
+              "applied": true,
+              "assessment_outcome": "specific_container_identity_resolved_with_other_limits_retained",
+              "value": "Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairings remain unestablished; current publisher/community 1.02 ZIP equality is established, without immutable first-release provenance",
+              "physical_question_resolved": false,
+              "proof_needed": "Current received publisher/community Air1.02 ZIP identity is established. Need separate exact firmware-pairing, accepted-source and first-publication evidence before those broader questions can close.",
+              "sources": [
+                {
+                  "url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d",
+                  "locator": "Actual air20250802.zip Browser download and Save manually transfer; full bytes compared against retained community original."
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -17421,6 +17491,10 @@
         {
           "url": "http://web.archive.org/web/20060222131426id_/http://www.ezflash.cn:80/en/article.asp?id=15",
           "locator": "Only the benign memory clause naming EZ1 128/256, EZ2 128/256 and EZ3 among 2 Mb SRAM carts. Manufacturer historical specification; unrelated console-start instructions are not used."
+        },
+        {
+          "url": "https://gbatemp.net/threads/ez-flash-iii-3-help.680511/",
+          "locator": "perkydwarff, March 20, 2026, posts 1/2 and actual PNG attachments 563398/563399; two 1Gb labels, battery-side views. No opposite side or completed repair."
         }
       ],
       "fields": [
@@ -17841,12 +17915,47 @@
         {
           "key": "battery",
           "label": "Battery and its function",
-          "text": "Identify actual cell, terminals and charging circuit.; Parent-model save retention; no new RTC capability inferred.",
+          "text": "Two owner-photographed 1Gb-labelled samples show tabbed cells; one close-up visibly reads Panasonic / 3V / JAPAN / +. Full cell code, chemistry, terminals and charge circuit remain unqualified; owner charging and boot-failure anecdotes are not a measured circuit test or completed repair.",
           "parent_id": null,
           "text_changed": true,
           "previous_display_text": "Unknown for this revision; see parent model.",
           "generic_placeholder": false,
-          "changed_in_latest_followup": false
+          "changed_in_latest_followup": true,
+          "latest_previous_display_text": "Identify actual cell, terminals and charging circuit.; Parent-model save retention; no new RTC capability inferred.",
+          "latest_followup_assessment": {
+            "assessment_id": "continuation-2027-01-01-heartbeat1",
+            "assessment_pass": "Focused January1 publisher-container and owner-photo follow-up",
+            "source_group": "legacy",
+            "applied": true,
+            "assessment_outcome": "qualified_partial_photo_context",
+            "value": "Two owner-photographed 1Gb-labelled samples show tabbed cells; one close-up visibly reads Panasonic / 3V / JAPAN / +. Full cell code, chemistry, terminals and charge circuit remain unqualified; owner charging and boot-failure anecdotes are not a measured circuit test or completed repair.",
+            "physical_question_resolved": false,
+            "proof_needed": "Need a readable complete cell identifier, matched PCB identity/opposite side, terminal/circuit qualification and a completed attributed test or repair before broader battery/replacement claims.",
+            "sources": [
+              {
+                "url": "https://gbatemp.net/threads/ez-flash-iii-3-help.680511/",
+                "locator": "Actual original attachments563398/563399, unchanged pixels independently viewed."
+              }
+            ]
+          },
+          "followup_assessment_history": [
+            {
+              "assessment_id": "continuation-2027-01-01-heartbeat1",
+              "assessment_pass": "Focused January1 publisher-container and owner-photo follow-up",
+              "source_group": "legacy",
+              "applied": true,
+              "assessment_outcome": "qualified_partial_photo_context",
+              "value": "Two owner-photographed 1Gb-labelled samples show tabbed cells; one close-up visibly reads Panasonic / 3V / JAPAN / +. Full cell code, chemistry, terminals and charge circuit remain unqualified; owner charging and boot-failure anecdotes are not a measured circuit test or completed repair.",
+              "physical_question_resolved": false,
+              "proof_needed": "Need a readable complete cell identifier, matched PCB identity/opposite side, terminal/circuit qualification and a completed attributed test or repair before broader battery/replacement claims.",
+              "sources": [
+                {
+                  "url": "https://gbatemp.net/threads/ez-flash-iii-3-help.680511/",
+                  "locator": "Actual original attachments563398/563399, unchanged pixels independently viewed."
+                }
+              ]
+            }
+          ]
         },
         {
           "key": "save_behavior",
@@ -21095,7 +21204,7 @@
             "proof_needed": "Need capacity/PCB/loader-specific directory/export evidence. Do not project reviewed 1 Gbit Saver or generic manual state paths onto 8 Gbit/2 Gbit/4 Gbit/EZ395.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "assessment_id": "continuation-2027-01-01",
             "assessment_pass": "Focused January1 source continuation",
@@ -21198,7 +21307,7 @@
             "proof_needed": "Need capacity/PCB/client-specific export documentation or artifact metadata. Generic III manual formats and other-capacity reviews are family context, not validation of exact wrappers, lengths or state formats.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "assessment_id": "continuation-2027-01-01",
             "assessment_pass": "Focused January1 source continuation",
@@ -24393,7 +24502,7 @@
             "proof_needed": "The remaining native-microSD IV postdates the old maker stop list, whose original IV is explicitly miniSD. Need a later explicit production/status source; a software download listing is not manufacturing evidence.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "assessment_id": "continuation-2027-01-01",
             "assessment_pass": "Focused January1 source continuation",
@@ -88799,10 +88908,10 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "Focused January1 continuation from147 generic cells: three cells gain identified source context;144 generic cells retain their existing individual proof needs. This is not a fresh individual review of every147 cell or a claim that partial raw-format/physical questions are solved.",
-  "latest_followup_cells": 3,
-  "latest_followup_changed_display_cells": 3,
-  "latest_followup_other_display_changes": 2,
+  "latest_followup_scope": "One particular artifact-provenance question is settled by complete publisher/community ZIP equality; a battery row gains partial sample context. No generic cell or underlying physical question is declared solved. The493 unresolved-wording cells are keyword matches, not independent missing facts.",
+  "latest_followup_cells": 0,
+  "latest_followup_changed_display_cells": 0,
+  "latest_followup_other_display_changes": 3,
   "latest_followup_retained_generic_cells": 144,
   "latest_followup_count_meaning": "Changed display cells can contain partial documentary context with remaining proof needs; they are not independently resolved physical facts.",
   "followup_stage_history": [
@@ -88845,7 +88954,16 @@
       "retained_generic_cells": 144,
       "other_display_changes": 2,
       "scope": "Focused January1 continuation from147 generic cells: three cells gain identified source context;144 generic cells retain their existing individual proof needs. This is not a fresh individual review of every147 cell or a claim that partial raw-format/physical questions are solved."
+    },
+    {
+      "stage_id": "continuation-2027-01-01-heartbeat1",
+      "baseline_generic_cells": 144,
+      "newly_assessed_generic_cells": 0,
+      "changed_display_cells": 0,
+      "retained_generic_cells": 144,
+      "other_display_changes": 3,
+      "scope": "One particular artifact-provenance question is settled by complete publisher/community ZIP equality; a battery row gains partial sample context. No generic cell or underlying physical question is declared solved. The493 unresolved-wording cells are keyword matches, not independent missing facts."
     }
   ],
-  "latest_followup_baseline_generic_cells": 147
+  "latest_followup_baseline_generic_cells": 144
 }

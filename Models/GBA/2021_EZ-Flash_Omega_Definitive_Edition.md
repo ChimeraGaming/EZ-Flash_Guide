@@ -429,7 +429,7 @@ RTC-cell replacement is holder-based; FRAM saves do not rely on the cell. Missin
 
 [DE battery-side photographs](../../Resources/Images/Modern.md#1571) | [DE operating-mode switch](../../Resources/Images/Modern.md#1572) | [DE hardware-revision identification](../../Resources/Images/Modern.md#1573)
 
-[Torii community kernel](../../Resources/Community/Torii.md): author-tested on original Rev.B/LX16/FW7; current Rev.A hold-off notice; BLUE unsupported.
+[Torii community kernel](../../Resources/Community/Torii.md): author-tested on original Rev.B/LX16/FW7; current Rev.A hold-off notice; BLUE unsupported. [ZaindORp's enhanced kernel](../../Resources/Community/ZaindORp.md) separately targets original DE, excludes BLUE and warns that its optional NOR layout affects other kernels. Its historical Rev.B UI issue is not a working-hardware qualification.
 
 <a id="20746"></a>
 ## [20746] Sources

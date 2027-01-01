@@ -1002,5 +1002,98 @@
     "source_url": "https://gbatemp.net/threads/ez-flash-reform-announced.487100/page-4#post-7652544",
     "source_locator": "Actual post7652544 by EZ-Flash2 in the original announcement thread; short direct no-RTC response.",
     "limitations": "Manufacturer documentary claim, not an independent electrical test or a complete revision/batch component inventory. A software patch does not add a dedicated hardware clock."
+  },
+  {
+    "claim_id": "COM-ZAINDORP-001",
+    "model": "Original EZ-FLASH OMEGA Definitive Edition community software",
+    "category": "Developer release identity and target",
+    "statement": "ZaindORp/orzgithub lists Stable_v8_k1.06, published June 14, 2026 at 09:02:46 UTC, as an enhanced kernel for original EZODE and explicitly excludes separate EZODEB. GitHub lists one M8K106_ezkernelnew.bin asset at 1,317,232 bytes. The inspected README says the author does not own original Omega and will not make an original-Omega version.",
+    "evidence_class": "Officially Documented",
+    "source_url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/releases/tag/Stable_v8_k1.06",
+    "source_locator": "Original release publication timestamp, release body final hardware warning and sole asset metadata row; current pinned README Author's words.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Connected GitHub release/repository metadata plus current-commit and tag README text, original public forum first page. No source implementation, kernel/image/plugin/skin payload acquired or run.",
+    "limitations": "Original developer documentation, not manufacturer endorsement or guide hardware testing. Stable is the author's release label. Published asset metadata is not a received payload hash, matching-source build or proof of embedded FPGA version, installed-source minimum, Rev.A/Rev.B compatibility matrix or successful rollback. Forum release-description edits and GitHub publication/asset times are distinct.",
+    "supporting_sources": [
+      {
+        "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/blob/b78a023ffca0298cd671353b095db2ae9b1188ec/README.md",
+        "locator": "Author's words, What's added; text equals tag-pinned README as retrieved.",
+        "access": "accessed"
+      },
+      {
+        "url": "https://gbatemp.net/threads/yet-another-enhanced-ez-omega-d-e-kernel.657315/",
+        "locator": "ZaindORp post1, originally June19,2024, as read Jan1; explicit EZODEB exclusion. Actual first-page GitHub links identify repository and release channel.",
+        "access": "accessed"
+      }
+    ]
+  },
+  {
+    "claim_id": "COM-ZAINDORP-002",
+    "model": "Original EZ-FLASH OMEGA Definitive Edition community software",
+    "category": "Documented save/NOR/theme behavior and unsettled details",
+    "statement": "The pinned README documents optional save backups, L-at-boot save skipping, root PLUGINS and enhanced middle-entry NOR deletion, warning that other kernels may not read the modified NOR catalog. The original forum post says skipping backup discards last progress. The forum names /SAVE/BAK for optional backups, a path not specified by the README; its .odetheme spelling differs from README .ezodetheme. These exact path/extension details remain unverified against the compiled release. Silence about an optional path is not itself a contradiction.",
+    "evidence_class": "Officially Documented",
+    "source_url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/blob/b78a023ffca0298cd671353b095db2ae9b1188ec/README.md",
+    "source_locator": "What's added; How to use the pogoshell plugins; How to make and use the themes. Original forum first post feature points 2–5 and author post 7 folder-layout reply.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Current pinned and Stable_v8_k1.06 README texts compared; original public thread first page and relevant author replies read. Only documentation and release metadata inspected.",
+    "limitations": "No runtime path, theme-extension recognition, complete save wrapper, restored-progress result or safe return to stock is proven. Copying an older menu alone is not documented as restoring modified NOR indexing. Repository Apache-2.0 LICENSE is distinct from the skin release's contributor attribution/reuse warning; no media license or payload equivalence inferred. Text-reader access to actual thread pages2/3 failed separately; not an all-thread review.",
+    "supporting_sources": [
+      {
+        "url": "https://gbatemp.net/threads/yet-another-enhanced-ez-omega-d-e-kernel.657315/",
+        "locator": "Post1 skip-save, backup and enhanced NOR descriptions; post7 default-layout discussion.",
+        "access": "accessed"
+      },
+      {
+        "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/blob/Stable_v8_k1.06/README.md",
+        "locator": "Same retrieved text as pinned current README, including .ezodetheme.",
+        "access": "accessed"
+      },
+      {
+        "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/releases/tag/Skins4kernel_gnatydnac",
+        "locator": "Separate resource attribution and exclusion from stated GPL coverage; metadata notice only, no skins acquired.",
+        "access": "accessed"
+      }
+    ]
+  },
+  {
+    "claim_id": "COM-ZAINDORP-003",
+    "model": "Original EZ-FLASH OMEGA Definitive Edition, attributed community-kernel issue",
+    "category": "Historical reported settings failure",
+    "statement": "Issue 5, created October 11, 2024, self-identifies rev.b/fw7/k1.05 and reports that only L/R work when enabling save backup or custom-theme prompts, with A/B unresponsive. It exposes no board photograph and had no comments in the inspected collection.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/issues/5",
+    "source_locator": "Original issue title/body and created_at 2024-10-11T03:44:37Z; comments 0 on January 1,2027.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Actual original issue body and metadata read through connected GitHub tool; no binary or hardware test.",
+    "limitations": "User-reported identity/version, not a known-working Rev.B test, fitted-component identifier, universal fault, diagnosis or evidence against the later version8 payload. No screenshot/pairing or fix demonstrated."
+  },
+  {
+    "claim_id": "COM-ZAINDORP-004",
+    "model": "Original EZ-FLASH OMEGA Definitive Edition community software",
+    "category": "Version-tag save paths and built-in theme recognition",
+    "statement": "As inspected January 1, 2027, Stable_v8_k1.06 source defines ordinary saves at /SAVER and optional backups at /SAVER/BACKUP. Its Process_savbak routine takes that backup-folder macro and constructs a .bak name beneath it. Its built-in theme classifier compares ezodetheme without case sensitivity. These source details differ from the forum opening post backup-path and shorter theme-extension wording.",
+    "evidence_class": "Independently Verified",
+    "source_url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/blob/Stable_v8_k1.06/source/ez_define.h#L46-L47",
+    "source_locator": "Tag tree 8c72a22ffe0db6882a53c1d469873f5fcc7e5058; header blob 79fc48ab907f36c987641148b0732dec54d56297 lines 46–47; C blob 26a119ad91f711ca84a706e4cfbd6b47591323e5 lines 1867–1869 and 2008–2028.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Original tree metadata and bounded exact source-file line requests, restricted to benign folder definitions, ordinary backup destination and UI extension detection. Source blob identity verified separately; no source build or updater/protection analysis.",
+    "limitations": "Static source definitions, not received compiled-payload equivalence, exact runtime save-basename/wrapper generation, restored-progress success, physical revision qualification, firmware transition or safe NOR-layout rollback. Plugin lookup can precede the built-in classifier, so no blanket conclusion about arbitrary custom plugins. No kernel/theme/media payload or hardware operation was performed.",
+    "supporting_sources": [
+      {
+        "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/blob/Stable_v8_k1.06/source/ezkernelnew.c#L2008-L2028",
+        "locator": "Ordinary Process_savbak folder and .bak destination construction.",
+        "access": "accessed"
+      },
+      {
+        "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/blob/Stable_v8_k1.06/source/ezkernelnew.c#L1867-L1869",
+        "locator": "Dedicated ezodetheme extension branch; earlier plugin handling has separate scope.",
+        "access": "accessed"
+      }
+    ]
   }
 ]

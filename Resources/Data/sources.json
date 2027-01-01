@@ -6288,6 +6288,7 @@
       "model-20700",
       "model-20800",
       "model-20900",
+      "modern_packages:30",
       "modern_packages:6",
       "modern_packages:7",
       "modern_packages:8",
@@ -7261,6 +7262,22 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-96a9f8864efea27f",
+    "url": "https://gbatemp.net/attachments/1774035318156-png.563398/",
+    "referenced_by": [
+      "LEG-IMG-III-OWNER-20260320-A"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-b5926923b92ec837",
+    "url": "https://gbatemp.net/attachments/1774035332497-png.563399/",
+    "referenced_by": [
+      "LEG-IMG-III-OWNER-20260320-B"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-b1fcfdf8dc127a48",
     "url": "https://gbatemp.net/attachments/1780418203249-png.576117/",
     "referenced_by": [
@@ -7323,7 +7340,8 @@
     "url": "https://gbatemp.net/attachments/air20250802-zip.566083/",
     "referenced_by": [
       "claim:20800-047",
-      "modern_packages:18"
+      "modern_packages:18",
+      "modern_packages:30"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -7572,6 +7590,7 @@
     "url": "https://gbatemp.net/threads/ez-flash-air-save-problem.675309/post-10840690",
     "referenced_by": [
       "claim:20800-047",
+      "claim:AIR-102-PUBLISHER-CONTAINER-20270101",
       "modern_packages:18"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
@@ -7587,6 +7606,17 @@
       "revision-ez-flash-iii-2-gbit",
       "revision-ez-flash-iii-4-gbit",
       "revision-ez-flash-iii-8-gbit"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-3f5fedbdfedf97f6",
+    "url": "https://gbatemp.net/threads/ez-flash-iii-3-help.680511/",
+    "referenced_by": [
+      "LEG-IMG-III-OWNER-20260320-A",
+      "LEG-IMG-III-OWNER-20260320-B",
+      "claim:LEG-III-1GB-OWNER-PHOTOS-20270101",
+      "revision-ez-flash-iii-1-gbit"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -8075,6 +8105,15 @@
     "url": "https://gbatemp.net/threads/what-happened-to-mine-flash-card.243879/",
     "referenced_by": [
       "claim:21500-034"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-224fe2ee2b329158",
+    "url": "https://gbatemp.net/threads/yet-another-enhanced-ez-omega-d-e-kernel.657315/",
+    "referenced_by": [
+      "claim:COM-ZAINDORP-001",
+      "claim:COM-ZAINDORP-002"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -9329,6 +9368,71 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-9d79bac8fbf03a33",
+    "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/blob/Stable_v8_k1.06/README.md",
+    "referenced_by": [
+      "claim:COM-ZAINDORP-002"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-98711b24a25a6fcb",
+    "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/blob/Stable_v8_k1.06/source/ez_define.h#L46-L47",
+    "referenced_by": [
+      "claim:COM-ZAINDORP-004"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-91283a894212eb8e",
+    "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/blob/Stable_v8_k1.06/source/ezkernelnew.c#L1867-L1869",
+    "referenced_by": [
+      "claim:COM-ZAINDORP-004"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-178d4d4e89f69ec7",
+    "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/blob/Stable_v8_k1.06/source/ezkernelnew.c#L2008-L2028",
+    "referenced_by": [
+      "claim:COM-ZAINDORP-004"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-94b78bf1709cfabc",
+    "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/blob/b78a023ffca0298cd671353b095db2ae9b1188ec/README.md",
+    "referenced_by": [
+      "claim:COM-ZAINDORP-001",
+      "claim:COM-ZAINDORP-002"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-3e09c82cd0b779e0",
+    "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/issues/5",
+    "referenced_by": [
+      "claim:COM-ZAINDORP-003"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-468d926049d05f2b",
+    "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/releases/tag/Skins4kernel_gnatydnac",
+    "referenced_by": [
+      "claim:COM-ZAINDORP-002"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-8f29d769bb7d903c",
+    "url": "https://github.com/orzgithub/omega-de-kernel_ZaindORp/releases/tag/Stable_v8_k1.06",
+    "referenced_by": [
+      "claim:COM-ZAINDORP-001"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-37902f61fd37d871",
     "url": "https://github.com/pejal-git/ez4-kernel",
     "referenced_by": [
@@ -9613,6 +9717,14 @@
       "claim:21100-016",
       "claim:21100-017",
       "model-21100"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-e34e3d12d80283f2",
+    "url": "https://projectpokemon.org/home/forums/topic/11330-a-tool-to-backup-hgss-saves/page/2/",
+    "referenced_by": [
+      "claim:3IN1-REPORTED-SOFTWARE-ID-AMBIGUITY-20270101"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -9915,8 +10027,10 @@
       "claim:20800-044",
       "claim:20800-045",
       "claim:20800-046",
+      "claim:AIR-102-PUBLISHER-CONTAINER-20270101",
       "model-20800",
       "modern_packages:17",
+      "modern_packages:30",
       "modern_packages:8",
       "modern_packages:9"
     ],

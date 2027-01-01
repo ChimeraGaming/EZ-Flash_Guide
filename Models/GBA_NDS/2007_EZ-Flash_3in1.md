@@ -104,6 +104,8 @@ The expansion was sold with or separately from EZ-FLASH V. Public libraries enab
 
 Authors number these revisions differently: one guide calls later C11 a fourth revision while another discussion calls it a first-type board. Use the **PCB code, chip markings and manager detection** together. Neither a shell color nor an unqualified v1/v2/v3 label is adequate. [Photographs and tool labels][E2], [taxonomy conflict][E12].
 
+**Software IDs are not unique board identifiers.** In the [original December 2010 discussion](https://projectpokemon.org/home/forums/topic/11330-a-tool-to-backup-hgss-saves/page/2/), reported C10 and C11 samples share the legacy diagnostic values `227e` / `2218`. These are attributed software outputs, without independently paired PCB photographs; they do not identify a fitted chip or establish its physical density. Record the printed board code separately.
+
 <a id="21205"></a>
 ## [21205] Cartridge Identification
 
