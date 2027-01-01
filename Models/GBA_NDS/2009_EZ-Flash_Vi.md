@@ -205,7 +205,11 @@ The actual [1.90OB11 archive][V52] has **226 members**, with root **`ez5sys.bin`
 Its `moonshl/Lang/English.ini` help labels **R+X** as GBA saver backup, **R+Y** as saver loading and **R+A** as running the 3in1 card. These are version-specific shipped labels, not a hardware test, memory-bank map or universal later-kernel controls. [Package and ordinary help text][V52].
 
 
-A manufacturer-hosted support post by **听风** (displayed supermoderator), dated **August 20, 2010**, assigns **V/V Plus/old-firmware Vi** to **2.0RC17**, and **Vi firmware[101]** to **3.0OB2**. The actual September 6 capture retains those branch labels and publisher links; these two payloads were not inspected here. This is historical installed-firmware context, without a new Vi hardware class or a safe transition/recovery guarantee. [Original support announcement][V59].
+A manufacturer-hosted support post by **听风** (displayed supermoderator), dated **August 20, 2010**, assigns **V/V Plus/old-firmware Vi** to **2.0RC17**, and **Vi firmware[101]** to **3.0OB2**. The actual September 6 capture retains those branch labels and publisher links; at the earlier notice-only review, those two payloads had not yet been inspected. This is historical installed-firmware context, without a new Vi hardware class or a safe transition/recovery guarantee. [Original support announcement][V59].
+
+**Later January 1, 2027 package follow-up:** the actual RC17 RAR4 contains **52 entries: 45 files and 7 directories**, with root `ez5sys.bin` (481,856 bytes), `RC17logs.txt` and `EZ5Shell/`. The kernel contains the literal `2.0 RC17`. The log includes RC17/RC16/RC15 sections and has an August 23, 2010 member date, later than the August 20 notice; neither member nor January 2015 capture dates authenticate first publication. No `.nds` updater file or separate prerequisite README is listed. [Inspected RC17 archive][V60].
+
+The separate OB2 RAR4 has **60 entries: 53 files and 7 directories**, root `ez5isys.bin` (469,056 bytes), `changelog.txt` and `EZ5Shell/`; its kernel literal is `3.0 OB2`. Bundled notes report reset/combined-RTS freezes, truncated big-icon names and a startup-animation setting hang. These are historical OB2 warnings, not reproduced hardware results or later-kernel guarantees. [Inspected OB2 archive][V61].
 
 <a id="21518"></a>
 ## [21518] Official Downloads
@@ -395,7 +399,8 @@ Inspect dry contacts, shell fit and the microSD connector with power off. No uni
 <a id="21546"></a>
 ## [21546] Sources
 
-- [Original manufacturer-hosted August 20, 2010 RC17/F101 kernel-branch announcement][V59]: forum-staff attribution and actual September 6 capture; linked payloads uninspected
+- [Actual original-host RC17 archive][V60] and [OB2 archive][V61]: verified static manifests, root filename/version split and version-scoped bundled notes
+- [Original manufacturer-hosted August 20, 2010 RC17/F101 kernel-branch announcement][V59]: forum-staff attribution and actual September 6 capture; earlier notice-only review; package evidence recorded separately
 - [Exact review-linked socket-facing thumbnail][V57] and [current DSi system-menu photograph][V58]: limited pixels, no numerical HELP pairing; three separate GUI URLs returned HTML rather than images
 - [Mercluke original review, source-labelled January 26 and actually captured February 6, 2009][V55], with its [current watermarked EZ507 photograph][V56]: unmapped board identifiers, not H705/H805 or historical image-byte identity
 - [GameGaz dated owner article and exterior photographs][V53], with its [actual 2019 capture][V54]
@@ -422,7 +427,9 @@ January 1, 2027 follow-up: the actual original mercluke review body, current wat
 
 January 1, 2027 additional follow-up: all five previously uninspected exact links were requested once; two actual images were independently viewed, while three HTML responses leave the underlying picture contents unknown. This does not establish a same-unit numerical hardware-ID/PCB pairing.
 
-January 1, 2027 source follow-up: the historical RC17/OB2 support announcement was read and its capture verified. Its archive links were documented only; earlier package and hardware checks retain their own dates.
+January 1, 2027 source follow-up: the historical RC17/OB2 support announcement was read and its capture verified. At that notice-only stage, the archive links were documented without acquiring their payloads. The later package follow-up records those inspections separately; earlier package and hardware checks retain their own dates.
+
+Later January 1, 2027 follow-up statically inspected the RC17/OB2 archives and selected text/version metadata. Prior notice-only observations remain dated history; no historical software or cartridge was executed.
 
 [V1]: https://gbatemp.net/threads/new-ds-flash-kit-ez-flash-v.40536/ "Original 2006 EZ V announcement quoting the team"
 [V2]: https://gbatemp.net/threads/ez-flash-v-new-year-edition.69827/ "EZ V New Year Edition contemporary announcement"
@@ -493,3 +500,6 @@ January 1, 2027 source follow-up: the historical RC17/OB2 support announcement w
 [V58]: http://i244.photobucket.com/albums/gg27/mercluke/000_0022.jpg "Current watermarked DSi menu photograph showing EZ-Flash Vi icon and website; not HELP"
 
 [V59]: http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1 "Original manufacturer-hosted support post by 听风 (supermoderator), August 20, 2010 at 09:16; actual September 6 capture; RC17 versus Vi firmware[101] OB2 branches"
+
+[V60]: http://web.archive.org/web/20150114041334id_/http://www.ezflash.cn/zip/2.0RC17.rar "Actual original-host RC17 RAR4; static manifest, root kernel and cumulative notes inspected"
+[V61]: http://web.archive.org/web/20150114041352id_/http://www.ezflash.cn/zip/3.0OB2.rar "Actual original-host OB2 RAR4; static manifest and version-specific bundled known issues"

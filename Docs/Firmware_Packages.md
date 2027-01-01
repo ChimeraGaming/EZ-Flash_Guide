@@ -3,7 +3,7 @@
 
 [Return to Index](../README.md#0000) | [Previous Section: firmware directory](Firmware.md) | [Next Section: storage](Directory_Structure.md) | [Related Guides: models](../Models/README.md)
 
-This index makes 100 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
+This index makes 102 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
 
 Observation IDs provide stable navigation locators; file comparisons use the separate full Archive SHA-256 recorded below.
 
@@ -2077,6 +2077,50 @@ The detailed ledger retains all 19 recorded member names and any per-member fing
 **Inspection:** Installed 7-Zip decoded only the sole PDF. All four Poppler-rendered pages viewed; legible relevant text/figures despite font-substitution warnings. No historical executable, firmware implementation, OCR reconstruction or media pack was used.
 
 **Limit:** Documentation archive observation, not a new kernel release or physical hardware test. Unversioned January 2 manual predates the January 11 1.33 title update. No installed-source minimum, accepted range, safe transition/downgrade/recovery, NYE/V Plus/Vi applicability or complete PCB map follows. Separate shell payload remains unacquired. Image/document redistribution grant unestablished; external source reference only, no public binary/PDF/image rehosting.
+
+### `2.0RC17.rar` (observation d409c03e2775)
+
+**Recorded target:** V/V Plus/old-firmware Vi
+
+[Original address](http://www.ezflash.cn/zip/2.0RC17.rar) | [Recorded archive copy](http://web.archive.org/web/20150114041334id_/http://www.ezflash.cn/zip/2.0RC17.rar) | [Source page](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1)
+
+**Recorded archive size:** 1,503,029 bytes.
+
+**Archive SHA-256:** `c5f0534d28830e97fba2ff2210924fbabd6e4667de2052ea20f34bbac41c1219`
+
+**Archive capture:** `20150114041334` (archive timestamp, not a release date).
+
+**Record checked:** 2027-01-01.
+
+**Observed container:** RAR4.
+
+**File highlights:** `ez5sys.bin`; `RC17logs.txt`; `EZ5Shell\language\English.ini`.
+
+**Inspection:** Installed 7-Zip static listing and selected-member extraction only. Six selected file CRCs across both archives match listings; main-kernel literal version labels inspected without execution or implementation analysis.
+
+**Limit:** Kernel-archive acquisition observation, separate from the earlier notice-only documentary claim. No historical updater, driver, kernel or hardware operation executed. No game/music/source payload evident in the manifest. No installed-source minimum, complete firmware acceptance range, safe transition/downgrade/recovery or production-wide compatibility inferred from filenames, member dates, notes or literal versions.
+
+### `3.0OB2.rar` (observation 9c11b3fe8913)
+
+**Recorded target:** Vi firmware[101] kernel branch
+
+[Original address](http://www.ezflash.cn/zip/3.0OB2.rar) | [Recorded archive copy](http://web.archive.org/web/20150114041352id_/http://www.ezflash.cn/zip/3.0OB2.rar) | [Source page](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1)
+
+**Recorded archive size:** 3,973,387 bytes.
+
+**Archive SHA-256:** `14d39e2a66d2fe61b0347feb96644458ff45701bbb58fba0d849675fecb9f64e`
+
+**Archive capture:** `20150114041352` (archive timestamp, not a release date).
+
+**Record checked:** 2027-01-01.
+
+**Observed container:** RAR4.
+
+**File highlights:** `ez5isys.bin`; `changelog.txt`; `EZ5Shell\language\English.ini`.
+
+**Inspection:** Installed 7-Zip static listing and selected-member extraction only. Six selected file CRCs across both archives match listings; main-kernel literal version labels inspected without execution or implementation analysis.
+
+**Limit:** Kernel-archive acquisition observation, separate from the earlier notice-only documentary claim. No historical updater, driver, kernel or hardware operation executed. No game/music/source payload evident in the manifest. No installed-source minimum, complete firmware acceptance range, safe transition/downgrade/recovery or production-wide compatibility inferred from filenames, member dates, notes or literal versions.
 
 <a id="0534"></a>
 ## [0534] Compare a download with a recorded package

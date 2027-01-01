@@ -98,6 +98,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [historical-branch and runtime follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16772) adds a dated V-family release notice and a limited owner runtime comparison, and corrects stale legacy navigation. **141 generic comparison cells remain; all 2,520 comparison texts are unchanged.** [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_10.json).
 
+- The [captured-kernel follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16773) adds two verified historical archive identities, manifests and version-specific notes, distinguishing later package inspection from the earlier notice-only evidence. **141 generic comparison cells remain.** The ledger now records **102 package acquisitions**, rather than a count of unique releases. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_11.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

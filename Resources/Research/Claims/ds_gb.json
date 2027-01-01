@@ -2798,5 +2798,37 @@
       "locator": "Contemporary Jonez001 post, displayed August 21, 2010 09:48 UTC, links the exact manufacturer thread and quotes the distinct branches; derivative discovery source rather than the primary authority."
     }
   ]
+},
+{
+  "claim_id": "21500-046",
+  "model": "EZ-FLASH V / V Plus / old-firmware Vi",
+  "category": "Historical kernel archive contents and literal version",
+  "statement": "The actual original-host 2.0RC17.rar capture is an unencrypted RAR4 with 52 entries (45 files and 7 directories), root ez5sys.bin and EZ5Shell resources. Its kernel contains the literal 2.0 RC17; RC17logs.txt includes cumulative RC17/RC16/RC15 notes.",
+  "evidence_class": "Independently Verified",
+  "source_url": "http://web.archive.org/web/20150114041334id_/http://www.ezflash.cn/zip/2.0RC17.rar",
+  "source_locator": "Raw RAR4 1503029 bytes, SHA256 c5f0534d28830e97fba2ff2210924fbabd6e4667de2052ea20f34bbac41c1219; received SHA1/base32 matches CDX 2OELG7HRFNHORGOFDYAM7QVW656Q22K3. Main ez5sys.bin 481856 bytes, CRC32 DE46221E, SHA256 77c30bc784b73c54048b1d723e0f7ee69d444bf549bc66328ac3b44ae2dc93ad. Literal 2.0 RC17 at byte offset 395972. Notes RC17logs.txt 3328 bytes, CRC32 17B4B907, SHA256 ab188f07749eeb9bac1ed58a41ce95a57c09b986058dc7d870aec9d2e386d7b4.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-01",
+  "access_method": "One ordinary HTTP raw replay using the exact prior CDX timestamp/original pair. Installed 7-Zip listed members and extracted selected kernel/text files; actual sizes and CRCs match. No archive payload was executed.",
+  "limitations": "RC17logs member is dated August 23, 2010, after the separate August 20 notice label; timezone unspecified. Capture January 14, 2015 is not first publication. No earlier RC17 byte identity, installed-source minimum, updater/recovery path or runtime hardware qualification.",
+  "supporting_sources": [
+    "http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1"
+  ]
+},
+{
+  "claim_id": "21500-047",
+  "model": "EZ-FLASH Vi",
+  "category": "Historical kernel archive contents and literal version",
+  "statement": "The actual original-host 3.0OB2.rar capture is an unencrypted RAR4 with 60 entries (53 files and 7 directories), root ez5isys.bin and EZ5Shell resources. Its kernel contains the literal 3.0 OB2, and changelog.txt documents version-specific reset/combined-RTS and big-icon-name limitations.",
+  "evidence_class": "Independently Verified",
+  "source_url": "http://web.archive.org/web/20150114041352id_/http://www.ezflash.cn/zip/3.0OB2.rar",
+  "source_locator": "Raw RAR4 3973387 bytes, SHA256 14d39e2a66d2fe61b0347feb96644458ff45701bbb58fba0d849675fecb9f64e; received SHA1/base32 matches CDX DF2MB6NHU5FOBS2XQRXJY7AEZUESFKEF. Main ez5isys.bin 469056 bytes, CRC32 8F8E7BE5, SHA256 f2ccbda8caf35298462aab697989a1e5bff2ae71fe4aa0d60a4ab9461c529125. Literal 3.0 OB2 at byte offset 392557. Notes changelog.txt 1846 bytes, CRC32 7A99F116, SHA256 83e70a1db824db5857675dfeb89d80ec8b6410bfaa836b555552028d9539d5c3.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-01",
+  "access_method": "One ordinary HTTP raw replay using the exact prior CDX timestamp/original pair. Installed 7-Zip listed members and extracted selected kernel/text files; actual sizes and CRCs match. No archive payload was executed.",
+  "limitations": "Archive member dates are August 20,2010 with unspecified timezone; capture January 14, 2015 is not first publication. Notes are publisher-reported limitations, not independent runtime reproduction. Firmware[101] branch applicability comes from the separately documented notice; the changelog feature mention does not establish complete updater source bounds or a safe transition/recovery path.",
+  "supporting_sources": [
+    "http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1"
+  ]
 }
 ]
