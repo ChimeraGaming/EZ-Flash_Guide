@@ -1,0 +1,333 @@
+{
+  "generated_at_utc": "2027-01-01T18:21:42+00:00",
+  "status": "passed",
+  "research_status": "Active. 144 generic comparison cells and additional qualified documentary, fitted-component and physical questions retain proof needs. Writer3 photograph research remains deferred.",
+  "scope": "Focused original-source export guidance, one attributed Deluxe outcome, unclassified IV-family owner views and an author-identified licensed Deluxe PCB pair. No individual reassessment or resolution of all current generic cells.",
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 493,
+      "generic_unknown_cells": 144,
+      "accessory_generic_unknown_cells": 0
+    },
+    "baseline_generic_cells": 144,
+    "generic_cells_resolved": 0,
+    "qualified_display_changes": 0,
+    "all_current_generic_cells_keep_individual_proof_needs": true,
+    "count_meaning": "493 displayed cells containing unresolved wording are keyword matches, not 493 independent unknown facts. All 2,520 comparison texts remain unchanged in this follow-up."
+  },
+  "evidence": {
+    "claim_counts": {
+      "legacy": 329,
+      "modern": 193,
+      "ds_gb": 200,
+      "community_and_visuals": 80,
+      "torii": 19
+    },
+    "total_claims": 821,
+    "new_claims": 4,
+    "source_image_counts": {
+      "legacy_images": 82,
+      "modern_images": 47,
+      "ds_gb_images": 90,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "total_source_image_records": 238,
+    "consolidated_image_records": 278,
+    "new_source_photo_references": 4,
+    "new_permission_recorded_originals": 2,
+    "local_permission_recorded_originals": 40,
+    "photo_scope": "Two unclassified2013 owner views remain source-only. The distinct original Scorpei review explicitly identifies its Deluxe sample and licenses both original photographs underCC BY-NC-SA2.5 Netherlands. Two exact original JPEGs and four full-composition navigation copies are published with credit; no chip density is inferred.",
+    "package_observations": {
+      "legacy_packages": 32,
+      "modern_packages": 30,
+      "ds_gb_packages": 38
+    },
+    "total_package_observations": 100,
+    "new_package_observations": 0
+  },
+  "source_changes": [
+    {
+      "claim_id": "LEG-III-SOURCE-READ-FIRST-20270101",
+      "topic": "III individual Read export",
+      "result": "Publisher source-import snapshot selects the first highlighted entry in the inspected Read handler and offers one PC save-as dialog. Guidance now calls for checking individual exports.",
+      "remaining": "This does not characterize the separate Backup Saver Folder menu, authenticate a retail executable or settle raw save formats for particular capacities."
+    },
+    {
+      "claim_id": "LEG-DELUXE-OWNER-20230222-OUTCOME",
+      "topic": "Deluxe attributed2023 recovery outcome",
+      "result": "The captured five-post thread ends with its owner reporting one GBA game loaded after returning to1.72.",
+      "remaining": "No authenticated performed sequence, precise payload, successful save/export or general downgrade/recovery qualification."
+    },
+    {
+      "claim_id": "LEG-IV-FAMILY-EZ414-PHOTO-FOLLOWUP-20270101",
+      "topic": "Unclassified owner IV-family reference",
+      "result": "Two actual owner-linked2013 photographs recovered and inspected; exterior lacks a readable subtype label, board showsEZ414/2006.08.",
+      "remaining": "No Deluxe assignment, full fitted-memory identity or reusable-image grant for this separate sample."
+    },
+    {
+      "claim_id": "LEG-DELUXE-SCORPEI-REVIEW-20270101",
+      "topic": "Original Deluxe paired PCB photographs",
+      "result": "Original review explicitly identifies the Deluxe sample and appliesCC BY-NC-SA2.5 Netherlands. Paired exact JPEGs showEZ414/2006.08, AlteraMAXII EPM240GT100C5 and literalU8 JAPAN/84VZ128D-70; archive entities match their capture digests.",
+      "remaining": "FullU6 part, U9 inventory, complete cell type, authoritativeU8 type/density and the4-versus8Mbit SRAM documentary conflict remain unresolved."
+    }
+  ],
+  "avenues_and_limits": [
+    "Original Gueux2009 thread body was read; its actual linked board-image targets timed out and an exact archive lookup returned no capture. Neither condition proves absent hardware evidence or settles a3in1 revision.",
+    "Fresh original-DE retailer exterior, owner revision discussion and repair thread did not supply a readable matched LX16 PCB pair or confirmed component repair.",
+    "FlashCartDB normal access required an interactive site check and was left unmodified. No access-control or challenge bypass was attempted.",
+    "Short component strings found in programmer/reseller lists were not treated as an authoritative primary density specification.",
+    "Earlier claims, source observations, proof histories, image originals, photo PDF and approved site styling remain preserved. No historical program, driver, updater, protected game/music payload or hardware write was executed."
+  ],
+  "validation": {
+    "guide": {
+      "status": "passed",
+      "errors": []
+    },
+    "hardware": {
+      "status": "passed",
+      "errors": []
+    },
+    "claim_schema_passed": true,
+    "preservation": {
+      "checked_at_utc": "2027-01-01T18:19:13+00:00",
+      "status": "passed",
+      "checks": {
+        "frozen_baseline": {
+          "baseline_head": "8dd8113467d05eaa98e0a9be3b04ef732483692c",
+          "frozen_file_hashes_verified": 48
+        },
+        "old_claims_packages": {
+          "old_claim_objects_preserved": 817,
+          "total_claims": 821,
+          "family_counts": {
+            "legacy": {
+              "before": 325,
+              "after": 329,
+              "appended_ids": [
+                "LEG-DELUXE-OWNER-20230222-OUTCOME",
+                "LEG-III-SOURCE-READ-FIRST-20270101",
+                "LEG-IV-FAMILY-EZ414-PHOTO-FOLLOWUP-20270101",
+                "LEG-DELUXE-SCORPEI-REVIEW-20270101"
+              ]
+            },
+            "modern": {
+              "before": 193,
+              "after": 193,
+              "appended_ids": []
+            },
+            "ds_gb": {
+              "before": 200,
+              "after": 200,
+              "appended_ids": []
+            },
+            "community_and_visuals": {
+              "before": 80,
+              "after": 80,
+              "appended_ids": []
+            },
+            "torii": {
+              "before": 19,
+              "after": 19,
+              "appended_ids": []
+            }
+          },
+          "unchanged_other_ledgers": [
+            "community_images.json",
+            "dssmm_packages.json",
+            "ds_gb_datasheets.json",
+            "ds_gb_images.json",
+            "ds_gb_packages.json",
+            "junior_community_packages.json",
+            "legacy_packages.json",
+            "modern_images.json",
+            "modern_packages.json",
+            "official_download_listings.json",
+            "redux_image_candidates.json"
+          ],
+          "package_observations": {
+            "legacy": 32,
+            "modern": 30,
+            "ds_gb": 38
+          },
+          "total_package_observations": 100,
+          "count_limit": "Acquisition observations are not unique versions or byte identities."
+        },
+        "images_associations": {
+          "source_image_counts": {
+            "legacy_images": 82,
+            "modern_images": 47,
+            "ds_gb_images": 90,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          },
+          "source_image_total": 238,
+          "consolidated_registry_total": 278,
+          "appended_source_ids": [
+            "LEG-IMG-EZ414-OWNER-EXTERIOR",
+            "LEG-IMG-EZ414-OWNER-PCB",
+            "LEG-IMG-SCORPEI-EZ414-20071030",
+            "LEG-IMG-DELUXE-SCORPEI-FRONT"
+          ],
+          "old_image_objects_and_association_prefix_preserved": true,
+          "new_association_scope": "Two unclassified owner views only parent20400; author-identified licensed Deluxe pair only parent22200. No typed revision/accessory inheritance."
+        },
+        "assets_pdf": {
+          "unchanged_raster_assets": 114,
+          "new_licensed_originals": 2,
+          "new_complete_composition_navigation_thumbnails": 4,
+          "total_raster_assets": 120,
+          "permission_photo_records_before": 38,
+          "permission_photo_records_after": 40,
+          "old_permission_manifest_objects_and_LF_content_preserved": true,
+          "unchanged_asset_script_style_ascii_files": 28,
+          "photo_reference_pdf_unchanged": true
+        },
+        "logs_historical_reports": {
+          "old_log_byte_prefixes": {
+            "Resources/Research/Legacy_Research_Log.md": {
+              "old_bytes_preserved": 188330,
+              "appended_bytes": 2947
+            },
+            "Resources/Research/DS_GB_Research_Log.md": {
+              "old_bytes_preserved": 138879,
+              "appended_bytes": 0
+            },
+            "Resources/Research/Modern_Research_Log.md": {
+              "old_bytes_preserved": 160566,
+              "appended_bytes": 0
+            },
+            "Resources/Research/Community_and_Visual_Research_Log.md": {
+              "old_bytes_preserved": 138282,
+              "appended_bytes": 769
+            }
+          },
+          "historical_report_bytes_unchanged": [
+            "Resources/Research/Accessory_Unknowns_Validation.json",
+            "Resources/Research/Continuation_2027_01_01.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_1.json",
+            "Resources/Research/Followup_Validation.json",
+            "Resources/Research/Further_Gap_Validation.json",
+            "Resources/Research/Remaining_188_Validation.json",
+            "Resources/Research/Remaining_281_Validation.json",
+            "Resources/Research/Writer_Reference_Validation.json",
+            "Resources/Research/evidence_validation.json",
+            "Resources/Research/validation.json"
+          ],
+          "report_baseline": "8dd8113467d05eaa98e0a9be3b04ef732483692c"
+        },
+        "comparison_proof_history": {
+          "frozen_proof_queue_preserved": 1202,
+          "prior_stages_and_per_cell_history_preserved": true,
+          "comparison_cells_unchanged": 2520,
+          "generic_cell_set_unchanged": 144,
+          "unresolved_wording_cells": 493,
+          "actual_node_audit_checked": true
+        }
+      },
+      "errors": [],
+      "scope": "Read-only source preservation; git tree/show reads only. No network, generator, source build, historical execution or hardware operation. Only private preservation.json is written."
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T18:21:42.296736+00:00",
+      "scope": "Selected actual production-preview photo pages and existing comparison viewer; not every page or device.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "pages": [
+          "Resources/Images/Legacy/#section-1567",
+          "Hardware/Galleries/ez-flash-iv-lite-deluxe/"
+        ],
+        "observed": "Full-width logic-side original, caption and license readable in dark mode. Paired-photo viewer in light mode displays both complete compositions side by side, with source watermarks, headings, credits and reuse text retained."
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "pages": [
+          "Resources/Images/Legacy/#section-1567",
+          "Hardware/Galleries/ez-flash-iv-lite-deluxe/#original-deluxe-ez414-logic-side-pcb-catimg-deluxe-scorpei-back"
+        ],
+        "observed": "Both original images loaded, natural dimensions1085x517 and1008x474; rendered width350.984375px. Light-mode captions, full-resolution links, credit and qualification text wrap within the page. Paired comparison opens in a scrollable stacked viewer."
+      },
+      "theme_control": "Actual native checkbox switched dark to light; selected gallery navigation retained light. Original dark preference restored after checks.",
+      "photo_comparison": "Selected the two exact new photo entries; compare button enabled2/2, opened correct pair, then closed normally.",
+      "viewport_override_reset": true,
+      "temporary_tab_closed": true
+    },
+    "fresh_production_build": {
+      "checked_at_utc": "2027-01-01T18:18:45.336363+00:00",
+      "status": "passed",
+      "source_files": 409,
+      "source_bytes": 98165315,
+      "python": ".guide-tools\\remaining-188\\clean-env\\Scripts\\python.exe",
+      "scope": "Fresh public-source copy, isolated Python3.12/MkDocs1.6.1 environment without Pillow or private dependency overlay; same maintained checks and boundary as Pages workflow. This Windows run is distinct from the later actual Ubuntu Actions run.",
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0,
+          "log": "clean-build_image_catalog.log"
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0,
+          "log": "clean-build_reference.log"
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0,
+          "log": "clean-build_firmware_packages.log"
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0,
+          "log": "clean-add_banners.log"
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0,
+          "log": "clean-build_plain_text.log"
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0,
+          "log": "clean-validate_guide.log"
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0,
+          "log": "clean-validate_hardware_catalog.log"
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0,
+          "log": "clean-workflow-evidence-and-hardware-pages.log"
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0,
+          "log": "clean-workflow-hardware-page-bodies.log"
+        },
+        {
+          "label": "site",
+          "exit_code": 0,
+          "log": "clean-site.log"
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0,
+          "log": "clean-publication-boundary.log"
+        }
+      ]
+    }
+  },
+  "current_field_inventory": "Unknown_Field_Audit.json",
+  "hardware_json_sha256": "82e3afd1b7cf68997cfc1121222e3207bebc14051bbb03511ebf6666e423fa49"
+}

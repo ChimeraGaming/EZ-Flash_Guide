@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T17:39:22+00:00",
+  "generated_at_utc": "2027-01-01T18:17:59+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -37,7 +37,7 @@
   "later_followup_cells": 519,
   "current_generic_cells_with_specific_proof_needs": 144,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "f7bded580780248309474a5dae2969d65a7cef19acba650b0c6ac3503d608220",
+  "current_hardware_json_sha256": "82e3afd1b7cf68997cfc1121222e3207bebc14051bbb03511ebf6666e423fa49",
   "entries": [
     {
       "id": "model-20100",
@@ -3825,7 +3825,7 @@
           "parent_id": null,
           "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_previous_display_text": "1.06 current; historical 1.01, community 1.02, 1.04 and 1.05 archives inspected with distinct kernel hashes; 1.02 kernel matches the original maker checksum",
           "latest_followup_assessment": {
             "assessment_id": "continuation-2027-01-01-heartbeat1",
@@ -3932,7 +3932,7 @@
           "parent_id": null,
           "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_previous_display_text": "Complete physical parts and revisions by batch, authenticated recovery image and broad hardware tests; exact historical first-publication dates and accepted updater source-version bounds; 1.01/1.02 firmware pairing and whole original publisher 1.02 ZIP identity remain unestablished",
           "latest_followup_assessment": {
             "assessment_id": "continuation-2027-01-01-heartbeat1",
@@ -17920,7 +17920,7 @@
           "text_changed": true,
           "previous_display_text": "Unknown for this revision; see parent model.",
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_previous_display_text": "Identify actual cell, terminals and charging circuit.; Parent-model save retention; no new RTC capability inferred.",
           "latest_followup_assessment": {
             "assessment_id": "continuation-2027-01-01-heartbeat1",
@@ -88908,10 +88908,10 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "One particular artifact-provenance question is settled by complete publisher/community ZIP equality; a battery row gains partial sample context. No generic cell or underlying physical question is declared solved. The493 unresolved-wording cells are keyword matches, not independent missing facts.",
+  "latest_followup_scope": "Focused original-source and photographic-reference follow-up. New documentary claims and an author-identified Deluxe board pair do not change the 2,520 comparison texts or settle a generic fitted-memory, capacity or maintenance question. Every older per-cell proof need and source object is retained. The 493 unresolved-wording cells remain keyword matches, not independent missing facts.",
   "latest_followup_cells": 0,
   "latest_followup_changed_display_cells": 0,
-  "latest_followup_other_display_changes": 3,
+  "latest_followup_other_display_changes": 0,
   "latest_followup_retained_generic_cells": 144,
   "latest_followup_count_meaning": "Changed display cells can contain partial documentary context with remaining proof needs; they are not independently resolved physical facts.",
   "followup_stage_history": [
@@ -88963,6 +88963,15 @@
       "retained_generic_cells": 144,
       "other_display_changes": 3,
       "scope": "One particular artifact-provenance question is settled by complete publisher/community ZIP equality; a battery row gains partial sample context. No generic cell or underlying physical question is declared solved. The493 unresolved-wording cells are keyword matches, not independent missing facts."
+    },
+    {
+      "stage_id": "continuation-2027-01-01-heartbeat2",
+      "baseline_generic_cells": 144,
+      "newly_assessed_generic_cells": 0,
+      "changed_display_cells": 0,
+      "retained_generic_cells": 144,
+      "other_display_changes": 0,
+      "scope": "Focused original-source and photographic-reference follow-up. New documentary claims and an author-identified Deluxe board pair do not change the 2,520 comparison texts or settle a generic fitted-memory, capacity or maintenance question. Every older per-cell proof need and source object is retained. The 493 unresolved-wording cells remain keyword matches, not independent missing facts."
     }
   ],
   "latest_followup_baseline_generic_cells": 144

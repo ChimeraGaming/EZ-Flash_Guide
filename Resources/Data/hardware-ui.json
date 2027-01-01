@@ -996,6 +996,8 @@
         "LEG-IMG-IV-FAST2015-02",
         "LEG-IMG-IV-FAST2015-03",
         "LEG-IMG-IV-FAST2015-04",
+        "LEG-IMG-EZ414-OWNER-EXTERIOR",
+        "LEG-IMG-EZ414-OWNER-PCB",
         "COMM-REFORM-MAKER-COMPARISON",
         "REF-008",
         "REF-009",
@@ -1849,8 +1851,12 @@
         "LEG-IMG-DELUXE-DSDB-05",
         "LEG-IMG-DELUXE-DSDB-06",
         "LEG-IMG-DELUXE-DSDB-07",
+        "LEG-IMG-SCORPEI-EZ414-20071030",
+        "LEG-IMG-DELUXE-SCORPEI-FRONT",
         "REF-011",
-        "CAT-DSGB-EZPASS3"
+        "CAT-DSGB-EZPASS3",
+        "CATIMG-DELUXE-SCORPEI-BACK",
+        "CATIMG-DELUXE-SCORPEI-FRONT"
       ],
       "cartridge_slot": "GBA / DS Slot-2",
       "manufacturing_status": "Unknown. Historical hardware. No model-specific official production-end date or current-production commitment was established. A preserved software download is not current hardware manufacture.",
@@ -10039,6 +10045,86 @@
       "date_accessed": "2026-12-29"
     },
     {
+      "image_id": "LEG-IMG-SCORPEI-EZ414-20071030",
+      "model": "EZ-Flash IV Lite Deluxe",
+      "model_ids": [
+        22200
+      ],
+      "source_page": "http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html",
+      "view": "Original Deluxe EZ414 logic-side PCB",
+      "caption": "Original-review Deluxe reverse PCB visibly marked EZ414 / 2006.08; Altera MAX II EPM240GT100C5 is readable. Complete U6 memory marking remains uncertain; no fitted SRAM density assigned.",
+      "checked_on": "2027-01-01",
+      "visual_checked_on": "2027-01-01",
+      "limitations": "One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.",
+      "width": 1085,
+      "height": 517,
+      "local_path": "Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-back.jpg",
+      "thumbnails": [
+        {
+          "path": "Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/catimg-deluxe-scorpei-back-320.webp",
+          "width": 319,
+          "height": 152,
+          "bytes": 21118,
+          "sha256": "71930c1db02d5666dde6c2e0142f653bf3f4b35d7076d3f52e05b5158e811c71"
+        },
+        {
+          "path": "Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/catimg-deluxe-scorpei-back-640.webp",
+          "width": 640,
+          "height": 305,
+          "bytes": 62068,
+          "sha256": "dd7240d3126b0a4edfd896568627fc7159efaa6eb028c1d8f5e8d9d9c330f260"
+        }
+      ],
+      "permission": "CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text.",
+      "permission_url": "https://creativecommons.org/licenses/by-nc-sa/2.5/nl/",
+      "original_sha256": "9eb39d62a078785689dbef78a57007fea0eec3ead665c5040c5ed24dd5fb6742",
+      "photographer": "Simon van de Berg / Scorpei",
+      "official_manufacturer": false,
+      "verification_status": "Unchanged archive pixels independently inspected; source credit retained.",
+      "usage_permissions": "CC BY-NC-SA 2.5 Netherlands, explicitly applied to all webpage content by the original review footer; no photo-specific exclusion observed.",
+      "date_accessed": "2027-01-01"
+    },
+    {
+      "image_id": "LEG-IMG-DELUXE-SCORPEI-FRONT",
+      "model": "EZ-Flash IV Lite Deluxe",
+      "model_ids": [
+        22200
+      ],
+      "source_page": "http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html",
+      "view": "Original Deluxe paired card-socket and battery-side PCB",
+      "caption": "Paired original-review Deluxe card-socket/battery side. U8 visibly reads JAPAN / 84VZ128D-70 / 0545 M27; U9 is partly obscured by the tabbed cell. No complete cell type or U8 density is assigned.",
+      "checked_on": "2027-01-01",
+      "visual_checked_on": "2027-01-01",
+      "limitations": "One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.",
+      "width": 1008,
+      "height": 474,
+      "local_path": "Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-front.jpg",
+      "thumbnails": [
+        {
+          "path": "Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/catimg-deluxe-scorpei-front-320.webp",
+          "width": 319,
+          "height": 150,
+          "bytes": 20806,
+          "sha256": "afaa8a45e37699af441375dcbdfe7b87a059ca5f55fa6336dd8fc6b2c7c18397"
+        },
+        {
+          "path": "Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/catimg-deluxe-scorpei-front-640.webp",
+          "width": 640,
+          "height": 301,
+          "bytes": 57756,
+          "sha256": "01b8a1a1db93de2a98b4a2bf95294161c71e2c6a34162e18dfc2b1386dd6e7d3"
+        }
+      ],
+      "permission": "CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text.",
+      "permission_url": "https://creativecommons.org/licenses/by-nc-sa/2.5/nl/",
+      "original_sha256": "526c5c31cdbdd2f7b33a7dcff21e3302e59148e4a96e1742b826f7ecf79f69d5",
+      "photographer": "Simon van de Berg / Scorpei",
+      "official_manufacturer": false,
+      "verification_status": "Unchanged archive pixels independently inspected; source credit retained.",
+      "usage_permissions": "CC BY-NC-SA 2.5 Netherlands, explicitly applied to all webpage content by the original review footer; no photo-specific exclusion observed.",
+      "date_accessed": "2027-01-01"
+    },
+    {
       "image_id": "DSGB-IMG-003",
       "model": "EZ-FLASH Junior",
       "revision": "Stock early kernel reviewed by GBASP",
@@ -11842,6 +11928,92 @@
       "verification_status": "Original pixels inspected on 2026-12-30",
       "usage_permissions": "Publisher permits noncommercial photo use with an active link to the original page; separate from the guide text license",
       "date_accessed": "2026-12-30"
+    },
+    {
+      "image_id": "CATIMG-DELUXE-SCORPEI-BACK",
+      "model": "EZ-Flash IV Lite Deluxe",
+      "model_ids": [
+        22200
+      ],
+      "revision": "Author-identified Deluxe EZ414/2006.08 sample; no complete revision register",
+      "view": "Original Deluxe EZ414 logic-side PCB",
+      "caption": "Original-review Deluxe reverse PCB visibly marked EZ414 / 2006.08; Altera MAX II EPM240GT100C5 is readable. Complete U6 memory marking remains uncertain; no fitted SRAM density assigned.",
+      "limitations": "One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.",
+      "width": 1085,
+      "height": 517,
+      "source_page": "http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html",
+      "local_path": "Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-back.jpg",
+      "credit_short": "Simon van de Berg / Scorpei",
+      "official_manufacturer": false,
+      "permission_checked_on": "2027-01-01",
+      "photographed_on": "Unknown; archive dates are not camera dates",
+      "visually_inspected_on": "2027-01-01",
+      "thumbnails": [
+        {
+          "path": "Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/catimg-deluxe-scorpei-back-320.webp",
+          "width": 319,
+          "height": 152,
+          "bytes": 21118,
+          "sha256": "71930c1db02d5666dde6c2e0142f653bf3f4b35d7076d3f52e05b5158e811c71"
+        },
+        {
+          "path": "Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/catimg-deluxe-scorpei-back-640.webp",
+          "width": 640,
+          "height": 305,
+          "bytes": 62068,
+          "sha256": "dd7240d3126b0a4edfd896568627fc7159efaa6eb028c1d8f5e8d9d9c330f260"
+        }
+      ],
+      "permission": "CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text.",
+      "permission_url": "https://creativecommons.org/licenses/by-nc-sa/2.5/nl/",
+      "original_sha256": "9eb39d62a078785689dbef78a57007fea0eec3ead665c5040c5ed24dd5fb6742",
+      "photographer": "Simon van de Berg / Scorpei",
+      "verification_status": "Original pixels inspected on 2027-01-01",
+      "usage_permissions": "CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text.",
+      "date_accessed": "2027-01-01"
+    },
+    {
+      "image_id": "CATIMG-DELUXE-SCORPEI-FRONT",
+      "model": "EZ-Flash IV Lite Deluxe",
+      "model_ids": [
+        22200
+      ],
+      "revision": "Author-identified Deluxe EZ414/2006.08 sample; no complete revision register",
+      "view": "Original Deluxe paired card-socket and battery-side PCB",
+      "caption": "Paired original-review Deluxe card-socket/battery side. U8 visibly reads JAPAN / 84VZ128D-70 / 0545 M27; U9 is partly obscured by the tabbed cell. No complete cell type or U8 density is assigned.",
+      "limitations": "One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.",
+      "width": 1008,
+      "height": 474,
+      "source_page": "http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html",
+      "local_path": "Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-front.jpg",
+      "credit_short": "Simon van de Berg / Scorpei",
+      "official_manufacturer": false,
+      "permission_checked_on": "2027-01-01",
+      "photographed_on": "Unknown; archive dates are not camera dates",
+      "visually_inspected_on": "2027-01-01",
+      "thumbnails": [
+        {
+          "path": "Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/catimg-deluxe-scorpei-front-320.webp",
+          "width": 319,
+          "height": 150,
+          "bytes": 20806,
+          "sha256": "afaa8a45e37699af441375dcbdfe7b87a059ca5f55fa6336dd8fc6b2c7c18397"
+        },
+        {
+          "path": "Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/catimg-deluxe-scorpei-front-640.webp",
+          "width": 640,
+          "height": 301,
+          "bytes": 57756,
+          "sha256": "01b8a1a1db93de2a98b4a2bf95294161c71e2c6a34162e18dfc2b1386dd6e7d3"
+        }
+      ],
+      "permission": "CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text.",
+      "permission_url": "https://creativecommons.org/licenses/by-nc-sa/2.5/nl/",
+      "original_sha256": "526c5c31cdbdd2f7b33a7dcff21e3302e59148e4a96e1742b826f7ecf79f69d5",
+      "photographer": "Simon van de Berg / Scorpei",
+      "verification_status": "Original pixels inspected on 2027-01-01",
+      "usage_permissions": "CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text.",
+      "date_accessed": "2027-01-01"
     }
   ],
   "timeline": [

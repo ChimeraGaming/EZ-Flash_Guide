@@ -642,6 +642,22 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-e129333b8c8f8b30",
+    "url": "http://i124.photobucket.com/albums/p4/dark_emty_soul2/20131004_192242.jpg",
+    "referenced_by": [
+      "LEG-IMG-EZ414-OWNER-EXTERIOR"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-256fe0a766af2751",
+    "url": "http://i124.photobucket.com/albums/p4/dark_emty_soul2/20131004_193235.jpg",
+    "referenced_by": [
+      "LEG-IMG-EZ414-OWNER-PCB"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-eb42e3b0d2c4f763",
     "url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/EZVPLUS/IMG_1919.jpg",
     "referenced_by": [
@@ -830,6 +846,33 @@
     "url": "http://s2.filetrip.net/p/46/256205-EZ4%20new%20PCB%20pins%202.JPG.big.jpg",
     "referenced_by": [
       "LEG-IMG-IV-FAST2015-02"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-b87364c45f263198",
+    "url": "http://scorpei.com/EZflash_IV_deluxe.html",
+    "referenced_by": [
+      "LEG-IMG-DELUXE-SCORPEI-FRONT",
+      "LEG-IMG-SCORPEI-EZ414-20071030"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-f117c2687b8f7e39",
+    "url": "http://scorpei.com/pictures_EZflash/pcb_back_big.jpg",
+    "referenced_by": [
+      "CATIMG-DELUXE-SCORPEI-BACK",
+      "LEG-IMG-SCORPEI-EZ414-20071030"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-23d9e686d6e4302f",
+    "url": "http://scorpei.com/pictures_EZflash/pcb_front_big.jpg",
+    "referenced_by": [
+      "CATIMG-DELUXE-SCORPEI-FRONT",
+      "LEG-IMG-DELUXE-SCORPEI-FRONT"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -2504,6 +2547,37 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-172ccdf45b4761dc",
+    "url": "http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html",
+    "referenced_by": [
+      "CATIMG-DELUXE-SCORPEI-BACK",
+      "CATIMG-DELUXE-SCORPEI-FRONT",
+      "LEG-IMG-DELUXE-SCORPEI-FRONT",
+      "LEG-IMG-SCORPEI-EZ414-20071030",
+      "claim:LEG-DELUXE-SCORPEI-REVIEW-20270101"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-4092394c29fe62c4",
+    "url": "http://web.archive.org/web/20071030132127id_/http://scorpei.com/pictures_EZflash/pcb_front_big.jpg",
+    "referenced_by": [
+      "CATIMG-DELUXE-SCORPEI-FRONT",
+      "LEG-IMG-DELUXE-SCORPEI-FRONT"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-46ebec1ff62e022f",
+    "url": "http://web.archive.org/web/20071030132222id_/http://scorpei.com/pictures_EZflash/pcb_back_big.jpg",
+    "referenced_by": [
+      "CATIMG-DELUXE-SCORPEI-BACK",
+      "LEG-IMG-SCORPEI-EZ414-20071030",
+      "claim:LEG-IV-FAMILY-EZ414-PHOTO-FOLLOWUP-20270101"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-20e4e21e614819b7",
     "url": "http://web.archive.org/web/20071223194741/http://www.ezflash.cn:80/en/article.asp?id=47",
     "referenced_by": [
@@ -3765,6 +3839,16 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-3e4253069e229343",
+    "url": "http://web.archive.org/web/20180831105418id_/https://gbatemp.net/threads/question-regarding-to-woodr4-and-slot-2.355634/",
+    "referenced_by": [
+      "LEG-IMG-EZ414-OWNER-EXTERIOR",
+      "LEG-IMG-EZ414-OWNER-PCB",
+      "claim:LEG-IV-FAMILY-EZ414-PHOTO-FOLLOWUP-20270101"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-3da672aba38a4625",
     "url": "http://web.archive.org/web/20180831164301id_/https://gbatemp.net/threads/ez4-kernel-2-03-released.477687/",
     "referenced_by": [
@@ -4427,6 +4511,14 @@
       "omega-de-rev-b-announcement",
       "revision-omega-de-rev-a",
       "revision-omega-de-rev-b"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-3f808ad646de4ea8",
+    "url": "http://web.archive.org/web/20230222022434id_/https://gbatemp.net/threads/need-help-debugging-issue-with-ez-flash-4-lite-deluxe-no-longer-wanting-to-load-gba-games.626423/",
+    "referenced_by": [
+      "claim:LEG-DELUXE-OWNER-20230222-OUTCOME"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -6294,6 +6386,18 @@
       "modern_packages:8",
       "revision-omega-de-rev-a",
       "revision-omega-de-rev-b"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-74cd5240a7d04bb2",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/2.5/nl/",
+    "referenced_by": [
+      "CATIMG-DELUXE-SCORPEI-BACK",
+      "CATIMG-DELUXE-SCORPEI-FRONT",
+      "LEG-IMG-DELUXE-SCORPEI-FRONT",
+      "LEG-IMG-SCORPEI-EZ414-20071030",
+      "claim:LEG-DELUXE-SCORPEI-REVIEW-20270101"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -8647,6 +8751,14 @@
     "url": "https://github.com/ez-flash/ez3manage",
     "referenced_by": [
       "model-20300"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-515037682b870b5a",
+    "url": "https://github.com/ez-flash/ez3manage/blob/a4383bae7931fc53eb2c96cb57866c9502b2e5e0/new_ezmanagedlg.cpp#L4321-L4407",
+    "referenced_by": [
+      "claim:LEG-III-SOURCE-READ-FIRST-20270101"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

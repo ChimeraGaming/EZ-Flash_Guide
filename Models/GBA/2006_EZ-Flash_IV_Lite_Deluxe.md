@@ -128,6 +128,8 @@ Native GBA. Historical DS-mode loading is documented for the early IV/Lite range
 
 One independently reviewed Deluxe PCB photograph is marked **EZ414 2006.08** and its U1 is clearly **Altera MAX II EPM240GT100C5**. U8's full memory part number remains uncertain, U9 is covered by the battery, and U6 is unreadable in this photo. Those limits prevent a fitted-SRAM density conclusion from this board. The marking is a per-unit observation, not proof every Deluxe shares that PCB. [Original BeyondConsoles board photographs, section3](https://www.beyondconsoles.tk/2017/11/ez-flash-iv-lite-deluxe-review-ezflashcn.html).
 
+The [original Scorpei review](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html) explicitly identifies its sample as Deluxe and supplies a [paired logic-side and socket/battery-side gallery](../../Hardware/Galleries/ez-flash-iv-lite-deluxe.md). U8 has a clearer literal `JAPAN / 84VZ128D-70` reading, without a guessed manufacturer prefix, complete variant or memory density. U6 remains uncertain and the cell covers U9. The author licenses these photographs under [CC BY-NC-SA 2.5 Netherlands](https://creativecommons.org/licenses/by-nc-sa/2.5/nl/); credited unchanged originals are available in the gallery. This does not settle the 8-versus-4 Mbit SRAM conflict.
+
 Memory-card interface, loader/control logic, game-execution memory where fitted, battery-backed save memory and GBA/Slot-2 connector. Manufacturer board schematics and a full bill of materials were not located.
 
 <a id="22211"></a>
@@ -201,6 +203,8 @@ Success is a stable browser and a save that survives a complete backup/reload cy
 ## [22222] Firmware Recovery
 
 If the update loader still runs, a known-good matching installer and a supported spare card may recover a damaged menu. First test contacts, media and the actual variant. An unsuccessful update does not justify cross-flashing another model. If the loader never starts, no universal safe recovery method was verified; retain the failed package/version details and seek board-specific repair evidence.
+
+A [February 2023 Deluxe owner thread](http://web.archive.org/web/20230222022434id_/https://gbatemp.net/threads/need-help-debugging-issue-with-ez-flash-4-lite-deluxe-no-longer-wanting-to-load-gba-games.626423/) reports a GBA-unsupported error after changing to 2.05 and a 4 GB SDHC card. The owner says a return to 1.74 and battery replacement did not resolve it; his final post reports returning to 1.72 and successfully loading one GBA game. This is an attributed, limited outcome: no PCB photograph, exact updater bytes, completed save/export test or long-term result is supplied. Because the loader and card changed together, the report does not isolate the cause or establish a safe universal downgrade procedure.
 
 <a id="22223"></a>
 ## [22223] Directory Structure

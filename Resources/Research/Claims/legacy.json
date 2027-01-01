@@ -3954,5 +3954,70 @@
     "checked_on": "2027-01-01",
     "access_method": "Actual original thread and attachment pixels opened in ordinary browser, saved unchanged through browser media/asset controls and independently viewed. Earlier direct-request 403 remains a separate failed method.",
     "limitations": "No opposite-side PCB pair, readable revision code, verified full memory/cell identifier, measured charging/retention test or completed repair. 1Gb is a label, not a measured capacity. Owner-reported 2005 origin is not an authenticated manufacture date. No replacement prescription or chemistry inference follows."
+  },
+  {
+    "claim_id": "LEG-DELUXE-OWNER-20230222-OUTCOME",
+    "model": "EZ-Flash IV Lite Deluxe",
+    "category": "Known Issues / Reported Recovery",
+    "statement": "In a February 2023 five-post thread, doz592 identifies a Deluxe+EZPass kit and reports a GBA-unsupported error after changing to 2.05 and a 4GB SDHC card. His claimed rollback to 1.74 and battery replacement did not resolve it. On February 22 he reports returning to 1.72 and successfully loading one GBA game. This is one owner-reported outcome, not a generally safe downgrade sequence or demonstrated cause.",
+    "evidence_class": "Community Reported",
+    "source_url": "http://web.archive.org/web/20230222022434id_/https://gbatemp.net/threads/need-help-debugging-issue-with-ez-flash-4-lite-deluxe-no-longer-wanting-to-load-gba-games.626423/",
+    "source_locator": "Posts 10077986 (2023-02-19T00:32:26+0000),10078584,10078614,10079297 and10080732 (2023-02-22T02:09:48+0000); actual five-post captured body, not indexed-only discovery",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "limitations": "No readable PCB/capacity/part photograph, acquired updater/loader bytes, authenticated source-to-installed version, complete ordinary-save/export test or long-term repair result. The owner changed loader/card together, so causation is unisolated. Capture date differs from displayed post datetimes; later edits possible. No recovery package or executable was downloaded or run."
+  },
+  {
+    "claim_id": "LEG-III-SOURCE-READ-FIRST-20270101",
+    "model": "EZ-Flash III",
+    "category": "Published-source ordinary file export",
+    "statement": "In the inspected EZ3Manager source Read command, OnReadFile and its NAND worker each select the first highlighted entry. The displayed path opens one PC output and writes the filesystem-reported length; it shows no loop over all selected entries or explicit wrapper conversion in that layer. Highlighting multiple files is therefore not evidence that this shown command exports every file.",
+    "evidence_class": "Independently Verified",
+    "source_url": "https://github.com/ez-flash/ez3manage/blob/a4383bae7931fc53eb2c96cb57866c9502b2e5e0/new_ezmanagedlg.cpp#L4321-L4407",
+    "source_locator": "OnReadFile lines4321–4346, TRThreadProcessNandReadFile lines4354–4407; Read button dispatch in pagedisk.cpp lines388–393. Pinned2018 source-import commit a4383bae7931fc53eb2c96cb57866c9502b2e5e0.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Connected GitHub source text; bounded ordinary UI/export excerpts independently reviewed. No lower-level device, patch/protection implementation, game/save payload, source build or program execution.",
+    "limitations": "Only this shown Read handler, not the separate Backup Saver Folder/menu workflow or every retail client. Source-to-retail executable, exact capacity/PCB/installed-loader match and successful physical transfer remain unestablished. The handler does not validate read completion, so same output length is not a correctness guarantee. Existing on-cartridge wrappers/raw formats are not parsed or proved."
+  },
+  {
+    "claim_id": "LEG-IV-FAMILY-EZ414-PHOTO-FOLLOWUP-20270101",
+    "model": "EZ-Flash IV-family comparative references",
+    "category": "Source photographs and identification limits",
+    "statement": "Two original yheo101 owner-image URLs now return publisher-watermarked JPEGs: an unlabelled black Slot2 exterior beside an R4 and a board marked EZ414/2006.08. A separately recovered Scorpei archive image clearly exposes EZ414/2006.08 and Altera MAXII EPM240GT100C5. The owner specimen has no readable Deluxe branding, and complete memory suffixes remain unestablished.",
+    "evidence_class": "Community Reported",
+    "source_url": "http://web.archive.org/web/20180831105418id_/https://gbatemp.net/threads/question-regarding-to-woodr4-and-slot-2.355634/",
+    "source_locator": "Original captured posts4792950/4792959 and their two Photobucket image hrefs; separate exact source-linked Scorpei JPEG capture20071030132222, received raw SHA1 matching its CDX digest.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Original archived owner text plus normally redirected Photobucket JPEGs; exact returned archive timestamp/original for Scorpei after live URL supplied reserved-domain HTML. All three unchanged received images independently inspected; publisher watermarks retained.",
+    "limitations": "IV-family comparative source context only, not a typed Lite/Deluxe or exact parent-product identification for the owner sample. EZ414 and2006.08 are printed markings, not independently dated manufacture or first sale. No fitted SRAM density, complete U6 part, missing FRAM conclusion, charging qualification or successful owner repair. No public new image bytes or image-specific reuse grant.",
+    "supporting_sources": [
+      {
+        "url": "http://web.archive.org/web/20071030132222id_/http://scorpei.com/pictures_EZflash/pcb_back_big.jpg",
+        "locator": "Actual1085x517 archived board view, not current reserved-domain HTML.",
+        "access": "accessed"
+      }
+    ]
+  },
+  {
+    "claim_id": "LEG-DELUXE-SCORPEI-REVIEW-20270101",
+    "model": "EZ-Flash IV Lite Deluxe",
+    "category": "Identified paired original photographs and recorded reuse license",
+    "statement": "Simon van de Berg explicitly identifies his review sample as Deluxe and links both actual PCB photographs in its insides section. The paired originals show EZ414/2006.08 and Altera MAXII EPM240GT100C5; U8 visibly reads JAPAN/84VZ128D-70. The same review footer applies CC BY-NC-SA2.5 Netherlands to its content, without a photo exclusion found.",
+    "evidence_class": "Community Reported",
+    "source_url": "http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html",
+    "source_locator": "Opening sample identity, insides image anchors pcb_back_big.jpg/pcb_front_big.jpg, signed author and all-content license footer. Actual article and image SHA1 digests match returned archive records.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Actual source-site archive navigation from root to NDS/review/GBA index and the observed Deluxe article; exact image capture records followed. Both JPEGs independently viewed unchanged; original license statement and official deed read.",
+    "limitations": "One author-identified sample; not a complete manufacturing/revision register. Review/image captures and silkscreen are not first-sale/manufacturing dates. Full U6 memory part, cell type, U9 inventory, primary U8 density/type specification and fitted SRAM capacity remain unestablished. Short U8 text does not justify a guessed prefix or density. No program/hardware test performed.",
+    "supporting_sources": [
+      {
+        "url": "https://creativecommons.org/licenses/by-nc-sa/2.5/nl/",
+        "locator": "Exact CC BY-NC-SA2.5 NL license version, not a later4.0 grant.",
+        "access": "accessed"
+      }
+    ]
   }
 ]

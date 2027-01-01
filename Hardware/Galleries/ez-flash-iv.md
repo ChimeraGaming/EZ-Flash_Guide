@@ -172,6 +172,42 @@ Blue native-microSD sample above the green miniSD example; the lower photographe
 
 <!-- hardware-photo:LEG-IMG-IV-FAST2015-04:end -->
 
+<!-- hardware-photo:LEG-IMG-EZ414-OWNER-EXTERIOR:start -->
+
+### Unclassified IV-family comparative exterior · LEG-IMG-EZ414-OWNER-EXTERIOR
+
+**Source-linked image; no local reuse permission established.** [Original source page](http://web.archive.org/web/20180831105418id_/https://gbatemp.net/threads/question-regarding-to-woodr4-and-slot-2.355634/) · [Original image](http://i124.photobucket.com/albums/p4/dark_emty_soul2/20131004_192242.jpg)
+
+An unlabelled black Slot2 cartridge is photographed beside an R4. No Deluxe or Lite product label is visible.
+
+**View/revision:** Unknown.
+
+**Credit:** GBAtemp account yheo101; individual photographer not independently authenticated.. **Inspection:** Unchanged publisher-delivered JPEG independently viewed; original Photobucket/Group(s)y watermark remains.
+
+**Limits:** Owner calls the internal board EZ414; no independently readable Deluxe front label. No battery/card-socket side, complete fitted memory suffix/density, separate capacity qualification or universal BOM is established. Current host delivery includes a watermark; original camera bytes are not established.
+
+**Reuse:** No affirmative image-specific reuse grant. Credited source links only, no new public local asset.
+
+<!-- hardware-photo:LEG-IMG-EZ414-OWNER-EXTERIOR:end -->
+
+<!-- hardware-photo:LEG-IMG-EZ414-OWNER-PCB:start -->
+
+### Unclassified IV-family comparative board · LEG-IMG-EZ414-OWNER-PCB
+
+**Source-linked image; no local reuse permission established.** [Original source page](http://web.archive.org/web/20180831105418id_/https://gbatemp.net/threads/question-regarding-to-woodr4-and-slot-2.355634/) · [Original image](http://i124.photobucket.com/albums/p4/dark_emty_soul2/20131004_193235.jpg)
+
+The owner board clearly reads EZ414 and2006.08. Two large packages and the U6 position are visible; a publisher watermark and faint text prevent complete memory-part readings.
+
+**View/revision:** Unknown.
+
+**Credit:** GBAtemp account yheo101; individual photographer not independently authenticated.. **Inspection:** Unchanged publisher-delivered JPEG independently viewed; original Photobucket/Group(s)y watermark remains.
+
+**Limits:** Owner calls the internal board EZ414; no independently readable Deluxe front label. No battery/card-socket side, complete fitted memory suffix/density, separate capacity qualification or universal BOM is established. Current host delivery includes a watermark; original camera bytes are not established.
+
+**Reuse:** No affirmative image-specific reuse grant. Credited source links only, no new public local asset.
+
+<!-- hardware-photo:LEG-IMG-EZ414-OWNER-PCB:end -->
+
 <!-- hardware-photo:COMM-REFORM-MAKER-COMPARISON:start -->
 
 ### Manufacturer IV and Reform board comparison · COMM-REFORM-MAKER-COMPARISON

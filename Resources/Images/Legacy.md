@@ -111,6 +111,8 @@ The image distinguishes the presentations; a printed label alone does not establ
 
 [Open full-resolution photo](../../Assets/Reference/iv-family.webp) (1500 × 844) · Photo: [Game Boy Advance Encyclopedia / GBASP](https://gbasp.ru/ezflashivomegadejunior-en.html) · [Noncommercial photo permission](https://gbasp.ru/rules-en.html). Unchanged source image; photograph date unknown.
 
+Two additional **IV-family comparative owner references** keep their exact subtype unassigned: [an unlabelled exterior](http://i124.photobucket.com/albums/p4/dark_emty_soul2/20131004_192242.jpg) and [the owner EZ414 /2006.08 board](http://i124.photobucket.com/albums/p4/dark_emty_soul2/20131004_193235.jpg). Complete memory markings and readable Deluxe branding are absent. Their publisher watermarks remain unchanged, and no reuse grant was found, so these remain source links only. The separately author-identified Scorpei Deluxe pair is presented below with its recorded license.
+
 FAST6191’s [February 10, 2015 staff review](http://web.archive.org/web/20150212101011id_/http://gbatemp.net:80/threads/new-ez4-sdhc-in-house-at-gbatemp.381182/) adds actual [blue component-side](http://web.archive.org/web/20150505151831id_/http://s2.filetrip.net/p/46/256202-EZ4%20new%20PCB%20Back%201.JPG.big.jpg), socket/cell-side and blue/green comparison photographs in its archived gallery. The blue board reads `EZ402TF 2014.08.14`; the older green comparison reads `EZ402 2006.03`. These printed identifiers and the dated reviewed sample are separate from manufacture and first-sale dates. The full memory suffixes and CR2025 identification are the reviewer’s transcriptions where the original pixels are faint or partly covered; they are not independent readings of every character. See the [revision gallery](../../Hardware/Revisions/ez-flash-iv-fullsize-microsd.md) for the four individually identified source views and limitations; the [source ledger](../Research/Claims/legacy_images.json) retains received-image hashes. Reported usable NOR, nominal component density and a battery’s charging behavior are separate questions. Unknown reuse rights keep these views as credited source links.
 
 The [manufacturer’s archived MicroSD product page](http://web.archive.org/web/20150213041028id_/http://www.ezflash.cn:80/ez-flash-iv-microsd/) advertises 2–32 GB cards and preinstalled kernel 1.75 by February 13, 2015. Its inspected [cartridge and tray](http://web.archive.org/web/20150426185233id_/http://www.ezflash.cn/wp-content/uploads/2015/02/EZ4-1-1.jpg), [three cartridges](http://web.archive.org/web/20150426185143id_/http://www.ezflash.cn/wp-content/uploads/2015/02/EZ4-2-2.jpg) and [cartridge on the box](http://web.archive.org/web/20150426185241id_/http://www.ezflash.cn/wp-content/uploads/2015/02/EZ4-3-3.jpg) explicitly identify the full-size MicroSD version. These 800 × 532 originals show exterior labels, without PCB or battery evidence. The advertisement bound and separate image captures do not establish first sale or manufacture dates. No photo reuse grant was found, so these remain credited source links.
@@ -153,6 +155,16 @@ Compact and Deluxe have similar shells. Read the qualifier; their GBA capabiliti
 The label helps distinguish Deluxe from Compact. It does not establish a complete production-revision map.
 
 [Open full-resolution photo](../../Assets/Reference/iv-deluxe.webp) (2000 × 1500) · Photo: [Game Boy Advance Encyclopedia / GBASP](https://gbasp.ru/ezflashhistory2-en.html) · [Noncommercial photo permission](https://gbasp.ru/rules-en.html). Unchanged source image; photograph date unknown.
+
+The [original Scorpei Deluxe review](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html) explicitly identifies this paired sample. Its author, Simon van de Berg, applies [CC BY-NC-SA 2.5 Netherlands](https://creativecommons.org/licenses/by-nc-sa/2.5/nl/) to the page content. The original JPEG bytes and printed credits are retained; navigation copies resize the complete composition. This license belongs to these images separately from the guide text.
+
+![Original Scorpei Deluxe logic-side PCB](../../Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-back.jpg)
+
+**Logic side:** EZ414 /2006.08 and Altera MAX II EPM240GT100C5 are readable; U6 remains uncertain. Photo: Simon van de Berg / Scorpei, CC BY-NC-SA 2.5 NL.
+
+![Original Scorpei Deluxe socket and battery side](../../Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-front.jpg)
+
+**Socket/battery side:** U8 reads JAPAN /84VZ128D-70; no manufacturer-prefix, density or complete cell-type inference. U9 is obscured by the cell. Photo: Simon van de Berg / Scorpei, CC BY-NC-SA 2.5 NL. The paired sample does not resolve every Deluxe SRAM specification.
 
 <a id="1568"></a>
 ## [1568] Reform and remaining board views

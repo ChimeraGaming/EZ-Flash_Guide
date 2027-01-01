@@ -298,6 +298,46 @@ EZFLASH IV boot graphic visibly reads [SD]NDSLoader V1.73.
 
 <!-- hardware-photo:LEG-IMG-DELUXE-DSDB-07:end -->
 
+<!-- hardware-photo:CATIMG-DELUXE-SCORPEI-BACK:start -->
+
+### Original Deluxe EZ414 logic-side PCB · CATIMG-DELUXE-SCORPEI-BACK
+
+![Original-review Deluxe reverse PCB visibly marked EZ414 / 2006.08; Altera MAX II EPM240GT100C5 is readable. Complete U6 memory marking remains uncertain; no fitted SRAM density assigned.](../../Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/catimg-deluxe-scorpei-back-640.webp)
+
+[Open full-resolution original](../../Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-back.jpg) · [Original source page](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html) · [Original image](http://scorpei.com/pictures_EZflash/pcb_back_big.jpg) · [Recorded archive](http://web.archive.org/web/20071030132222id_/http://scorpei.com/pictures_EZflash/pcb_back_big.jpg)
+
+Original-review Deluxe reverse PCB visibly marked EZ414 / 2006.08; Altera MAX II EPM240GT100C5 is readable. Complete U6 memory marking remains uncertain; no fitted SRAM density assigned.
+
+**View/revision:** Author-identified Deluxe EZ414/2006.08 sample; no complete revision register.
+
+**Credit:** Simon van de Berg / Scorpei. **Inspection:** Original pixels inspected on 2027-01-01
+
+**Limits:** One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.
+
+**Reuse:** CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text. · [License](https://creativecommons.org/licenses/by-nc-sa/2.5/nl/) · [Permission statement](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html)
+
+<!-- hardware-photo:CATIMG-DELUXE-SCORPEI-BACK:end -->
+
+<!-- hardware-photo:CATIMG-DELUXE-SCORPEI-FRONT:start -->
+
+### Original Deluxe paired card-socket and battery-side PCB · CATIMG-DELUXE-SCORPEI-FRONT
+
+![Paired original-review Deluxe card-socket/battery side. U8 visibly reads JAPAN / 84VZ128D-70 / 0545 M27; U9 is partly obscured by the tabbed cell. No complete cell type or U8 density is assigned.](../../Assets/Hardware/ez-flash-iv-lite-deluxe/thumbnails/catimg-deluxe-scorpei-front-640.webp)
+
+[Open full-resolution original](../../Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-front.jpg) · [Original source page](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html) · [Original image](http://scorpei.com/pictures_EZflash/pcb_front_big.jpg) · [Recorded archive](http://web.archive.org/web/20071030132127id_/http://scorpei.com/pictures_EZflash/pcb_front_big.jpg)
+
+Paired original-review Deluxe card-socket/battery side. U8 visibly reads JAPAN / 84VZ128D-70 / 0545 M27; U9 is partly obscured by the tabbed cell. No complete cell type or U8 density is assigned.
+
+**View/revision:** Author-identified Deluxe EZ414/2006.08 sample; no complete revision register.
+
+**Credit:** Simon van de Berg / Scorpei. **Inspection:** Original pixels inspected on 2027-01-01
+
+**Limits:** One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.
+
+**Reuse:** CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text. · [License](https://creativecommons.org/licenses/by-nc-sa/2.5/nl/) · [Permission statement](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html)
+
+<!-- hardware-photo:CATIMG-DELUXE-SCORPEI-FRONT:end -->
+
 <!-- hardware-photo:REF-011:start -->
 
 ### Front label and edge connector · REF-011

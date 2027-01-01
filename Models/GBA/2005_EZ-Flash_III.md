@@ -210,6 +210,8 @@ The [original English manual, Console usage](http://web.archive.org/web/20060113
 
 A repeated format prompt or incorrect capacity is a reason to stop and investigate, not evidence that a format is safe.
 
+**Verify individual Read exports.** The [inspected manager source](https://github.com/ez-flash/ez3manage/blob/a4383bae7931fc53eb2c96cb57866c9502b2e5e0/new_ezmanagedlg.cpp#L4321-L4407) takes the first selected entry for the shown **Read** command; it does not loop over every highlighted row. Export individual files and confirm each expected output instead of assuming that a multi-selection was fully copied. This source observation does not restrict the separate **Backup Saver Folder** workflow or prove every retail build behaves identically. The shown read does not check completion, so file length alone is not a successful-transfer test.
+
 <a id="20321"></a>
 ## [20321] Firmware Installation
 

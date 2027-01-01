@@ -957,6 +957,58 @@ Generated from the original source ledgers and permission-backed local photo man
 
 **Limits:** The second image is not an opposite PCB side. Owner-reported 2005 origin and rechargeable-cell behavior are not verified manufacture/purchase dates or measured circuit tests. Full cell type/chemistry, memory identifiers/density and a successful repair are unestablished; suggested repairs are not completed outcomes.
 
+### LEG-IMG-EZ414-OWNER-EXTERIOR · EZ-Flash IV-family comparative source, exact subtype unassigned
+
+[Unclassified IV-family comparative exterior](http://web.archive.org/web/20180831105418id_/https://gbatemp.net/threads/question-regarding-to-woodr4-and-slot-2.355634/) · [Original image](http://i124.photobucket.com/albums/p4/dark_emty_soul2/20131004_192242.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** GBAtemp account yheo101; individual photographer not independently authenticated.. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** No affirmative image-specific reuse grant. Credited source links only, no new public local asset.
+
+**Verification:** Unchanged publisher-delivered JPEG independently viewed; original Photobucket/Group(s)y watermark remains.. **Access date:** 2027-01-01.
+
+**Limits:** Owner calls the internal board EZ414; no independently readable Deluxe front label. No battery/card-socket side, complete fitted memory suffix/density, separate capacity qualification or universal BOM is established. Current host delivery includes a watermark; original camera bytes are not established.
+
+### LEG-IMG-EZ414-OWNER-PCB · EZ-Flash IV-family comparative source, exact subtype unassigned
+
+[Unclassified IV-family comparative board](http://web.archive.org/web/20180831105418id_/https://gbatemp.net/threads/question-regarding-to-woodr4-and-slot-2.355634/) · [Original image](http://i124.photobucket.com/albums/p4/dark_emty_soul2/20131004_193235.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** GBAtemp account yheo101; individual photographer not independently authenticated.. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** No affirmative image-specific reuse grant. Credited source links only, no new public local asset.
+
+**Verification:** Unchanged publisher-delivered JPEG independently viewed; original Photobucket/Group(s)y watermark remains.. **Access date:** 2027-01-01.
+
+**Limits:** Owner calls the internal board EZ414; no independently readable Deluxe front label. No battery/card-socket side, complete fitted memory suffix/density, separate capacity qualification or universal BOM is established. Current host delivery includes a watermark; original camera bytes are not established.
+
+### LEG-IMG-SCORPEI-EZ414-20071030 · EZ-Flash IV Lite Deluxe
+
+[Original Deluxe EZ414 logic-side PCB](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html) · [Original image](http://scorpei.com/pictures_EZflash/pcb_back_big.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Simon van de Berg / Scorpei. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text.
+
+**Verification:** Unchanged archive pixels independently inspected; source credit retained.. **Access date:** 2027-01-01.
+
+[Unchanged local original](../Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-back.jpg) · SHA256 `9eb39d62a078785689dbef78a57007fea0eec3ead665c5040c5ed24dd5fb6742`. Thumbnails resize the complete composition and retain its ICC profile.
+
+**Limits:** One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.
+
+### LEG-IMG-DELUXE-SCORPEI-FRONT · EZ-Flash IV Lite Deluxe
+
+[Original Deluxe paired card-socket and battery-side PCB](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html) · [Original image](http://scorpei.com/pictures_EZflash/pcb_front_big.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Simon van de Berg / Scorpei. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text.
+
+**Verification:** Unchanged archive pixels independently inspected; source credit retained.. **Access date:** 2027-01-01.
+
+[Unchanged local original](../Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-front.jpg) · SHA256 `526c5c31cdbdd2f7b33a7dcff21e3302e59148e4a96e1742b826f7ecf79f69d5`. Thumbnails resize the complete composition and retain its ICC profile.
+
+**Limits:** One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.
+
 ### image_air_1 · Air
 
 [Packaging and cartridge](http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/) · [Original image](https://www.ezflash.cn/wp-content/uploads/2025/07/air01.jpg) · Manufacturer-hosted source
@@ -3370,5 +3422,33 @@ Generated from the original source ledgers and permission-backed local photo man
 [Unchanged local original](../Assets/Hardware/redux/original/3ds-cartridge-comparison.webp) · SHA256 `768e2e0060e96f9b10b73effdbcc9b008ba1abc169052bcb34c9981084a26add`. Thumbnails resize the complete composition and retain its ICC profile.
 
 **Limits:** This is a collection composition, not an isolated Redux portrait. The literal front label identifies the pictured Redux exterior; no PCB, fitted memory, internal revision, installed software, compatibility or first-sale date is established. Other pictured cartridges must not be substituted for Redux.
+
+### CATIMG-DELUXE-SCORPEI-BACK · EZ-Flash IV Lite Deluxe
+
+[Original Deluxe EZ414 logic-side PCB](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html) · [Original image](http://scorpei.com/pictures_EZflash/pcb_back_big.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Simon van de Berg / Scorpei. **Copyright holder:** Simon van de Berg / Scorpei.
+
+**Permissions:** CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text.
+
+**Verification:** Original pixels inspected on 2027-01-01. **Access date:** 2027-01-01.
+
+[Unchanged local original](../Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-back.jpg) · SHA256 `9eb39d62a078785689dbef78a57007fea0eec3ead665c5040c5ed24dd5fb6742`. Thumbnails resize the complete composition and retain its ICC profile.
+
+**Limits:** One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.
+
+### CATIMG-DELUXE-SCORPEI-FRONT · EZ-Flash IV Lite Deluxe
+
+[Original Deluxe paired card-socket and battery-side PCB](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html) · [Original image](http://scorpei.com/pictures_EZflash/pcb_front_big.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Simon van de Berg / Scorpei. **Copyright holder:** Simon van de Berg / Scorpei.
+
+**Permissions:** CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text.
+
+**Verification:** Original pixels inspected on 2027-01-01. **Access date:** 2027-01-01.
+
+[Unchanged local original](../Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-front.jpg) · SHA256 `526c5c31cdbdd2f7b33a7dcff21e3302e59148e4a96e1742b826f7ecf79f69d5`. Thumbnails resize the complete composition and retain its ICC profile.
+
+**Limits:** One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.
 
 [Machine-readable image registry](../Resources/Data/image-sources.json). The earlier [twenty-photo companion](../Resources/Images/Photo_Companion.md) remains a separate unchanged artifact.

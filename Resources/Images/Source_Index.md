@@ -1286,6 +1286,74 @@ The tabbed cell visibly reads Panasonic, 3V, JAPAN and plus polarity. The comple
 **Reuse:** No affirmative image-specific reuse grant found. Credited original-source links only; no public local asset.
 
 
+### <a id="image-leg-img-ez414-owner-exterior"></a>EZ-Flash IV-family comparative source, exact subtype unassigned: Unclassified IV-family comparative exterior (`LEG-IMG-EZ414-OWNER-EXTERIOR`)
+
+[Source page](http://web.archive.org/web/20180831105418id_/https://gbatemp.net/threads/question-regarding-to-woodr4-and-slot-2.355634/), [image](http://i124.photobucket.com/albums/p4/dark_emty_soul2/20131004_192242.jpg)
+
+**Credit:** GBAtemp account yheo101; individual photographer not independently authenticated.
+
+An unlabelled black Slot2 cartridge is photographed beside an R4. No Deluxe or Lite product label is visible.
+
+**Image review:** Image inspection not established in this record; source reference only.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Owner calls the internal board EZ414; no independently readable Deluxe front label. No battery/card-socket side, complete fitted memory suffix/density, separate capacity qualification or universal BOM is established. Current host delivery includes a watermark; original camera bytes are not established.
+
+**Reuse:** No affirmative image-specific reuse grant. Credited source links only, no new public local asset.
+
+
+### <a id="image-leg-img-ez414-owner-pcb"></a>EZ-Flash IV-family comparative source, exact subtype unassigned: Unclassified IV-family comparative board (`LEG-IMG-EZ414-OWNER-PCB`)
+
+[Source page](http://web.archive.org/web/20180831105418id_/https://gbatemp.net/threads/question-regarding-to-woodr4-and-slot-2.355634/), [image](http://i124.photobucket.com/albums/p4/dark_emty_soul2/20131004_193235.jpg)
+
+**Credit:** GBAtemp account yheo101; individual photographer not independently authenticated.
+
+The owner board clearly reads EZ414 and2006.08. Two large packages and the U6 position are visible; a publisher watermark and faint text prevent complete memory-part readings.
+
+**Image review:** Image inspection not established in this record; source reference only.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Owner calls the internal board EZ414; no independently readable Deluxe front label. No battery/card-socket side, complete fitted memory suffix/density, separate capacity qualification or universal BOM is established. Current host delivery includes a watermark; original camera bytes are not established.
+
+**Reuse:** No affirmative image-specific reuse grant. Credited source links only, no new public local asset.
+
+
+### <a id="image-leg-img-scorpei-ez414-20071030"></a>EZ-Flash IV Lite Deluxe: Original Deluxe EZ414 logic-side PCB (`LEG-IMG-SCORPEI-EZ414-20071030`)
+
+[Source page](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html), [image](http://scorpei.com/pictures_EZflash/pcb_back_big.jpg), [actual archived image](http://web.archive.org/web/20071030132222id_/http://scorpei.com/pictures_EZflash/pcb_back_big.jpg)
+
+**Credit:** Simon van de Berg / Scorpei
+
+Original-review Deluxe reverse PCB visibly marked EZ414 / 2006.08; Altera MAX II EPM240GT100C5 is readable. Complete U6 memory marking remains uncertain; no fitted SRAM density assigned.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.
+
+**Reuse:** CC BY-NC-SA 2.5 Netherlands, explicitly applied to all webpage content by the original review footer; no photo-specific exclusion observed.
+
+
+### <a id="image-leg-img-deluxe-scorpei-front"></a>EZ-Flash IV Lite Deluxe: Original Deluxe paired card-socket and battery-side PCB (`LEG-IMG-DELUXE-SCORPEI-FRONT`)
+
+[Source page](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html), [image](http://scorpei.com/pictures_EZflash/pcb_front_big.jpg), [actual archived image](http://web.archive.org/web/20071030132127id_/http://scorpei.com/pictures_EZflash/pcb_front_big.jpg)
+
+**Credit:** Simon van de Berg / Scorpei
+
+Paired original-review Deluxe card-socket/battery side. U8 visibly reads JAPAN / 84VZ128D-70 / 0545 M27; U9 is partly obscured by the tabbed cell. No complete cell type or U8 density is assigned.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.
+
+**Reuse:** CC BY-NC-SA 2.5 Netherlands, explicitly applied to all webpage content by the original review footer; no photo-specific exclusion observed.
+
+
 
 <a id="1558"></a>
 ## [1558] Modern GBA sources

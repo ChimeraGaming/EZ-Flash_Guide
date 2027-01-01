@@ -385,6 +385,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16357](Research/Legacy_Research_Log.md#16357) | Identified native-MicroSD IV components and the remaining 89-cell pass | Resources/Research/Legacy_Research_Log.md |
 | [16358](Research/Legacy_Research_Log.md#16358) | Capacity-identified III menu originals and later IV lifecycle classification | Resources/Research/Legacy_Research_Log.md |
 | [16359](Research/Legacy_Research_Log.md#16359) | Original owner 1Gb III battery-side photographs | Resources/Research/Legacy_Research_Log.md |
+| [16360](Research/Legacy_Research_Log.md#16360) | Individual Read exports, a limited Deluxe outcome and clearer comparative board references | Resources/Research/Legacy_Research_Log.md |
 | [16400](Research/Modern_Research_Log.md#16400) | Modern GBA primary-source audit | Resources/Research/Modern_Research_Log.md |
 | [16401](Research/Modern_Research_Log.md#16401) | What was examined | Resources/Research/Modern_Research_Log.md |
 | [16402](Research/Modern_Research_Log.md#16402) | Recovered manufacturer publication records | Resources/Research/Modern_Research_Log.md |
@@ -606,6 +607,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16760](Research/Community_and_Visual_Research_Log.md#16760) | All 188 remaining comparison cells reviewed; new board and diagnostic references | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16761](Research/Community_and_Visual_Research_Log.md#16761) | January 1 source continuation: exact menu views, lifecycle labels and community release | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16762](Research/Community_and_Visual_Research_Log.md#16762) | Original Air container equality, III owner photos and another community kernel | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16763](Research/Community_and_Visual_Research_Log.md#16763) | Focused legacy export, owner-outcome and photograph continuation | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |
