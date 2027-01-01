@@ -2742,5 +2742,18 @@
         "locator": "Post 6; body read on canonical thread, direct permalink open failed."
       }
     ]
+  },
+  {
+    "claim_id": "DE-S71PL-ORDERING-MARKING-LIMITS-20041122",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "category": "Manufacturer Component Nomenclature",
+    "statement": "The Spansion Advance Information A6 ordering guide lists the S71PL064JA0 base with BAW and 07. Its package-marking note distinguishes the ordered number from the printed BGA marking, omitting the leading S and packing-type designator. Valid combinations are described as planned configurations, not an actual cartridge production inventory.",
+    "evidence_class": "Officially Documented",
+    "source_url": "https://www.datasheetarchive.com/datasheet/S71PL064JA0/Spansion?term=s71pl064ja0&version=1",
+    "source_locator": "Retained original DSA-628953.pdf, publication S71PL254/127/064/032J_00_A6, November 22, 2004; printed page 14 Ordering Information and page 16 S71PL064J Valid Combinations, BAW/07 row and Notes 2/Valid Combinations paragraph.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "New focused visual review of printed pages 14/16 in the already retained manufacturer PDF. Private ordinary page rasterization using the existing local PyMuPDF runtime; source PDF unchanged SHA256 7dd249d42f02eb0742a63b0ccbc5d00432e75281c8122a30e4600dba7d07e9df. No new PDF acquisition or firmware/operating/protection implementation inspection.",
+    "limitations": "Advance-information component nomenclature only. The text-only owner report remains Community Reported; no identified Rev.B unit, complete photographed marking, actual batch availability, cartridge-accessible allocation, fitted-part authentication or replacement compatibility is established. An author using the full ordering name is not assumed to have copied a literal chip marking."
   }
 ]

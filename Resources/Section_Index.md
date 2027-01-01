@@ -466,6 +466,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16470](Research/Modern_Research_Log.md#16470) | Original-DE alternate-console and replacement outcomes | Resources/Research/Modern_Research_Log.md |
 | [16471](Research/Modern_Research_Log.md#16471) | Original OMEGA archive-catalog and backend-tree follow-through | Resources/Research/Modern_Research_Log.md |
 | [16472](Research/Modern_Research_Log.md#16472) | Version-qualified Air menu improvement and continuing failures | Resources/Research/Modern_Research_Log.md |
+| [16473](Research/Modern_Research_Log.md#16473) | S71PL ordering-name and package-marking limits | Resources/Research/Modern_Research_Log.md |
 | [16500](Research/DS_GB_Research_Log.md#16500) | DS and GB research log | Resources/Research/DS_GB_Research_Log.md |
 | [16501](Research/DS_GB_Research_Log.md#16501) | Scope and evidence handling | Resources/Research/DS_GB_Research_Log.md |
 | [16502](Research/DS_GB_Research_Log.md#16502) | Archive transport and actual capture discovery | Resources/Research/DS_GB_Research_Log.md |
@@ -632,6 +633,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16768](Research/Community_and_Visual_Research_Log.md#16768) | Air partial outcomes and original Deluxe/Vi photograph chains | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16769](Research/Community_and_Visual_Research_Log.md#16769) | Capacity-specific maker date and exact Vi image outcomes | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16770](Research/Community_and_Visual_Research_Log.md#16770) | Full English 2Gb notice and the localized remaining gap | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16771](Research/Community_and_Visual_Research_Log.md#16771) | Component-marking interpretation and bounded manual/repair avenues | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |

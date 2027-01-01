@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T21:44:23+00:00",
+  "generated_at_utc": "2027-01-01T22:11:04+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -18300,7 +18300,7 @@
           "parent_id": null,
           "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_previous_display_text": "1 Gbit offer reported December 2004; later 1/2/4/8 options documented. Individual launch days Unknown.",
           "previous_display_text": "1 Gbit offer reported December 2004; later 1/2/4/8 options documented. Individual launch days Unknown.",
           "non_generic_display_followup_history": [
@@ -88988,10 +88988,10 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "The full English EZ3 2Gb notice was re-examined beyond its previously cited sidebar and independently read from a fresh digest-matched capture. It supplies the English July 6, 2005 timestamp and advertised 2 Gbit EZ-Disk. Earlier unqualified full-notice-missing wording is scoped to the still unrecovered Chinese article. One already qualified release cell improves, preserving the separate Chinese-index time and attributed later receipt/listing evidence. Compression marketing and an inconsistent EZ2 dealer line do not establish another fitted capacity or product. No generic or physical question closes; all prior proof/claim/image histories and assets remain preserved.",
+  "latest_followup_scope": "A focused re-examination of the retained Spansion Advance Information A6 ordering guide distinguishes printed BGA marking from the full ordered part number and the planned nature of valid combinations. One manufacturer-nomenclature claim and a short model caveat clarify how the no-photo LX16 report can be interpreted. The previously established nominal density is not recounted, no fitted unit or replacement is qualified, and every comparison text/source reference and per-cell proof remains unchanged. New manual/archive and modified-Junior-photo avenues supplied no qualifying fitted-part or completed-repair evidence. Counts remain actual display cells and keyword matches, not independent unknown physical facts.",
   "latest_followup_cells": 0,
   "latest_followup_changed_display_cells": 0,
-  "latest_followup_other_display_changes": 1,
+  "latest_followup_other_display_changes": 0,
   "latest_followup_retained_generic_cells": 141,
   "latest_followup_count_meaning": "Changed display cells can contain partial documentary context with remaining proof needs; they are not independently resolved physical facts.",
   "followup_stage_history": [
@@ -89141,6 +89141,18 @@
       ],
       "approved_scope_sha256": "89036e1c3aa545aaf31c545ee7ebb51a03f9e7db1f5ff3fc1c878c8714e6ced6",
       "scope": "The full English EZ3 2Gb notice was re-examined beyond its previously cited sidebar and independently read from a fresh digest-matched capture. It supplies the English July 6, 2005 timestamp and advertised 2 Gbit EZ-Disk. Earlier unqualified full-notice-missing wording is scoped to the still unrecovered Chinese article. One already qualified release cell improves, preserving the separate Chinese-index time and attributed later receipt/listing evidence. Compression marketing and an inconsistent EZ2 dealer line do not establish another fitted capacity or product. No generic or physical question closes; all prior proof/claim/image histories and assets remain preserved."
+    },
+    {
+      "stage_id": "continuation-2027-01-01-heartbeat9",
+      "baseline_generic_cells": 141,
+      "newly_assessed_generic_cells": 0,
+      "changed_display_cells": 0,
+      "retained_generic_cells": 141,
+      "other_display_changes": 0,
+      "fully_resolved_physical_questions": 0,
+      "nongeneric_display_changes": [],
+      "approved_scope_sha256": "f4e909a8fa3d65582b829474377f470c12c923f479591b541b6d36285abe370b",
+      "scope": "A focused re-examination of the retained Spansion Advance Information A6 ordering guide distinguishes printed BGA marking from the full ordered part number and the planned nature of valid combinations. One manufacturer-nomenclature claim and a short model caveat clarify how the no-photo LX16 report can be interpreted. The previously established nominal density is not recounted, no fitted unit or replacement is qualified, and every comparison text/source reference and per-cell proof remains unchanged. New manual/archive and modified-Junior-photo avenues supplied no qualifying fitted-part or completed-repair evidence. Counts remain actual display cells and keyword matches, not independent unknown physical facts."
     }
   ],
   "latest_followup_baseline_generic_cells": 141

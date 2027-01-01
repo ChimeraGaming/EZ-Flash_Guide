@@ -10837,6 +10837,7 @@
     "url": "https://www.datasheetarchive.com/datasheet/S71PL064JA0/Spansion?term=s71pl064ja0&version=1",
     "referenced_by": [
       "claim:20700-037",
+      "claim:DE-S71PL-ORDERING-MARKING-LIMITS-20041122",
       "model-20700"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."

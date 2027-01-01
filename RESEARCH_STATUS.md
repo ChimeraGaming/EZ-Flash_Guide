@@ -94,6 +94,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [full English notice follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16770) examines the retained **EZ3 2Gb out** body beyond its previously cited sidebar. Its English timestamp and advertised 2 Gbit EZ-Disk capacity are now documented separately from the Chinese index time; compression marketing and the inconsistent dealer line retain explicit limits. The earlier missing-full-notice wording is localized to the Chinese article. **141 generic comparison cells remain.** [Focused follow-up checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_8_Followup.json).
 
+- The [component-marking follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16771) explains the Spansion A6 distinction between an ordered part number and a printed BGA mark, with its planned-combination limits. This improves identification context without authenticating the reported LX16 board or a replacement part. **141 generic comparison cells remain; all 2,520 comparison texts are unchanged.** New manual/archive and Junior modification-photo avenues retain their source and repair limits. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_9.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

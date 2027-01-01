@@ -159,6 +159,8 @@ The FRAM map has two 64 KiB banks that together hold a 128 KiB save. It does **n
 
 A later firsthand comparison reports `S71PL064JA0BAW07` on its older LX16 DE sample. The preserved Spansion A6 datasheet identifies `S71PL064JA0-07` as **64 Mbit NOR plus 16 Mbit pSRAM**, showing why the Rev.A sample's working-SRAM description must not be generalized to every replacement MCP. The board report supplies no PCB photographs, so its fitted part remains **Community Reported**. This working memory is distinct from the 1 Mbit FRAM save component. [Firsthand comparison, section 1.1][later-board-report], [component datasheet, pages 1-2 and 16][s71-datasheet].
 
+The datasheet's **Advance Information** ordering guide distinguishes order codes from printed BGA markings: the printed mark omits the leading `S` and packing-type designator. Its `BAW`/`07` row appears in a valid-combination list expressly described as planned configurations. This is component nomenclature, not proof of a fitted unit, production batch or replacement compatibility. [Spansion datasheet, printed pages 14 and 16][s71-datasheet].
+
 <a id="20712"></a>
 ## [20712] Storage Compatibility
 
@@ -455,6 +457,8 @@ In a separate [original-DE discussion](https://www.reddit.com/r/Gameboy/comments
 ## [20747] Last Verified Date
 
 2026-12-30 historical-package follow-up; earlier checks retain their own dates. Full official user/programming PDFs, original revision announcement, pinned source, three distinct K1.03 updater archives labelled FW4, FW5 and FW6, plus actual 1.04/1.05/1.06 archives were retrieved. Historical payload SHA1s match the corresponding manufacturer pages, and 1.05 confirms the stale retailer checksum mapping; the current 1.06 binary was compared with the original repository. The FW5 page explicitly qualifies both original revisions; the earlier FW4 page's Rev.B scope remains unestablished. No firmware execution, physical testing or exhaustive batch verification occurred. A later independent test now supplies a revision-specific power comparison. Remaining work includes exact historical release/source-version bounds, production BOMs, broader per-batch power tests, peripheral matrices and recovery/downgrade validation. In particular, a legible original Rev.B board pair independently linking `EZODE`/`XC6SLX16` to complete S71/S98 part markings remains open; the [focused photo-search record](../../Resources/Research/Modern_Research_Log.md#16420) documents examined leads. [Claim-level audit](../../Resources/Research/Modern_Research_Log.md).
+
+Focused document recheck: **2027-01-01**, Spansion A6 ordering and package-marking notes on printed pages 14 and 16. Earlier board/software evidence retains its own dates; no cartridge was tested.
 
 [Return to Index](../../README.md) | [Previous Section: Omega](2018_EZ-Flash_Omega.md) | [Next Section: Air](2025_EZ-Flash_Air.md)
 
