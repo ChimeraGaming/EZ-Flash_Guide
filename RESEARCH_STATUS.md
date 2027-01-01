@@ -96,6 +96,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [component-marking follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16771) explains the Spansion A6 distinction between an ordered part number and a printed BGA mark, with its planned-combination limits. This improves identification context without authenticating the reported LX16 board or a replacement part. **141 generic comparison cells remain; all 2,520 comparison texts are unchanged.** New manual/archive and Junior modification-photo avenues retain their source and repair limits. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_9.json).
 
+- The [historical-branch and runtime follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16772) adds a dated V-family release notice and a limited owner runtime comparison, and corrects stale legacy navigation. **141 generic comparison cells remain; all 2,520 comparison texts are unchanged.** [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_10.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

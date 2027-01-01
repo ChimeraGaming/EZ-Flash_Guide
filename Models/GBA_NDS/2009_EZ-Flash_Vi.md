@@ -205,6 +205,8 @@ The actual [1.90OB11 archive][V52] has **226 members**, with root **`ez5sys.bin`
 Its `moonshl/Lang/English.ini` help labels **R+X** as GBA saver backup, **R+Y** as saver loading and **R+A** as running the 3in1 card. These are version-specific shipped labels, not a hardware test, memory-bank map or universal later-kernel controls. [Package and ordinary help text][V52].
 
 
+A manufacturer-hosted support post by **听风** (displayed supermoderator), dated **August 20, 2010**, assigns **V/V Plus/old-firmware Vi** to **2.0RC17**, and **Vi firmware[101]** to **3.0OB2**. The actual September 6 capture retains those branch labels and publisher links; these two payloads were not inspected here. This is historical installed-firmware context, without a new Vi hardware class or a safe transition/recovery guarantee. [Original support announcement][V59].
+
 <a id="21518"></a>
 ## [21518] Official Downloads
 
@@ -393,6 +395,7 @@ Inspect dry contacts, shell fit and the microSD connector with power off. No uni
 <a id="21546"></a>
 ## [21546] Sources
 
+- [Original manufacturer-hosted August 20, 2010 RC17/F101 kernel-branch announcement][V59]: forum-staff attribution and actual September 6 capture; linked payloads uninspected
 - [Exact review-linked socket-facing thumbnail][V57] and [current DSi system-menu photograph][V58]: limited pixels, no numerical HELP pairing; three separate GUI URLs returned HTML rather than images
 - [Mercluke original review, source-labelled January 26 and actually captured February 6, 2009][V55], with its [current watermarked EZ507 photograph][V56]: unmapped board identifiers, not H705/H805 or historical image-byte identity
 - [GameGaz dated owner article and exterior photographs][V53], with its [actual 2019 capture][V54]
@@ -418,6 +421,8 @@ Archived primary pages and package manifests supersede unsupported generic filen
 January 1, 2027 follow-up: the actual original mercluke review body, current watermarked source photograph and literal EZ507 / 2008.12 reading were checked separately; no numerical hardware-ID, manufacture-date or memory mapping is established.
 
 January 1, 2027 additional follow-up: all five previously uninspected exact links were requested once; two actual images were independently viewed, while three HTML responses leave the underlying picture contents unknown. This does not establish a same-unit numerical hardware-ID/PCB pairing.
+
+January 1, 2027 source follow-up: the historical RC17/OB2 support announcement was read and its capture verified. Its archive links were documented only; earlier package and hardware checks retain their own dates.
 
 [V1]: https://gbatemp.net/threads/new-ds-flash-kit-ez-flash-v.40536/ "Original 2006 EZ V announcement quoting the team"
 [V2]: https://gbatemp.net/threads/ez-flash-v-new-year-edition.69827/ "EZ V New Year Edition contemporary announcement"
@@ -486,3 +491,5 @@ January 1, 2027 additional follow-up: all five previously uninspected exact link
 
 [V57]: http://i244.photobucket.com/albums/gg27/mercluke/th_000_0028.jpg "Exact current 160x120 review-linked socket-facing thumbnail; no readable full parts or numerical hardware ID"
 [V58]: http://i244.photobucket.com/albums/gg27/mercluke/000_0022.jpg "Current watermarked DSi menu photograph showing EZ-Flash Vi icon and website; not HELP"
+
+[V59]: http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1 "Original manufacturer-hosted support post by 听风 (supermoderator), August 20, 2010 at 09:16; actual September 6 capture; RC17 versus Vi firmware[101] OB2 branches"

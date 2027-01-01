@@ -2779,5 +2779,24 @@
     "http://merc.chuckstudios.com/reviews/ez5i.htm",
     "http://web.archive.org/web/20180916080805/https://gbatemp.net/threads/ez-flash-5i-vi-review.132159/"
   ]
+},
+{
+  "claim_id": "21500-045",
+  "model": "EZ-FLASH V / V Plus / Vi",
+  "category": "Historical kernel branch assignment",
+  "statement": "A manufacturer-hosted support-forum post by 听风 (UID 9375, displayed as supermoderator), labelled August 20, 2010, assigns EZ5/EZ5Plus/EZ5i with old firmware to 2.0RC17 and EZ5i firmware[101] to 3.0OB2.",
+  "evidence_class": "Officially Documented",
+  "source_url": "http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1",
+  "source_locator": "First post 115358, author UID 9375 听风, displayed role 超级版主 (supermoderator). The original-post label is 2010-8-20 09:16; 09:25 is a separate pin/sticky action. Footer displays GMT-1. Actual capture/Memento September 6, 2010 17:45:54 GMT; received 84,549-byte GB18030 HTML, SHA256 ff039abc901ff3a1e83ff74234868245f084500401c6942abb2b0324670aa671 and SHA1/base32 match CDX 6KM4HI7PKT2KWN5IZLEPIBBOA42ZSL6P.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-01",
+  "access_method": "Exact manufacturer-thread href observed in an accessed contemporary release repost; actual CDX timestamp/original pair retrieved through ordinary HTTP with default transport validation. Received body independently rehashed/read by two reviewers.",
+  "limitations": "Evidence class identifies an original support announcement on the manufacturer-hosted forum, not independently established corporate authorship or a new hardware/runtime test. Displayed posting and pinning times are distinct from the September 6 capture and binary first publication. This records the stated kernel branches, not complete accepted updater-source ranges, transition/recovery safety, every later firmware pairing or H705/H805-to-PCB mapping. Actual linked 2.0RC17.rar and 3.0OB2.rar payloads were not acquired or inspected in this pass.",
+  "supporting_sources": [
+    {
+      "url": "https://www.romulation.org/forum/threads/ez-flash-v-vi-new-kernel.46348",
+      "locator": "Contemporary Jonez001 post, displayed August 21, 2010 09:48 UTC, links the exact manufacturer thread and quotes the distinct branches; derivative discovery source rather than the primary authority."
+    }
+  ]
 }
 ]

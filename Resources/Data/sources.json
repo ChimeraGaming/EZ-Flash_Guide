@@ -3093,6 +3093,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-c0ff0de40ad806e1",
+    "url": "http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1",
+    "referenced_by": [
+      "claim:21500-045"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-4901f2fbc185698c",
     "url": "http://web.archive.org/web/20100923081617/http://ezflash.cn/images/2ez5.jpg",
     "referenced_by": [
@@ -6829,6 +6837,14 @@
     "referenced_by": [
       "claim:LEG-III-2G-RECEIPT-20050729",
       "revision-ez-flash-iii-2-gbit"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-7e5ce3033957f272",
+    "url": "https://gbadev.net/forum-archive/thread/17/2609.html",
+    "referenced_by": [
+      "claim:LEG-PS512-OWNER-RUNTIME-MILL-20040317"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -11851,6 +11867,14 @@
     "url": "https://www.reddit.com/r/flashcarts/comments/1ycvgcd/rts_load_fix_for_the_blue_ezflash_omega/",
     "referenced_by": [
       "claim:20900-038"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-98bfee02968e0ba0",
+    "url": "https://www.romulation.org/forum/threads/ez-flash-v-vi-new-kernel.46348",
+    "referenced_by": [
+      "claim:21500-045"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

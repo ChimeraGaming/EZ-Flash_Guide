@@ -4138,5 +4138,18 @@
       }
     ],
     "limitations": "Displayed timezone, immutable first-publication time, first sale/shipment and manufacture day are unestablished; actual English capture is 2005-08-10. English 10:35:48 and Chinese-index 10:28:09 are retained separately. The body’s EZ2 2Gb dealer line is an apparent source typo/inconsistency, preserved rather than silently corrected or treated as proof of an II 2Gb product. Compression does not establish fitted 4 Gbit storage, guaranteed usable allocation or a 4 Gbit SKU. No chip inventory, SRAM/PSRAM/FRAM density, save folder/raw format, board revision, transaction or physical closure follows. Re-examined source content and a fresh transport check do not constitute a newly discovered physical specimen."
+  },
+  {
+    "claim_id": "LEG-PS512-OWNER-RUNTIME-MILL-20040317",
+    "model": "EZ-Flash II / PowerStar",
+    "category": "Attributed Runtime Test",
+    "statement": "Mill reports about 6 h 30 min for an EZ2 PS 512, following an 8-hour original-I 256 result under his stated same-SP, fully charged, light-on, title-screen method. This is an owner runtime report, not measured cartridge current.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://gbadev.net/forum-archive/thread/17/2609.html",
+    "source_locator": "Mill: posts #16620, February 21, 2004 10:51 am; #16627, February 21, 2004 4:04 pm; #17921, March 17, 2004 1:22 pm. Method-question post #16623 by SimonB is separate. Displayed times have no assigned timezone.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Actual category href followed; public web-reader text and ordinary HTTPS GET of the read-only salvaged forum mirror independently read. Received HTML 30147 bytes, SHA256 b7f83a9e013e89fd114280d2b2ba91f1147db93d036c94819232aee785f1360e. Mirror body, not authenticated original post HTML or a physical test by this guide.",
+    "limitations": "One attributed report; no battery capacity/health, volume, exact board/part markings, client version or repeated trial supplied. The owner estimates roughly plus/minus ten minutes for his observation method. Capacities/names are reported labels, not a fitted-chip inventory. Do not equate unequal 256/512 capacities, infer exact mA or a causal low-voltage effect, generalize to all PowerStar variants, or join unrelated F2A/EZF-Advance reports."
   }
 ]

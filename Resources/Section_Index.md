@@ -393,6 +393,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16365](Research/Legacy_Research_Log.md#16365) | Original GX-Mod Deluxe review and linked board views | Resources/Research/Legacy_Research_Log.md |
 | [16366](Research/Legacy_Research_Log.md#16366) | Newly examined 2Gb maker-index record and bounded software-host follow-up | Resources/Research/Legacy_Research_Log.md |
 | [16367](Research/Legacy_Research_Log.md#16367) | Full English 2Gb notice and localization-scope correction | Resources/Research/Legacy_Research_Log.md |
+| [16368](Research/Legacy_Research_Log.md#16368) | Attributed PowerStar runtime comparison | Resources/Research/Legacy_Research_Log.md |
 | [16400](Research/Modern_Research_Log.md#16400) | Modern GBA primary-source audit | Resources/Research/Modern_Research_Log.md |
 | [16401](Research/Modern_Research_Log.md#16401) | What was examined | Resources/Research/Modern_Research_Log.md |
 | [16402](Research/Modern_Research_Log.md#16402) | Recovered manufacturer publication records | Resources/Research/Modern_Research_Log.md |
@@ -527,6 +528,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16557](Research/DS_GB_Research_Log.md#16557) | Clear Parallel fitted-part photograph and licensed reference | Resources/Research/DS_GB_Research_Log.md |
 | [16558](Research/DS_GB_Research_Log.md#16558) | Mercluke's unmapped EZ507 photograph and exact archive-source chain | Resources/Research/DS_GB_Research_Log.md |
 | [16559](Research/DS_GB_Research_Log.md#16559) | Exact mercluke thumbnail and GUI-link outcomes | Resources/Research/DS_GB_Research_Log.md |
+| [16560](Research/DS_GB_Research_Log.md#16560) | Original 2010 RC17 and Vi firmware-101 kernel branch notice | Resources/Research/DS_GB_Research_Log.md |
 | [16600](Community/EZFlash_II_Writer.md#16600) | EZ-Flash II Writer by tinaut1986 | Resources/Community/EZFlash_II_Writer.md |
 | [16601](Community/EZFlash_II_Writer.md#16601) | Original project and release record | Resources/Community/EZFlash_II_Writer.md |
 | [16602](Community/EZFlash_II_Writer.md#16602) | Exact compatibility and test boundaries | Resources/Community/EZFlash_II_Writer.md |
@@ -634,6 +636,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16769](Research/Community_and_Visual_Research_Log.md#16769) | Capacity-specific maker date and exact Vi image outcomes | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16770](Research/Community_and_Visual_Research_Log.md#16770) | Full English 2Gb notice and the localized remaining gap | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16771](Research/Community_and_Visual_Research_Log.md#16771) | Component-marking interpretation and bounded manual/repair avenues | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16772](Research/Community_and_Visual_Research_Log.md#16772) | Historical kernel branches and attributed runtime evidence | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |

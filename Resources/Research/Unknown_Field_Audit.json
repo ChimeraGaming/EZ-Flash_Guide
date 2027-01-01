@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T22:11:04+00:00",
+  "generated_at_utc": "2027-01-01T22:41:02+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -37,7 +37,7 @@
   "later_followup_cells": 519,
   "current_generic_cells_with_specific_proof_needs": 141,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "fe7daa106b1dde2b47e5ea7f5037f2df1e1bb1a28e16a15df943ff9f26392f52",
+  "current_hardware_json_sha256": "192d57cf84c75f34e096792ac4fcfe26f0da660bb838d8edad635d4b2013956c",
   "entries": [
     {
       "id": "model-20100",
@@ -88988,7 +88988,7 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "A focused re-examination of the retained Spansion Advance Information A6 ordering guide distinguishes printed BGA marking from the full ordered part number and the planned nature of valid combinations. One manufacturer-nomenclature claim and a short model caveat clarify how the no-photo LX16 report can be interpreted. The previously established nominal density is not recounted, no fitted unit or replacement is qualified, and every comparison text/source reference and per-cell proof remains unchanged. New manual/archive and modified-Junior-photo avenues supplied no qualifying fitted-part or completed-repair evidence. Counts remain actual display cells and keyword matches, not independent unknown physical facts.",
+  "latest_followup_scope": "A dated manufacturer-hosted forum notice supplies historical V/V Plus/old-firmware Vi versus firmware-101 Vi kernel-branch evidence. Legacy navigation is corrected to separate installed firmware from numerical hardware IDs and to acknowledge already inspected archives. A separately attributed owner runtime example improves I/PowerStar power context while retaining unequal-capacity and method limits. Two claims add documentary context; every comparison text/source reference and per-cell proof is preserved. No new fitted unit, accepted-source firmware transition, completed repair, generic or physical resolution follows.",
   "latest_followup_cells": 0,
   "latest_followup_changed_display_cells": 0,
   "latest_followup_other_display_changes": 0,
@@ -89153,6 +89153,18 @@
       "nongeneric_display_changes": [],
       "approved_scope_sha256": "f4e909a8fa3d65582b829474377f470c12c923f479591b541b6d36285abe370b",
       "scope": "A focused re-examination of the retained Spansion Advance Information A6 ordering guide distinguishes printed BGA marking from the full ordered part number and the planned nature of valid combinations. One manufacturer-nomenclature claim and a short model caveat clarify how the no-photo LX16 report can be interpreted. The previously established nominal density is not recounted, no fitted unit or replacement is qualified, and every comparison text/source reference and per-cell proof remains unchanged. New manual/archive and modified-Junior-photo avenues supplied no qualifying fitted-part or completed-repair evidence. Counts remain actual display cells and keyword matches, not independent unknown physical facts."
+    },
+    {
+      "stage_id": "continuation-2027-01-01-heartbeat10",
+      "baseline_generic_cells": 141,
+      "newly_assessed_generic_cells": 0,
+      "changed_display_cells": 0,
+      "retained_generic_cells": 141,
+      "other_display_changes": 0,
+      "fully_resolved_physical_questions": 0,
+      "nongeneric_display_changes": [],
+      "approved_scope_sha256": "191b585feeec53979fc96be0965e0a03335e0f08b013f7e11826aea149e7b50f",
+      "scope": "A dated manufacturer-hosted forum notice supplies historical V/V Plus/old-firmware Vi versus firmware-101 Vi kernel-branch evidence. Legacy navigation is corrected to separate installed firmware from numerical hardware IDs and to acknowledge already inspected archives. A separately attributed owner runtime example improves I/PowerStar power context while retaining unequal-capacity and method limits. Two claims add documentary context; every comparison text/source reference and per-cell proof is preserved. No new fitted unit, accepted-source firmware transition, completed repair, generic or physical resolution follows."
     }
   ],
   "latest_followup_baseline_generic_cells": 141

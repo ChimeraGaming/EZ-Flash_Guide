@@ -174,6 +174,8 @@ The older FAQ calls its battery lithium-ion and gives eight-hour charging/three-
 
 Unknown in mA under a documented, comparable test. No measurement was performed for this guide. Product power-saving descriptions do not establish handheld battery runtime; console model, screen modifications, volume and battery condition change the result.
 
+For a limited owner-reported runtime comparison involving an original-I example, see [the PowerStar power section](2003_EZ-Flash_II.md#20214).
+
 <a id="20115"></a>
 ## [20115] Real-Time Clock
 

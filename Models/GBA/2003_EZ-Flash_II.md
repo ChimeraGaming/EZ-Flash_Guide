@@ -191,6 +191,8 @@ The original PowerStar article claims **50% lower working current** and **60% lo
 
 The June 24, 2004 1 Gbit article claims consumption equal to the 256 Mbit PowerStar. It supplies no absolute current or comparable test method, so this remains a manufacturer comparison rather than a measured all-capacity result. [Original 1 Gbit article](http://web.archive.org/web/20040625084303id_/http://www.ezflash.cn:80/shownewsc.asp?id=13).
 
+A [dated owner comparison](https://gbadev.net/forum-archive/thread/17/2609.html) reports **about 6 h 30 min** for **EZ2 PS 512**, after an **8-hour original-I 256** result. Mill describes the same fully charged GBA SP, light on and the same title-screen workload, with roughly ±10-minute observation uncertainty. These are unequal-capacity, owner-reported runtimes, without battery health, fitted-board or client identification; they establish neither exact current nor a universal PowerStar advantage. No test was performed for this guide.
+
 <a id="20215"></a>
 ## [20215] Real-Time Clock
 

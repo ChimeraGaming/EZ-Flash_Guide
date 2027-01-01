@@ -406,9 +406,9 @@ Original Omega has a [manufacturer recovery PDF](https://www.ezflash.cn/zip/reco
 | Known issues | No SDHC; NYE historical card/save issues; old bootloader |
 | Recovery | Matched kernel/card first; identified original V bootstrap transition only. No universal hardware unbrick verified. |
 | Downgrade compatibility | Unverified; no universal downgrade is recommended. Check the exact updater documentation. |
-| Archived versions | 1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. |
+| Archived versions | 1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&amp;extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi; that linked payload was not inspected. |
 | Last reviewed | 2026-12-30 |
-| Evidence / payload status | 2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Original 2007/2008 manufacturer loader/kernel pairs statically fingerprinted. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Original maker-linked 1.33 one-member loader ZIP statically fingerprinted; required separate shell payload remains unacquired. Maker-linked January 2 manual documentation archive inspected separately from kernel releases; early filesystem/resource/save-path evidence remains version-scoped. |
+| Evidence / payload status | 2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Original 2007/2008 manufacturer loader/kernel pairs statically fingerprinted. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Original maker-linked 1.33 one-member loader ZIP statically fingerprinted; required separate shell payload remains unacquired. Maker-linked January 2 manual documentation archive inspected separately from kernel releases; early filesystem/resource/save-path evidence remains version-scoped. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. |
 
 <a id="0526"></a>
 ## [0526] EZ-FLASH V Plus
@@ -428,9 +428,9 @@ Original Omega has a [manufacturer recovery PDF](https://www.ezflash.cn/zip/reco
 | Known issues | Wrong original-V updater or mixed kernel files |
 | Recovery | Matched kernel/card first; do not use original V bootstrap or Vi recovery tools. No universal hardware unbrick verified. |
 | Downgrade compatibility | Unverified; no universal downgrade is recommended. Check the exact updater documentation. |
-| Archived versions | 1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. |
+| Archived versions | 1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&amp;extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi; that linked payload was not inspected. |
 | Last reviewed | 2026-12-30 |
-| Evidence / payload status | 2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. |
+| Evidence / payload status | 2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. |
 
 <a id="0527"></a>
 ## [0527] EZ-FLASH Vi
@@ -450,9 +450,9 @@ Original Omega has a [manufacturer recovery PDF](https://www.ezflash.cn/zip/reco
 | Known issues | Kernel-name mismatch; 106A filename dependency/write-loop history; 108 white screens; stale 107 text in Unbricker 2.0 |
 | Recovery | Vi-only DS/DSLite readme scope; 1.01 target 107 versus2.0 target 108; later directory requires 3.0OB8 for Vi host; no universal success |
 | Downgrade compatibility | Unverified; no universal downgrade is recommended. Check the exact updater documentation. |
-| Archived versions | Official 1.33/1.61/1.86 are V-family history; 1.90OB11 includes Vi; 1.86H excludes Vi; 2.0RC20 pre-v101 kernel branch; 3.0OB8 post-v101 kernel generation on H705/H805. |
+| Archived versions | Official 1.33/1.61/1.86 are V-family history; 1.90OB11 includes Vi; 1.86H excludes Vi; 2.0RC20 pre-v101 kernel branch; 3.0OB8 post-v101 kernel generation on H705/H805. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&amp;extra=page%3D1) pairs installed firmware[101] with 3.0OB2 and assigns old-firmware Vi to 2.0RC17; those linked payloads were not inspected. |
 | Last reviewed | 2026-12-30 |
-| Evidence / payload status | Original v5/v9/v15/v101/v103/v104/v105/106A and recovery payload/readmes inspected statically with 7-Zip; no execution. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. |
+| Evidence / payload status | Original v5/v9/v15/v101/v103/v104/v105/106A and recovery payload/readmes inspected statically with 7-Zip; no execution. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. |
 
 <a id="0528"></a>
 ## [0528] EZ-FLASH Redux

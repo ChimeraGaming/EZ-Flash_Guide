@@ -894,3 +894,13 @@ One exact original-URL/day archive query supplied the actual returned timestamp/
 This finding corrects the earlier unqualified full-notice limitation: the **Chinese article 72 body remains unrecovered**, while the full English article 73 is now examined. The dated earlier index claim, log and validation checkpoint retain their proof history. Current model/comparison wording is localized accordingly. The source establishes neither first retail sale/shipment, manufacture, a fitted memory/BOM, ordinary-save paths/raw formats nor a physical repair. The advertised compression does not enlarge execution PSRAM.
 
 One new **Officially Documented** claim, **LEG-III-2GB-ENGLISH-NOTICE-20050706**, brings the legacy ledger to **337** and the overall claim total to **843**. All **842** earlier claim objects, image/package records, original assets and old log bytes remain preserved. One already qualified 2 Gbit release cell changes, without reducing the **141 generic / 491 unresolved-wording cells** or closing a physical question. No historical executable, driver, firmware/source build, hardware operation, protected game/save/music acquisition, cryptanalysis/protection implementation or outreach occurred. Writer3 remains deferred.
+
+
+<a id="16368"></a>
+## [16368] Attributed PowerStar runtime comparison
+
+Checked **2027-01-01 UTC**. The [salvaged original forum thread](https://gbadev.net/forum-archive/thread/17/2609.html), posts **16620 / 16627 / 17921** by **Mill**, supplies the owner comparison now linked from the I/II power sections. The method and later result were independently read by two reviewers. This differs from the separate software benchmark already recorded in [16317](#16317).
+
+The received mirror HTML is **30,147 bytes**, SHA256 `b7f83a9e013e89fd114280d2b2ba91f1147db93d036c94819232aee785f1360e`. Its page identifies itself as a read-only reconstruction salvaged from Wayback copies; no original forum entity or immutable publication date is authenticated. The displayed post dates have no assigned timezone. No photograph, program or test workload was acquired.
+
+One **Community Reported** runtime claim is appended. No measured cartridge current, causal low-voltage result, fitted component, repeated trial, all-capacity qualification, comparison-text change or physical closure follows. The old manufacturer claims, earlier evidence and all existing log bytes remain intact. No test was performed for this guide.

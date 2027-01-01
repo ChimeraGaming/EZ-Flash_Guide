@@ -1,0 +1,266 @@
+{
+  "generated_at_utc": "2027-01-01T22:44:31+00:00",
+  "status": "passed",
+  "research_status": "Active; fitted-part, firmware-transition, save-format and maintenance proof needs remain. Writer3 photographs deferred.",
+  "scope": "Two newly examined documentary accounts: attributed I/PowerStar runtime context and an original V-family kernel-branch notice. The legacy navigation summary is reconciled with already validated package and firmware-generation evidence. No comparison-text or physical qualification changes.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 338,
+      "modern": 201,
+      "ds_gb": 206,
+      "community_and_visuals": 82,
+      "torii": 19
+    },
+    "total_claims": 846,
+    "new_claims": 2,
+    "source_image_records_unchanged": 255,
+    "consolidated_image_records_unchanged": 296,
+    "permission_recorded_originals_unchanged": 41,
+    "package_observations_unchanged": 100,
+    "new_source_image_records": 0,
+    "new_public_assets": 0,
+    "new_software_payloads": 0
+  },
+  "sources": [
+    {
+      "url": "https://gbadev.net/forum-archive/thread/17/2609.html",
+      "publisher": "GBAdev read-only mirror salvaged from Wayback copies",
+      "author": "Mill",
+      "locator": "Posts 16620 / 16627 / 17921; method-question post 16623 by SimonB is separate.",
+      "received_bytes": 30147,
+      "received_sha256": "b7f83a9e013e89fd114280d2b2ba91f1147db93d036c94819232aee785f1360e",
+      "access_scope": "Ordinary HTTPS GET and public web-reader source text; two independent readers. Not authenticated original forum HTML.",
+      "result": "A limited owner-runtime comparison and its stated method are now attributed in the II power section and linked from I.",
+      "remaining": "Unequal reported capacities, unknown battery health and software/board identity, no repeated controlled cartridge-current test or universal ranking."
+    },
+    {
+      "url": "http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1",
+      "publisher": "EZ-FLASH manufacturer-hosted forum",
+      "author": "听风, displayed supermoderator",
+      "locator": "Post 115358, displayed August 20, 2010 09:16; separate 09:25 sticky action is not the post time.",
+      "received_bytes": 84549,
+      "received_sha256": "ff039abc901ff3a1e83ff74234868245f084500401c6942abb2b0324670aa671",
+      "received_sha1_base32": "6KM4HI7PKT2KWN5IZLEPIBBOA42ZSL6P",
+      "access_scope": "Actual source-exposed href followed through returned archive timestamp/original pair. CDX digest and Memento-Datetime agree; original GB18030 bytes independently read/rehashed.",
+      "result": "A dated historical notice separates V/V Plus/old-firmware Vi 2.0RC17 from firmware 101 Vi 3.0OB2.",
+      "remaining": "A post on the maker forum does not establish corporate employment, immutable first publication, installed-source qualification or safe migration/downgrade. Linked kernel payloads were not acquired."
+    }
+  ],
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_comparison_texts": 2520,
+    "generic_cells_replaced": 0,
+    "physical_questions_resolved": 0,
+    "all_generic_cells_keep_specific_proof_needs": true,
+    "count_meaning": "Display cells and keyword matches are not independent missing physical facts."
+  },
+  "additional_avenues": [
+    "Actual original Windows 2000/98 manual links: bounded successful-status archive queries empty; complementary all-status requests returned current 503 errors. No manual body or complete capture inventory; unresolved status retained.",
+    "Two additional Air update/problem threads read; suggestions and separate limited success accounts do not establish a same-unit completed repair or accepted source-version transition. One further actual source link was inaccessible.",
+    "Actual GBAdev category links led to three other III discussions: two unanswered setup/purchase questions and a purchase-advice exchange, not capacity-qualified fitted/save evidence. An unknown-cartridge discussion concerns a different counterfeit cartridge and is excluded.",
+    "The known Deluxe review already links the previously inspected full-size board originals. One exact-part search repeated an earlier exhausted reseller-only route in error; it is not counted as a fresh avenue or component evidence."
+  ],
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T22:41:03.192412+00:00",
+      "checks": {
+        "frozen": {
+          "frozen_files": 66,
+          "baseline_head": "3adf191330a18ad54a71490e0b51c140a02f178c"
+        },
+        "evidence": {
+          "old_claim_objects_preserved": 844,
+          "new_claims": 2,
+          "claim_counts": {
+            "legacy": 338,
+            "modern": 201,
+            "ds_gb": 206,
+            "community_and_visuals": 82,
+            "torii": 19
+          },
+          "total_claims": 846,
+          "all_source_image_objects_preserved": 255,
+          "source_image_counts": {
+            "legacy_images": 85,
+            "modern_images": 52,
+            "ds_gb_images": 99,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          },
+          "consolidated_registry_records_unchanged": 296,
+          "new_public_rasters": 0,
+          "package_observations_unchanged": 100
+        },
+        "catalog": {
+          "frozen_data_files_exact_except_source_index_and_scoped_firmware_projections": 20,
+          "firmware_entries_with_only_approved_additive_context": 3,
+          "all_prior_package_history_objects_preserved": true,
+          "prior_source_records": 1246,
+          "new_source_records": 3,
+          "sources_with_added_backlinks": 0,
+          "all_catalog_and_hardware_comparison_values_preserved": true
+        },
+        "assets_and_history": {
+          "assets_exact": 152,
+          "permission_manifests_exact": 7,
+          "permission_originals": 41,
+          "photo_pdf_exact": true,
+          "old_log_byte_prefixes_preserved": true,
+          "appended_log_bytes": {
+            "Legacy": 1207,
+            "Modern": 0,
+            "DS_GB": 3475,
+            "Community_and_Visual": 1737
+          },
+          "historical_reports_exact": 19
+        },
+        "fields": {
+          "comparison_cells": 2520,
+          "unchanged_texts": 2520,
+          "qualified_release_context_changes": 0,
+          "generic_cells_with_preserved_proof_needs": 141,
+          "unresolved_wording_cells": 491,
+          "physical_questions_resolved": 0,
+          "old_1202_row_queue_preserved": true,
+          "old_per_cell_assessments_preserved": true
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T22:44:31.179552+00:00",
+      "scope": "Selected actual fresh production-preview pages after source changes, not an all-pages/every-device claim.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "checks": [
+          {
+            "page": "Models/GBA/2003_EZ-Flash_II/#20214",
+            "theme": "dark",
+            "observed": "Complete attributed runtime paragraph and citation are legible, separated from manufacturer claims and following RTC section."
+          },
+          {
+            "page": "Models/GBA_NDS/2007_2010_EZ-Flash_V_Vi/#21601",
+            "theme": "light",
+            "observed": "Corrected installed-firmware rows and distinct kernel filenames fit the three-column table."
+          },
+          {
+            "page": "Models/GBA_NDS/2009_EZ-Flash_Vi/#21517",
+            "theme": "dark",
+            "observed": "Completed-paint screenshot shows full historical branch paragraph, source link and following downloads heading."
+          },
+          {
+            "page": "Docs/Firmware/#0527",
+            "theme": "light",
+            "observed": "Added source-linked archived-version clause and scoped evidence date wrap within the table."
+          }
+        ]
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "checks": [
+          {
+            "page": "Models/GBA/2003_EZ-Flash_II/#20214",
+            "theme": "dark",
+            "observed": "Full runtime paragraph and uncertainty caveat wrap without horizontal overflow."
+          },
+          {
+            "page": "Models/GBA_NDS/2007_2010_EZ-Flash_V_Vi/#21601",
+            "themes": [
+              "dark",
+              "light"
+            ],
+            "observed": "Both corrected firmware-generation entries stack as labelled rows with distinct filenames and reference links."
+          },
+          {
+            "page": "Models/GBA_NDS/2009_EZ-Flash_Vi/#21517",
+            "theme": "light",
+            "observed": "Full new paragraph, staff attribution and source citation fit above the downloads section."
+          },
+          {
+            "page": "Docs/Firmware/#0527",
+            "theme": "light",
+            "observed": "Archived versions, historical source link, earlier package-review date and focused follow-up date remain readable in stacked rows."
+          }
+        ]
+      },
+      "no_observed_document_horizontal_overflow": true,
+      "viewport_override_reset": true,
+      "original_theme_preserved": "dark",
+      "temporary_preview_tabs_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 422,
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ],
+      "scope": "Fresh isolated Windows/MkDocs workflow-equivalent build and publication boundary; actual Ubuntu CI/live verification follows separately after commit."
+    },
+    "limit": "No cartridge test or exhaustive-research claim."
+  },
+  "hardware_json_sha256": "192d57cf84c75f34e096792ac4fcfe26f0da660bb838d8edad635d4b2013956c"
+}
