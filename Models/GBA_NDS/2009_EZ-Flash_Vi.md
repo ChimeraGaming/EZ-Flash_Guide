@@ -112,6 +112,8 @@ Tux's separate July 2010 review names components, but **H805/F101 appears in a c
 
 A separate review by **mercluke** is labelled **January 26, 2009** in an actual **February 6, 2009** archived body. Its linked photograph currently serves a watermarked view of an uncovered blue board printed **`EZ507` / `2008.12`** between the shell halves. Two reviewers independently read those identifiers. The large Groupsy/Photobucket watermark obscures complete component text; no opposite PCB face or numerical H705/H805 HELP screen is paired with it. The current served JPEG is not authenticated as byte-identical to a 2009 image. The printed identifiers do not establish a manufacture date, memory density or new typed revision. [Original review capture][V55], [current watermarked photograph][V56].
 
+That pairing remains unestablished from the inspected photograph and review text. Four separately linked GUI photographs and the third Cart Design thumbnail remain uninspected; their contents, including any HELP identifiers, are unknown. This limits the inspection coverage rather than establishing that those images lack a HELP screen.
+
 <a id="21507"></a>
 ## [21507] Supported Consoles
 
