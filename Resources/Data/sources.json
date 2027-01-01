@@ -795,6 +795,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-65e315b8eeb70c22",
+    "url": "http://i244.photobucket.com/albums/gg27/mercluke/th_000_0028.jpg",
+    "referenced_by": [
+      "DSGB-IMG-099"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-2e4e69873c9f691b",
     "url": "http://image.space.rakuten.co.jp/lg01/77/0000782077/12/img78f5d181zik6zj.jpeg",
     "referenced_by": [
@@ -879,6 +887,7 @@
     "url": "http://merc.chuckstudios.com/reviews/ez5i.htm",
     "referenced_by": [
       "DSGB-IMG-098",
+      "DSGB-IMG-099",
       "claim:21500-044"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
@@ -1796,7 +1805,8 @@
     "source_id": "SRC-014b5754266e7048",
     "url": "http://web.archive.org/web/20050828162531id_/http://www.ezflash.cn:80/downloadc.asp",
     "referenced_by": [
-      "claim:LEG-III-206-CN-INDEX"
+      "claim:LEG-III-206-CN-INDEX",
+      "claim:LEG-III-2GB-MAKER-INDEX-20050706"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -1814,7 +1824,9 @@
     "source_id": "SRC-11bd2c4a8f7e99ba",
     "url": "http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp",
     "referenced_by": [
-      "claim:LEG-III-206-CN-INDEX"
+      "claim:LEG-III-206-CN-INDEX",
+      "claim:LEG-III-2GB-MAKER-INDEX-20050706",
+      "revision-ez-flash-iii-2-gbit"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -2935,6 +2947,7 @@
     "url": "http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm",
     "referenced_by": [
       "DSGB-IMG-098",
+      "DSGB-IMG-099",
       "claim:21500-044"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."

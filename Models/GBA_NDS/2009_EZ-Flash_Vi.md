@@ -112,7 +112,13 @@ Tux's separate July 2010 review names components, but **H805/F101 appears in a c
 
 A separate review by **mercluke** is labelled **January 26, 2009** in an actual **February 6, 2009** archived body. Its linked photograph currently serves a watermarked view of an uncovered blue board printed **`EZ507` / `2008.12`** between the shell halves. Two reviewers independently read those identifiers. The large Groupsy/Photobucket watermark obscures complete component text; no opposite PCB face or numerical H705/H805 HELP screen is paired with it. The current served JPEG is not authenticated as byte-identical to a 2009 image. The printed identifiers do not establish a manufacture date, memory density or new typed revision. [Original review capture][V55], [current watermarked photograph][V56].
 
-That pairing remains unestablished from the inspected photograph and review text. Four separately linked GUI photographs and the third Cart Design thumbnail remain uninspected; their contents, including any HELP identifiers, are unknown. This limits the inspection coverage rather than establishing that those images lack a HELP screen.
+At first inspection, no such pairing had been established from the inspected photograph and review text. Four separately linked GUI photographs and the third Cart Design thumbnail had not been inspected; their contents, including HELP identifiers, were unknown. The January 1 follow-up below records what those exact URLs actually returned.
+
+**January 1, 2027 follow-up:** the exact current **160x120 thumbnail** shows a Vi-labelled shell half, a tiny blue board with a microSD socket, and the other shell half. Two reviewers inspected it unchanged. Complete component/silkscreen text and HELP identifiers are unreadable; this adds review-linked socket-facing context, not a clear independently matched same-unit opposing-face pair. [Exact thumbnail][V57].
+
+The separate `000_0022.jpg` photograph shows a watermarked **DSi system-menu EZ-Flash Vi icon**, not a HELP page. The three exact `s244` GUI hrefs returned **HTTP 200 HTML rather than image pixels**; their picture contents remain unknown. No H705/H805 or physical-part mapping follows. [DSi menu photograph][V58].
+
+The malformed enclosing larger-image href was not corrected or requested. [Five-request scope and outcomes](../../Resources/Research/DS_GB_Research_Log.md#16559).
 
 <a id="21507"></a>
 ## [21507] Supported Consoles
@@ -387,6 +393,7 @@ Inspect dry contacts, shell fit and the microSD connector with power off. No uni
 <a id="21546"></a>
 ## [21546] Sources
 
+- [Exact review-linked socket-facing thumbnail][V57] and [current DSi system-menu photograph][V58]: limited pixels, no numerical HELP pairing; three separate GUI URLs returned HTML rather than images
 - [Mercluke original review, source-labelled January 26 and actually captured February 6, 2009][V55], with its [current watermarked EZ507 photograph][V56]: unmapped board identifiers, not H705/H805 or historical image-byte identity
 - [GameGaz dated owner article and exterior photographs][V53], with its [actual 2019 capture][V54]
 - [Actual 1.90OB11 package, manifest and shipped English help][V52]
@@ -409,6 +416,8 @@ Archived primary pages and package manifests supersede unsupported generic filen
 2027-01-01 for the GameGaz source/date qualification and exterior photographs. The actual 1.90OB11 package, launch chronology, literal PCB photographs and renewed original updater/readme inspection were checked December 30, 2026; earlier package checks retain their December 29 dates in the ledger. No cartridge testing. Original announcements, historical official directory pages and the 2.0RC20/3.0OB8/v108a manifests/readmes were recovered directly. Remaining gaps: a complete PCB/component register, payloads/readmes for every pre-v12 transition, 106A enforcement and complete accepted-source-version bounds, exhaustive downgrade/recovery bounds, precisely verified save paths across every release, and standardized power/game/link/sleep tests.
 
 January 1, 2027 follow-up: the actual original mercluke review body, current watermarked source photograph and literal EZ507 / 2008.12 reading were checked separately; no numerical hardware-ID, manufacture-date or memory mapping is established.
+
+January 1, 2027 additional follow-up: all five previously uninspected exact links were requested once; two actual images were independently viewed, while three HTML responses leave the underlying picture contents unknown. This does not establish a same-unit numerical hardware-ID/PCB pairing.
 
 [V1]: https://gbatemp.net/threads/new-ds-flash-kit-ez-flash-v.40536/ "Original 2006 EZ V announcement quoting the team"
 [V2]: https://gbatemp.net/threads/ez-flash-v-new-year-edition.69827/ "EZ V New Year Edition contemporary announcement"
@@ -474,3 +483,6 @@ January 1, 2027 follow-up: the actual original mercluke review body, current wat
 
 [V55]: http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm "Actual February 6, 2009 original mercluke review capture, retaining January 26 source label; received digest matches CDX"
 [V56]: http://i244.photobucket.com/albums/gg27/mercluke/000_0027.jpg "Current served Groupsy/Photobucket-watermarked Vi board photograph; EZ507 and 2008.12 visibly read; no H705/H805 mapping"
+
+[V57]: http://i244.photobucket.com/albums/gg27/mercluke/th_000_0028.jpg "Exact current 160x120 review-linked socket-facing thumbnail; no readable full parts or numerical hardware ID"
+[V58]: http://i244.photobucket.com/albums/gg27/mercluke/000_0022.jpg "Current watermarked DSi menu photograph showing EZ-Flash Vi icon and website; not HELP"

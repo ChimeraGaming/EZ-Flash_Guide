@@ -4107,6 +4107,25 @@ Mercluke's photographed Vi is open between its shell halves; the blue board visi
 **Reuse:** Unknown photograph reuse permission; original review has no established image grant in this pass
 
 
+### <a id="image-dsgb-img-099"></a>EZ-FLASH Vi: Open labelled shell and tiny socket-facing board thumbnail (`DSGB-IMG-099`)
+
+[Source page](http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm), [image](http://i244.photobucket.com/albums/gg27/mercluke/th_000_0028.jpg)
+
+**Credit:** mercluke, original reviewer/source album; independent camera authorship unestablished
+
+Review-linked 160x120 thumbnail shows a Vi-labelled shell half, a tiny blue board with a microSD socket, and the other shell half. Complete component and silkscreen text is unreadable.
+
+**Context:** Review-linked socket-facing context; numerical hardware ID and clear matched-board pair unestablished.
+
+**Image review:** Image inspection not established in this record; source reference only.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Current served thumbnail, not authenticated historical 2009 image bytes. Its socket-facing context differs from the previously inspected component-face 000_0027 view, but the low resolution supplies neither a clear independently matched same-unit opposite-face pair nor complete parts, PCB code, cell inventory or H705/H805 HELP identification. No memory density, physical absence, manufacture date, continuity, electrical test, typed revision or generic-field resolution follows. The malformed enclosing larger href was not corrected or requested.
+
+**Reuse:** Unknown photograph reuse permission; no image grant established
+
+
 
 <a id="16800"></a>
 ## [16800] Redux historical exterior sources

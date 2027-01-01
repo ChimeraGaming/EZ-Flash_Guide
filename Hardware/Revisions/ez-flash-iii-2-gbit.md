@@ -3,7 +3,7 @@
 
 [Hardware catalog](../README.md) | [Identify a cartridge](../Identify.md) | [Compare hardware](../Compare.md) | [Timeline](../Timeline.md) | [Complete model documentation](../../Models/GBA/2005_EZ-Flash_III.md)
 
-**Classification:** Capacity variant. **Period:** An original-author receipt report displayed July 29, 2005 names an EZ-Flash III 2 Gbit unit alongside 1 Gbit. The later 2007 review lists 2 Gbit among offered options. Exact first sale and manufacture date remain Unknown.
+**Classification:** Capacity variant. **Period:** Chinese maker index displays an EZ3 2Gb market-entry notice dated July 6, 2005 10:28:09; timezone and full notice are unestablished. Separate owner receipt report displayed July 29, 2005; 2007 review lists 2 Gbit. Exact first sale/manufacture remains Unknown.
 
 This is an identified distinction within the parent model. Missing attributes remain unknown; appearance alone does not qualify every production unit.
 
@@ -99,4 +99,5 @@ Capacity labels are not four proven electrical generations. Current images do no
 - [Tac 21 October 4/6, 2015 posts 1/7. The author explicitly identifies2Gbit, reports detection/save trouble and failure of EZ-Manager2.22/2.08 formatting. Original seven-post body actually read; no failed unit procedure or universal version rule inferred.](http://web.archive.org/web/20180831093533id_/https://gbatemp.net/threads/ez-flash-iii-yeah-i-know-its-old-but-i-need-help-reviving-it-again.398847/)
 - [Message 49356/genetik, displayed July 29, 2005; attributed receipt report in a later read-only Wayback-salvaged forum mirror, not authenticated first sale.](https://gbadev.net/forum-archive/thread/13/3303.html)
 - [Kick Trading, explicit EZ-Flash III (2G) Flash Set [EZ3-2G], captured October 23, 2005. Product Information advertises 256 Mbit standard flash; the loader feature separately advertises 32 Mbit flash. Feature Details / SMS describes save copies within EZ-Disk, with no folder or extension. Retailer advertisement, not fitted NOR identification or completed backup. Its displayed July 18 catalog-addition date is not a verified first sale.](http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38)
+- [Original Chinese maker index, same table row links EZ3 2Gb 上市 to shownewsc.asp?id=72 and displays 2005-7-6 10:28:09. Retained gb18030 bytes independently re-read; index title/date, not full notice or first retail sale.](http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp)
 

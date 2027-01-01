@@ -9275,6 +9275,43 @@
     "date_accessed": "2027-01-01"
   },
   {
+    "image_id": "DSGB-IMG-099",
+    "model": "EZ-FLASH Vi",
+    "model_ids": [
+      21500
+    ],
+    "revision": "Review-linked socket-facing context; numerical hardware ID and clear matched-board pair unestablished",
+    "view": "Open labelled shell and tiny socket-facing board thumbnail",
+    "source_page": "http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm",
+    "original_source_page": "http://merc.chuckstudios.com/reviews/ez5i.htm",
+    "archive_source_page": "http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm",
+    "image_url": "http://i244.photobucket.com/albums/gg27/mercluke/th_000_0028.jpg",
+    "source_author": "mercluke, original reviewer/source album; independent camera authorship unestablished",
+    "caption": "Review-linked 160x120 thumbnail shows a Vi-labelled shell half, a tiny blue board with a microSD socket, and the other shell half. Complete component and silkscreen text is unreadable.",
+    "license": "Unknown photograph reuse permission; no image grant established",
+    "reuse_policy": "Source link only; no public local asset, larger-image guess or watermark alteration.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "limitations": "Current served thumbnail, not authenticated historical 2009 image bytes. Its socket-facing context differs from the previously inspected component-face 000_0027 view, but the low resolution supplies neither a clear independently matched same-unit opposite-face pair nor complete parts, PCB code, cell inventory or H705/H805 HELP identification. No memory density, physical absence, manufacture date, continuity, electrical test, typed revision or generic-field resolution follows. The malformed enclosing larger href was not corrected or requested.",
+    "visual_status": "Exact current 160x120 thumbnail independently viewed unchanged by two reviewers on 2027-01-01; no enhancement, reconstruction, watermark removal or hardware test.",
+    "image_sha256": "5b74a50ddab364a50a68678ab365ae831e68e2097875c05e9d9a38bab502c979",
+    "image_bytes": 3817,
+    "width": 160,
+    "height": 120,
+    "image_access": {
+      "status": "accessed",
+      "method": "One normal GET of exact archived-review img src, preserving its i244 host through ordinary HTTP-to-HTTPS redirect; actual received JPEG independently viewed unchanged by two reviewers."
+    },
+    "ledger": "Resources/Research/Claims/ds_gb_images.json",
+    "copyright_holder": "Unknown; see original source and permission terms",
+    "photographer": "mercluke, original reviewer/source album; independent camera authorship unestablished",
+    "official_manufacturer": false,
+    "verification_status": "Exact current 160x120 thumbnail independently viewed unchanged by two reviewers on 2027-01-01; no enhancement, reconstruction, watermark removal or hardware test.",
+    "archive_url": null,
+    "usage_permissions": "Unknown photograph reuse permission; no image grant established",
+    "date_accessed": "2027-01-01"
+  },
+  {
     "image_id": "REDUX-IMG-001",
     "model": "EZ-FLASH Redux",
     "revision": "Manufacturer-pictured exterior; internal revision not established",

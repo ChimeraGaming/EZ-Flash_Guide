@@ -35,7 +35,7 @@ A documented entry is not a complete production inventory. Hardware, PCB, compon
 ### EZ-Flash III
 
 - [EZ-Flash III 1 Gbit NAND capacity](ez-flash-iii-1-gbit.md): Capacity variant. 1 Gbit offer reported December 2004; later 1/2/4/8 options documented. Individual launch days Unknown.
-- [EZ-Flash III 2 Gbit NAND capacity](ez-flash-iii-2-gbit.md): Capacity variant. An original-author receipt report displayed July 29, 2005 names an EZ-Flash III 2 Gbit unit alongside 1 Gbit. The later 2007 review lists 2 Gbit among offered options. Exact first sale and manufacture date remain Unknown.
+- [EZ-Flash III 2 Gbit NAND capacity](ez-flash-iii-2-gbit.md): Capacity variant. Chinese maker index displays an EZ3 2Gb market-entry notice dated July 6, 2005 10:28:09; timezone and full notice are unestablished. Separate owner receipt report displayed July 29, 2005; 2007 review lists 2 Gbit. Exact first sale/manufacture remains Unknown.
 - [EZ-Flash III 4 Gbit NAND capacity](ez-flash-iii-4-gbit.md): Capacity variant. 1 Gbit offer reported December 2004; later 1/2/4/8 options documented. Individual launch days Unknown.
 - [EZ-Flash III 8 Gbit NAND capacity](ez-flash-iii-8-gbit.md): Capacity variant. 1 Gbit offer reported December 2004; later 1/2/4/8 options documented. Individual launch days Unknown.
 - [EZ-Flash III EZ395 2005.12 reported PCB](ez-flash-iii-ez395.md): PCB revision. Reported on 4/8 Gbit examples; attributed 4 Gbit setup discussed March 4, 2008.

@@ -90,6 +90,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [next partial-outcome and original-photo follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16768) separates Air menu improvement from continuing NOR/save faults and recovers original Deluxe and Vi photograph chains. **141 generic comparison cells remain; all 2,520 comparison texts are unchanged.** Unnamed later software, combined interventions, faint parts and an unmatched Vi board retain their evidence limits. Four new image records remain original-source links. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_7.json).
 
+- The [next capacity-date and exact-image follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16769) adds the manufacturer's **July 6, 2005** index label for an III 2Gb market-entry notice and a small review-linked Vi socket-facing reference. **141 generic comparison cells remain.** One already qualified release cell gains primary context; the full notice, first sale, fitted parts and numerical Vi hardware pairing remain open. Two images were actually inspected; three other exact image links returned HTML, leaving their pixels unknown. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_8.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

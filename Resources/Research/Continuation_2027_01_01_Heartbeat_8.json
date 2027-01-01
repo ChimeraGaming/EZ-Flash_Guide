@@ -1,0 +1,253 @@
+{
+  "generated_at_utc": "2027-01-01T21:33:57+00:00",
+  "status": "passed",
+  "research_status": "Active: fitted-part, firmware, capacity, save-format and maintenance evidence remains incomplete. Writer3 photos deferred.",
+  "scope": "One qualified III 2 Gbit release chronology improvement from a newly read retained maker-index passage; one limited Vi socket-facing image-source reference and exact results for five previously uninspected image links.",
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "baseline_generic_cells": 141,
+    "generic_cells_replaced": 0,
+    "qualified_nongeneric_display_changes": 1,
+    "unchanged_comparison_texts": 2519,
+    "physical_questions_resolved": 0,
+    "all_generic_cells_keep_specific_proof_needs": true,
+    "count_meaning": "Display cells and keyword matches are not independent missing physical facts. The primary index date does not establish first sale, and a tiny socket-facing image does not establish fitted parts or numerical HELP pairing."
+  },
+  "evidence": {
+    "claim_counts": {
+      "legacy": 336,
+      "modern": 200,
+      "ds_gb": 205,
+      "community_and_visuals": 82,
+      "torii": 19
+    },
+    "total_claims": 842,
+    "new_claims": 1,
+    "source_image_counts": {
+      "legacy_images": 85,
+      "modern_images": 52,
+      "ds_gb_images": 99,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "total_source_image_records": 255,
+    "new_source_image_records": 1,
+    "consolidated_image_records": 296,
+    "permission_recorded_originals": 41,
+    "new_public_rasters": 0,
+    "all_existing_asset_files_preserved": 152,
+    "package_observations": {
+      "legacy": 32,
+      "modern": 30,
+      "ds_gb": 38
+    },
+    "total_package_observations": 100,
+    "new_packages": 0,
+    "photo_scope": "Current 160x120 review-linked thumbnail, independently viewed by two readers. Rights and historical-byte equality unestablished; source link only. The separately inspected current DSi menu photograph is not registered as another hardware record."
+  },
+  "source_changes": [
+    {
+      "topic": "III 2 Gbit maker-index chronology",
+      "source": "http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp",
+      "publisher": "EZ-FLASH manufacturer",
+      "locator": "Same table row, lines 223-225: EZ3 2Gb 上市 / shownewsc.asp?id=72 / 2005-7-6 10:28:09. Actual retained 21088-byte GB18030 body re-read and rehashed; SHA256 c71d558dace4fba1273b990ed0aeb194516280e617da15fbc3b2c71f8a8b261b.",
+      "result": "Capacity-specific market-entry title/date, also linked by the August 28 download index.",
+      "remaining": "Full notice, timezone, immutable first-publication time, first transaction/manufacture and fitted parts remain unestablished. No new original article body acquired."
+    },
+    {
+      "topic": "Vi exact five-link follow-through",
+      "source": "http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm",
+      "author": "mercluke",
+      "result": "Two exact i244 URLs returned actual JPEGs: 160x120 socket-facing thumbnail and 1024x768 DSi menu photo. Three exact s244 hrefs returned 200 text/html rather than pixels. Original hostnames and upstream watermarks retained.",
+      "remaining": "No numerical HELP pairing, clear independently matched same-unit opposing-face pair, readable full parts or authenticated historical-image byte equality. Three underlying picture contents remain unknown. No malformed larger href repair or guessed original requested."
+    }
+  ],
+  "additional_avenues": [
+    "FAST6191 host-folder index, 13 rows, and actual April 28, 2005 home capture inspected; no 2.06 href in that body. Exact later-home index supplied only a 2007 redirect. Original 2.06 container/notices remain missing.",
+    "Exposed van Dijk /ezflash/ prefix archive query empty; no 2.21 repack bytes acquired. Empty bounded queries are not evidence of universal absence.",
+    "Fresh original-DE thread 653013: all eight post bodies read, unresolved faults/return intent rather than a completed repair. Three video placeholders uninspected; no assertion about their pixels. No new LX16 component pair or distinct OMEGA 1.08/FW9 container.",
+    "Bounded C13 and exact-board image discovery gave no strong new identified part source. One image-search 429 stopped that attempt; denied/failed routes not retried.",
+    "No historical executable/driver/updater/source build, device write, protected game/save/music artifact, cryptanalysis/protection implementation or third-party contact."
+  ],
+  "validation": {
+    "guide": {
+      "status": "passed",
+      "errors": []
+    },
+    "hardware": {
+      "status": "passed",
+      "errors": []
+    },
+    "claim_schema_passed": true,
+    "validation_limit": "Structural validation is not source verification, physical qualification or exhaustive research.",
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T21:31:01.278297+00:00",
+      "checks": {
+        "frozen": {
+          "frozen_files": 63,
+          "baseline_head": "7ea6ebd963beee89810dd4e2ab8132952d8f1f3b"
+        },
+        "evidence": {
+          "old_claim_objects_preserved": 841,
+          "new_claims": 1,
+          "claim_counts": {
+            "legacy": 336,
+            "modern": 200,
+            "ds_gb": 205,
+            "community_and_visuals": 82,
+            "torii": 19
+          },
+          "total_claims": 842,
+          "old_source_image_objects_preserved": 254,
+          "source_image_counts": {
+            "legacy_images": 85,
+            "modern_images": 52,
+            "ds_gb_images": 99,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          },
+          "source_images": 255,
+          "consolidated_registry_records": 296,
+          "new_public_rasters": 0,
+          "package_observations_unchanged": 100
+        },
+        "catalog": {
+          "one_variant_period_and_one_source_added": true,
+          "remaining_catalog_objects_preserved": true,
+          "old_image_associations_unchanged": true
+        },
+        "assets_and_history": {
+          "assets_exact": 152,
+          "permission_manifests_exact": 7,
+          "permission_originals": 41,
+          "photo_pdf_exact": true,
+          "old_log_byte_prefixes_preserved": true,
+          "appended_log_bytes": {
+            "Legacy": 3726,
+            "Modern": 0,
+            "DS_GB": 4664,
+            "Community_and_Visual": 4043
+          },
+          "historical_reports_exact": 16
+        },
+        "fields": {
+          "comparison_cells": 2520,
+          "unchanged_texts": 2519,
+          "qualified_release_context_changes": 1,
+          "generic_cells_with_preserved_proof_needs": 141,
+          "unresolved_wording_cells": 491,
+          "physical_questions_resolved": 0,
+          "old_1202_row_queue_preserved": true,
+          "old_per_cell_assessments_preserved": true
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T21:33:56.234962+00:00",
+      "scope": "Selected actual fresh production-preview passages and source-reference entry; not every page/device or external reference.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "themes": [
+          "dark",
+          "light"
+        ],
+        "pages": [
+          "Models/GBA/2005_EZ-Flash_III/#20303",
+          "Models/GBA_NDS/2009_EZ-Flash_Vi/#21506",
+          "Hardware/Revisions/ez-flash-iii-2-gbit/",
+          "Hardware/Galleries/ez-flash-vi/",
+          "Hardware/Compare/?models=revision-ez-flash-iii-2-gbit,model-20300"
+        ],
+        "observed": "Actual screenshots show the maker-index date paragraph, separated Vi follow-up paragraphs, readable qualified variant period, two-column gallery source entry and side-by-side comparison release evidence. Original sources, image limits and citations remain legible."
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "themes": [
+          "dark",
+          "light"
+        ],
+        "pages": [
+          "Models/GBA/2005_EZ-Flash_III/#20303",
+          "Models/GBA_NDS/2009_EZ-Flash_Vi/#21506",
+          "Hardware/Revisions/ez-flash-iii-2-gbit/",
+          "Hardware/Galleries/ez-flash-vi/",
+          "Hardware/Compare/?models=revision-ez-flash-iii-2-gbit,model-20300"
+        ],
+        "observed": "Actual screenshots show wrapping model paragraphs, a complete qualified period paragraph, stacked source gallery and labelled stacked comparison values. Measured document width375 at viewport390 on Vi/gallery; no horizontal document overflow observed. The small remote source image is linked, without enlargement or a new public local asset."
+      },
+      "content_refinement": "The new Vi follow-up was split into three paragraphs for readability; its earlier first-inspection statement is explicitly historical.",
+      "theme_control": "Actual control changed dark to light and back; observed across navigation. Original dark preference restored.",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true
+    },
+    "fresh_production_build": {
+      "status": "passed",
+      "source_files": 419,
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ],
+      "scope": "Fresh isolated Windows/MkDocs build with workflow-equivalent checks and production boundary. Actual Ubuntu CI/publication is separately verified after commit."
+    }
+  },
+  "hardware_json_sha256": "e3c02e34682f407776f19f3dc547badb4ca3a6a5224943f6a57325a988097826",
+  "current_field_inventory": "Unknown_Field_Audit.json"
+}

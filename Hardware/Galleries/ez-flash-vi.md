@@ -334,6 +334,24 @@ Mercluke's photographed Vi is open between its shell halves; the blue board visi
 
 <!-- hardware-photo:DSGB-IMG-098:end -->
 
+<!-- hardware-photo:DSGB-IMG-099:start -->
+
+### Open labelled shell and tiny socket-facing board thumbnail · DSGB-IMG-099
+
+**Source-linked image; no local reuse permission established.** [Original source page](http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm) · [Original image](http://i244.photobucket.com/albums/gg27/mercluke/th_000_0028.jpg)
+
+Review-linked 160x120 thumbnail shows a Vi-labelled shell half, a tiny blue board with a microSD socket, and the other shell half. Complete component and silkscreen text is unreadable.
+
+**View/revision:** Review-linked socket-facing context; numerical hardware ID and clear matched-board pair unestablished.
+
+**Credit:** mercluke, original reviewer/source album; independent camera authorship unestablished. **Inspection:** Exact current 160x120 thumbnail independently viewed unchanged by two reviewers on 2027-01-01; no enhancement, reconstruction, watermark removal or hardware test.
+
+**Limits:** Current served thumbnail, not authenticated historical 2009 image bytes. Its socket-facing context differs from the previously inspected component-face 000_0027 view, but the low resolution supplies neither a clear independently matched same-unit opposite-face pair nor complete parts, PCB code, cell inventory or H705/H805 HELP identification. No memory density, physical absence, manufacture date, continuity, electrical test, typed revision or generic-field resolution follows. The malformed enclosing larger href was not corrected or requested.
+
+**Reuse:** Unknown photograph reuse permission; no image grant established
+
+<!-- hardware-photo:DSGB-IMG-099:end -->
+
 <!-- hardware-photo:CATIMG-HIST-002:start -->
 
 ### Collection photograph with identifiable V Plus and Vi fronts · CATIMG-HIST-002

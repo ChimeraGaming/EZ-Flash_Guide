@@ -4333,6 +4333,7 @@
         "DSGB-IMG-095",
         "DSGB-IMG-096",
         "DSGB-IMG-098",
+        "DSGB-IMG-099",
         "CATIMG-HIST-002"
       ],
       "cartridge_slot": "Nintendo DS Slot-1",
@@ -6218,7 +6219,7 @@
       "name": "EZ-Flash III 2 Gbit NAND capacity",
       "model_id": 20300,
       "kind": "capacity_variant",
-      "period": "An original-author receipt report displayed July 29, 2005 names an EZ-Flash III 2 Gbit unit alongside 1 Gbit. The later 2007 review lists 2 Gbit among offered options. Exact first sale and manufacture date remain Unknown.",
+      "period": "Chinese maker index displays an EZ3 2Gb market-entry notice dated July 6, 2005 10:28:09; timezone and full notice are unestablished. Separate owner receipt report displayed July 29, 2005; 2007 review lists 2 Gbit. Exact first sale/manufacture remains Unknown.",
       "identification": {
         "pcb_markings": "Unknown unless specifically identified below.",
         "pcb_color": "Unknown by exact variant.",
@@ -6300,6 +6301,10 @@
         {
           "url": "http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38",
           "locator": "Kick Trading, explicit EZ-Flash III (2G) Flash Set [EZ3-2G], captured October 23, 2005. Product Information advertises 256 Mbit standard flash; the loader feature separately advertises 32 Mbit flash. Feature Details / SMS describes save copies within EZ-Disk, with no folder or extension. Retailer advertisement, not fitted NOR identification or completed backup. Its displayed July 18 catalog-addition date is not a verified first sale."
+        },
+        {
+          "url": "http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp",
+          "locator": "Original Chinese maker index, same table row links EZ3 2Gb 上市 to shownewsc.asp?id=72 and displays 2005-7-6 10:28:09. Retained gb18030 bytes independently re-read; index title/date, not full notice or first retail sale."
         }
       ],
       "catalog_id": "revision-ez-flash-iii-2-gbit",

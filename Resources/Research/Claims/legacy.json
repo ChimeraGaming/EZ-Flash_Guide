@@ -4098,5 +4098,25 @@
     "source_access": "accessed",
     "checked_on": "2027-01-01",
     "limitations": "Actual 2007-10-11 article capture and 2007-10-31 image captures are not first-publication, photography or manufacture dates. Photographer and reuse grant unestablished. The source identifies Deluxe, not the official EZPASS3 color bundle; its package instead includes Passcard 3. No full BOM, fitted SRAM/PSRAM/NOR-stack density, cell replacement, additional independent specimen count or modern-kernel qualification follows."
+  },
+  {
+    "claim_id": "LEG-III-2GB-MAKER-INDEX-20050706",
+    "model": "EZ-Flash III 2 Gb capacity announcement index",
+    "category": "Capacity-specific maker-index title and displayed timestamp",
+    "statement": "The original Chinese manufacturer news index links EZ3 2Gb 上市 to shownewsc.asp?id=72 and displays 2005-7-6 10:28:09 beside it. The original download index captured August 28, 2005 separately preserves the same linked title. This is a maker-index observation, not a recovered full announcement or first-sale record.",
+    "evidence_class": "Officially Documented",
+    "source_url": "http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp",
+    "source_locator": "Original gb18030 news index: line 138 and line 223 show the actual title/href; line 224 supplies the displayed date/time. Actual source capture 2005-09-01 00:28:00.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Actual retained original maker-index HTML re-read as gb18030 and rehashed; its SHA1 matches the previously returned actual CDX record. Full notice not acquired.",
+    "supporting_sources": [
+      {
+        "url": "http://web.archive.org/web/20050828162531id_/http://www.ezflash.cn:80/downloadc.asp",
+        "locator": "Original download index captured 2005-08-28, actual shownewsc.asp?id=72 href titled EZ3 2Gb 上市; no individual notice timestamp is assigned from this supporting page.",
+        "access": "accessed"
+      }
+    ],
+    "limitations": "Displayed timezone, immutable first-publication time, full notice text, first retail sale/shipment and manufacture day are unestablished. One exact 2005–2011/digest-collapsed 20-row CDX query returned no successful notice captures; that is not a global absence claim. No save folder/raw format, fitted part, SRAM/PSRAM/FRAM capacity, physical specimen or transaction is verified."
   }
 ]

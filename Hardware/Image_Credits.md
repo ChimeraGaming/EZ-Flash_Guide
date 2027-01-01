@@ -2857,6 +2857,18 @@ Generated from the original source ledgers and permission-backed local photo man
 
 **Limits:** Current server-supplied rendition has a large Groupsy/Photobucket watermark that obscures complete chip text. No watermark removal, enhancement or alternate image variant was attempted. This one source-identified Vi board is not paired with a numerical HELP hardware ID or an opposite PCB face. EZ507 and 2008.12 are literal printed identifiers, not proof of H705/H805, manufacture date, fitted memory density, complete BOM, battery role or all production. No new typed revision or comparison-field fill is proposed. Rights Unknown, source link only.
 
+### DSGB-IMG-099 · EZ-FLASH Vi
+
+[Open labelled shell and tiny socket-facing board thumbnail](http://web.archive.org/web/20090206173039id_/http://merc.chuckstudios.com:80/reviews/ez5i.htm) · [Original image](http://i244.photobucket.com/albums/gg27/mercluke/th_000_0028.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** mercluke, original reviewer/source album; independent camera authorship unestablished. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown photograph reuse permission; no image grant established
+
+**Verification:** Exact current 160x120 thumbnail independently viewed unchanged by two reviewers on 2027-01-01; no enhancement, reconstruction, watermark removal or hardware test.. **Access date:** 2027-01-01.
+
+**Limits:** Current served thumbnail, not authenticated historical 2009 image bytes. Its socket-facing context differs from the previously inspected component-face 000_0027 view, but the low resolution supplies neither a clear independently matched same-unit opposite-face pair nor complete parts, PCB code, cell inventory or H705/H805 HELP identification. No memory density, physical absence, manufacture date, continuity, electrical test, typed revision or generic-field resolution follows. The malformed enclosing larger href was not corrected or requested.
+
 ### REDUX-IMG-001 · EZ-FLASH Redux
 
 [Cartridge front](http://web.archive.org/web/20161108230353/http://www.ezflash.cn:80/product/ez-flash-redux/) · [Original image](http://www.ezflash.cn/wp-content/uploads/2016/11/ezr-3-740x492.jpg) · Manufacturer-hosted source
