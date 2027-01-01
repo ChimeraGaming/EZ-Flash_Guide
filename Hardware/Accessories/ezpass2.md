@@ -10,7 +10,7 @@ Second-named EZPASS accessory in the historical DS/Slot-2 ecosystem, distinct fr
 <a id="43811"></a>
 ## [43811] Identification and compatibility
 
-**Names:** ['EZPASS2', 'EZPass2', 'EZPass 2']
+**Names:** EZPASS2, EZPass2, EZPass 2
 
 **Complete physical mapping:** Unknown. Do not substitute other makers’ generic PassMe2 photographs or infer a board revision from resemblance.
 

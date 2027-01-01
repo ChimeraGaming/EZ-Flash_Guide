@@ -377,7 +377,9 @@ def pages(db):
         text+=f'**Classification:** {KINDS[revision["kind"]]}. **Period:** {period}'+('' if period.endswith(('.', '?', '!')) else '.')+'\n\n'
         text+='This is an identified distinction within the parent model. Missing attributes remain unknown; appearance alone does not qualify every production unit.\n\n'
         text+=h(revision['number']+1,'Identification')
-        for key,value in revision['identification'].items():text+=f'**{field_label(key)}:** {value}\n\n'
+        for key,value in revision['identification'].items():
+            display=', '.join(map(str,value)) if isinstance(value,list) else value
+            text+=f'**{field_label(key)}:** {display}\n\n'
         text+=h(revision['number']+2,'Documented differences')+''.join('- '+item+'\n' for item in revision['differences'])+'\n'
         text+=h(revision['number']+3,'Software and save scope')+'**Firmware:** '+revision['firmware_scope']+'\n\n**Saves:** '+revision['save_scope']+'\n\n'
         for key,value in revision.get('technical_overrides',{}).items():text+=f'**{field_label(key)}:** {value}\n\n'
@@ -399,7 +401,9 @@ def pages(db):
         page=accessory['path'];text=h(accessory['number'],accessory['name'],1)+nav(page)
         text+=accessory['description']+'\n\n**Period:** '+accessory['period']+'\n\n'
         text+=h(accessory['number']+1,'Identification and compatibility')
-        for key,value in accessory['identification'].items():text+=f'**{field_label(key)}:** {value}\n\n'
+        for key,value in accessory['identification'].items():
+            display=', '.join(map(str,value)) if isinstance(value,list) else value
+            text+=f'**{field_label(key)}:** {display}\n\n'
         for mid in accessory['related_models']:text+=f'- [Related model: {models[mid]["name"]}]({relative(models[mid]["path"],page)})\n'
         reference_fields = [(key, label, accessory.get('technical_overrides', {}).get(key)) for key, label in FIELDS
                             if key not in {'entry_type', 'accessory_fit', 'manufacturing_status', 'documentation', 'gaps', 'identity', 'release', 'limitations'}]

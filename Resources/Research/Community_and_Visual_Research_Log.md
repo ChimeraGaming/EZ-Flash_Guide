@@ -690,3 +690,15 @@ The [next legacy source follow-up](Legacy_Research_Log.md#16360), checked **2027
 ## [16764] Attributed maintenance outcomes and additional source photographs
 
 Checked **2027-01-01 UTC**. [Modern source follow-through](Modern_Research_Log.md#16468) separates two Air owners' recovery reports and one original-OMEGA reflow outcome, with exact UTC comment locators, combined-action limits and three same-face source-photo references. [Legacy follow-through](Legacy_Research_Log.md#16361) recovers a manufacturer 512Mb PowerStar exterior and retains its chip-count/A12 limits. Unknown image rights keep all four new views as source links. **144 generic comparison cells remain; all 2,520 comparison texts and earlier proof histories are unchanged.** The related Deluxe component notification and inaccessible V Plus photo avenue remain explicit research limits. Writer3 photo work stays deferred.
+
+
+<a id="16765"></a>
+## [16765] Bundle-specific nominal memory and a separate early 3in1 board sample
+
+Checked **2027-01-01 UTC**. The [original Deluxe bundle announcement](Legacy_Research_Log.md#16362) directly names microSD, 384 Mbit NOR and 256 Mbit PSRAM for the same-color Deluxe/EZPASS3 bundle. One generic capacity display gains this advertised onboard context; the removable-card maximum and per-color fitted inventory remain unresolved. **143 generic comparison cells remain**, with individual proof needs. This is a partial display improvement, not a measured component or an independently resolved external-media question.
+
+Three [original DS-Scene board views](DS_GB_Research_Log.md#16555) show one sample marked **EZ5C1 / 1/2007**. No visible trailing zero establishes C10. The paired views retain the reviewer's condition annotations; unreadable memory and cell parts, prototype speculation and repair outcomes stay qualified. All five discussion pages and 43 replies were read. Unknown image rights keep these as credited source links, with no new public raster assets. A full-size retailer title with copied Lite specifications does not identify a C5 board.
+
+The [additional original-OMEGA discussions](Modern_Research_Log.md#16469) provide no recovered distinct 1.08/FW9 package or safe transition qualification. Owner-reported mixed versions and diagnostic labels remain separate from byte identity, fitted memory and completed repair. Earlier source records, original photos, PDF, approved styles, search and theme controls are preserved. Writer3 photo work remains deferred. [Focused validation](Continuation_2027_01_01_Heartbeat_4.json).
+
+Desktop and phone review also exposed programming brackets/quotes around list-valued identification details. The page generator now displays the same ordered values as comma-separated text on the Deluxe bundle and five accessory pages; canonical values and comparison cells are unchanged by this presentation correction.

@@ -1,0 +1,359 @@
+{
+  "generated_at_utc": "2027-01-01T19:36:09+00:00",
+  "status": "passed",
+  "research_status": "Active; fitted-component, firmware, capacity and maintenance proof needs remain. Writer3 photographs deferred.",
+  "scope": "Direct bundle-advertised nominal memory and three original source-linked photographs of one unmapped early 3in1 sample; bounded original firmware discussions. Not a complete reassessment or physical qualification of remaining questions.",
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 492,
+      "generic_unknown_cells": 143,
+      "accessory_generic_unknown_cells": 0
+    },
+    "baseline_generic_cells": 144,
+    "generic_display_cells_replaced_with_partial_context": 1,
+    "independent_physical_questions_resolved": 0,
+    "qualified_display_changes": 1,
+    "all_current_generic_cells_keep_individual_proof_needs": true,
+    "count_meaning": "One of 2,520 comparison texts changes. The remaining unresolved-wording count is a keyword match, not independent missing facts. Bundle removable-media maximum proof remains attached to the partially improved cell."
+  },
+  "evidence": {
+    "claim_counts": {
+      "legacy": 330,
+      "modern": 196,
+      "ds_gb": 201,
+      "community_and_visuals": 80,
+      "torii": 19
+    },
+    "total_claims": 826,
+    "new_claims": 2,
+    "source_image_counts": {
+      "legacy_images": 83,
+      "modern_images": 50,
+      "ds_gb_images": 93,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "total_source_image_records": 245,
+    "consolidated_image_records": 285,
+    "new_source_photo_references": 3,
+    "new_public_image_assets": 0,
+    "local_permission_recorded_originals": 40,
+    "photo_scope": "Three unchanged original DS-Scene JPEGs inspected, showing one sample. Printed EZ5C1/1/2007 and Altera EPM240GT100C5 are readable. U3 and full cell type remain unreadable; no C10/C5/C13 mapping or production-wide fault. Unknown rights keep all three as source links.",
+    "package_observations": {
+      "legacy_packages": 32,
+      "modern_packages": 30,
+      "ds_gb_packages": 38
+    },
+    "total_package_observations": 100,
+    "new_package_observations": 0
+  },
+  "source_changes": [
+    {
+      "topic": "Deluxe bundle-specific nominal memory",
+      "source": "http://web.archive.org/web/20061121210344id_/http://www.ezflash.cn:80/en/article.asp?id=41",
+      "author": "EZTEAM",
+      "source_label": "2006-10-09 14:08; timezone/immutable first publication unestablished",
+      "result": "Original bundle identity paragraph and Features2–3 directly advertise microSD plus384Mbit NOR/256Mbit PSRAM for the same-color Deluxe/EZPASS3 bundle. Fresh received SHA1 matches capture digest.",
+      "remaining": "No removable-card maximum, included card capacity, per-color BOM, usable allocation or measured fitted-part inventory. Earlier cached CR representation retained."
+    },
+    {
+      "topic": "Unmapped early3in1 board pair",
+      "source": "https://www.ds-scene.net/?id=555&s=viewtopic",
+      "author": "retrohead",
+      "source_label": "April7,2007 at01:57; timezone unstated",
+      "result": "Three actual image anchors supplied original JPEGs. Logic face reads EZ5C1/1/2007 and Altera MAXII/EPM240GT100C5; original crossed-leg/damage annotations retained. All five exposed pages and43reply bodies read.",
+      "remaining": "No visible trailing0, typed revision, full U3 memory/cell marking, density, confirmed prototype or completed same-unit repair. These are three views of one sample, not three specimens."
+    }
+  ],
+  "presentation_change": "List-valued identification details retain the same ordered values as comma-separated text instead of Python list syntax on the Deluxe bundle and five accessory pages. No catalog/comparison value changes from formatting.",
+  "additional_avenues": [
+    "An actual discussion-page retailer link yielded a full-GBA3in1 title but copied Lite-sized256Mbit NOR/2Mbit SRAM description. Exact August10,2007 replay digest and Memento date confirmed after an initial July6 request returned the later entity. No C5 PCB mapping or additional capacity claim adopted.",
+    "Original July28,2025 Puzzleheaded-Tip-578 Omega post and image comments read in the ordinary browser. Mixed installedFW9/kernel1.08 report is not a recovered distinct package or qualified safe downgrade. Only served small board derivatives visible; no additional full marking adopted.",
+    "All nine posts41–49 of the original2021 maker update page3 read. Diagnostic OK labels, a release promise and private-message pointer supply no recovered update ZIP/checksum or independently completed repair. No outreach performed.",
+    "Original22reply EOL purchase thread and its actual Winsunxmod72 archive query supply no III2Gbit raw-save/file-format or component proof. Empty exact CDX result is not proof that the page never existed. Search-only SCDev excerpt remains indexed-only.",
+    "Earlier claims, proof histories, old logs/reports, original photos, PDF and approved CSS/JS/ASCII assets preserved. No historical program, driver, updater, protected game/music file or hardware write executed."
+  ],
+  "validation": {
+    "guide": {
+      "status": "passed",
+      "errors": []
+    },
+    "hardware": {
+      "status": "passed",
+      "errors": []
+    },
+    "claim_schema_passed": true,
+    "preservation": {
+      "checked_at_utc": "2027-01-01T19:33:43+00:00",
+      "status": "passed",
+      "checks": {
+        "frozen_baseline": {
+          "baseline_head": "f9219a760ec31001cb2bbf9b648cb73aefd66650",
+          "frozen_file_hashes_verified": 48
+        },
+        "old_claims_packages": {
+          "old_claim_objects_preserved": 824,
+          "total_claims": 826,
+          "family_counts": {
+            "legacy": {
+              "before": 329,
+              "after": 330,
+              "appended_ids": [
+                "LEG-DELUXE-BUNDLE-NOMINAL-MEMORY-20061009"
+              ]
+            },
+            "modern": {
+              "before": 196,
+              "after": 196,
+              "appended_ids": []
+            },
+            "ds_gb": {
+              "before": 200,
+              "after": 201,
+              "appended_ids": [
+                "21200-027"
+              ]
+            },
+            "community_and_visuals": {
+              "before": 80,
+              "after": 80,
+              "appended_ids": []
+            },
+            "torii": {
+              "before": 19,
+              "after": 19,
+              "appended_ids": []
+            }
+          },
+          "unchanged_other_ledgers": [
+            "community_images.json",
+            "dssmm_packages.json",
+            "ds_gb_datasheets.json",
+            "ds_gb_packages.json",
+            "junior_community_packages.json",
+            "legacy_images.json",
+            "legacy_packages.json",
+            "modern_images.json",
+            "modern_packages.json",
+            "official_download_listings.json",
+            "redux_image_candidates.json"
+          ],
+          "package_observations": {
+            "legacy": 32,
+            "modern": 30,
+            "ds_gb": 38
+          },
+          "total_package_observations": 100,
+          "count_limit": "Acquisition observations are not unique versions or byte identities."
+        },
+        "images_associations": {
+          "source_image_counts": {
+            "legacy_images": 83,
+            "modern_images": 50,
+            "ds_gb_images": 93,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          },
+          "source_image_total": 245,
+          "consolidated_registry_total": 285,
+          "appended_source_ids": [
+            "DSGB-IMG-091",
+            "DSGB-IMG-092",
+            "DSGB-IMG-093"
+          ],
+          "old_image_objects_and_association_prefix_preserved": true,
+          "new_association_scope": "Three DS-Scene 3in1 views, parent21200 only; no C10/C5/C13 inference and no new local asset."
+        },
+        "assets_pdf": {
+          "unchanged_raster_assets": 120,
+          "new_raster_assets": 0,
+          "permission_photo_records_unchanged": 40,
+          "old_permission_manifest_objects_and_LF_content_preserved": true,
+          "unchanged_asset_script_style_ascii_files": 28,
+          "photo_reference_pdf_unchanged": true
+        },
+        "logs_historical_reports": {
+          "old_log_byte_prefixes": {
+            "Resources/Research/Legacy_Research_Log.md": {
+              "old_bytes_preserved": 192856,
+              "appended_bytes": 2327
+            },
+            "Resources/Research/DS_GB_Research_Log.md": {
+              "old_bytes_preserved": 138879,
+              "appended_bytes": 3948
+            },
+            "Resources/Research/Modern_Research_Log.md": {
+              "old_bytes_preserved": 163474,
+              "appended_bytes": 2715
+            },
+            "Resources/Research/Community_and_Visual_Research_Log.md": {
+              "old_bytes_preserved": 139884,
+              "appended_bytes": 1983
+            }
+          },
+          "historical_report_bytes_unchanged": [
+            "Resources/Research/Accessory_Unknowns_Validation.json",
+            "Resources/Research/Continuation_2027_01_01.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_1.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_2.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_3.json",
+            "Resources/Research/Followup_Validation.json",
+            "Resources/Research/Further_Gap_Validation.json",
+            "Resources/Research/Remaining_188_Validation.json",
+            "Resources/Research/Remaining_281_Validation.json",
+            "Resources/Research/Writer_Reference_Validation.json",
+            "Resources/Research/evidence_validation.json",
+            "Resources/Research/validation.json"
+          ],
+          "report_baseline": "f9219a760ec31001cb2bbf9b648cb73aefd66650"
+        },
+        "comparison_proof_history": {
+          "frozen_proof_queue_preserved": 1202,
+          "prior_stages_and_per_cell_history_preserved": true,
+          "comparison_cells": 2520,
+          "unchanged_display_cells": 2519,
+          "source_qualified_partial_capacity_fill": {
+            "id": "revision-ez-flash-iv-lite-deluxe-color-bundle",
+            "field": "capacity"
+          },
+          "generic_cells_before": 144,
+          "generic_cells_after": 143,
+          "unresolved_wording_cells": 492,
+          "actual_node_audit_checked": true,
+          "remaining_capacity_proof_need_preserved": true
+        }
+      },
+      "errors": [],
+      "scope": "Read-only source preservation; git tree/show reads only. No network, generator, source build, historical execution or hardware operation. Only private preservation.json is written."
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T19:35:23.928442+00:00",
+      "scope": "Actual fresh production-preview pages at selected new passages; not every page or device.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "page": "Hardware/Revisions/ez-flash-iv-lite-deluxe-color-bundle/",
+        "theme": "dark",
+        "observed": "Capacity paragraph fits the readable text column with clear paragraph spacing. Nominal onboard figures, no microSD maximum and physical-inventory limits remain fully visible."
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "pages": [
+          "Hardware/Revisions/ez-flash-iv-lite-deluxe-color-bundle/",
+          "Models/GBA_NDS/2007_EZ-Flash_3in1/#section-21206",
+          "Hardware/Galleries/ez-flash-3in1/"
+        ],
+        "theme": "light",
+        "observed": "Capacity note wraps without horizontal overflow. New board paragraph clearly separates EZ5C1 from EZ5C10 and retains unreadable-part limits. DSGB-IMG-093 gallery caption/source links, sample qualification, credit and unknown-rights label are readable in a single column. Original image target matches the inspected source URL."
+      },
+      "theme_control": "Actual Dark mode button toggled dark to light; light persisted through page navigation. Original dark preference restored.",
+      "list_formatting_followup": {
+        "status": "passed",
+        "phone": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "page": "Hardware/Revisions/ez-flash-iv-lite-deluxe-color-bundle/",
+          "theme": "dark",
+          "observed": "Five shell colors wrap as plain ordered comma-separated text without programming brackets or quotes."
+        },
+        "desktop": {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "page": "Hardware/Accessories/ezpass3/",
+          "theme": "dark",
+          "observed": "Bundle colors render as normal text with readable identification paragraph spacing."
+        }
+      },
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true
+    },
+    "fresh_production_build": {
+      "checked_at_utc": "2027-01-01T19:34:47.764932+00:00",
+      "status": "passed",
+      "source_files": 411,
+      "source_bytes": 98384023,
+      "python": ".guide-tools\\remaining-188\\clean-env\\Scripts\\python.exe",
+      "scope": "Fresh public-source copy, isolated Python3.12/MkDocs1.6.1 environment without Pillow or private dependency overlay; same maintained checks and boundary as Pages workflow. This Windows run is distinct from the later actual Ubuntu Actions run.",
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0,
+          "log": "clean-build_image_catalog.log"
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0,
+          "log": "clean-build_reference.log"
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0,
+          "log": "clean-build_firmware_packages.log"
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0,
+          "log": "clean-add_banners.log"
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0,
+          "log": "clean-build_plain_text.log"
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0,
+          "log": "clean-validate_guide.log"
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0,
+          "log": "clean-validate_hardware_catalog.log"
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0,
+          "log": "clean-workflow-evidence-and-hardware-pages.log"
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0,
+          "log": "clean-workflow-hardware-page-bodies.log"
+        },
+        {
+          "label": "site",
+          "exit_code": 0,
+          "log": "clean-site.log"
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0,
+          "log": "clean-publication-boundary.log"
+        }
+      ]
+    },
+    "identification_formatting": {
+      "status": "passed",
+      "changed_list_fields": 6,
+      "changed_pages": 6,
+      "unchanged_scalar_identification_fields": 286,
+      "same_values_and_order": true,
+      "canonical_database_unchanged": true
+    }
+  },
+  "current_field_inventory": "Unknown_Field_Audit.json",
+  "hardware_json_sha256": "67329a3dd4e42efcd865a7bfc9f2df5e08def924a169a8777e06abc3555b0d8f"
+}

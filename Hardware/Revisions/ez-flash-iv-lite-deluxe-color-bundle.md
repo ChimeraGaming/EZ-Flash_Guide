@@ -14,7 +14,7 @@ This is an identified distinction within the parent model. Missing attributes re
 
 **PCB color:** Unknown by exact variant.
 
-**Shell color:** ['Crystal White', 'Enamel Navy', 'Noble Pink', 'Jet Black', 'Ice Blue']
+**Shell color:** Crystal White, Enamel Navy, Noble Pink, Jet Black, Ice Blue
 
 **Shell dimensions:** Verified numeric cartridge dimensions Unknown.
 
@@ -70,6 +70,8 @@ This is an identified distinction within the parent model. Missing attributes re
 **SRAM:** Published Deluxe sources conflict: the launch specification says 8 Mbit / 1 MiB SRAM, while the shared 2007 manual says 4 Mbit / 512 KiB. Neither establishes the actual SRAM on every color-bundle board; the fitted density remains unresolved.
 
 **Save memory:** The named Deluxe bundle uses the historically documented pending-save SRAM workflow. Its total SRAM specification is unresolved between the maker’s 8 Mbit launch value and the shared manual’s 4 Mbit statement; neither is an individual game-file or state size.
+
+**Capacity:** Manufacturer-advertised bundle memory: 384 Mbit (48 MiB) NOR and 256 Mbit (32 MiB) PSRAM, with microSD storage. The announcement gives no microSD maximum. These are advertised onboard figures, not total media capacity, a per-color BOM or a measured fitted-part inventory.
 
 **Entry type:** Marketed edition
 

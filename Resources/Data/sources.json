@@ -786,6 +786,30 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-bb5ad2de81c847ca",
+    "url": "http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board1.jpg",
+    "referenced_by": [
+      "DSGB-IMG-091"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-308624c4b8f0a851",
+    "url": "http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board2.jpg",
+    "referenced_by": [
+      "DSGB-IMG-092"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-663cbc58ff48b706",
+    "url": "http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board3.jpg",
+    "referenced_by": [
+      "DSGB-IMG-093"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-d158a06c7fa0521e",
     "url": "http://kotei.blog.so-net.ne.jp/",
     "referenced_by": [
@@ -2260,6 +2284,7 @@
       "LEG-IMG-OFFICIAL-BUNDLE-white",
       "accessory-ezpass3",
       "claim:LEG-DELUXE-BUNDLE-2006",
+      "claim:LEG-DELUXE-BUNDLE-NOMINAL-MEMORY-20061009",
       "legacy-deluxe-color-bundle",
       "model-22200",
       "revision-ez-flash-iv-lite-deluxe-color-bundle",
@@ -10522,6 +10547,17 @@
     "referenced_by": [
       "model-20400",
       "revision-ez-flash-iv-original-minisd"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-46c10689b4ce2403",
+    "url": "https://www.ds-scene.net/?id=555&s=viewtopic",
+    "referenced_by": [
+      "DSGB-IMG-091",
+      "DSGB-IMG-092",
+      "DSGB-IMG-093",
+      "claim:21200-027"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

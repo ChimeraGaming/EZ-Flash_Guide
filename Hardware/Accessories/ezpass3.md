@@ -10,7 +10,7 @@ Historical DS-slot accessory sold in matching-color IV Lite Deluxe bundles; not 
 <a id="43821"></a>
 ## [43821] Identification and compatibility
 
-**Bundle colors:** ['Crystal White', 'Enamel Navy', 'Noble Pink', 'Jet Black', 'Ice Blue']
+**Bundle colors:** Crystal White, Enamel Navy, Noble Pink, Jet Black, Ice Blue
 
 **Retail warning:** Maker limits pictured color/sticker to Bundle pack, not retail version.
 

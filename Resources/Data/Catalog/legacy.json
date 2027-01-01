@@ -2910,7 +2910,8 @@
         "psram": "The maker advertises 256 Mbit / 32 MiB PSRAM for Deluxe, which is the explicitly named cartridge in this color-matched bundle. This is the advertised model specification, not a separate per-color BOM or every-board chip reading.",
         "nor": "The maker’s Deluxe specification separates 384 Mbit / 48 MiB game NOR from 32 Mbit / 4 MiB loader flash. The bundle explicitly contains Deluxe; colors do not establish additional usable memory or a distinct fitted part revision.",
         "sram": "Published Deluxe sources conflict: the launch specification says 8 Mbit / 1 MiB SRAM, while the shared 2007 manual says 4 Mbit / 512 KiB. Neither establishes the actual SRAM on every color-bundle board; the fitted density remains unresolved.",
-        "save_memory": "The named Deluxe bundle uses the historically documented pending-save SRAM workflow. Its total SRAM specification is unresolved between the maker’s 8 Mbit launch value and the shared manual’s 4 Mbit statement; neither is an individual game-file or state size."
+        "save_memory": "The named Deluxe bundle uses the historically documented pending-save SRAM workflow. Its total SRAM specification is unresolved between the maker’s 8 Mbit launch value and the shared manual’s 4 Mbit statement; neither is an individual game-file or state size.",
+        "capacity": "Manufacturer-advertised bundle memory: 384 Mbit (48 MiB) NOR and 256 Mbit (32 MiB) PSRAM, with microSD storage. The announcement gives no microSD maximum. These are advertised onboard figures, not total media capacity, a per-color BOM or a measured fitted-part inventory."
       },
       "firmware_scope": "Deluxe loader scope stays board-specific; no new firmware from color. EZPASS3 accessory is separately inventoried by DS/GB.",
       "save_scope": "Same Deluxe pending-save workflow; no per-color behavior established.",

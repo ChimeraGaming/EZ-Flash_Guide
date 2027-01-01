@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T18:59:44+00:00",
+  "generated_at_utc": "2027-01-01T19:29:35+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -12,8 +12,8 @@
   "current_counts": {
     "entries": 70,
     "cells": 2520,
-    "cells_containing_unresolved_text": 493,
-    "generic_unknown_cells": 144,
+    "cells_containing_unresolved_text": 492,
+    "generic_unknown_cells": 143,
     "accessory_generic_unknown_cells": 0
   },
   "generic_placeholders_replaced": 771,
@@ -35,9 +35,9 @@
   },
   "later_followup_scope": "All 519 generic cells after the initial source pass were assessed individually. Applied documentary context and exact remaining evidence requirements are attached to the matching current fields, with source references and no private cache paths.",
   "later_followup_cells": 519,
-  "current_generic_cells_with_specific_proof_needs": 144,
+  "current_generic_cells_with_specific_proof_needs": 143,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "2c6352968816c60e3f15fb765d907ce90506b1f2b2514bf9cb02ee4ed5bdf880",
+  "current_hardware_json_sha256": "67329a3dd4e42efcd865a7bfc9f2df5e08def924a169a8777e06abc3555b0d8f",
   "entries": [
     {
       "id": "model-20100",
@@ -24798,38 +24798,35 @@
         {
           "key": "capacity",
           "label": "Storage capacity",
-          "text": "Unknown for this revision; see parent model.",
-          "parent_id": 22200,
+          "text": "Manufacturer-advertised bundle memory: 384 Mbit (48 MiB) NOR and 256 Mbit (32 MiB) PSRAM, with microSD storage. The announcement gives no microSD maximum. These are advertised onboard figures, not total media capacity, a per-color BOM or a measured fitted-part inventory.",
+          "parent_id": null,
           "text_changed": false,
-          "generic_placeholder": true,
+          "generic_placeholder": false,
           "followup_assessment": {
             "assessment": "remaining_scoped_proof_need",
             "proof_group": "documentary_workflow_or_identification",
             "proof_needed": "Need an identified target unit or explicit capacity-to-branch/PCB mapping. Branch, color or chip-count type is not automatically a single storage rating.",
             "source_references": []
           },
-          "changed_in_latest_followup": false,
+          "changed_in_latest_followup": true,
           "latest_followup_assessment": {
-            "status": "unresolved_documentary_scope",
+            "status": "source_qualified_partial_context",
             "kind": "documentary_workflow_or_identification",
             "proofs": [
               {
                 "url": "http://web.archive.org/web/20061121210344id_/http://www.ezflash.cn:80/en/article.asp?id=41",
-                "locator": "Main article; Crystal White, Enamel Navy, Noble Pink, Jet Black, Ice Blue and finalnote",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
-              },
-              {
-                "url": "http://web.archive.org/web/20110605040217/http://www.ezflash.cn/zip/EZ4_20070521.zip",
-                "locator": "Family-name scope plus 2.2 item6 and3.3 only; original IV/Lite/Deluxe/Compact-era client saves, not Reform or 2.x.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
+                "locator": "Bundle identification paragraph names one EZPASS3 and one same-color EZ-FLASH4 Lite Deluxe; Features 2 and 3 explicitly state MicroSD and internal 384Mbit NOR/256Mbit PSRAM",
+                "review_scope": "Direct named-bundle advertised onboard NOR/PSRAM allocation only; no removable-media maximum, fitted density, usable allocation or per-color BOM."
               }
             ],
             "source_group": "legacy",
-            "assessment_pass": "Remaining 188 comparison cells, December 31, 2026",
-            "assessment_id": "remaining-188-2026-12-31",
-            "applied": false,
-            "assessment_outcome": "generic_value_retained",
-            "proof_needed": "The maker bundle announcement identifies color-matched Deluxe plus EZPASS3, not a per-color media maximum. The historical manual identifies removable microSD but no maximum. Later generic SDHC claims do not qualify every Deluxe board."
+            "assessment_pass": "Continuation heartbeat 4, January 1, 2027",
+            "assessment_id": "continuation-2027-01-01-heartbeat4",
+            "applied": true,
+            "assessment_outcome": "generic_placeholder_replaced_with_partial_nominal_context",
+            "proof_needed": "A bundle/board/loader-qualified removable-card capacity maximum remains unestablished. Per-color BOM, usable allocation, cell/FRAM, save SRAM and physical-density values are not inferred.",
+            "physical_question_resolved": false,
+            "external_media_maximum_resolved": false
           },
           "followup_assessment_history": [
             {
@@ -24872,6 +24869,25 @@
               "applied": false,
               "assessment_outcome": "generic_value_retained",
               "proof_needed": "The maker bundle announcement identifies color-matched Deluxe plus EZPASS3, not a per-color media maximum. The historical manual identifies removable microSD but no maximum. Later generic SDHC claims do not qualify every Deluxe board."
+            },
+            {
+              "status": "source_qualified_partial_context",
+              "kind": "documentary_workflow_or_identification",
+              "proofs": [
+                {
+                  "url": "http://web.archive.org/web/20061121210344id_/http://www.ezflash.cn:80/en/article.asp?id=41",
+                  "locator": "Bundle identification paragraph names one EZPASS3 and one same-color EZ-FLASH4 Lite Deluxe; Features 2 and 3 explicitly state MicroSD and internal 384Mbit NOR/256Mbit PSRAM",
+                  "review_scope": "Direct named-bundle advertised onboard NOR/PSRAM allocation only; no removable-media maximum, fitted density, usable allocation or per-color BOM."
+                }
+              ],
+              "source_group": "legacy",
+              "assessment_pass": "Continuation heartbeat 4, January 1, 2027",
+              "assessment_id": "continuation-2027-01-01-heartbeat4",
+              "applied": true,
+              "assessment_outcome": "generic_placeholder_replaced_with_partial_nominal_context",
+              "proof_needed": "A bundle/board/loader-qualified removable-card capacity maximum remains unestablished. Per-color BOM, usable allocation, cell/FRAM, save SRAM and physical-density values are not inferred.",
+              "physical_question_resolved": false,
+              "external_media_maximum_resolved": false
             }
           ]
         },
@@ -88908,11 +88924,11 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "Focused original-owner documentary reports and source-photograph follow-up. Three newly attributed modern claims and four source-only photographs do not change the 2,520 comparison texts or settle a generic fitted-memory, capacity or maintenance question. Every older per-cell proof need and source object is retained. The 493 unresolved-wording cells remain keyword matches, not independent missing facts.",
-  "latest_followup_cells": 0,
-  "latest_followup_changed_display_cells": 0,
+  "latest_followup_scope": "One Deluxe color-matched bundle capacity placeholder gains directly advertised onboard 384 Mbit NOR / 256 Mbit PSRAM context. The removable-card maximum, usable allocation, per-color BOM and fitted-memory questions remain unestablished. All 2,519 other comparison texts, earlier per-cell assessments and frozen proof/source histories are preserved. New 3in1 source photographs are not assigned to C10/C5/C13 or used to infer fitted capacity. The unresolved-wording count comes from the actual Node rendering audit and is a keyword inventory, not an independent fact count.",
+  "latest_followup_cells": 1,
+  "latest_followup_changed_display_cells": 1,
   "latest_followup_other_display_changes": 0,
-  "latest_followup_retained_generic_cells": 144,
+  "latest_followup_retained_generic_cells": 143,
   "latest_followup_count_meaning": "Changed display cells can contain partial documentary context with remaining proof needs; they are not independently resolved physical facts.",
   "followup_stage_history": [
     {
@@ -88981,6 +88997,16 @@
       "retained_generic_cells": 144,
       "other_display_changes": 0,
       "scope": "Focused original-owner documentary reports and source-photograph follow-up. Three newly attributed modern claims and four source-only photographs do not change the 2,520 comparison texts or settle a generic fitted-memory, capacity or maintenance question. Every older per-cell proof need and source object is retained. The 493 unresolved-wording cells remain keyword matches, not independent missing facts."
+    },
+    {
+      "stage_id": "continuation-2027-01-01-heartbeat4",
+      "baseline_generic_cells": 144,
+      "newly_assessed_generic_cells": 1,
+      "changed_display_cells": 1,
+      "retained_generic_cells": 143,
+      "other_display_changes": 0,
+      "fully_resolved_physical_questions": 0,
+      "scope": "One Deluxe color-matched bundle capacity placeholder gains directly advertised onboard 384 Mbit NOR / 256 Mbit PSRAM context. The removable-card maximum, usable allocation, per-color BOM and fitted-memory questions remain unestablished. All 2,519 other comparison texts, earlier per-cell assessments and frozen proof/source histories are preserved. New 3in1 source photographs are not assigned to C10/C5/C13 or used to infer fitted capacity. The unresolved-wording count comes from the actual Node rendering audit and is a keyword inventory, not an independent fact count."
     }
   ],
   "latest_followup_baseline_generic_cells": 144

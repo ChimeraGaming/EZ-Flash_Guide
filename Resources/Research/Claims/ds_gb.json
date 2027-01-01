@@ -2700,5 +2700,17 @@
     "limitations": "Board codes are reported by contributors, not independently paired PCB photographs. No hardware test implementation, test binary, save attachment, manufacturer-ID table or fitted memory datasheet was inspected. The 256M label is the test's label, not a measured capacity or a chip-density proof. The finding does not map all C10/C11/C13 hardware or establish repair, update or loader compatibility.",
     "claim_id": "3IN1-REPORTED-SOFTWARE-ID-AMBIGUITY-20270101",
     "checked_on": "2027-01-01"
+  },
+  {
+    "claim_id": "21200-027",
+    "model": "EZ-FLASH 3in1 Expansion Pack",
+    "category": "PCB identification and sample limits",
+    "statement": "retrohead’s original DS-Scene review, displayed April 7, 2007, supplies paired 3in1 board photographs. The unchanged logic-side image visibly reads EZ5C1 and 1/2007, with Altera MAX II / EPM240GT100C5. It supplies no visible trailing 0 that would establish EZ5C10, and its full U3 memory code remains unreadable. The author reports blemishes and a crossed chip leg; ccosmos2’s later damaged/pre-production suggestion remains speculation.",
+    "evidence_class": "Independently Verified",
+    "source_url": "https://www.ds-scene.net/?id=555&s=viewtopic",
+    "source_locator": "Original review Hardware paragraph and actual board1.jpg, board2.jpg and board3.jpg links; board3 lower-left legend and logic package. Reply 5 by ccosmos2 on April 7 at 11:00, edited 11:26:50, timezone unstated. All five pages and 43 comments read for functional outcomes versus speculation.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "limitations": "Static original-source/pixel verification, not a physical test or universal fault. No new typed revision, C10/C5/C13 mapping, fitted memory/cell density, complete BOM, completed repair, authenticated prototype, manufacture/first-sale or camera date inferred. The reviewer reports some functional tests and saving problems; neither those tests nor a later unpaired battery diagnosis resolves this sample’s component inventory."
   }
 ]

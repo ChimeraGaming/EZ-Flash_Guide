@@ -82,6 +82,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [next maintenance and photograph follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16764) adds source-attributed Air and original-OMEGA recovery cases, three owner-linked OMEGA views and a manufacturer 512Mb PowerStar exterior. **144 generic comparison cells remain**; combined interventions, unknown process/version details and incomplete component views retain their limits. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_3.json).
 
+- The [next bundle and early-board follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16765) adds directly advertised Deluxe-bundle onboard memory and three original 3in1 source-photo views marked **EZ5C1**. **143 generic comparison cells remain** after one partial display improvement; the bundle microSD maximum, fitted components and firmware-package questions stay open. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_4.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

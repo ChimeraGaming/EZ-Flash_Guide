@@ -12,7 +12,7 @@ Optional red, blue and green full-height covers beside the clear-shell Air. The 
 
 **Type:** Air cosmetic shell accessories
 
-**Colors:** ['red', 'blue', 'green']
+**Colors:** red, blue, green
 
 - [Related model: EZ-FLASH Air](../../Models/GBA/2025_EZ-Flash_Air.md)
 

@@ -10,7 +10,7 @@ Historical Nintendo DS accessory associated with the earlier Slot-2 EZ-Flash eco
 <a id="43801"></a>
 ## [43801] Identification and compatibility
 
-**Names:** ['EZPASS', 'EZPass', 'EZPass 1 (historical shorthand)']
+**Names:** EZPASS, EZPass, EZPass 1 (historical shorthand)
 
 **Photographed form:** Black projecting accessory labeled EZ PASS in the article’s original-EZPass section.
 

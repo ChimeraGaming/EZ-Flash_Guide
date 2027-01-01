@@ -119,6 +119,8 @@ Photograph the full `EZ5C10`, `EZ5C13`, `EZ5C3`, `EZ5C11` or `EZ5C5` marking and
 
 Actual archived image inspection reads these PCB strings: `EZ5C10 1/2007`, `EZ5C13 01/2008`, `EZ5C3 03/2008`, `EZ5C11 7/2007` and `EZ5C5 07/03`. They are visible silkscreens, not established first-sale dates or a reliable chronological revision sequence. A separate review pictures **green** `EZ5C3`, whereas the guide pictures a blue example; color alone is therefore inadequate. [Original photographs][E2], [separate photographed board][E16], [inspection catalog](../../Resources/Research/Claims/ds_gb_images.json).
 
+A separate [DS-Scene review displayed April 7, 2007][E21] supplies three views of one additional sample. The paired logic-side photograph visibly reads **`EZ5C1` / `1/2007`**, with **Altera MAX II / `EPM240GT100C5`**. No trailing `0` establishing `EZ5C10` is visible, and the full U3 memory code and cell marking remain unresolved. The source retains its original red damage/bridge annotations. The reviewer reports blemishes and a crossed chip leg; a contributor's damaged/pre-production suggestion is unconfirmed. This is an unmapped parent-family reference, with no new typed revision, fitted-memory density or universal fault claim.
+
 <a id="21207"></a>
 ## [21207] Supported Consoles
 
@@ -407,6 +409,7 @@ Board photos support identification and inspection of battery tabs, contacts and
 - [Rudolph's original 0.57 README preserved with source][E10] and [0.58b contemporary release][E4]
 - [ApacheThunder maintained manager, source provenance and limitations][E11]
 - [Photographic PCB/revision/RTC/battery guide][E2], [different revision taxonomy][E12], [hardware wiki][E1]
+- [Original DS-Scene paired-board review and sample-condition discussion][E21]
 - [Plus developer-library update][E3], [historical illustrated manager guide][E5], [bank discussion][E6], [integrated-loader reference][E7] and [historical original blog][E8]
 
 Official launch SRAM capacity differs from the later manufacturer 4 Mbit statement and developer documentation. The page records the conflict rather than guessing an undocumented per-board correction. Archived packages were inspected as data only. No cartridge was tested. See the [claim ledger](../../Resources/Research/Claims/ds_gb.json), [research log](../../Resources/Research/DS_GB_Research_Log.md) and [manager profile](../../Resources/Community/GBA_ExpLoader.md). Credits: EZ-FLASH, Rudolph, ApacheThunder, cory1492, stl25 and the named community investigators.
@@ -414,7 +417,7 @@ Official launch SRAM capacity differs from the later manufacturer 4 Mbit stateme
 <a id="21247"></a>
 ## [21247] Last Verified Date
 
-2026-12-30 for the original Plus-era representative thread/source archive; earlier photo/datasheet checks retain December 29 dates. No cartridge testing. Open questions include first retail day, official full revision register, physical SRAM capacity per PCB resolving the 2/4 Mbit conflict, cells across all batches, and comprehensive manager/link/power testing. Exact original-manager banks and slots are documented without implying universal compatibility.
+2027-01-01 for the additional DS-Scene photographs and discussion. The original Plus-era representative thread/source archive was checked December 30, 2026; earlier photo/datasheet checks retain December 29 dates. No cartridge testing. Open questions include first retail day, official full revision register, physical SRAM capacity per PCB resolving the 2/4 Mbit conflict, cells across all batches, and comprehensive manager/link/power testing. Exact original-manager banks and slots are documented without implying universal compatibility.
 
 [E1]: https://wiki.gbatemp.net/wiki/EZ-Flash_3_in_1 "GBAtemp 3in1 hardware and compatibility reference"
 [E2]: https://gbatemp.net/threads/how-to-tell-which-version-of-the-3in1-you-have.130659/ "3in1 revision identification and board photographs"
@@ -439,3 +442,5 @@ Official launch SRAM capacity differs from the later manufacturer 4 Mbit stateme
 
 [E19]: http://web.archive.org/web/20081230075738/http://ezflash.sosuke.com:80/viewtopic.php?f=16&t=13482 "Original windirt December 2008 specifications and planned release window"
 [E20]: http://web.archive.org/web/20130614034828/http://www.ezflash.cn/zip/512triplecardsrc.rar "Actual manufacturer 512triplecardsrc.rar developer source archive"
+
+[E21]: https://www.ds-scene.net/?id=555&s=viewtopic "Original retrohead review, paired EZ5C1 photographs and source-condition discussion"

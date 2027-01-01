@@ -2711,6 +2711,42 @@ Generated from the original source ledgers and permission-backed local photo man
 
 **Limits:** This is a software-reported RAM access window, not fitted die density, NOR capacity, a complete BOM or an independent hardware test. Raw image bytes were not retained, so no file hash is established.
 
+### DSGB-IMG-091 · EZ-FLASH 3in1 Expansion Pack
+
+[Front shell with opened board context](https://www.ds-scene.net/?id=555&s=viewtopic) · [Original image](http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board1.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** retrohead / DS-Scene; individual photographer not independently authenticated. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown; no affirmative image-specific reuse grant located. Source links only, no public local asset.
+
+**Verification:** Unchanged original JPEG pixels actually inspected; no enhancement, crop, rotation or reconstruction; no physical cartridge test.. **Access date:** 2027-01-01.
+
+**Limits:** Parent 21200 family reference only; no typed revision or production-wide BOM mapping. No complete U3 part, fitted memory density/cell specification, measured fault, completed repair or first-sale/camera date follows. Review blemishes and bridge are author observations; damaged/pre-production remains a contributor hypothesis, not an authenticated factory class.
+
+### DSGB-IMG-092 · EZ-FLASH 3in1 Expansion Pack
+
+[Cell-and-motor/component face](https://www.ds-scene.net/?id=555&s=viewtopic) · [Original image](http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board2.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** retrohead / DS-Scene; individual photographer not independently authenticated. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown; no affirmative image-specific reuse grant located. Source links only, no public local asset.
+
+**Verification:** Unchanged original JPEG pixels actually inspected; no enhancement, crop, rotation or reconstruction; no physical cartridge test.. **Access date:** 2027-01-01.
+
+**Limits:** Parent 21200 family reference only; no typed revision or production-wide BOM mapping. No complete U3 part, fitted memory density/cell specification, measured fault, completed repair or first-sale/camera date follows. Review blemishes and bridge are author observations; damaged/pre-production remains a contributor hypothesis, not an authenticated factory class.
+
+### DSGB-IMG-093 · EZ-FLASH 3in1 Expansion Pack
+
+[Paired reverse/logic face](https://www.ds-scene.net/?id=555&s=viewtopic) · [Original image](http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board3.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** retrohead / DS-Scene; individual photographer not independently authenticated. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown; no affirmative image-specific reuse grant located. Source links only, no public local asset.
+
+**Verification:** Unchanged original JPEG pixels actually inspected; no enhancement, crop, rotation or reconstruction; no physical cartridge test.. **Access date:** 2027-01-01.
+
+**Limits:** Parent 21200 family reference only; no typed revision or production-wide BOM mapping. No complete U3 part, fitted memory density/cell specification, measured fault, completed repair or first-sale/camera date follows. Review blemishes and bridge are author observations; damaged/pre-production remains a contributor hypothesis, not an authenticated factory class.
+
 ### REDUX-IMG-001 · EZ-FLASH Redux
 
 [Cartridge front](http://web.archive.org/web/20161108230353/http://www.ezflash.cn:80/product/ez-flash-redux/) · [Original image](http://www.ezflash.cn/wp-content/uploads/2016/11/ezr-3-740x492.jpg) · Manufacturer-hosted source

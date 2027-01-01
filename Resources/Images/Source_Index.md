@@ -3879,6 +3879,63 @@ The original Rim diagnostic photograph visibly identifies EZ-Flash with 16,384 K
 **Reuse:** No affirmative image-reuse grant established. Credited original-source link only; no public local asset.
 
 
+### <a id="image-dsgb-img-091"></a>EZ-FLASH 3in1 Expansion Pack: Front shell with opened board context (`DSGB-IMG-091`)
+
+[Source page](https://www.ds-scene.net/?id=555&s=viewtopic), [image](http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board1.jpg)
+
+**Credit:** retrohead / DS-Scene; individual photographer not independently authenticated
+
+One original-review 3in1 front shell/label beside its opened cell-and-motor side, on the review package. This is context for the same sample shown more closely in the paired views, not a second unit.
+
+**Context:** Unmapped EZ5C1 / 1/2007 original-review sample; not assigned C10, C5 or C13.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Parent 21200 family reference only; no typed revision or production-wide BOM mapping. No complete U3 part, fitted memory density/cell specification, measured fault, completed repair or first-sale/camera date follows. Review blemishes and bridge are author observations; damaged/pre-production remains a contributor hypothesis, not an authenticated factory class.
+
+**Reuse:** Unknown; no affirmative image-specific reuse grant located. Source links only, no public local asset.
+
+
+### <a id="image-dsgb-img-092"></a>EZ-FLASH 3in1 Expansion Pack: Cell-and-motor/component face (`DSGB-IMG-092`)
+
+[Source page](https://www.ds-scene.net/?id=555&s=viewtopic), [image](http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board2.jpg)
+
+**Credit:** retrohead / DS-Scene; individual photographer not independently authenticated
+
+Closer component side of the same review sample: tabbed cell, rumble motor and edge contacts. The full cell marking and fitted memory code are not established.
+
+**Context:** Unmapped EZ5C1 / 1/2007 original-review sample; not assigned C10, C5 or C13.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Parent 21200 family reference only; no typed revision or production-wide BOM mapping. No complete U3 part, fitted memory density/cell specification, measured fault, completed repair or first-sale/camera date follows. Review blemishes and bridge are author observations; damaged/pre-production remains a contributor hypothesis, not an authenticated factory class.
+
+**Reuse:** Unknown; no affirmative image-specific reuse grant located. Source links only, no public local asset.
+
+
+### <a id="image-dsgb-img-093"></a>EZ-FLASH 3in1 Expansion Pack: Paired reverse/logic face (`DSGB-IMG-093`)
+
+[Source page](https://www.ds-scene.net/?id=555&s=viewtopic), [image](http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board3.jpg)
+
+**Credit:** retrohead / DS-Scene; individual photographer not independently authenticated
+
+Paired logic-side review photograph visibly marked EZ5C1 and 1/2007; Altera MAX II / EPM240GT100C5 is readable. Original red crossed-leg/damaged-area annotations remain part of the source photograph. The full U3 memory marking is unestablished.
+
+**Context:** Unmapped EZ5C1 / 1/2007 original-review sample; not assigned C10, C5 or C13.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Parent 21200 family reference only; no typed revision or production-wide BOM mapping. No complete U3 part, fitted memory density/cell specification, measured fault, completed repair or first-sale/camera date follows. Review blemishes and bridge are author observations; damaged/pre-production remains a contributor hypothesis, not an authenticated factory class.
+
+**Reuse:** Unknown; no affirmative image-specific reuse grant located. Source links only, no public local asset.
+
+
 
 <a id="16800"></a>
 ## [16800] Redux historical exterior sources

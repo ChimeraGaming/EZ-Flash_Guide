@@ -10,7 +10,7 @@ Alternate front covers give original Omega full-height GBA and low-profile DS Li
 <a id="42801"></a>
 ## [42801] Identification and compatibility
 
-**Forms:** ['full-height GBA cover', 'short DS Lite-size cover']
+**Forms:** full-height GBA cover, short DS Lite-size cover
 
 **Scope:** Original Omega form-factor accessories, not memory/PCB revisions.
 

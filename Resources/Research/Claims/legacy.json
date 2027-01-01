@@ -4019,5 +4019,17 @@
         "access": "accessed"
       }
     ]
+  },
+  {
+    "claim_id": "LEG-DELUXE-BUNDLE-NOMINAL-MEMORY-20061009",
+    "model": "EZ-Flash IV Lite Deluxe color-matched bundle",
+    "category": "Memory Specifications",
+    "statement": "The original Bundle Pack announcement directly advertises internal 384Mbit NOR and 256Mbit PSRAM and identifies microSD storage for the named same-color Deluxe+EZPASS3 bundle.",
+    "evidence_class": "Officially Documented",
+    "source_url": "http://web.archive.org/web/20061121210344id_/http://www.ezflash.cn:80/en/article.asp?id=41",
+    "source_locator": "Main bundle-identification paragraph; Feature 2: \"Using MicroSD technology\"; Feature 3: \"Internal 384Mbit Norflash and 256Mbit Psram for the best GBA compatible.\" Source label 2006-10-09 14:08, timezone/immutable first publication unestablished; actual capture 2006-11-21.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "limitations": "Advertised nominal internal figures only. No per-color BOM, card maximum, fitted-chip/density or hardware test. No saver/loader-memory value is supplied in these two features."
   }
 ]

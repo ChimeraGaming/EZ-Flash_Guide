@@ -336,6 +336,60 @@ The original Rim diagnostic photograph visibly identifies EZ-Flash with 16,384 K
 
 <!-- hardware-photo:DSGB-IMG-090:end -->
 
+<!-- hardware-photo:DSGB-IMG-091:start -->
+
+### Front shell with opened board context · DSGB-IMG-091
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://www.ds-scene.net/?id=555&s=viewtopic) · [Original image](http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board1.jpg)
+
+One original-review 3in1 front shell/label beside its opened cell-and-motor side, on the review package. This is context for the same sample shown more closely in the paired views, not a second unit.
+
+**View/revision:** Unmapped EZ5C1 / 1/2007 original-review sample; not assigned C10, C5 or C13.
+
+**Credit:** retrohead / DS-Scene; individual photographer not independently authenticated. **Inspection:** Unchanged original JPEG pixels actually inspected; no enhancement, crop, rotation or reconstruction; no physical cartridge test.
+
+**Limits:** Parent 21200 family reference only; no typed revision or production-wide BOM mapping. No complete U3 part, fitted memory density/cell specification, measured fault, completed repair or first-sale/camera date follows. Review blemishes and bridge are author observations; damaged/pre-production remains a contributor hypothesis, not an authenticated factory class.
+
+**Reuse:** Unknown; no affirmative image-specific reuse grant located. Source links only, no public local asset.
+
+<!-- hardware-photo:DSGB-IMG-091:end -->
+
+<!-- hardware-photo:DSGB-IMG-092:start -->
+
+### Cell-and-motor/component face · DSGB-IMG-092
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://www.ds-scene.net/?id=555&s=viewtopic) · [Original image](http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board2.jpg)
+
+Closer component side of the same review sample: tabbed cell, rumble motor and edge contacts. The full cell marking and fitted memory code are not established.
+
+**View/revision:** Unmapped EZ5C1 / 1/2007 original-review sample; not assigned C10, C5 or C13.
+
+**Credit:** retrohead / DS-Scene; individual photographer not independently authenticated. **Inspection:** Unchanged original JPEG pixels actually inspected; no enhancement, crop, rotation or reconstruction; no physical cartridge test.
+
+**Limits:** Parent 21200 family reference only; no typed revision or production-wide BOM mapping. No complete U3 part, fitted memory density/cell specification, measured fault, completed repair or first-sale/camera date follows. Review blemishes and bridge are author observations; damaged/pre-production remains a contributor hypothesis, not an authenticated factory class.
+
+**Reuse:** Unknown; no affirmative image-specific reuse grant located. Source links only, no public local asset.
+
+<!-- hardware-photo:DSGB-IMG-092:end -->
+
+<!-- hardware-photo:DSGB-IMG-093:start -->
+
+### Paired reverse/logic face · DSGB-IMG-093
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://www.ds-scene.net/?id=555&s=viewtopic) · [Original image](http://img.files-ds-scene.net/reviews/EZFlashV/expansion/board3.jpg)
+
+Paired logic-side review photograph visibly marked EZ5C1 and 1/2007; Altera MAX II / EPM240GT100C5 is readable. Original red crossed-leg/damaged-area annotations remain part of the source photograph. The full U3 memory marking is unestablished.
+
+**View/revision:** Unmapped EZ5C1 / 1/2007 original-review sample; not assigned C10, C5 or C13.
+
+**Credit:** retrohead / DS-Scene; individual photographer not independently authenticated. **Inspection:** Unchanged original JPEG pixels actually inspected; no enhancement, crop, rotation or reconstruction; no physical cartridge test.
+
+**Limits:** Parent 21200 family reference only; no typed revision or production-wide BOM mapping. No complete U3 part, fitted memory density/cell specification, measured fault, completed repair or first-sale/camera date follows. Review blemishes and bridge are author observations; damaged/pre-production remains a contributor hypothesis, not an authenticated factory class.
+
+**Reuse:** Unknown; no affirmative image-specific reuse grant located. Source links only, no public local asset.
+
+<!-- hardware-photo:DSGB-IMG-093:end -->
+
 <!-- hardware-gallery:end -->
 
 <a id="45112"></a>
