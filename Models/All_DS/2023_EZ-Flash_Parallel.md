@@ -108,6 +108,8 @@ Compare both sides and full component markings. An independent photographed boar
 
 The review’s original component-face JPEG was independently inspected: U1 visibly reads `GW1N-LV9` and `QN48C6/I5` through the fitted transparent shell. This is a through-shell view, not a bare-board teardown. The eight-pin U2 text remains too faint and sideways for a reliable complete pixel transcription here; `P25Q32SH` stays separately attributed to the reviewer. No full BOM or production-wide revision follows. [Original component image][P17].
 
+A separate **uncovered component-face photograph** from NDS Flashcart Index now supplies direct pixel verification: U1 reads `GW1N-LV9` / `QN48C6/I5`, and U2 reads **PUYA / `P25Q32SH`**. Two reviewers independently read the unchanged original. Puya identifies that exact component as **32 Mbit serial NOR flash**, equivalent to **4 MiB nominal chip density**. This is not 4 MiB of RAM, microSD/game storage or a GBA NOR library, and it does not establish every Parallel batch's BOM. The earlier through-shell U2 limitation remains specific to that earlier image. The new photograph is licensed CC BY-NC-SA 4.0 by the publisher; Kei/coderkei added it to the source repository in March 2025, without establishing its camera date or photographer. [Original uncovered photograph][P19], [publisher disclosure][P20], [Puya product page][P21], [component datasheet cover][P22].
+
 A separate original image from **Apache Thunder** shows an uncovered **owner-modified** Parallel board with a conspicuous jumper wire. Its complete IC markings are unreadable; component identities are not transferred from the review sample. The image is an altered-board reference, not a factory wiring diagram or a universal sleep diagnosis/repair recipe. [Original modified-board source][P18], [source image records](../../Resources/Research/Claims/ds_gb_images.json).
 
 <a id="21107"></a>
@@ -385,6 +387,7 @@ Clean dry contacts and verify shell alignment with power off before considering 
 - [NDS Flashcart Index technical entry][P2] and [independent compatibility testing][P3]
 - [GBASP operation/save-slot review][P4] and [photographed hardware review][P12]
 - [Original through-shell component image][P17] and [Apache Thunder’s original owner-modified board post][P18]: inspected pixels, distinct sample contexts and unknown reuse rights
+- [Uncovered Parallel component photograph][P19], [publisher image-reuse disclosure][P20] and [exact Puya P25Q32SH component reference][P21]/[datasheet cover][P22]: literal fitted-part reading and nominal component density, not SD or GBA-game capacity
 - [Retailer version listing][P5], [release coverage][P6], [China availability][P7] and [contemporary release account][P8]
 
 The earlier review used indexed manual excerpts; this pass recovered the actual original PDF through its indexed archive snapshot. Official formatting, paths and reset controls now follow that document. A later ordinary parent-browser visit also retrieved the live 1.06 ZIP, confirmed byte-identical to the actual archived original. Independent reports supply the Casper causal explanation and current compatibility concerns. No cartridge was tested for this guide. See the [claim ledger](../../Resources/Research/Claims/ds_gb.json) and [research log](../../Resources/Research/DS_GB_Research_Log.md). Credits: EZ-FLASH, flashcarts.net contributors, GBASP and the named original reviewers/testers.
@@ -392,7 +395,7 @@ The earlier review used indexed manual excerpts; this pass recovered the actual 
 <a id="21147"></a>
 ## [21147] Last Verified Date
 
-2026-12-30 for the public-folder receipt and two original component-image checks; earlier package/manual checks retain their December 29 dates. Unresolved: exact first retail day, complete revision map, working-memory map, comparable power measurements, exhaustive title/link results and a validated manufacturer unbrick procedure. Manual controls and recovered ZIP contents were reviewed directly; that is not a hardware compatibility test.
+2027-01-01 for the independently read uncovered Parallel photograph, publisher reuse license and exact Puya component reference; the public-folder and earlier component-image checks retain their December 30 dates, and earlier package/manual checks retain their December 29 dates. Unresolved: exact first retail day, complete revision map, working-memory map, comparable power measurements, exhaustive title/link results and a validated manufacturer unbrick procedure. Manual controls and recovered ZIP contents were reviewed directly; that is not a hardware compatibility test.
 
 [P1]: https://www.ezflash.cn/zip/EZP_E.pdf "Manufacturer Parallel manual"
 [P2]: https://nds.flashcarts.net/card/ezflash-parallel "NDS Flashcart Index Parallel technical entry"
@@ -416,3 +419,8 @@ The earlier review used indexed manual excerpts; this pass recovered the actual 
 
 [P17]: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyjNNMdEdRVMlQf534LCWVfedxsOGd_veoCMU5fRHAvoPa5Ad6ij4RvqAAqwNjz0NPxVDunGrI6pD56LSTDSlMCQh8h8kxR0SPKNYsgwcvQuSPsTLgm-C_58QgyVuXqTo_PJ2eT8zu_Jn6iPkQ96PXFph_XTus0QqubLwqC72RexUw9ZnxFuQDCHvzd4J7/s1688/20240322_210239(1).jpg "Original linked Parallel component image through fitted shell; GW1N-LV9 and QN48C6/I5 visibly read"
 [P18]: https://gbatemp.net/threads/fixing-ezflash-parallels-sleep-issues-once-and-for-all.678871/ "Apache Thunder original post 1, January 14, 2026 at 05:49:25 UTC; owner-modified Parallel board image"
+
+[P19]: https://nds.flashcarts.net/assets/images/cards/ezflash-parallel/front_pcb.jpg "NDS Flashcart Index original uncovered Parallel component face; GW1N-LV9 and P25Q32SH visibly read"
+[P20]: https://nds.flashcarts.net/license.html "Publisher License Disclosure; work licensed CC BY-NC-SA 4.0, with site-engine GPL separately stated"
+[P21]: https://www.puyasemi.com/en/h_series653/3177.html "Puya exact P25Q32SH SPI NOR Flash product page, Density 32Mb"
+[P22]: https://www.puyasemi.com/download_path/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/Flash/P25Q32SH_Datasheet_V2.0.pdf "Exact P25Q32SH datasheet cover: 32M-bit Serial Multi I/O Flash Memory; component nominal density only"

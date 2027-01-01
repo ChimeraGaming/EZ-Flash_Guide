@@ -2724,5 +2724,42 @@
     "source_access": "accessed",
     "checked_on": "2027-01-01",
     "limitations": "The owner’s account and historical date label are attributed, not an independent hardware test or an authenticated exact arrival/sale day. The earliest returned exact canonical-URL CDX capture is 2019, not 2009. This adds a separately dated review label while preserving the earlier December 31, 2008 manufacturer listing and unknown announcement/first-sale days. No H705/H805/1111 mapping, package equivalence, complete part/BOM, fitted memory/cell capacity or broad current-host qualification follows."
-  }
+  },
+{
+  "claim_id": "21100-024",
+  "model": "EZ-FLASH Parallel",
+  "category": "Photographed PCB",
+  "statement": "The NDS Flashcart Index Parallel component-face photograph visibly reads GW1N-LV9 / QN48C6/I5 on U1 and PUYA / P25Q32SH on U2.",
+  "evidence_class": "Independently Verified",
+  "source_url": "https://nds.flashcarts.net/assets/images/cards/ezflash-parallel/front_pcb.jpg",
+  "source_locator": "Uncovered component-face photograph linked from Images; 1500 x 1557 pixels, 145745 bytes, SHA256 eed7867e9762e3bbb95adbb9b2feba0c72976c7f6dc30a3ef0e9b7ed11fc01c0. The path history records its addition by Kei/coderkei on March 4, 2025; that date does not establish the camera date or photographer.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-01",
+  "access_method": "Exact image src observed in the original public source HTML; ordinary HTTPS 200 retrieval with default TLS validation. Two reviewers independently read the unchanged full-image pixels; the second also read the publisher license disclosure and CC deed.",
+  "limitations": "One source-identified Parallel sample; no same-unit HELP/hardware-ID screen, opposite-face photograph or production-wide PCB/revision mapping established. Visible part markings do not establish cartridge-accessible memory, microSD capacity, RAM or total console current. No full BOM, exact manufacture date, electrical test, repair procedure or factory-untouched condition inferred. Lower batch/lot lines are not interpreted as dates.",
+  "supporting_sources": [
+    "https://nds.flashcarts.net/card/ezflash-parallel",
+    "https://github.com/flashcarts/nds-index/blob/26275e4defab46a1520fc731c215d2b70718e00a/assets/images/cards/ezflash-parallel/front_pcb.jpg",
+    "https://nds.flashcarts.net/license.html"
+  ]
+},
+{
+  "claim_id": "COMPONENT-PUYA-P25Q32SH-NOR-32MBIT",
+  "model": "Puya P25Q32SH component; application to photographed Parallel sample requires the separate photo identification",
+  "category": "Manufacturer component memory type and nominal density",
+  "statement": "Puya’s exact P25Q32SH product page places the device under SPI NOR Flash and specifies 32Mb density. The linked P25Q32SH V2.0 datasheet cover independently names 32M-bit Serial Multi I/O Flash Memory. This is 32 Mbit nominal chip density, equivalent to 4 MiB, not a Parallel usable-ROM or SD-card capacity.",
+  "evidence_class": "Officially Documented",
+  "source_url": "https://www.puyasemi.com/en/h_series653/3177.html",
+  "source_locator": "Exact P25Q32SH H-series page: main Home/Product/Flash/SPI NOR Flash breadcrumb, Details (P25Q32SH), Density 32Mb and linked P25Q32SH_datasheet version 2.0 row.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-01",
+  "supporting_sources": [
+    {
+      "url": "https://www.puyasemi.com/download_path/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/Flash/P25Q32SH_Datasheet_V2.0.pdf",
+      "locator": "Cover/printed page 1 of 107: exact P25Q32SH title, 32M-bit and Serial Multi I/O Flash Memory. Received original 2,946,285 bytes, SHA256 694b63ae0980022deb8eccf51d5cdd9c1b73bc96334fdc4eeb7871fb125df928.",
+      "access": "accessed"
+    }
+  ],
+  "limitations": "Component identification/reference only. No universal Parallel BOM, fitted-prefix/package/date/speed authentication, circuit role, contents, usable storage, SD maximum, replacement compatibility or absent-memory inference. P25Q32H is not substituted. Only cover and current product metadata were read; no commands, protection/security mechanisms or implementation analyzed."
+}
 ]

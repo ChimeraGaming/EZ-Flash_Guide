@@ -1,0 +1,353 @@
+{
+  "generated_at_utc": "2027-01-01T20:37:59+00:00",
+  "status": "passed",
+  "research_status": "Active; fitted-component, firmware, capacity, save-format and maintenance proof needs remain. Writer3 photographs deferred.",
+  "scope": "Two attributed NewWise reports, a licensed clear Parallel component-face photograph and exact Puya component-family type/density. No comparison-text replacements or physical qualification.",
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "baseline_generic_cells": 141,
+    "generic_display_cells_replaced_with_partial_context": 0,
+    "independent_physical_questions_resolved": 0,
+    "qualified_display_changes": 0,
+    "all_current_generic_cells_keep_individual_proof_needs": true,
+    "count_meaning": "All 2,520 comparison texts are unchanged. Unresolved-wording counts are keyword matches, not independent missing facts. New photograph and family-documentation context does not close fitted-device, memory-allocation or firmware questions."
+  },
+  "evidence": {
+    "claim_counts": {
+      "legacy": 334,
+      "modern": 198,
+      "ds_gb": 204,
+      "community_and_visuals": 82,
+      "torii": 19
+    },
+    "total_claims": 837,
+    "new_claims": 4,
+    "source_image_counts": {
+      "legacy_images": 83,
+      "modern_images": 51,
+      "ds_gb_images": 97,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "total_source_image_records": 250,
+    "consolidated_image_records": 291,
+    "new_source_photo_references": 1,
+    "new_public_image_assets": 3,
+    "new_originals": 1,
+    "new_responsive_copies": 2,
+    "local_permission_recorded_originals": 41,
+    "photo_scope": "One unchanged 1500x1557 Parallel component-face JPEG and two responsive copies. Source/local-copy records identify the same photograph, not two specimens. Publisher CC BY-NC-SA 4.0 disclosure and contributor attribution are recorded; no independent photographer identification, same-unit HELP, opposite face or full BOM. All 120 earlier raster bytes and the original photo PDF are preserved.",
+    "package_observations": {
+      "legacy_packages": 32,
+      "modern_packages": 30,
+      "ds_gb_packages": 38
+    },
+    "total_package_observations": 100,
+    "new_package_observations": 0
+  },
+  "source_changes": [
+    {
+      "topic": "Original-I attributed inventory and Intel family density",
+      "source": "https://bbs.newwise.com/thread-21468-1-1.html",
+      "author": "NewWise compiler 左眼看着过去; Intel ordering table",
+      "result": "Compiler introduces an original-I 128M teardown and reports two 28F640J3A, Xilinx XCR3128XL/VQ100, Panasonic VL2020 and literal board text. Original Intel April 2002 order 290667-011, Appendix G printed/file page 66, identifies 640 as 64 Mbit.",
+      "remaining": "No independently inspected original photo pixels or fitted full part/speed/package; no complete BOM, safe replacement advice or transfer of a different sample SRAM. Initial post header does not date later contributions or boards."
+    },
+    {
+      "topic": "Literal second-version PowerStar example",
+      "source": "https://bbs.newwise.com/thread-21468-1-1.html",
+      "author": "Wonder_W, attributed in the compiled first post",
+      "result": "The source names ez2ps256第二版. The guide retains this literal unexpanded 256 token as a community report.",
+      "remaining": "No authenticated Mbit/MiB capacity, maker-defined electrical type, range-wide availability or same-unit component inventory. Comparison capacity remains unchanged."
+    },
+    {
+      "topic": "Reusable clear Parallel component-face photograph",
+      "source": "https://nds.flashcarts.net/card/ezflash-parallel",
+      "author": "NDS Flashcart Index / flashcarts.net contributors; image added by Kei/coderkei",
+      "result": "Actual unchanged 1500x1557 JPEG independently inspected twice. U1 reads GW1N-LV9 / QN48C6/I5; U2 reads PUYA / P25Q32SH. Publisher license page applies CC BY-NC-SA 4.0 with no image exclusion observed; original hash eed7867e9762e3bbb95adbb9b2feba0c72976c7f6dc30a3ef0e9b7ed11fc01c0.",
+      "remaining": "One sample/photo only; contributor is not proven photographer. Commit date is not photograph/manufacture date; no opposite-face pair, electrical test, firmware qualification, component lot date or production-wide inventory."
+    },
+    {
+      "topic": "Exact P25Q32SH nominal type and density",
+      "source": "https://www.puyasemi.com/en/h_series653/3177.html",
+      "author": "Puya Semiconductor",
+      "result": "Exact public manufacturer page categorizes P25Q32SH as SPI NOR Flash, Density32Mb. Publicly linked V2.0 cover names 32M-bit serial Multi-I/O flash. Nominal 32Mbit equals4MiB.",
+      "remaining": "Not usable boot allocation, RAM, SD/save capacity or GBA game NOR; no replacement compatibility, fitted-prefix/package/speed or all-board qualification. Only public page and cover were used; commands/protection implementation were not inspected."
+    }
+  ],
+  "additional_avenues": [
+    "Fresh Internet Archive metadata and actual flashcarts/flashcard-archive backend subtree/history observations yielded no distinct OMEGA1.08/FW9 package. Successful scoped-tree metadata is distinguished from failed whole-tree fallback and unrelated/pre-OMEGA items. No aggregate or historical binary payload acquired; no global absence claim.",
+    "Full NewWise first page was read through the ordinary web reader. Separate ordinary GET400 responses, page2/page3 reader failures and exact canonical CDX empty list are bounded access observations, not proof that originals survive nowhere else.",
+    "A previously exhausted DCEmulation lead was recognized as a repeat and not promoted as fresh research or repair guidance. An already acquired3.17 client mirror was not downloaded again solely to add an observation.",
+    "Earlier claim objects, per-cell proof histories, old log prefixes,14 dated reports,40 old permission records,120 raster bytes, PDF and28 approved CSS/JS/ASCII controls remain preserved. No historical executable, hardware write, protected game/music, cryptanalysis or third-party contact."
+  ],
+  "validation": {
+    "guide": {
+      "status": "passed",
+      "errors": []
+    },
+    "hardware": {
+      "status": "passed",
+      "errors": []
+    },
+    "claim_schema_passed": true,
+    "preservation": {
+      "checked_at_utc": "2027-01-01T20:34:37+00:00",
+      "status": "passed",
+      "checks": {
+        "frozen_baseline": {
+          "baseline_head": "ded1f372bc1968d6f0db169c070d7c1e0811e1a0",
+          "frozen_file_hashes_verified": 48
+        },
+        "old_claims_packages": {
+          "old_claim_objects_preserved": 833,
+          "total_claims": 837,
+          "family_counts": {
+            "legacy": {
+              "before": 332,
+              "after": 334,
+              "appended_ids": [
+                "LEG-I-NEW-WISE-ATTRIBUTED-128M-TEARDOWN",
+                "LEG-II-PS-SECOND-NEW-WISE-WONDERW"
+              ]
+            },
+            "modern": {
+              "before": 198,
+              "after": 198,
+              "appended_ids": []
+            },
+            "ds_gb": {
+              "before": 202,
+              "after": 204,
+              "appended_ids": [
+                "21100-024",
+                "COMPONENT-PUYA-P25Q32SH-NOR-32MBIT"
+              ]
+            },
+            "community_and_visuals": {
+              "before": 82,
+              "after": 82,
+              "appended_ids": []
+            },
+            "torii": {
+              "before": 19,
+              "after": 19,
+              "appended_ids": []
+            }
+          },
+          "unchanged_other_ledgers": [
+            "community_images.json",
+            "dssmm_packages.json",
+            "ds_gb_datasheets.json",
+            "ds_gb_packages.json",
+            "junior_community_packages.json",
+            "legacy_images.json",
+            "legacy_packages.json",
+            "modern_images.json",
+            "modern_packages.json",
+            "official_download_listings.json",
+            "redux_image_candidates.json"
+          ],
+          "package_observations": {
+            "legacy": 32,
+            "modern": 30,
+            "ds_gb": 38
+          },
+          "total_package_observations": 100,
+          "count_limit": "Acquisition observations are not unique versions or byte identities."
+        },
+        "images_associations": {
+          "source_image_counts": {
+            "legacy_images": 83,
+            "modern_images": 51,
+            "ds_gb_images": 97,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          },
+          "source_image_total": 250,
+          "consolidated_registry_total": 291,
+          "appended_source_id": "DSGB-IMG-097",
+          "new_local_copy_id": "CAT-DSGB-PARALLEL-PCB",
+          "new_unique_source_photographs": 1,
+          "same_source_and_local_photo_identity_verified": true,
+          "license_caption_dimensions_hash_and_scope_bound_to_reviewed_proposals": true,
+          "old_image_objects_and_association_prefix_preserved": true
+        },
+        "assets_pdf": {
+          "unchanged_raster_assets": 120,
+          "new_raster_assets": 3,
+          "new_original_jpeg": "Assets/Hardware/ez-flash-parallel/original/nds-index-front-pcb.jpg",
+          "new_thumbnails": 2,
+          "permission_photo_records_before": 40,
+          "permission_photo_records_after": 41,
+          "old_permission_manifest_bytes_preserved": true,
+          "unchanged_asset_script_style_ascii_files": 28,
+          "photo_reference_pdf_unchanged": true
+        },
+        "logs_historical_reports": {
+          "old_log_byte_prefixes": {
+            "Resources/Research/Legacy_Research_Log.md": {
+              "old_bytes_preserved": 198392,
+              "appended_bytes": 3410
+            },
+            "Resources/Research/DS_GB_Research_Log.md": {
+              "old_bytes_preserved": 146306,
+              "appended_bytes": 4065
+            },
+            "Resources/Research/Modern_Research_Log.md": {
+              "old_bytes_preserved": 169232,
+              "appended_bytes": 2493
+            },
+            "Resources/Research/Community_and_Visual_Research_Log.md": {
+              "old_bytes_preserved": 144670,
+              "appended_bytes": 2764
+            }
+          },
+          "historical_report_bytes_unchanged": [
+            "Resources/Research/Accessory_Unknowns_Validation.json",
+            "Resources/Research/Continuation_2027_01_01.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_1.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_2.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_3.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_4.json",
+            "Resources/Research/Continuation_2027_01_01_Heartbeat_5.json",
+            "Resources/Research/Followup_Validation.json",
+            "Resources/Research/Further_Gap_Validation.json",
+            "Resources/Research/Remaining_188_Validation.json",
+            "Resources/Research/Remaining_281_Validation.json",
+            "Resources/Research/Writer_Reference_Validation.json",
+            "Resources/Research/evidence_validation.json",
+            "Resources/Research/validation.json"
+          ],
+          "report_baseline": "ded1f372bc1968d6f0db169c070d7c1e0811e1a0"
+        },
+        "comparison_proof_history": {
+          "frozen_proof_queue_preserved": 1202,
+          "prior_stages_and_per_cell_history_preserved": true,
+          "comparison_cells": 2520,
+          "unchanged_display_cells": 2520,
+          "generic_cells_before": 141,
+          "generic_cells_after": 141,
+          "unresolved_wording_cells": 491,
+          "actual_node_audit_checked": true,
+          "all_generic_specific_proof_needs_preserved": true,
+          "physical_questions_resolved": 0
+        }
+      },
+      "errors": [],
+      "scope": "Read-only source preservation; git tree/show reads only. No network, generator, source build, historical execution or hardware operation. Only private preservation.json is written."
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T20:37:59.005571+00:00",
+      "scope": "Selected actual fresh production-preview pages, not every page or physical device.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "theme": "dark",
+        "pages": [
+          "Hardware/Galleries/ez-flash-parallel/",
+          "Models/All_DS/2023_EZ-Flash_Parallel/#section-21106"
+        ],
+        "observed": "Gallery View filter selected Uncovered component face and showed one of12references. Complete portrait board is contained without cropping; responsive image natural size640x664 and full original link1500x1557 confirmed. Caption, contributor credit, limits, CC deed and separate publisher-disclosure links readable. New Parallel part/density paragraph and source-specific earlier through-shell qualification readable in existing text column."
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "pages": [
+          "Hardware/Galleries/ez-flash-parallel/",
+          "Models/GBA/2002_EZ-Flash_I/#section-20110",
+          "Models/GBA/2003_EZ-Flash_II/#section-20204",
+          "Models/All_DS/2023_EZ-Flash_Parallel/#section-21106"
+        ],
+        "themes": [
+          "light",
+          "dark"
+        ],
+        "observed": "Actual phone screenshots show full portrait board with links beneath it, readable caption/credits/license/limits, and wrapped NewWise I/II passages with literal component and Chinese tokens. Original link actually opened1500x1557JPEG. Parallel component paragraph checked in dark mode. Measured document width375with viewport390on selected pages; no horizontal page overflow."
+      },
+      "theme_control": "Actual control switched dark to light; light persisted across model navigation. Original dark preference restored.",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true
+    },
+    "fresh_production_build": {
+      "checked_at_utc": "2027-01-01T20:35:50.371141+00:00",
+      "status": "passed",
+      "source_files": 417,
+      "source_bytes": 98901877,
+      "python": ".guide-tools\\remaining-188\\clean-env\\Scripts\\python.exe",
+      "scope": "Fresh public-source copy, isolated Python3.12/MkDocs1.6.1 environment without Pillow or private dependency overlay; same maintained checks and boundary as Pages workflow. This Windows run is distinct from the later actual Ubuntu Actions run.",
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0,
+          "log": "clean-build_image_catalog.log"
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0,
+          "log": "clean-build_reference.log"
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0,
+          "log": "clean-build_firmware_packages.log"
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0,
+          "log": "clean-add_banners.log"
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0,
+          "log": "clean-build_plain_text.log"
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0,
+          "log": "clean-validate_guide.log"
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0,
+          "log": "clean-validate_hardware_catalog.log"
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0,
+          "log": "clean-workflow-evidence-and-hardware-pages.log"
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0,
+          "log": "clean-workflow-hardware-page-bodies.log"
+        },
+        {
+          "label": "site",
+          "exit_code": 0,
+          "log": "clean-site.log"
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0,
+          "log": "clean-publication-boundary.log"
+        }
+      ]
+    }
+  },
+  "current_field_inventory": "Unknown_Field_Audit.json",
+  "hardware_json_sha256": "5fffa5fd886859d297e711c6cbf6eaf1618ccc30accb5bc7f0def1741ca5ba59"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "image_id": "CAT-DSGB-PARALLEL-PCB",
+    "model": "EZ-FLASH Parallel",
+    "model_ids": [
+      21100
+    ],
+    "revision": "Source-identified Parallel sample; PCB revision Unknown",
+    "view": "Uncovered component face",
+    "caption": "Uncovered Parallel component-face photograph: U1 visibly reads GW1N-LV9 / QN48C6/I5 and U2 reads PUYA / P25Q32SH, beside the microSD socket.",
+    "limitations": "One source-identified Parallel sample; no same-unit HELP/hardware-ID screen, opposite-face photograph or production-wide PCB/revision mapping established. Visible part markings do not establish cartridge-accessible memory, microSD capacity, RAM or total console current. No full BOM, exact manufacture date, electrical test, repair procedure or factory-untouched condition inferred. Lower batch/lot lines are not interpreted as dates.",
+    "width": 1500,
+    "height": 1557,
+    "group": "ds",
+    "source_page": "https://nds.flashcarts.net/card/ezflash-parallel",
+    "image_url": "https://nds.flashcarts.net/assets/images/cards/ezflash-parallel/front_pcb.jpg",
+    "local_path": "Assets/Hardware/ez-flash-parallel/original/nds-index-front-pcb.jpg",
+    "attribution": "flashcarts.net contributors (image added by Kei/coderkei; photographer not independently identified)",
+    "official_manufacturer": false,
+    "license": "CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International); publisher work-wide disclosure with no image exclusion observed",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_deed_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "permission_checked_on": "2027-01-01",
+    "photographed_on": "Unknown",
+    "visually_inspected_on": "2027-01-01",
+    "alterations": "None to the original JPEG; separately generated navigation copies use the same CC BY-NC-SA 4.0 license.",
+    "sha256": "eed7867e9762e3bbb95adbb9b2feba0c72976c7f6dc30a3ef0e9b7ed11fc01c0",
+    "bytes": 145745,
+    "permission_statement_url": "https://nds.flashcarts.net/license.html",
+    "credit_short": "NDS Flashcart Index / flashcarts.net contributors"
+  }
+]

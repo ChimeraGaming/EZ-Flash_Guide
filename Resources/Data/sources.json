@@ -6207,6 +6207,15 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-1eb70a71c26b7421",
+    "url": "https://bbs.newwise.com/thread-21468-1-1.html",
+    "referenced_by": [
+      "claim:LEG-I-NEW-WISE-ATTRIBUTED-128M-TEARDOWN",
+      "claim:LEG-II-PS-SECOND-NEW-WISE-WONDERW"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-31a2d93eaf5e7417",
     "url": "https://bg6tnb.github.io/gba-follow-up.html",
     "referenced_by": [
@@ -6499,7 +6508,9 @@
     "source_id": "SRC-70f996d224ee0c1f",
     "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
     "referenced_by": [
-      "CATIMG-BLUE-WIKI-001"
+      "CAT-DSGB-PARALLEL-PCB",
+      "CATIMG-BLUE-WIKI-001",
+      "DSGB-IMG-097"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -9302,6 +9313,23 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-f6aba8cc7192e0f0",
+    "url": "https://github.com/flashcarts/nds-index/blob/26275e4defab46a1520fc731c215d2b70718e00a/assets/images/cards/ezflash-parallel/front_pcb.jpg",
+    "referenced_by": [
+      "DSGB-IMG-097",
+      "claim:21100-024"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-d363a1b5ad46734f",
+    "url": "https://github.com/flashcarts/nds-index/commit/26275e4defab46a1520fc731c215d2b70718e00a",
+    "referenced_by": [
+      "DSGB-IMG-097"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-a8e548c1447ca8ea",
     "url": "https://github.com/gbdev/pandocs/blob/master/src/CGB_Registers.md#ff56--rp-cgb-mode-only-infrared-communications-port",
     "referenced_by": [
@@ -9989,6 +10017,7 @@
     "source_id": "SRC-2462e6e24556e299",
     "url": "https://media.digikey.com/pdf/Data%20Sheets/Intel%20PDFs/28F128%2C320%2C640J3A.pdf",
     "referenced_by": [
+      "claim:LEG-I-NEW-WISE-ATTRIBUTED-128M-TEARDOWN",
       "claim:LEG-I-NOR-001"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
@@ -10002,13 +10031,36 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-1780586b79635dde",
+    "url": "https://nds.flashcarts.net/assets/images/cards/ezflash-parallel/front_pcb.jpg",
+    "referenced_by": [
+      "CAT-DSGB-PARALLEL-PCB",
+      "DSGB-IMG-097",
+      "claim:21100-024"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-f0301fbabdc53f13",
     "url": "https://nds.flashcarts.net/card/ezflash-parallel",
     "referenced_by": [
+      "CAT-DSGB-PARALLEL-PCB",
+      "DSGB-IMG-097",
       "claim:21100-009",
       "claim:21100-016",
       "claim:21100-017",
+      "claim:21100-024",
       "model-21100"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-3753bef8beecfb33",
+    "url": "https://nds.flashcarts.net/license.html",
+    "referenced_by": [
+      "CAT-DSGB-PARALLEL-PCB",
+      "DSGB-IMG-097",
+      "claim:21100-024"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -11491,6 +11543,22 @@
       "claim:20900-030",
       "claim:20900-031",
       "model-20900"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-3495d61f5295024c",
+    "url": "https://www.puyasemi.com/download_path/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/Flash/P25Q32SH_Datasheet_V2.0.pdf",
+    "referenced_by": [
+      "claim:COMPONENT-PUYA-P25Q32SH-NOR-32MBIT"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-5e9bb9855461dea5",
+    "url": "https://www.puyasemi.com/en/h_series653/3177.html",
+    "referenced_by": [
+      "claim:COMPONENT-PUYA-P25Q32SH-NOR-32MBIT"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

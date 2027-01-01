@@ -86,6 +86,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [next capacity, community-software and owner-reference follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16766) adds directly attributed 2 Gbit III advertising, later II Writer Linux test limits, separate DE troubleshooting outcomes and four source-image references. **141 generic comparison cells remain** after two partial contexts; fitted components, exact save paths and unresolved failures retain their proof needs. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_5.json).
 
+- The [next early-inventory and clear-board follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16767) adds two attributed NewWise reports and a licensed, readable Parallel PCB photograph with exact Puya component-family type/density evidence. **141 generic comparison cells remain; all 2,520 comparison texts are unchanged.** The original-I fitted inventory, PowerStar capacity/revision, complete Parallel board inventory and original-OMEGA firmware package retain their proof needs. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_6.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

@@ -389,6 +389,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16361](Research/Legacy_Research_Log.md#16361) | Original manufacturer 512 Mbit PowerStar exterior recovered | Resources/Research/Legacy_Research_Log.md |
 | [16362](Research/Legacy_Research_Log.md#16362) | Direct color-bundle nominal-memory wording | Resources/Research/Legacy_Research_Log.md |
 | [16363](Research/Legacy_Research_Log.md#16363) | Capacity-qualified 2G retailer flash and SMS context | Resources/Research/Legacy_Research_Log.md |
+| [16364](Research/Legacy_Research_Log.md#16364) | Attributed original-I teardown and unexpanded PowerStar owner label | Resources/Research/Legacy_Research_Log.md |
 | [16400](Research/Modern_Research_Log.md#16400) | Modern GBA primary-source audit | Resources/Research/Modern_Research_Log.md |
 | [16401](Research/Modern_Research_Log.md#16401) | What was examined | Resources/Research/Modern_Research_Log.md |
 | [16402](Research/Modern_Research_Log.md#16402) | Recovered manufacturer publication records | Resources/Research/Modern_Research_Log.md |
@@ -460,6 +461,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16468](Research/Modern_Research_Log.md#16468) | Original Air and OMEGA maintenance outcomes with source limits | Resources/Research/Modern_Research_Log.md |
 | [16469](Research/Modern_Research_Log.md#16469) | Original OMEGA mixed-version report and final announcement-page follow-through | Resources/Research/Modern_Research_Log.md |
 | [16470](Research/Modern_Research_Log.md#16470) | Original-DE alternate-console and replacement outcomes | Resources/Research/Modern_Research_Log.md |
+| [16471](Research/Modern_Research_Log.md#16471) | Original OMEGA archive-catalog and backend-tree follow-through | Resources/Research/Modern_Research_Log.md |
 | [16500](Research/DS_GB_Research_Log.md#16500) | DS and GB research log | Resources/Research/DS_GB_Research_Log.md |
 | [16501](Research/DS_GB_Research_Log.md#16501) | Scope and evidence handling | Resources/Research/DS_GB_Research_Log.md |
 | [16502](Research/DS_GB_Research_Log.md#16502) | Archive transport and actual capture discovery | Resources/Research/DS_GB_Research_Log.md |
@@ -517,6 +519,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16554](Research/DS_GB_Research_Log.md#16554) | Shared reported software IDs are not unique PCB identity | Resources/Research/DS_GB_Research_Log.md |
 | [16555](Research/DS_GB_Research_Log.md#16555) | Unmapped EZ5C1 review sample and full-size retail-document limits | Resources/Research/DS_GB_Research_Log.md |
 | [16556](Research/DS_GB_Research_Log.md#16556) | GameGaz Vi owner photographs and historical metadata-date boundary | Resources/Research/DS_GB_Research_Log.md |
+| [16557](Research/DS_GB_Research_Log.md#16557) | Clear Parallel fitted-part photograph and licensed reference | Resources/Research/DS_GB_Research_Log.md |
 | [16600](Community/EZFlash_II_Writer.md#16600) | EZ-Flash II Writer by tinaut1986 | Resources/Community/EZFlash_II_Writer.md |
 | [16601](Community/EZFlash_II_Writer.md#16601) | Original project and release record | Resources/Community/EZFlash_II_Writer.md |
 | [16602](Community/EZFlash_II_Writer.md#16602) | Exact compatibility and test boundaries | Resources/Community/EZFlash_II_Writer.md |
@@ -619,6 +622,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16764](Research/Community_and_Visual_Research_Log.md#16764) | Attributed maintenance outcomes and additional source photographs | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16765](Research/Community_and_Visual_Research_Log.md#16765) | Bundle-specific nominal memory and a separate early 3in1 board sample | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16766](Research/Community_and_Visual_Research_Log.md#16766) | Capacity-specific III advertising, later II Writer tests and original owner references | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16767](Research/Community_and_Visual_Research_Log.md#16767) | Early owner inventories and a licensed clear Parallel PCB photograph | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |

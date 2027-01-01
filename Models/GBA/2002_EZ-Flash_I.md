@@ -144,6 +144,8 @@ Cartridge NOR, save memory, battery, cartridge interface and associated logic; s
 
 [Reiner Ziegler hardware notes](https://reinerziegler.de.mirrors.gg8.se/GBA/gba.htm) separately describe a 256 Mbit unit with two Intel 28F128J3A packages, IS62LV2568LL SRAM and Xilinx XCR3128XL VQ100 logic. This is preserved independent documentation, not another board inspected for this guide; its SRAM marking must not be substituted for the photographed 128 Mbit unit above.
 
+An [attributed NewWise teardown](https://bbs.newwise.com/thread-21468-1-1.html) by curator **左眼看着过去** names an original-I **128M old-white** unit and reports two `28F640J3A` chips, `XCR3128XL / VQ100`, `Panasonic Japan VL2020` and board text `EZ-Cart 128/256 / Ca1B1rd-BDN 2002`. The [Intel ordering table, printed page 66](https://media.digikey.com/pdf/Data%20Sheets/Intel%20PDFs/28F128%2C320%2C640J3A.pdf) defines the 640 family as **64 Mbit**; that reference does not independently verify this owner's fitted parts. No photograph was certified from this report. The claimed September 2002 old-white identity is the owner's statement, not a manufacturer date; the compiled post's initial header does not date each contribution. [Review limits](../../Resources/Research/Legacy_Research_Log.md#16364).
+
 <a id="20111"></a>
 ## [20111] Memory Specifications
 

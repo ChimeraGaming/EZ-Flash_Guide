@@ -4055,5 +4055,36 @@
     "source_access": "accessed",
     "checked_on": "2027-01-01",
     "limitations": "Advertised capacity-specific storage-layer context only. No raw save format, file/state path, source-to-installed loader mapping, latest-pending-save export order or completed physical backup is established."
+  },
+  {
+    "claim_id": "LEG-I-NEW-WISE-ATTRIBUTED-128M-TEARDOWN",
+    "model": "EZ-Flash I, owner-identified original white 128M sample",
+    "category": "Attributed component and board-marking report",
+    "statement": "In a compiled NewWise first post, curator 左眼看着过去 explicitly introduces their own EZ-Flash Cart 128M teardown and calls the unit an old-white September 2002 example. The report transcribes two 28F640J3A flash chips, Xilinx XCR3128XL/VQ100, Panasonic Japan VL2020 and board text EZ-Cart 128/256 / Ca1B1rd-BDN 2002.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://bbs.newwise.com/thread-21468-1-1.html",
+    "source_locator": "Compiled first post: 下面是我写的 introduces the EZ-Flash Cart 128M section; board/battery/flash/CPLD paragraphs and 本人用的是2002年9月的老白版. Reader lines 156–219.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "limitations": "Attributed owner text, not independently inspected photographs or a complete BOM. The initial post displays 2003-10-14, but contribution/edit times are unestablished. No capacity/revision-wide component mapping, inferred absence of PSRAM/FRAM, independently verified fitted density or replacement-cell recommendation. The inconsistent USB-chip CPLD description is excluded.",
+    "supporting_sources": [
+      {
+        "url": "https://media.digikey.com/pdf/Data%20Sheets/Intel%20PDFs/28F128%2C320%2C640J3A.pdf",
+        "locator": "Intel manufacturer datasheet, Appendix G Ordering Information, printed page66. Device Density identifies640 as x8/x16(64Mbit). The reference supports the reported part-family density only; it does not independently identify fitted chips, prefix, package or speed grade.",
+        "access": "accessed"
+      }
+    ]
+  },
+  {
+    "claim_id": "LEG-II-PS-SECOND-NEW-WISE-WONDERW",
+    "model": "EZ-Flash II PowerStar, contributor-described 256 second version",
+    "category": "Capacity-named owner example",
+    "statement": "The same compiled first post explicitly credits Wonder_W with a description beginning 我用的是ez2ps256第二版, identifying their unit by a 256 capacity name and second-version wording. It is an attributed owner example, not a manufacturer type/capacity matrix.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://bbs.newwise.com/thread-21468-1-1.html",
+    "source_locator": "站友Wonder_W的使用心得 heading and immediately following sentence, reader lines 111–115.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "limitations": "The compact 256 name is not an expanded unit or measured capacity. No label/PCB photograph authenticates the manufacturer-defined second type, no individual contribution date is supplied, and no full range/all-board capacity or fitted part follows. Do not merge a different contributor’s chip narrative into this specimen."
   }
 ]

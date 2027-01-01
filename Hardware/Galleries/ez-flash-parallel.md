@@ -210,6 +210,26 @@ Apache Thunder’s altered Parallel board shows a black jumper wire, exposed con
 
 <!-- hardware-photo:DSGB-IMG-084:end -->
 
+<!-- hardware-photo:CAT-DSGB-PARALLEL-PCB:start -->
+
+### Uncovered component face · CAT-DSGB-PARALLEL-PCB
+
+![Uncovered Parallel component-face photograph: U1 visibly reads GW1N-LV9 / QN48C6/I5 and U2 reads PUYA / P25Q32SH, beside the microSD socket.](../../Assets/Hardware/ez-flash-parallel/thumbnails/cat-dsgb-parallel-pcb-640.webp)
+
+[Open full-resolution original](../../Assets/Hardware/ez-flash-parallel/original/nds-index-front-pcb.jpg) · [Original source page](https://nds.flashcarts.net/card/ezflash-parallel) · [Original image](https://nds.flashcarts.net/assets/images/cards/ezflash-parallel/front_pcb.jpg)
+
+Uncovered Parallel component-face photograph: U1 visibly reads GW1N-LV9 / QN48C6/I5 and U2 reads PUYA / P25Q32SH, beside the microSD socket.
+
+**View/revision:** Source-identified Parallel sample; PCB revision Unknown.
+
+**Credit:** flashcarts.net contributors (image added by Kei/coderkei; photographer not independently identified). **Inspection:** Original pixels inspected on 2027-01-01
+
+**Limits:** One source-identified Parallel sample; no same-unit HELP/hardware-ID screen, opposite-face photograph or production-wide PCB/revision mapping established. Visible part markings do not establish cartridge-accessible memory, microSD capacity, RAM or total console current. No full BOM, exact manufacture date, electrical test, repair procedure or factory-untouched condition inferred. Lower batch/lot lines are not interpreted as dates.
+
+**Reuse:** CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International); publisher work-wide disclosure with no image exclusion observed · [License](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [Permission statement](https://nds.flashcarts.net/license.html)
+
+<!-- hardware-photo:CAT-DSGB-PARALLEL-PCB:end -->
+
 <!-- hardware-gallery:end -->
 
 <a id="45102"></a>

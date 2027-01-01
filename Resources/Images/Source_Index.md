@@ -4012,6 +4012,25 @@ The owner’s three-card comparison shows original V at left, V Plus at center a
 **Reuse:** Unknown; no affirmative image-specific reuse grant located in the inspected article. Source links only, no public local asset.
 
 
+### <a id="image-dsgb-img-097"></a>EZ-FLASH Parallel: Uncovered component face (`DSGB-IMG-097`)
+
+[Source page](https://nds.flashcarts.net/card/ezflash-parallel), [image](https://nds.flashcarts.net/assets/images/cards/ezflash-parallel/front_pcb.jpg)
+
+**Credit:** flashcarts.net contributors; Kei/coderkei added this image in the repository, photographer not independently identified
+
+Uncovered Parallel component-face photograph: U1 visibly reads GW1N-LV9 / QN48C6/I5 and U2 reads PUYA / P25Q32SH, beside the microSD socket.
+
+**Context:** Source-identified Parallel; no PCB/revision code mapped.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** One source-identified Parallel sample; no same-unit HELP/hardware-ID screen, opposite-face photograph or production-wide PCB/revision mapping established. Visible part markings do not establish cartridge-accessible memory, microSD capacity, RAM or total console current. No full BOM, exact manufacture date, electrical test, repair procedure or factory-untouched condition inferred. Lower batch/lot lines are not interpreted as dates.
+
+**Reuse:** CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International); publisher work-wide disclosure with no image exclusion observed
+
+
 
 <a id="16800"></a>
 ## [16800] Redux historical exterior sources

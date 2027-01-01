@@ -110,6 +110,8 @@ The original Chinese 512 Mbit PowerStar notice is earlier than its English local
 
 The March 10, 2004 client announcement specifically requires **driver 1.50 for the new II 512 Mbit hardware**, while the product notice says it works with previously sold writers. These are different compatibility questions: a physically compatible writer still needs the matching historical software/driver. They do not qualify all unknown writers or modern operating systems. [Original software requirement](http://web.archive.org/web/20040406074528id_/http://www.ezflash.cn:80/shownewsc.asp?id=4); [product notice](http://web.archive.org/web/20040406074009id_/http://www.ezflash.cn:80/shownewsc.asp?id=3).
 
+A [NewWise contribution credited to Wonder_W](https://bbs.newwise.com/thread-21468-1-1.html) calls the owner's unit **`ez2ps256第二版`**. This preserves the contributor's second-version wording; the compact **256** token is not an expanded capacity unit or measurement. No label/PCB photograph confirms the maker-defined second type or its capacity range, so the capacity question remains unresolved. The compiled first-post header does not date this individual contribution. [Source limits](../../Resources/Research/Legacy_Research_Log.md#16364).
+
 <a id="20205"></a>
 ## [20205] Cartridge Identification
 

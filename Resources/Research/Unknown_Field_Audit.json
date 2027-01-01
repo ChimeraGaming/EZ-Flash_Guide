@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T19:59:59+00:00",
+  "generated_at_utc": "2027-01-01T20:34:33+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -37,7 +37,7 @@
   "later_followup_cells": 519,
   "current_generic_cells_with_specific_proof_needs": 141,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "1d7b47b76fb1fe30440de5ef34ae93175f97b0bd06c7a88edb15d51961af30a9",
+  "current_hardware_json_sha256": "5fffa5fd886859d297e711c6cbf6eaf1618ccc30accb5bc7f0def1741ca5ba59",
   "entries": [
     {
       "id": "model-20100",
@@ -18617,7 +18617,7 @@
             "proof_needed": "Need a qualified NOR specification or readable fitted part/capacity for this entry. A family-common chip or a different labeled unit is not a complete variant mapping.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_qualified_partial_retailer_context",
             "kind": "fitted_component",
@@ -19045,7 +19045,7 @@
             "proof_needed": "Need capacity/PCB/loader-specific directory/export evidence. Do not project reviewed 1 Gbit Saver or generic manual state paths onto 8 Gbit/2 Gbit/4 Gbit/EZ395.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_qualified_partial_retailer_context",
             "kind": "documentary_workflow_or_identification",
@@ -88950,9 +88950,9 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "Two named EZ3-2G retailer contexts replace generic NOR and save-location placeholders. The advertised standard-flash and separate loader areas do not identify NOR technology, fitted parts or a measured usable layout. Advertised SMS copies within EZ-Disk do not establish the ordinary/numbered/state paths or export order. All 2,518 other comparison texts, earlier per-cell assessments and frozen proof/source histories are preserved. No physical question is resolved. New owner/retailer/source-photo evidence stays attributed and sample-specific. The unresolved-wording count comes from the actual Node rendering audit and is a keyword inventory, not an independent fact count.",
-  "latest_followup_cells": 2,
-  "latest_followup_changed_display_cells": 2,
+  "latest_followup_scope": "A new attributed Parallel component-face photograph and primary Puya part-density document add sample/document context, while historical NewWise pages add qualified legacy documentary context. The source-ledger and licensed local-photo entries refer to the same original photograph, not two physical specimens. None changes the 2,520 comparison texts or closes the 141 generic proof needs. The original OMEGA archive/backend-tree follow-through recovered no distinct K1.08/FW9 container. All earlier source/proof queues, per-cell assessments and histories remain preserved. The unresolved-wording count is taken from the actual Node rendering audit; no hardware measurement or full BOM is established.",
+  "latest_followup_cells": 0,
+  "latest_followup_changed_display_cells": 0,
   "latest_followup_other_display_changes": 0,
   "latest_followup_retained_generic_cells": 141,
   "latest_followup_count_meaning": "Changed display cells can contain partial documentary context with remaining proof needs; they are not independently resolved physical facts.",
@@ -89043,7 +89043,17 @@
       "other_display_changes": 0,
       "fully_resolved_physical_questions": 0,
       "scope": "Two named EZ3-2G retailer contexts replace generic NOR and save-location placeholders. The advertised standard-flash and separate loader areas do not identify NOR technology, fitted parts or a measured usable layout. Advertised SMS copies within EZ-Disk do not establish the ordinary/numbered/state paths or export order. All 2,518 other comparison texts, earlier per-cell assessments and frozen proof/source histories are preserved. No physical question is resolved. New owner/retailer/source-photo evidence stays attributed and sample-specific. The unresolved-wording count comes from the actual Node rendering audit and is a keyword inventory, not an independent fact count."
+    },
+    {
+      "stage_id": "continuation-2027-01-01-heartbeat6",
+      "baseline_generic_cells": 141,
+      "newly_assessed_generic_cells": 0,
+      "changed_display_cells": 0,
+      "retained_generic_cells": 141,
+      "other_display_changes": 0,
+      "fully_resolved_physical_questions": 0,
+      "scope": "A new attributed Parallel component-face photograph and primary Puya part-density document add sample/document context, while historical NewWise pages add qualified legacy documentary context. The source-ledger and licensed local-photo entries refer to the same original photograph, not two physical specimens. None changes the 2,520 comparison texts or closes the 141 generic proof needs. The original OMEGA archive/backend-tree follow-through recovered no distinct K1.08/FW9 container. All earlier source/proof queues, per-cell assessments and histories remain preserved. The unresolved-wording count is taken from the actual Node rendering audit; no hardware measurement or full BOM is established."
     }
   ],
-  "latest_followup_baseline_generic_cells": 143
+  "latest_followup_baseline_generic_cells": 141
 }

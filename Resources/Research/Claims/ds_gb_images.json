@@ -2560,5 +2560,43 @@
     "height": 480,
     "dimension_basis": "Received JPEG SOF dimensions, consistent with the displayed original.",
     "limitations": "Closed-shell exterior only. No readable PCB code, complete memory/cell part, capacity, hardware-ID HELP screen or per-batch BOM. Article publication/date metadata is not a camera, manufacture, exact arrival, shipment or first-sale date. The author describes a card-only purchase without establishing a manufacturer Standard/Express package label. No numerical hardware/revision identity is inferred from white label, shell shade, age or reported compatibility."
-  }
+  },
+{
+  "image_id": "DSGB-IMG-097",
+  "model": "EZ-FLASH Parallel",
+  "model_ids": [
+    21100
+  ],
+  "revision": "Source-identified Parallel; no PCB/revision code mapped",
+  "view": "Uncovered component face",
+  "source_page": "https://nds.flashcarts.net/card/ezflash-parallel",
+  "image_url": "https://nds.flashcarts.net/assets/images/cards/ezflash-parallel/front_pcb.jpg",
+  "source_author": "flashcarts.net contributors; Kei/coderkei added this image in the repository, photographer not independently identified",
+  "caption": "Uncovered Parallel component-face photograph: U1 visibly reads GW1N-LV9 / QN48C6/I5 and U2 reads PUYA / P25Q32SH, beside the microSD socket.",
+  "license": "CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International); publisher work-wide disclosure with no image exclusion observed",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_deed_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "reuse_policy": "Licensed reference under CC BY-NC-SA 4.0; attribute flashcarts.net contributors, link the original source and license, and retain the noncommercial/share-alike conditions. Original image bytes remain unchanged.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-01",
+  "limitations": "One source-identified Parallel sample; no same-unit HELP/hardware-ID screen, opposite-face photograph or production-wide PCB/revision mapping established. Visible part markings do not establish cartridge-accessible memory, microSD capacity, RAM or total console current. No full BOM, exact manufacture date, electrical test, repair procedure or factory-untouched condition inferred. Lower batch/lot lines are not interpreted as dates.",
+  "visual_status": "Unchanged original pixels independently inspected by two reviewers on 2027-01-01; no enhancement, reconstruction or electrical test.",
+  "visual_observations": "Uncovered Parallel component-face photograph: U1 visibly reads GW1N-LV9 / QN48C6/I5 and U2 reads PUYA / P25Q32SH, beside the microSD socket.",
+  "image_sha256": "eed7867e9762e3bbb95adbb9b2feba0c72976c7f6dc30a3ef0e9b7ed11fc01c0",
+  "image_bytes": 145745,
+  "width": 1500,
+  "height": 1557,
+  "image_access": {
+    "status": "accessed",
+    "method": "Exact source-page image src followed by normal HTTPS 200 GET with default TLS validation; unchanged full original independently inspected by two reviewers."
+  },
+  "source_history": {
+    "commit_url": "https://github.com/flashcarts/nds-index/commit/26275e4defab46a1520fc731c215d2b70718e00a",
+    "pinned_file_url": "https://github.com/flashcarts/nds-index/blob/26275e4defab46a1520fc731c215d2b70718e00a/assets/images/cards/ezflash-parallel/front_pcb.jpg",
+    "added_at": "2025-03-04T21:07:25Z",
+    "date_limit": "Repository addition date only; no photo-capture or cartridge manufacture date established."
+  },
+  "permission_statement_url": "https://nds.flashcarts.net/license.html",
+  "credit_short": "NDS Flashcart Index / flashcarts.net contributors"
+}
 ]

@@ -3287,7 +3287,9 @@
         "DSGB-IMG-081",
         "DSGB-IMG-083",
         "DSGB-IMG-084",
-        "REF-017"
+        "DSGB-IMG-097",
+        "REF-017",
+        "CAT-DSGB-PARALLEL-PCB"
       ],
       "cartridge_slot": "Nintendo DS Slot-1",
       "manufacturing_status": "Listed. Current maker software listing observed; manufacture and stock were not independently established.",
@@ -10346,6 +10348,47 @@
       "date_accessed": "2026-12-29"
     },
     {
+      "image_id": "DSGB-IMG-097",
+      "model": "EZ-FLASH Parallel",
+      "model_ids": [
+        21100
+      ],
+      "revision": "Source-identified Parallel; no PCB/revision code mapped",
+      "view": "Uncovered component face",
+      "source_page": "https://nds.flashcarts.net/card/ezflash-parallel",
+      "caption": "Uncovered Parallel component-face photograph: U1 visibly reads GW1N-LV9 / QN48C6/I5 and U2 reads PUYA / P25Q32SH, beside the microSD socket.",
+      "checked_on": "2027-01-01",
+      "limitations": "One source-identified Parallel sample; no same-unit HELP/hardware-ID screen, opposite-face photograph or production-wide PCB/revision mapping established. Visible part markings do not establish cartridge-accessible memory, microSD capacity, RAM or total console current. No full BOM, exact manufacture date, electrical test, repair procedure or factory-untouched condition inferred. Lower batch/lot lines are not interpreted as dates.",
+      "width": 1500,
+      "height": 1557,
+      "credit_short": "NDS Flashcart Index / flashcarts.net contributors",
+      "local_path": "Assets/Hardware/ez-flash-parallel/original/nds-index-front-pcb.jpg",
+      "thumbnails": [
+        {
+          "path": "Assets/Hardware/ez-flash-parallel/thumbnails/cat-dsgb-parallel-pcb-320.webp",
+          "width": 320,
+          "height": 332,
+          "bytes": 29742,
+          "sha256": "865fa6590390a44b21f53f040d634908a1c9aed3e3607b6cd3ff78f89e4b8e1a"
+        },
+        {
+          "path": "Assets/Hardware/ez-flash-parallel/thumbnails/cat-dsgb-parallel-pcb-640.webp",
+          "width": 640,
+          "height": 664,
+          "bytes": 83240,
+          "sha256": "cf5756c1d70868cd4b885c2a2ac1296b682917752856e64a09c617406497d276"
+        }
+      ],
+      "permission": "CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International); publisher work-wide disclosure with no image exclusion observed",
+      "permission_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original_sha256": "eed7867e9762e3bbb95adbb9b2feba0c72976c7f6dc30a3ef0e9b7ed11fc01c0",
+      "photographer": "flashcarts.net contributors; Kei/coderkei added this image in the repository, photographer not independently identified",
+      "official_manufacturer": false,
+      "verification_status": "Unchanged original pixels independently inspected by two reviewers on 2027-01-01; no enhancement, reconstruction or electrical test.",
+      "usage_permissions": "CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International); publisher work-wide disclosure with no image exclusion observed",
+      "date_accessed": "2027-01-01"
+    },
+    {
       "image_id": "REF-001",
       "model": "Several families",
       "revision": "Collection overview",
@@ -12033,6 +12076,49 @@
       "photographer": "Simon van de Berg / Scorpei",
       "verification_status": "Original pixels inspected on 2027-01-01",
       "usage_permissions": "CC BY-NC-SA 2.5 Netherlands; original images and resized navigation copies retain this license, separate from guide text.",
+      "date_accessed": "2027-01-01"
+    },
+    {
+      "image_id": "CAT-DSGB-PARALLEL-PCB",
+      "model": "EZ-FLASH Parallel",
+      "model_ids": [
+        21100
+      ],
+      "revision": "Source-identified Parallel sample; PCB revision Unknown",
+      "view": "Uncovered component face",
+      "caption": "Uncovered Parallel component-face photograph: U1 visibly reads GW1N-LV9 / QN48C6/I5 and U2 reads PUYA / P25Q32SH, beside the microSD socket.",
+      "limitations": "One source-identified Parallel sample; no same-unit HELP/hardware-ID screen, opposite-face photograph or production-wide PCB/revision mapping established. Visible part markings do not establish cartridge-accessible memory, microSD capacity, RAM or total console current. No full BOM, exact manufacture date, electrical test, repair procedure or factory-untouched condition inferred. Lower batch/lot lines are not interpreted as dates.",
+      "width": 1500,
+      "height": 1557,
+      "source_page": "https://nds.flashcarts.net/card/ezflash-parallel",
+      "local_path": "Assets/Hardware/ez-flash-parallel/original/nds-index-front-pcb.jpg",
+      "official_manufacturer": false,
+      "permission_checked_on": "2027-01-01",
+      "photographed_on": "Unknown",
+      "visually_inspected_on": "2027-01-01",
+      "credit_short": "NDS Flashcart Index / flashcarts.net contributors",
+      "thumbnails": [
+        {
+          "path": "Assets/Hardware/ez-flash-parallel/thumbnails/cat-dsgb-parallel-pcb-320.webp",
+          "width": 320,
+          "height": 332,
+          "bytes": 29742,
+          "sha256": "865fa6590390a44b21f53f040d634908a1c9aed3e3607b6cd3ff78f89e4b8e1a"
+        },
+        {
+          "path": "Assets/Hardware/ez-flash-parallel/thumbnails/cat-dsgb-parallel-pcb-640.webp",
+          "width": 640,
+          "height": 664,
+          "bytes": 83240,
+          "sha256": "cf5756c1d70868cd4b885c2a2ac1296b682917752856e64a09c617406497d276"
+        }
+      ],
+      "permission": "CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International); publisher work-wide disclosure with no image exclusion observed",
+      "permission_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original_sha256": "eed7867e9762e3bbb95adbb9b2feba0c72976c7f6dc30a3ef0e9b7ed11fc01c0",
+      "photographer": "flashcarts.net contributors (image added by Kei/coderkei; photographer not independently identified)",
+      "verification_status": "Original pixels inspected on 2027-01-01",
+      "usage_permissions": "CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International); publisher work-wide disclosure with no image exclusion observed",
       "date_accessed": "2027-01-01"
     }
   ],

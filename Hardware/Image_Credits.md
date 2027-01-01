@@ -2795,6 +2795,20 @@ Generated from the original source ledgers and permission-backed local photo man
 
 **Limits:** Closed-shell exterior only. No readable PCB code, complete memory/cell part, capacity, hardware-ID HELP screen or per-batch BOM. Article publication/date metadata is not a camera, manufacture, exact arrival, shipment or first-sale date. The author describes a card-only purchase without establishing a manufacturer Standard/Express package label. No numerical hardware/revision identity is inferred from white label, shell shade, age or reported compatibility.
 
+### DSGB-IMG-097 · EZ-FLASH Parallel
+
+[Uncovered component face](https://nds.flashcarts.net/card/ezflash-parallel) · [Original image](https://nds.flashcarts.net/assets/images/cards/ezflash-parallel/front_pcb.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** flashcarts.net contributors; Kei/coderkei added this image in the repository, photographer not independently identified. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International); publisher work-wide disclosure with no image exclusion observed
+
+**Verification:** Unchanged original pixels independently inspected by two reviewers on 2027-01-01; no enhancement, reconstruction or electrical test.. **Access date:** 2027-01-01.
+
+[Unchanged local original](../Assets/Hardware/ez-flash-parallel/original/nds-index-front-pcb.jpg) · SHA256 `eed7867e9762e3bbb95adbb9b2feba0c72976c7f6dc30a3ef0e9b7ed11fc01c0`. Thumbnails resize the complete composition and retain its ICC profile.
+
+**Limits:** One source-identified Parallel sample; no same-unit HELP/hardware-ID screen, opposite-face photograph or production-wide PCB/revision mapping established. Visible part markings do not establish cartridge-accessible memory, microSD capacity, RAM or total console current. No full BOM, exact manufacture date, electrical test, repair procedure or factory-untouched condition inferred. Lower batch/lot lines are not interpreted as dates.
+
 ### REDUX-IMG-001 · EZ-FLASH Redux
 
 [Cartridge front](http://web.archive.org/web/20161108230353/http://www.ezflash.cn:80/product/ez-flash-redux/) · [Original image](http://www.ezflash.cn/wp-content/uploads/2016/11/ezr-3-740x492.jpg) · Manufacturer-hosted source
@@ -3582,5 +3596,19 @@ Generated from the original source ledgers and permission-backed local photo man
 [Unchanged local original](../Assets/Hardware/ez-flash-iv-lite-deluxe/original/scorpei-pcb-front.jpg) · SHA256 `526c5c31cdbdd2f7b33a7dcff21e3302e59148e4a96e1742b826f7ecf79f69d5`. Thumbnails resize the complete composition and retain its ICC profile.
 
 **Limits:** One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.
+
+### CAT-DSGB-PARALLEL-PCB · EZ-FLASH Parallel
+
+[Uncovered component face](https://nds.flashcarts.net/card/ezflash-parallel) · [Original image](https://nds.flashcarts.net/assets/images/cards/ezflash-parallel/front_pcb.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** flashcarts.net contributors (image added by Kei/coderkei; photographer not independently identified). **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International); publisher work-wide disclosure with no image exclusion observed
+
+**Verification:** Original pixels inspected on 2027-01-01. **Access date:** 2027-01-01.
+
+[Unchanged local original](../Assets/Hardware/ez-flash-parallel/original/nds-index-front-pcb.jpg) · SHA256 `eed7867e9762e3bbb95adbb9b2feba0c72976c7f6dc30a3ef0e9b7ed11fc01c0`. Thumbnails resize the complete composition and retain its ICC profile.
+
+**Limits:** One source-identified Parallel sample; no same-unit HELP/hardware-ID screen, opposite-face photograph or production-wide PCB/revision mapping established. Visible part markings do not establish cartridge-accessible memory, microSD capacity, RAM or total console current. No full BOM, exact manufacture date, electrical test, repair procedure or factory-untouched condition inferred. Lower batch/lot lines are not interpreted as dates.
 
 [Machine-readable image registry](../Resources/Data/image-sources.json). The earlier [twenty-photo companion](../Resources/Images/Photo_Companion.md) remains a separate unchanged artifact.
