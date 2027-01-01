@@ -2585,5 +2585,70 @@
         "access": "accessed"
       }
     ]
+  },
+  {
+    "claim_id": "AIR-OWNER-20260530-DS-OUTCOME",
+    "model": "EZ-FLASH Air",
+    "category": "Reported Maintenance Outcome",
+    "statement": "Tempo_114's May 30, 2026 original Air thread reports a boot failure after a crash, with no Nintendo logo, other cartridges working and no result from an attempted kernel 1.02 change. The same owner's final comment says a local game store booted the cartridge on a DS, installed firmware and got it running again. This is one owner-reported outcome, not a general recovery sequence.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://www.reddit.com/r/EzFlash/comments/1trqtk7/comment/ooqis1o/",
+    "source_locator": "Original thread by Tempo_114, post datetime 2026-05-30T05:25:57.353Z; same-owner outcome comment ooqis1o, 2026-05-30T10:14:27.238Z. Separate comment oopnr5e reports the unsuccessful kernel 1.02 attempt. All eight loaded comments read.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Original public thread and all eight loaded comments read in an ordinary in-app browser, including displayed author and exact datetime attributes. Earlier independent text-reader failure remains separate; no alternate-host/API or challenge bypass.",
+    "limitations": "No exact DS model, installed source/target firmware and kernel pair, key sequence, updater-byte identity, completed save export or sustained observation period is supplied. The report does not establish why the DS attempt differed, a physical defect, a generally safe downgrade or a universal dead-card recovery path. No guide hardware test, updater execution or device write was performed.",
+    "supporting_sources": [
+      {
+        "url": "https://www.reddit.com/r/EzFlash/comments/1trqtk7/ez_flash_air_not_booting/",
+        "locator": "Original starter's symptom and later same-author outcome; distinguish the separate Leather_Platypus_430 maintenance reply.",
+        "access": "accessed"
+      }
+    ]
+  },
+  {
+    "claim_id": "AIR-OWNER-20260530-COMBINED-MAINTENANCE",
+    "model": "EZ-FLASH Air",
+    "category": "Reported Maintenance Outcome",
+    "statement": "A separate May 30, 2026 reply by Leather_Platypus_430 reports an Air whose menu opened but games glitched and normal saving failed. The author reports improved launching and saving after battery reseating, contact-pad cleaning, loose-part inspection and root-file replacement, with software remembered as firmware 3/kernel 1.04. These combined actions do not isolate the successful intervention.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://www.reddit.com/r/EzFlash/comments/1trqtk7/comment/ooptgfs/",
+    "source_locator": "Leather_Platypus_430 comment ooptgfs, datetime 2026-05-30T06:34:35.871Z, in the original Air no-boot thread; different author from Tempo_114 and the later DS/local-store outcome.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Actual original reply read in an ordinary in-app browser with its author and datetime attributes, within the eight loaded comments. No independent physical test or compiled-package inspection.",
+    "limitations": "No board photograph, confirmed HELP version, original package identity, controlled comparison or observation duration is supplied. The remembered firmware/kernel label is not authenticated installed-version evidence. Battery, contacts and files changed together, so a failed cell or particular repair is not established. This is not an instruction to delete root files or saves; complete pending Air SRAM-to-SD backup and preserve external copies before maintenance. Do not attribute the starter's separate DS outcome to this reply.",
+    "supporting_sources": [
+      {
+        "url": "https://www.reddit.com/r/EzFlash/comments/1trqtk7/ez_flash_air_not_booting/",
+        "locator": "Original thread context; two separate owners and outcomes.",
+        "access": "accessed"
+      }
+    ]
+  },
+  {
+    "claim_id": "OMEGA-OWNER-20220114-REFLOW-OUTCOME",
+    "model": "EZ-FLASH OMEGA",
+    "category": "Reported Maintenance Outcome",
+    "statement": "Fap_Doctor's January 3, 2022 thread explicitly identifies an original Omega rather than a DE and reports intermittent SRAM Error/save failures. In the same author's January 14 follow-up, a friend is reported to have used hot-air reflow, after which saves were working. This is one attributed repair outcome without a measured fault or qualified rework procedure.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://www.reddit.com/r/consolerepair/comments/rv26x6/comment/hskc7gt/",
+    "source_locator": "Original Fap_Doctor post, 2022-01-03T13:52:36.389Z; same-author outcome hskc7gt, 2022-01-14T00:51:27.248Z. Original thread and all eight loaded comments read. The starter's relayed manufacturer S71 suggestion is secondhand.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Actual original public thread and all eight loaded comments read in an ordinary in-app browser, including author and datetime attributes. Earlier independent text-reader failure remains separate. No hardware operation or source implementation inspected.",
+    "limitations": "No measured solder-joint defect, exact package reworked, replacement-part identity, reflow profile/temperature/time, installed kernel/firmware, save-format comparison, observation duration, durable result or failure rate is supplied. The relayed manufacturer diagnosis is not independent primary repair guidance. The linked album's three browser-served 760-pixel derivatives show the same board face, not an opposite-side pair; they do not diagnose a hidden joint or authenticate original uploaded bytes. No general reflow prescription, memory-density conclusion or model-wide defect follows.",
+    "supporting_sources": [
+      {
+        "url": "https://www.reddit.com/r/consolerepair/comments/rv26x6/ez_flash_omega/",
+        "locator": "Original symptoms, explicit non-DE identification and same-author follow-up.",
+        "access": "accessed"
+      },
+      {
+        "url": "https://imgur.com/a/ez-flash-MRpT0Ja",
+        "locator": "Owner-linked January 3, 2022 album; three same-face served derivatives inspected, with original bytes, full memory suffixes and reuse rights unresolved.",
+        "access": "accessed"
+      }
+    ]
   }
 ]

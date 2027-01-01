@@ -117,6 +117,8 @@ EZ-Flash II or EZ-Flash II PowerStar; separate external EZ-Writer. Photograph th
 
 The original Chinese I/II driver manual includes a purple translucent writer photograph with its cable attached. Its underside type label and fitted chips are not readable, so it does not establish Writer3 identity or a complete writer-revision matrix. [Original 3.25 package/manual](http://web.archive.org/web/20060616000941/http://www.ezflash.cn:80/zip/ezc325.zip); [embedded-figure evidence](../../Resources/Research/Claims/legacy_images.json).
 
+The [manufacturer's original 512 Mbit PowerStar photograph](http://web.archive.org/web/20041014234726id_/http://www.ezflash.cn:80/images/ez2-512.jpg), linked from its [Chinese announcement](http://web.archive.org/web/20040406074009id_/http://www.ezflash.cn:80/shownewsc.asp?id=3), shows a closed translucent cartridge with PowerStar branding and a `512Mb` label. Its exterior does not identify the four-chip versus two-chip PowerStar type or the A12 board designation. Unknown reuse rights keep it as an original-source link.
+
 <a id="20206"></a>
 ## [20206] PCB Identification
 

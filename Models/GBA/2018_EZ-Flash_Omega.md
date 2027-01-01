@@ -375,6 +375,8 @@ Copy or image a corrupted card before filesystem repair. Include board photograp
 
 Battery replacement requires soldering existing tabs, not heating a bare lithium cell. See the [model-specific demonstration][battery]. Alternate-console and contact checks precede component replacement. Full schematics and a validated failure matrix remain **Unknown**. Do not copy another model's oscillator specification.
 
+A [January 2022 original-OMEGA owner report](https://www.reddit.com/r/consolerepair/comments/rv26x6/ez_flash_omega/) describes save failures and intermittent `SRAM Error!`. The owner relays an S71 solder-joint diagnosis and refund option from the manufacturer; the original correspondence is not supplied. The [same owner later reports saves working after a friend performed hot-air reflow](https://www.reddit.com/r/consolerepair/comments/rv26x6/comment/hskc7gt/). This is one attributed outcome, without a confirmed joint fault, exact reworked package, process settings, installed software or long-term result. It does not establish a general reflow procedure. The [owner-linked board photographs](../../Hardware/Galleries/ez-flash-omega.md) show three angles of the same component face, with source and image-access limits retained.
+
 <a id="20644"></a>
 ## [20644] Frequently Asked Questions
 

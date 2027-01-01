@@ -804,3 +804,13 @@ Two original yheo101 photo hrefs supply unchanged publisher-watermarked JPEGs of
 
 
 **Original-review and reuse follow-through:** actual source navigation recovered [Scorpei's Deluxe review](http://web.archive.org/web/20071026213204id_/http://scorpei.com/EZflash_IV_deluxe.html), which expressly identifies its sample as Deluxe and applies [CC BY-NC-SA 2.5 Netherlands](https://creativecommons.org/licenses/by-nc-sa/2.5/nl/) to all page content. Its actual front-photo href yielded the paired JPEG; the article and both received image entities match their capture digests. The author-identified Scorpei pair is distinct from the unclassified 2013 owner sample. U8's literal `84VZ128D-70` marking is clearer, but no matching primary density specification or full U6/cell type is certified. Two unchanged credited original JPEGs are now published with same-license navigation copies. All prior photo/PDF bytes remain intact.
+
+
+<a id="16361"></a>
+## [16361] Original manufacturer 512 Mbit PowerStar exterior recovered
+
+Checked **2027-01-01 UTC**. The [manufacturer's original 512 Mbit PowerStar photograph](http://web.archive.org/web/20041014234726id_/http://www.ezflash.cn:80/images/ez2-512.jpg), linked from its [Chinese announcement](http://web.archive.org/web/20040406074009id_/http://www.ezflash.cn:80/shownewsc.asp?id=3), shows a closed translucent cartridge with PowerStar branding and a `512Mb` label. Its exterior does not identify the four-chip versus two-chip PowerStar type or the A12 board designation. Unknown reuse rights keep it as an original-source link.
+
+The unchanged **290 × 183**, **31,289-byte** JPEG has SHA256 `4f375ddedceb5dd66dae4802ebf929d3f3f8c7ae5d2a01df633805ce42520b9a`; its received SHA1 matches the returned capture digest. The article and image capture dates remain distinct from photography, manufacture and first sale. A recovered Xanthious 512 Mbit review also names EZClient 3.11, without a readable board/type mapping. Existing capacity-specific fitted-memory questions remain open.
+
+A related [Spansion ACN 2547](https://datasheet.datasheetarchive.com/originals/library/Datasheets-SW19/DSASW00371371.pdf) was acquired and page 2 visually inspected. Its grouped MCP identification includes MB84VZ128D but does not provide the full memory-stack or marking/order-code mapping needed for the photographed Deluxe U8. Neither that grouped table nor a suggested replacement family settles the 4/8 Mbit SRAM conflict; no density or replacement compatibility was adopted.

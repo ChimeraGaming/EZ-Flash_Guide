@@ -1009,6 +1009,18 @@ Generated from the original source ledgers and permission-backed local photo man
 
 **Limits:** One paired sample, not two independently identified revisions. No verified complete U6 part, fitted SRAM density, U9 inventory, charge circuit, cell-replacement prescription, absence of FRAM or per-color BOM. Complete U8 manufacturer-prefix/suffix and a matching primary part specification are not inferred from its short printed marking.
 
+### LEG-IMG-II-512-MAKER-2004 · EZ-Flash II PowerStar 512 Mbit
+
+[Source view](http://web.archive.org/web/20040406074009id_/http://www.ezflash.cn:80/shownewsc.asp?id=3) · [Original image](http://www.ezflash.cn/images/ez2-512.jpg) · Manufacturer-hosted source
+
+**Credit:** EZ-FLASH manufacturer; individual photographer not identified. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Manufacturer image; reuse permission not established. Private retention and source-link reference only.
+
+**Verification:** Unchanged received archived JPEG independently inspected. **Access date:** 2027-01-01.
+
+**Limits:** Actual article capture 2004-04-06 and image capture 2004-10-14 are separate. Neither image filename nor capture authenticates first photography/publication, first sale or manufacture. Closed exterior only, no complete fitted components or PowerStar reverse-chip/A12 mapping.
+
 ### image_air_1 · Air
 
 [Packaging and cartridge](http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/) · [Original image](https://www.ezflash.cn/wp-content/uploads/2025/07/air01.jpg) · Manufacturer-hosted source
@@ -1572,6 +1584,42 @@ Generated from the original source ledgers and permission-backed local photo man
 **Verification:** Pixels visually inspected. **Access date:** 2026-12-30.
 
 **Limits:** A photographed menu identifies displayed software labels, not fitted components, manufacturing batch, original updater container, fault cause or a complete compatibility matrix. The initial unversioned newest-kernel complaint is narrowed to FW3/K1.04 in this photograph, without establishing behavior of the later FW5/K1.06 release. No guide hardware test or independent same-unit authentication.
+
+### omega_fapdoctor_2022_1 · OMEGA
+
+[Full logic/component face](https://imgur.com/a/ez-flash-MRpT0Ja) · [Served reference image](https://i.imgur.com/jl97Zxy_d.webp?maxwidth=760&fidelity=grand) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Linked by Fap_Doctor in original Reddit report; individual photographer/copyright holder not established. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown; no image-specific reuse grant found
+
+**Verification:** Browser-served pixels visually inspected. **Access date:** 2027-01-01.
+
+**Limits:** All three photographs show the same component face at different angles, not an opposite-side pair or three revisions. Exact camera date, complete board code, memory suffixes, solder-joint condition and same-unit after-repair photographs unestablished. The album date is not a manufacturing date. No component-density, failure-cause or successful-repair proof follows from surface pixels. The linked URL is the inspected served derivative, not an authenticated original upload.
+
+### omega_fapdoctor_2022_2 · OMEGA
+
+[Closer FPGA and adjacent-memory view of the same face](https://imgur.com/a/ez-flash-MRpT0Ja) · [Served reference image](https://i.imgur.com/00BOkA8_d.webp?maxwidth=760&fidelity=grand) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Linked by Fap_Doctor in original Reddit report; individual photographer/copyright holder not established. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown; no image-specific reuse grant found
+
+**Verification:** Browser-served pixels visually inspected. **Access date:** 2027-01-01.
+
+**Limits:** All three photographs show the same component face at different angles, not an opposite-side pair or three revisions. Exact camera date, complete board code, memory suffixes, solder-joint condition and same-unit after-repair photographs unestablished. The album date is not a manufacturing date. No component-density, failure-cause or successful-repair proof follows from surface pixels. The linked URL is the inspected served derivative, not an authenticated original upload.
+
+### omega_fapdoctor_2022_3 · OMEGA
+
+[Angled logic/component face](https://imgur.com/a/ez-flash-MRpT0Ja) · [Served reference image](https://i.imgur.com/Ub5BDOa_d.webp?maxwidth=760&fidelity=grand) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Linked by Fap_Doctor in original Reddit report; individual photographer/copyright holder not established. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown; no image-specific reuse grant found
+
+**Verification:** Browser-served pixels visually inspected. **Access date:** 2027-01-01.
+
+**Limits:** All three photographs show the same component face at different angles, not an opposite-side pair or three revisions. Exact camera date, complete board code, memory suffixes, solder-joint condition and same-unit after-repair photographs unestablished. The album date is not a manufacturing date. No component-density, failure-cause or successful-repair proof follows from surface pixels. The linked URL is the inspected served derivative, not an authenticated original upload.
 
 ### DSGB-IMG-001 · EZ-FLASH Junior
 

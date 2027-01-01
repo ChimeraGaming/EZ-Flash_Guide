@@ -684,3 +684,9 @@ A separate [3in1 source caution](DS_GB_Research_Log.md#16554) keeps reported sof
 ## [16763] Focused legacy export, owner-outcome and photograph continuation
 
 The [next legacy source follow-up](Legacy_Research_Log.md#16360), checked **2027-01-01**, adds a narrow published-source **Read** export caution, a five-post owner-reported Deluxe recovery outcome and two unclassified IV-family owner references and a separately author-identified, reuse-licensed Deluxe PCB pair. No exact unsupported firmware sequence is prescribed, no faint memory part is guessed, and no image is relabelled as a typed Deluxe owner specimen. All **144 generic comparison cells** retain their proof needs. This was focused fresh-source work, not a new individual assessment of every cell. [Focused validation](Continuation_2027_01_01_Heartbeat_2.json).
+
+
+<a id="16764"></a>
+## [16764] Attributed maintenance outcomes and additional source photographs
+
+Checked **2027-01-01 UTC**. [Modern source follow-through](Modern_Research_Log.md#16468) separates two Air owners' recovery reports and one original-OMEGA reflow outcome, with exact UTC comment locators, combined-action limits and three same-face source-photo references. [Legacy follow-through](Legacy_Research_Log.md#16361) recovers a manufacturer 512Mb PowerStar exterior and retains its chip-count/A12 limits. Unknown image rights keep all four new views as source links. **144 generic comparison cells remain; all 2,520 comparison texts and earlier proof histories are unchanged.** The related Deluxe component notification and inaccessible V Plus photo avenue remain explicit research limits. Writer3 photo work stays deferred.

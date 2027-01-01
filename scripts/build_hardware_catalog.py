@@ -291,7 +291,7 @@ def gallery_records_markdown(candidates, page, *, empty_message='No model-specif
         else:
             text+='**Source-linked image; no local reuse permission established.** '
         text+=f'[Original source page]({img["source_page"]})'
-        if img['image_url']:text+=f' · [Original image]({img["image_url"]})'
+        if img['image_url']:text+=f' · [{img.get("source_image_label", "Original image")}]({img["image_url"]})'
         if img.get('archive_url'):text+=f' · [Recorded archive]({img["archive_url"]})'
         text+='\n\n'+img.get('caption','Caption not established')+'\n\n'
         text+='**View/revision:** '+img.get('revision','Unknown')+'.\n\n'
@@ -462,7 +462,7 @@ def pages(db):
     for img in db['images']:
         text+='### '+img['image_id']+' · '+img.get('model','Reference')+'\n\n'
         text+=f'[{img.get("view","Source view")}]({img["source_page"]}) · '
-        if img['image_url']:text+=f'[Original image]({img["image_url"]}) · '
+        if img['image_url']:text+=f'[{img.get("source_image_label", "Original image")}]({img["image_url"]}) · '
         text+=('Manufacturer-hosted source' if img['official_manufacturer'] else 'Publisher or community-hosted source; see posting account and credit below')+'\n\n'
         text+='**Credit:** '+img['photographer']+'. **Copyright holder:** '+img['copyright_holder']+'.\n\n'
         text+='**Permissions:** '+img.get('permission',img['usage_permissions'])+'\n\n'

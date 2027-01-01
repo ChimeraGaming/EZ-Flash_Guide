@@ -230,6 +230,24 @@ Purple translucent writer and cartridge beside the II product box.
 
 <!-- hardware-photo:LEG-IMG-OFFICIAL-PRODUCT-II:end -->
 
+<!-- hardware-photo:LEG-IMG-II-512-MAKER-2004:start -->
+
+### Reference · LEG-IMG-II-512-MAKER-2004
+
+**Source-linked image; no local reuse permission established.** [Original source page](http://web.archive.org/web/20040406074009id_/http://www.ezflash.cn:80/shownewsc.asp?id=3) · [Original image](http://www.ezflash.cn/images/ez2-512.jpg) · [Recorded archive](http://web.archive.org/web/20041014234726id_/http://www.ezflash.cn:80/images/ez2-512.jpg)
+
+Closed translucent EZ-Flash II PowerStar cartridge with EZ-Cart II / 512Mb label. Nominal bit-capacity exterior identification only; no readable board, chip count or component faces.
+
+**View/revision:** Unknown.
+
+**Credit:** EZ-FLASH manufacturer; individual photographer not identified. **Inspection:** Unchanged received archived JPEG independently inspected
+
+**Limits:** Actual article capture 2004-04-06 and image capture 2004-10-14 are separate. Neither image filename nor capture authenticates first photography/publication, first sale or manufacture. Closed exterior only, no complete fitted components or PowerStar reverse-chip/A12 mapping.
+
+**Reuse:** Manufacturer image; reuse permission not established. Private retention and source-link reference only.
+
+<!-- hardware-photo:LEG-IMG-II-512-MAKER-2004:end -->
+
 <!-- hardware-photo:CAT-DSGB-EZPASS:start -->
 
 ### Accessory front in console context · CAT-DSGB-EZPASS

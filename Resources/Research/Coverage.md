@@ -91,7 +91,7 @@ The category map below is a conservative text audit, not an evidence score. “O
 | [Product History](../../Models/GBA/2003_EZ-Flash_II.md#20202) | Draft entry; consult claim audit before treating as verified |
 | [Release Date](../../Models/GBA/2003_EZ-Flash_II.md#20203) | Draft entry; consult claim audit before treating as verified |
 | [Hardware Revisions](../../Models/GBA/2003_EZ-Flash_II.md#20204) | Draft entry; consult claim audit before treating as verified |
-| [Cartridge Identification](../../Models/GBA/2003_EZ-Flash_II.md#20205) | Draft entry; consult claim audit before treating as verified |
+| [Cartridge Identification](../../Models/GBA/2003_EZ-Flash_II.md#20205) | Explicit Unknown/Unverified; research remains open |
 | [PCB Identification](../../Models/GBA/2003_EZ-Flash_II.md#20206) | Explicit Unknown/Unverified; research remains open |
 | [Supported Consoles](../../Models/GBA/2003_EZ-Flash_II.md#20207) | Draft entry; consult claim audit before treating as verified |
 | [Supported Game Systems](../../Models/GBA/2003_EZ-Flash_II.md#20208) | Draft entry; consult claim audit before treating as verified |

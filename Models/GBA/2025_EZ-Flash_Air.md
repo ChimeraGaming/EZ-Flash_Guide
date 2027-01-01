@@ -380,6 +380,10 @@ The launch FAQ documents a 100-character filename warning and archive/read-only-
 
 Holder-mounted CR1220 can be replaced after backing up SRAM to SD. Record polarity and holder condition. Board-level oscillator/FPGA/NOR repair instructions with validated Air-specific parts remain **Unknown**. Never apply another model's oscillator frequency or recovery image merely because the board looks similar. [Battery instructions][manual], [board photographs][review].
 
+In a [May 2026 Air report](https://www.reddit.com/r/EzFlash/comments/1trqtk7/ez_flash_air_not_booting/), Tempo_114 says a crash was followed by a Game Boy logo without the Nintendo logo; alternate cards and an attempted Kernel 1.02 installation did not resolve it. The [same owner later reports that a local shop booted the cartridge on a DS and installed firmware successfully](https://www.reddit.com/r/EzFlash/comments/1trqtk7/comment/ooqis1o/). The exact DS model, starting and final firmware/kernel, installation sequence and save-retention result are unspecified, so this remains an attributed recovery case rather than a qualified update path.
+
+A [different contributor in that thread](https://www.reddit.com/r/EzFlash/comments/1trqtk7/comment/ooptgfs/), Leather_Platypus_430, reports improved launching and saving after several combined actions: battery reseating, contact cleaning and replacing SD root files with a release they remember as FW3/K1.04. The report does not isolate which action helped or establish a durable repair. Preserve SRAM and SD backups before maintenance; this anecdote does not justify deleting the only save copy.
+
 <a id="20844"></a>
 ## [20844] Frequently Asked Questions
 

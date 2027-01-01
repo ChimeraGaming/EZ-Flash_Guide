@@ -280,6 +280,60 @@ Opposite board face with Omega silkscreen, three large packages, and a faint XIL
 
 <!-- hardware-photo:omega_bzl_2024_logic_side:end -->
 
+<!-- hardware-photo:omega_fapdoctor_2022_1:start -->
+
+### Full logic/component face · omega_fapdoctor_2022_1
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://imgur.com/a/ez-flash-MRpT0Ja) · [Served reference image](https://i.imgur.com/jl97Zxy_d.webp?maxwidth=760&fidelity=grand)
+
+Owner-linked original Omega full logic/component face; blue board with Omega silkscreen and Xilinx/Spartan branding. No complete memory suffix or joint fault certified. Inspected as a served 760px WebP derivative; original uploaded bytes were not retrieved.
+
+**View/revision:** Owner explicitly identifies original Omega, not DE; exact PCB revision unestablished.
+
+**Credit:** Linked by Fap_Doctor in original Reddit report; individual photographer/copyright holder not established. **Inspection:** Browser-served pixels visually inspected
+
+**Limits:** All three photographs show the same component face at different angles, not an opposite-side pair or three revisions. Exact camera date, complete board code, memory suffixes, solder-joint condition and same-unit after-repair photographs unestablished. The album date is not a manufacturing date. No component-density, failure-cause or successful-repair proof follows from surface pixels. The linked URL is the inspected served derivative, not an authenticated original upload.
+
+**Reuse:** Unknown; no image-specific reuse grant found
+
+<!-- hardware-photo:omega_fapdoctor_2022_1:end -->
+
+<!-- hardware-photo:omega_fapdoctor_2022_2:start -->
+
+### Closer FPGA and adjacent-memory view of the same face · omega_fapdoctor_2022_2
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://imgur.com/a/ez-flash-MRpT0Ja) · [Served reference image](https://i.imgur.com/00BOkA8_d.webp?maxwidth=760&fidelity=grand)
+
+Owner-linked original Omega closer fpga and adjacent-memory view of the same face; blue board with Omega silkscreen and Xilinx/Spartan branding. No complete memory suffix or joint fault certified. Inspected as a served 760px WebP derivative; original uploaded bytes were not retrieved.
+
+**View/revision:** Owner explicitly identifies original Omega, not DE; exact PCB revision unestablished.
+
+**Credit:** Linked by Fap_Doctor in original Reddit report; individual photographer/copyright holder not established. **Inspection:** Browser-served pixels visually inspected
+
+**Limits:** All three photographs show the same component face at different angles, not an opposite-side pair or three revisions. Exact camera date, complete board code, memory suffixes, solder-joint condition and same-unit after-repair photographs unestablished. The album date is not a manufacturing date. No component-density, failure-cause or successful-repair proof follows from surface pixels. The linked URL is the inspected served derivative, not an authenticated original upload.
+
+**Reuse:** Unknown; no image-specific reuse grant found
+
+<!-- hardware-photo:omega_fapdoctor_2022_2:end -->
+
+<!-- hardware-photo:omega_fapdoctor_2022_3:start -->
+
+### Angled logic/component face · omega_fapdoctor_2022_3
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://imgur.com/a/ez-flash-MRpT0Ja) · [Served reference image](https://i.imgur.com/Ub5BDOa_d.webp?maxwidth=760&fidelity=grand)
+
+Owner-linked original Omega angled logic/component face; blue board with Omega silkscreen and Xilinx/Spartan branding. No complete memory suffix or joint fault certified. Inspected as a served 760px WebP derivative; original uploaded bytes were not retrieved.
+
+**View/revision:** Owner explicitly identifies original Omega, not DE; exact PCB revision unestablished.
+
+**Credit:** Linked by Fap_Doctor in original Reddit report; individual photographer/copyright holder not established. **Inspection:** Browser-served pixels visually inspected
+
+**Limits:** All three photographs show the same component face at different angles, not an opposite-side pair or three revisions. Exact camera date, complete board code, memory suffixes, solder-joint condition and same-unit after-repair photographs unestablished. The album date is not a manufacturing date. No component-density, failure-cause or successful-repair proof follows from surface pixels. The linked URL is the inspected served derivative, not an authenticated original upload.
+
+**Reuse:** Unknown; no image-specific reuse grant found
+
+<!-- hardware-photo:omega_fapdoctor_2022_3:end -->
+
 <!-- hardware-photo:REF-012:start -->
 
 ### PCB battery-side comparison · REF-012

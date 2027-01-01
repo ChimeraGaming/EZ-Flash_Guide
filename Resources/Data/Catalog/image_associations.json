@@ -1,7 +1,7 @@
 {
   "reviewed_on": "2027-01-01",
   "ledger": "Resources/Research/Claims/legacy_images.json",
-  "ledger_sha256": "b405ee3d9e2d54a893ea5a072186f0e36f0f19a26bc82c0f4005381a1faf0647",
+  "ledger_sha256": "bef9c8331f59e24e46852760338703360ece5f89e35b050be89c70a02dbb9b02",
   "meaning": "Reviewed source-context associations; not extra product, component or variant qualification. Empty associations remain explicit.",
   "records": [
     {
@@ -692,6 +692,14 @@
       ],
       "accessory_ids": [],
       "association_scope": "Original reviewer explicitly identifies this paired sample as Deluxe; no every-board or SRAM-density claim."
+    },
+    {
+      "image_id": "LEG-IMG-II-512-MAKER-2004",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Manufacturer-identified512Mb PowerStar exterior; parentII context, no first/second chip-count type or A12 association."
     }
   ]
 }

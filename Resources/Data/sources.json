@@ -1335,6 +1335,7 @@
     "source_id": "SRC-98ef17f9877df0fd",
     "url": "http://web.archive.org/web/20040406074009id_/http://www.ezflash.cn:80/shownewsc.asp?id=3",
     "referenced_by": [
+      "LEG-IMG-II-512-MAKER-2004",
       "claim:LEG-II-512PS-CN-SHIPMENT",
       "model-20200",
       "revision-ez-flash-ii-512-mbit"
@@ -1550,6 +1551,14 @@
     "url": "http://web.archive.org/web/20041012101522/http://www.ezflash.cn:80/shownewse.asp?id=35",
     "referenced_by": [
       "claim:LEG-III-BETA2-2004"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-08a887a3f5528bd1",
+    "url": "http://web.archive.org/web/20041014234726id_/http://www.ezflash.cn:80/images/ez2-512.jpg",
+    "referenced_by": [
+      "LEG-IMG-II-512-MAKER-2004"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -5157,6 +5166,14 @@
     "url": "http://www.ezflash.cn/images/ez1.jpg",
     "referenced_by": [
       "LEG-IMG-OFFICIAL-ez1"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-a4368e58f12e4a3a",
+    "url": "http://www.ezflash.cn/images/ez2-512.jpg",
+    "referenced_by": [
+      "LEG-IMG-II-512-MAKER-2004"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -9771,6 +9788,30 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-3111c14045f1a1ce",
+    "url": "https://i.imgur.com/00BOkA8_d.webp?maxwidth=760&fidelity=grand",
+    "referenced_by": [
+      "omega_fapdoctor_2022_2"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-6483c2bde5e870fe",
+    "url": "https://i.imgur.com/Ub5BDOa_d.webp?maxwidth=760&fidelity=grand",
+    "referenced_by": [
+      "omega_fapdoctor_2022_3"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-e0ccc859e63f803a",
+    "url": "https://i.imgur.com/jl97Zxy_d.webp?maxwidth=760&fidelity=grand",
+    "referenced_by": [
+      "omega_fapdoctor_2022_1"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-62ae71441db470bd",
     "url": "https://i.redd.it/1garbvurtl2f1.png",
     "referenced_by": [
@@ -9802,6 +9843,17 @@
     "url": "https://illustietor.com/wp-content/uploads/illusBlog/illusGarage/Instalando-EZClient-en-2020/Tutorial-Ez-Flash-I-II-by-Logan-McCloud.pdf",
     "referenced_by": [
       "claim:LEG-WRITER-UNDERSIDE-TUTORIAL"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-501df0bd9ac7060b",
+    "url": "https://imgur.com/a/ez-flash-MRpT0Ja",
+    "referenced_by": [
+      "claim:OMEGA-OWNER-20220114-REFLOW-OUTCOME",
+      "omega_fapdoctor_2022_1",
+      "omega_fapdoctor_2022_2",
+      "omega_fapdoctor_2022_3"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -11315,6 +11367,31 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-f2b68b23007a112c",
+    "url": "https://www.reddit.com/r/EzFlash/comments/1trqtk7/comment/ooptgfs/",
+    "referenced_by": [
+      "claim:AIR-OWNER-20260530-COMBINED-MAINTENANCE"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-1ac047cd9febe856",
+    "url": "https://www.reddit.com/r/EzFlash/comments/1trqtk7/comment/ooqis1o/",
+    "referenced_by": [
+      "claim:AIR-OWNER-20260530-DS-OUTCOME"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-7f5d545a474d681d",
+    "url": "https://www.reddit.com/r/EzFlash/comments/1trqtk7/ez_flash_air_not_booting/",
+    "referenced_by": [
+      "claim:AIR-OWNER-20260530-COMBINED-MAINTENANCE",
+      "claim:AIR-OWNER-20260530-DS-OUTCOME"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-e828f800b6275116",
     "url": "https://www.reddit.com/r/EzFlash/comments/1w4n2oi/ez_flash_omega_definitive_edition_b_ezodeb/",
     "referenced_by": [
@@ -11346,6 +11423,22 @@
     "url": "https://www.reddit.com/r/EzFlash/comments/1ytd7xv/comment/19uq66iyqhl50/?context=1&screen_view_count=4",
     "referenced_by": [
       "claim:COM-SAT-007"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-e00577c59cd6f1e1",
+    "url": "https://www.reddit.com/r/consolerepair/comments/rv26x6/comment/hskc7gt/",
+    "referenced_by": [
+      "claim:OMEGA-OWNER-20220114-REFLOW-OUTCOME"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-7c4cb3710deb8274",
+    "url": "https://www.reddit.com/r/consolerepair/comments/rv26x6/ez_flash_omega/",
+    "referenced_by": [
+      "claim:OMEGA-OWNER-20220114-REFLOW-OUTCOME"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

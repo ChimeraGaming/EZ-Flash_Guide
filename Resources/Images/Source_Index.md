@@ -1354,6 +1354,23 @@ Paired original-review Deluxe card-socket/battery side. U8 visibly reads JAPAN /
 **Reuse:** CC BY-NC-SA 2.5 Netherlands, explicitly applied to all webpage content by the original review footer; no photo-specific exclusion observed.
 
 
+### <a id="image-leg-img-ii-512-maker-2004"></a>EZ-Flash II PowerStar 512 Mbit: Closed translucent EZ-Flash II PowerStar cartridge with EZ-Cart II / 512Mb label. Nominal bit-capacity exterior identification only; no readable board, chip count or component faces. (`LEG-IMG-II-512-MAKER-2004`)
+
+[Source page](http://web.archive.org/web/20040406074009id_/http://www.ezflash.cn:80/shownewsc.asp?id=3), [image](http://www.ezflash.cn/images/ez2-512.jpg), [actual archived image](http://web.archive.org/web/20041014234726id_/http://www.ezflash.cn:80/images/ez2-512.jpg)
+
+**Credit:** EZ-FLASH manufacturer; individual photographer not identified
+
+Closed translucent EZ-Flash II PowerStar cartridge with EZ-Cart II / 512Mb label. Nominal bit-capacity exterior identification only; no readable board, chip count or component faces.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Actual article capture 2004-04-06 and image capture 2004-10-14 are separate. Neither image filename nor capture authenticates first photography/publication, first sale or manufacture. Closed exterior only, no complete fitted components or PowerStar reverse-chip/A12 mapping.
+
+**Reuse:** Manufacturer image; reuse permission not established. Private retention and source-link reference only.
+
+
 
 <a id="1558"></a>
 ## [1558] Modern GBA sources
@@ -2173,6 +2190,63 @@ GBA displaying the Air HELP panel: FW:3, K:1.04 and Rev.Air are readable in the 
 **Limits:** A photographed menu identifies displayed software labels, not fitted components, manufacturing batch, original updater container, fault cause or a complete compatibility matrix. The initial unversioned newest-kernel complaint is narrowed to FW3/K1.04 in this photograph, without establishing behavior of the later FW5/K1.06 release. No guide hardware test or independent same-unit authentication.
 
 **Reuse:** Unknown image-specific rights; no copyright ownership or reuse grant established.
+
+
+### <a id="image-omega_fapdoctor_2022_1"></a>OMEGA: Full logic/component face (`omega_fapdoctor_2022_1`)
+
+[Source page](https://imgur.com/a/ez-flash-MRpT0Ja), [image](https://i.imgur.com/jl97Zxy_d.webp?maxwidth=760&fidelity=grand)
+
+**Credit:** Linked by Fap_Doctor in original Reddit report; individual photographer/copyright holder not established
+
+Owner-linked original Omega full logic/component face; blue board with Omega silkscreen and Xilinx/Spartan branding. No complete memory suffix or joint fault certified. Inspected as a served 760px WebP derivative; original uploaded bytes were not retrieved.
+
+**Context:** Owner explicitly identifies original Omega, not DE; exact PCB revision unestablished.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** All three photographs show the same component face at different angles, not an opposite-side pair or three revisions. Exact camera date, complete board code, memory suffixes, solder-joint condition and same-unit after-repair photographs unestablished. The album date is not a manufacturing date. No component-density, failure-cause or successful-repair proof follows from surface pixels. The linked URL is the inspected served derivative, not an authenticated original upload.
+
+**Reuse:** Unknown; no image-specific reuse grant found
+
+
+### <a id="image-omega_fapdoctor_2022_2"></a>OMEGA: Closer FPGA and adjacent-memory view of the same face (`omega_fapdoctor_2022_2`)
+
+[Source page](https://imgur.com/a/ez-flash-MRpT0Ja), [image](https://i.imgur.com/00BOkA8_d.webp?maxwidth=760&fidelity=grand)
+
+**Credit:** Linked by Fap_Doctor in original Reddit report; individual photographer/copyright holder not established
+
+Owner-linked original Omega closer fpga and adjacent-memory view of the same face; blue board with Omega silkscreen and Xilinx/Spartan branding. No complete memory suffix or joint fault certified. Inspected as a served 760px WebP derivative; original uploaded bytes were not retrieved.
+
+**Context:** Owner explicitly identifies original Omega, not DE; exact PCB revision unestablished.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** All three photographs show the same component face at different angles, not an opposite-side pair or three revisions. Exact camera date, complete board code, memory suffixes, solder-joint condition and same-unit after-repair photographs unestablished. The album date is not a manufacturing date. No component-density, failure-cause or successful-repair proof follows from surface pixels. The linked URL is the inspected served derivative, not an authenticated original upload.
+
+**Reuse:** Unknown; no image-specific reuse grant found
+
+
+### <a id="image-omega_fapdoctor_2022_3"></a>OMEGA: Angled logic/component face (`omega_fapdoctor_2022_3`)
+
+[Source page](https://imgur.com/a/ez-flash-MRpT0Ja), [image](https://i.imgur.com/Ub5BDOa_d.webp?maxwidth=760&fidelity=grand)
+
+**Credit:** Linked by Fap_Doctor in original Reddit report; individual photographer/copyright holder not established
+
+Owner-linked original Omega angled logic/component face; blue board with Omega silkscreen and Xilinx/Spartan branding. No complete memory suffix or joint fault certified. Inspected as a served 760px WebP derivative; original uploaded bytes were not retrieved.
+
+**Context:** Owner explicitly identifies original Omega, not DE; exact PCB revision unestablished.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** All three photographs show the same component face at different angles, not an opposite-side pair or three revisions. Exact camera date, complete board code, memory suffixes, solder-joint condition and same-unit after-repair photographs unestablished. The album date is not a manufacturing date. No component-density, failure-cause or successful-repair proof follows from surface pixels. The linked URL is the inspected served derivative, not an authenticated original upload.
+
+**Reuse:** Unknown; no image-specific reuse grant found
 
 
 
