@@ -93,7 +93,11 @@ A [Winsunx retailer advertisement captured **2004-09-16**](http://web.archive.or
 
 A later 1 Gbit retail offer was reported on **2004-12-04** in a contemporary discussion; the following reply reproduces its specification. Opium's independent hardware review is dated **2005-03-13**. These are separate offer/review milestones. The retained 2005 filename preserves existing links. [December 2004 discussion](https://gathering.tweakers.net/forum/list_messages/942567/1); [Opium's 1 Gbit review](https://gbatemp.net/threads/ez-flash-iii-1gbit-review.24569/).
 
-**2Gb capacity-specific index record:** the [Chinese maker news index captured September 1, 2005](http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp) links **EZ3 2Gb 上市** to `shownewsc.asp?id=72` and labels it **2005-7-6 10:28:09**. The [August 28 download-index capture](http://web.archive.org/web/20050828162531id_/http://www.ezflash.cn:80/downloadc.asp) separately preserves the same title/link. The full notice, displayed timezone and immutable first-publication time remain unestablished; this is not first-sale, shipment, manufacture or fitted-component proof. The [July 29 owner-receipt report](https://gbadev.net/forum-archive/thread/13/3303.html) remains a separate attributed receipt-based bound. [Index review and limits](../../Resources/Research/Legacy_Research_Log.md#16366).
+**2Gb capacity-specific index record:** the [Chinese maker news index captured September 1, 2005](http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp) links **EZ3 2Gb 上市** to `shownewsc.asp?id=72` and labels it **2005-7-6 10:28:09**. The [August 28 download-index capture](http://web.archive.org/web/20050828162531id_/http://www.ezflash.cn:80/downloadc.asp) separately preserves the same title/link. The Chinese article body, displayed timezone and immutable first-publication time remain unestablished; this is not first-sale, shipment, manufacture or fitted-component proof. The [July 29 owner-receipt report](https://gbadev.net/forum-archive/thread/13/3303.html) remains a separate attributed receipt-based bound. [Index review and limits](../../Resources/Research/Legacy_Research_Log.md#16366).
+
+The separately preserved [full English notice, **EZ3 2Gb out**](http://web.archive.org/web/20050810081817id_/http://www.ezflash.cn:80/shownewse.asp?id=73), labels itself **2005-7-6 10:35:48** and advertises **2 Gbits (256 Mbytes)** of EZ-Disk. This English body was newly examined after the index follow-up; the Chinese article body remains unrecovered. The two localized times have no established timezone and are kept separate.
+
+Its nearly **4 Gbits** wording describes compression marketing, not a larger fitted device or guaranteed usable capacity. The final dealer sentence inconsistently names **EZ2 2Gb**; the headline and main introduction identify **EZ3**. That inconsistent line does not establish a 2 Gbit EZ-Flash II. No first transaction, manufacture date, fitted-part inventory or save format follows. [Full-notice scope and source correction](../../Resources/Research/Legacy_Research_Log.md#16367).
 
 <a id="20304"></a>
 ## [20304] Hardware Revisions
@@ -396,6 +400,7 @@ Start by cleaning accessible contacts with the console off and checking the shel
 <a id="20346"></a>
 ## [20346] Sources
 
+- [Full English 2Gb manufacturer notice, actual August 10, 2005 capture](http://web.archive.org/web/20050810081817id_/http://www.ezflash.cn:80/shownewse.asp?id=73): displayed July 6 timestamp, advertised EZ-Disk capacity and compression/dealer-line limits.
 - [Original Chinese 2Gb notice title/date in the news index, September 1, 2005 capture](http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp), with the [same title/link in the August 28 download index](http://web.archive.org/web/20050828162531id_/http://www.ezflash.cn:80/downloadc.asp); full notice body unrecovered in this bounded pass.
 - [Original-host 2.22 package, successfully extracted for client/loader metadata](http://web.archive.org/web/20110605040242/http://www.ezflash.cn/zip/ez3manager222.rar).
 - [Original Chinese manufacturer index, 2.06 article link and localized timestamp; capture 2005-09-01](http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp).
@@ -425,3 +430,5 @@ Targeted package extraction and component follow-up: **2026-12-30**. Installed 7
 Winsunx advertisement and retailer-package static follow-up: **2026-12-30**. Capture/member dates and retailer provenance remain distinct from original release and shipment dates.
 
 Targeted 2Gb maker-index title/date review: **2027-01-01**. A retained index passage was newly examined and rehashed; no new full notice body, physical specimen or software payload was acquired.
+
+Full English 2Gb notice follow-up: **2027-01-01**. The same retained page was re-examined beyond its sidebar, with a fresh digest-matched capture check; this scopes the earlier missing-full-notice wording to the Chinese article.

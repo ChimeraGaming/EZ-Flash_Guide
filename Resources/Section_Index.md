@@ -392,6 +392,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16364](Research/Legacy_Research_Log.md#16364) | Attributed original-I teardown and unexpanded PowerStar owner label | Resources/Research/Legacy_Research_Log.md |
 | [16365](Research/Legacy_Research_Log.md#16365) | Original GX-Mod Deluxe review and linked board views | Resources/Research/Legacy_Research_Log.md |
 | [16366](Research/Legacy_Research_Log.md#16366) | Newly examined 2Gb maker-index record and bounded software-host follow-up | Resources/Research/Legacy_Research_Log.md |
+| [16367](Research/Legacy_Research_Log.md#16367) | Full English 2Gb notice and localization-scope correction | Resources/Research/Legacy_Research_Log.md |
 | [16400](Research/Modern_Research_Log.md#16400) | Modern GBA primary-source audit | Resources/Research/Modern_Research_Log.md |
 | [16401](Research/Modern_Research_Log.md#16401) | What was examined | Resources/Research/Modern_Research_Log.md |
 | [16402](Research/Modern_Research_Log.md#16402) | Recovered manufacturer publication records | Resources/Research/Modern_Research_Log.md |
@@ -630,6 +631,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16767](Research/Community_and_Visual_Research_Log.md#16767) | Early owner inventories and a licensed clear Parallel PCB photograph | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16768](Research/Community_and_Visual_Research_Log.md#16768) | Air partial outcomes and original Deluxe/Vi photograph chains | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16769](Research/Community_and_Visual_Research_Log.md#16769) | Capacity-specific maker date and exact Vi image outcomes | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16770](Research/Community_and_Visual_Research_Log.md#16770) | Full English 2Gb notice and the localized remaining gap | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |

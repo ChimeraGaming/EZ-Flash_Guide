@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T21:27:48+00:00",
+  "generated_at_utc": "2027-01-01T21:44:23+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -37,7 +37,7 @@
   "later_followup_cells": 519,
   "current_generic_cells_with_specific_proof_needs": 141,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "e3c02e34682f407776f19f3dc547badb4ca3a6a5224943f6a57325a988097826",
+  "current_hardware_json_sha256": "fe7daa106b1dde2b47e5ea7f5037f2df1e1bb1a28e16a15df943ff9f26392f52",
   "entries": [
     {
       "id": "model-20100",
@@ -18277,6 +18277,10 @@
         {
           "url": "http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp",
           "locator": "Original Chinese maker index, same table row links EZ3 2Gb 上市 to shownewsc.asp?id=72 and displays 2005-7-6 10:28:09. Retained gb18030 bytes independently re-read; index title/date, not full notice or first retail sale."
+        },
+        {
+          "url": "http://web.archive.org/web/20050810081817id_/http://www.ezflash.cn:80/shownewse.asp?id=73",
+          "locator": "Full English EZ3 2Gb out notice: main title/date 2005-7-6 10:35:48 and body advertising EZ-DISK 2Gbits(256Mbytes). Compression claim is not fitted capacity; inconsistent EZ2 dealer line is preserved. Actual August 10, 2005 capture, received body matches CDX."
         }
       ],
       "fields": [
@@ -18292,7 +18296,7 @@
         {
           "key": "release",
           "label": "Release evidence",
-          "text": "Chinese maker index displays an EZ3 2Gb market-entry notice dated July 6, 2005 10:28:09; timezone and full notice are unestablished. Separate owner receipt report displayed July 29, 2005; 2007 review lists 2 Gbit. Exact first sale/manufacture remains Unknown.",
+          "text": "Full English maker notice: EZ3 2Gb out, July 6, 2005 10:35:48; Chinese index displays 10:28:09 on that date. Timezones are unestablished. Separate July 29 owner receipt report and 2007 option listing remain attributed. Exact first sale/manufacture remains Unknown.",
           "parent_id": null,
           "text_changed": true,
           "generic_placeholder": false,
@@ -18309,6 +18313,20 @@
                 {
                   "url": "http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp",
                   "locator": "Original Chinese maker index, same table row links EZ3 2Gb 上市 to shownewsc.asp?id=72 and displays 2005-7-6 10:28:09. Retained gb18030 bytes independently re-read; index title/date, not full notice or first retail sale."
+                }
+              ],
+              "generic_question_resolved": false,
+              "physical_question_resolved": false
+            },
+            {
+              "stage_id": "continuation-2027-01-01-heartbeat8-followup",
+              "classification": "Full English manufacturer notice and separate localized index times; no first-sale or physical closure",
+              "before": "Chinese maker index displays an EZ3 2Gb market-entry notice dated July 6, 2005 10:28:09; timezone and full notice are unestablished. Separate owner receipt report displayed July 29, 2005; 2007 review lists 2 Gbit. Exact first sale/manufacture remains Unknown.",
+              "after": "Full English maker notice: EZ3 2Gb out, July 6, 2005 10:35:48; Chinese index displays 10:28:09 on that date. Timezones are unestablished. Separate July 29 owner receipt report and 2007 option listing remain attributed. Exact first sale/manufacture remains Unknown.",
+              "proofs": [
+                {
+                  "url": "http://web.archive.org/web/20050810081817id_/http://www.ezflash.cn:80/shownewse.asp?id=73",
+                  "locator": "Full English EZ3 2Gb out notice: main title/date 2005-7-6 10:35:48 and body advertising EZ-DISK 2Gbits(256Mbytes). Compression claim is not fitted capacity; inconsistent EZ2 dealer line is preserved. Actual August 10, 2005 capture, received body matches CDX."
                 }
               ],
               "generic_question_resolved": false,
@@ -88970,7 +88988,7 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "A newly examined same-row passage in the retained original Chinese maker index supplies a capacity-specific EZ3 2Gb market-entry title and July 6, 2005 timestamp. The full notice, timezone and first sale remain unestablished. One already qualified release display gains this primary context; no generic or physical question closes. One source-linked 160x120 Vi socket-face thumbnail adds limited hardware-view context; a separate inspected DSi menu photo is not HELP, while three exact source hrefs returned HTML and their pixels remain unknown. Prior source/claim/proof histories, assets and reports are preserved. The remaining counts are actual Node comparison cells, not independent unknown facts.",
+  "latest_followup_scope": "The full English EZ3 2Gb notice was re-examined beyond its previously cited sidebar and independently read from a fresh digest-matched capture. It supplies the English July 6, 2005 timestamp and advertised 2 Gbit EZ-Disk. Earlier unqualified full-notice-missing wording is scoped to the still unrecovered Chinese article. One already qualified release cell improves, preserving the separate Chinese-index time and attributed later receipt/listing evidence. Compression marketing and an inconsistent EZ2 dealer line do not establish another fitted capacity or product. No generic or physical question closes; all prior proof/claim/image histories and assets remain preserved.",
   "latest_followup_cells": 0,
   "latest_followup_changed_display_cells": 0,
   "latest_followup_other_display_changes": 1,
@@ -89103,6 +89121,26 @@
       ],
       "approved_scope_sha256": "31bd24e723d1d841cc1c4adcc5330d276e101d8d665e4e3ccdf3b60ab6316770",
       "scope": "A newly examined same-row passage in the retained original Chinese maker index supplies a capacity-specific EZ3 2Gb market-entry title and July 6, 2005 timestamp. The full notice, timezone and first sale remain unestablished. One already qualified release display gains this primary context; no generic or physical question closes. One source-linked 160x120 Vi socket-face thumbnail adds limited hardware-view context; a separate inspected DSi menu photo is not HELP, while three exact source hrefs returned HTML and their pixels remain unknown. Prior source/claim/proof histories, assets and reports are preserved. The remaining counts are actual Node comparison cells, not independent unknown facts."
+    },
+    {
+      "stage_id": "continuation-2027-01-01-heartbeat8-followup",
+      "baseline_generic_cells": 141,
+      "newly_assessed_generic_cells": 0,
+      "changed_display_cells": 0,
+      "retained_generic_cells": 141,
+      "other_display_changes": 1,
+      "fully_resolved_physical_questions": 0,
+      "nongeneric_display_changes": [
+        {
+          "entry_id": "revision-ez-flash-iii-2-gbit",
+          "field": "release",
+          "before": "Chinese maker index displays an EZ3 2Gb market-entry notice dated July 6, 2005 10:28:09; timezone and full notice are unestablished. Separate owner receipt report displayed July 29, 2005; 2007 review lists 2 Gbit. Exact first sale/manufacture remains Unknown.",
+          "after": "Full English maker notice: EZ3 2Gb out, July 6, 2005 10:35:48; Chinese index displays 10:28:09 on that date. Timezones are unestablished. Separate July 29 owner receipt report and 2007 option listing remain attributed. Exact first sale/manufacture remains Unknown.",
+          "classification": "Full English manufacturer notice and separate localized index times; no first-sale or physical closure"
+        }
+      ],
+      "approved_scope_sha256": "89036e1c3aa545aaf31c545ee7ebb51a03f9e7db1f5ff3fc1c878c8714e6ced6",
+      "scope": "The full English EZ3 2Gb notice was re-examined beyond its previously cited sidebar and independently read from a fresh digest-matched capture. It supplies the English July 6, 2005 timestamp and advertised 2 Gbit EZ-Disk. Earlier unqualified full-notice-missing wording is scoped to the still unrecovered Chinese article. One already qualified release cell improves, preserving the separate Chinese-index time and attributed later receipt/listing evidence. Compression marketing and an inconsistent EZ2 dealer line do not establish another fitted capacity or product. No generic or physical question closes; all prior proof/claim/image histories and assets remain preserved."
     }
   ],
   "latest_followup_baseline_generic_cells": 141

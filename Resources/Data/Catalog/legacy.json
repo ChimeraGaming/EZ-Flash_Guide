@@ -2299,7 +2299,7 @@
       "name": "EZ-Flash III 2 Gbit NAND capacity",
       "model_id": 20300,
       "kind": "capacity_variant",
-      "period": "Chinese maker index displays an EZ3 2Gb market-entry notice dated July 6, 2005 10:28:09; timezone and full notice are unestablished. Separate owner receipt report displayed July 29, 2005; 2007 review lists 2 Gbit. Exact first sale/manufacture remains Unknown.",
+      "period": "Full English maker notice: EZ3 2Gb out, July 6, 2005 10:35:48; Chinese index displays 10:28:09 on that date. Timezones are unestablished. Separate July 29 owner receipt report and 2007 option listing remain attributed. Exact first sale/manufacture remains Unknown.",
       "identification": {
         "pcb_markings": "Unknown unless specifically identified below.",
         "pcb_color": "Unknown by exact variant.",
@@ -2381,6 +2381,10 @@
         {
           "url": "http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp",
           "locator": "Original Chinese maker index, same table row links EZ3 2Gb 上市 to shownewsc.asp?id=72 and displays 2005-7-6 10:28:09. Retained gb18030 bytes independently re-read; index title/date, not full notice or first retail sale."
+        },
+        {
+          "url": "http://web.archive.org/web/20050810081817id_/http://www.ezflash.cn:80/shownewse.asp?id=73",
+          "locator": "Full English EZ3 2Gb out notice: main title/date 2005-7-6 10:35:48 and body advertising EZ-DISK 2Gbits(256Mbytes). Compression claim is not fitted capacity; inconsistent EZ2 dealer line is preserved. Actual August 10, 2005 capture, received body matches CDX."
         }
       ]
     },

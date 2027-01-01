@@ -4118,5 +4118,25 @@
       }
     ],
     "limitations": "Displayed timezone, immutable first-publication time, full notice text, first retail sale/shipment and manufacture day are unestablished. One exact 2005–2011/digest-collapsed 20-row CDX query returned no successful notice captures; that is not a global absence claim. No save folder/raw format, fitted part, SRAM/PSRAM/FRAM capacity, physical specimen or transaction is verified."
+  },
+  {
+    "claim_id": "LEG-III-2GB-ENGLISH-NOTICE-20050706",
+    "model": "EZ-Flash III 2 Gb manufacturer notice",
+    "category": "Capacity-specific manufacturer notice contents and displayed timestamp",
+    "statement": "The full English maker notice titled EZ3 2Gb out displays 2005-7-6 10:35:48 and advertises an EZ-DISK upgrade to 2Gbits(256Mbytes). This is the manufacturer’s nominal advertised capacity, not independently measured fitted or usable storage. Its nearly 4Gbits statement is compression marketing, not another hardware capacity.",
+    "evidence_class": "Officially Documented",
+    "source_url": "http://web.archive.org/web/20050810081817id_/http://www.ezflash.cn:80/shownewse.asp?id=73",
+    "source_locator": "Main notice title/date and the two-paragraph body: EZ3 2Gb out; 2005-7-6 10:35:48; EZ-DISK upgrades to 2Gbits(256Mbytes), compression wording, and final dealer sentence naming EZ2 2Gb. The sidebar was separately cited earlier for EZClient 3.14 navigation.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Re-examined the already retained full English page, previously used for navigation evidence, then retrieved the same actual returned capture entity through one exact URL/day CDX query and normal replay. Received 13,249-byte SHA1 matches CDX; old 13,579-byte cache differs only by 330 demonstrably doubled CRLF sequences.",
+    "supporting_sources": [
+      {
+        "url": "http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp",
+        "locator": "Chinese index’s separate localized title EZ3 2Gb 上市 and displayed 2005-7-6 10:28:09. Full Chinese notice 72 remains unrecovered in this review; the English notice does not make its body inspected.",
+        "access": "accessed"
+      }
+    ],
+    "limitations": "Displayed timezone, immutable first-publication time, first sale/shipment and manufacture day are unestablished; actual English capture is 2005-08-10. English 10:35:48 and Chinese-index 10:28:09 are retained separately. The body’s EZ2 2Gb dealer line is an apparent source typo/inconsistency, preserved rather than silently corrected or treated as proof of an II 2Gb product. Compression does not establish fitted 4 Gbit storage, guaranteed usable allocation or a 4 Gbit SKU. No chip inventory, SRAM/PSRAM/FRAM density, save folder/raw format, board revision, transaction or physical closure follows. Re-examined source content and a fresh transport check do not constitute a newly discovered physical specimen."
   }
 ]

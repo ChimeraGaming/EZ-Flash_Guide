@@ -1,0 +1,209 @@
+{
+  "generated_at_utc": "2027-01-01T21:52:27+00:00",
+  "status": "passed",
+  "research_status": "Active; physical, firmware, save-format and documentary gaps remain. Writer3 photographs deferred.",
+  "scope": "Full English III 2Gb notice examined beyond a previously cited sidebar; current missing-notice wording localized to the Chinese article. A separate dated follow-up preserves the earlier index checkpoint.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 337,
+      "modern": 200,
+      "ds_gb": 205,
+      "community_and_visuals": 82,
+      "torii": 19
+    },
+    "total_claims": 843,
+    "new_claims": 1,
+    "new_source_image_records": 0,
+    "source_image_records_unchanged": 255,
+    "consolidated_image_records_unchanged": 296,
+    "permission_recorded_originals_unchanged": 41,
+    "package_observations_unchanged": 100,
+    "new_public_assets": 0,
+    "new_software_payloads": 0
+  },
+  "source": {
+    "url": "http://web.archive.org/web/20050810081817id_/http://www.ezflash.cn:80/shownewse.asp?id=73",
+    "publisher": "EZ-FLASH manufacturer",
+    "title": "EZ3 2Gb out",
+    "locator": "Main title line 183, displayed date/time line 184 and two-paragraph body line 188. Sidebar was cited earlier for EZClient 3.14 navigation.",
+    "displayed_timestamp": "2005-7-6 10:35:48; timezone unestablished",
+    "capture": "2005-08-10 08:18:17 GMT",
+    "received_bytes": 13249,
+    "sha256": "66dbb3c29592e51a5d925ed73ed934e9c5acf7b222cc169e4724a91b39de914e",
+    "sha1_base32": "PIRC35XEE4BTLHSDKZIG6UV56D6IF6F5",
+    "received_digest_matches_actual_cdx": true,
+    "memento_matches_actual_capture": true,
+    "access_scope": "Retained full page newly examined beyond its earlier sidebar use, then the same actual capture retrieved normally and independently read. Original old cache retained unchanged; only its demonstrated 330 extra carriage returns account for the byte difference.",
+    "result": "Manufacturer advertises EZ-Disk 2Gbits(256Mbytes). English localized 10:35:48 is distinct from Chinese-index 10:28:09. Nearly 4Gbits is compression marketing; final EZ2 dealer line is retained as an inconsistency.",
+    "remaining": "Chinese article 72 body, timezone, immutable first publication, first sale/shipment/manufacture, usable storage, complete fitted parts, save path/raw format and physical qualification remain unestablished."
+  },
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "qualified_nongeneric_release_changes": 1,
+    "unchanged_comparison_texts": 2519,
+    "generic_cells_replaced": 0,
+    "physical_questions_resolved": 0,
+    "count_meaning": "Display cells and keyword matches are not independent missing physical facts. Nominal advertised capacity and a complete source notice do not establish a measured fitted memory or first transaction."
+  },
+  "prior_checkpoint": "Continuation_2027_01_01_Heartbeat_8.json",
+  "additional_avenue": "Three exact observed s244 image archive queries returned empty arrays. No capture pixels, host swap, permanent-loss conclusion or HELP-absence claim followed.",
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T21:44:24.139796+00:00",
+      "checks": {
+        "frozen": {
+          "frozen_files": 64,
+          "baseline_head": "a4282190b342f1bb2fdbffeec11a2b422ed8594e"
+        },
+        "evidence": {
+          "old_claim_objects_preserved": 842,
+          "new_claims": 1,
+          "claim_counts": {
+            "legacy": 337,
+            "modern": 200,
+            "ds_gb": 205,
+            "community_and_visuals": 82,
+            "torii": 19
+          },
+          "total_claims": 843,
+          "all_source_image_objects_preserved": 255,
+          "source_image_counts": {
+            "legacy_images": 85,
+            "modern_images": 52,
+            "ds_gb_images": 99,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          },
+          "consolidated_registry_records_unchanged": 296,
+          "new_public_rasters": 0,
+          "package_observations_unchanged": 100
+        },
+        "catalog": {
+          "one_variant_period_and_one_source_added": true,
+          "remaining_catalog_objects_preserved": true,
+          "old_image_associations_unchanged": true
+        },
+        "assets_and_history": {
+          "assets_exact": 152,
+          "permission_manifests_exact": 7,
+          "permission_originals": 41,
+          "photo_pdf_exact": true,
+          "old_log_byte_prefixes_preserved": true,
+          "appended_log_bytes": {
+            "Legacy": 3299,
+            "Modern": 0,
+            "DS_GB": 0,
+            "Community_and_Visual": 2668
+          },
+          "historical_reports_exact": 17
+        },
+        "fields": {
+          "comparison_cells": 2520,
+          "unchanged_texts": 2519,
+          "qualified_release_context_changes": 1,
+          "generic_cells_with_preserved_proof_needs": 141,
+          "unresolved_wording_cells": 491,
+          "physical_questions_resolved": 0,
+          "old_1202_row_queue_preserved": true,
+          "old_per_cell_assessments_preserved": true
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T21:52:27.359269+00:00",
+      "scope": "Selected actual fresh production-preview English-notice correction; earlier HB8 separately tested unchanged Vi/gallery/comparison pages in light/dark modes. No every-page/device claim.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "theme": "dark",
+        "page": "Models/GBA/2005_EZ-Flash_III/#20303",
+        "observed": "Actual screenshot shows the Chinese article-body qualification followed by two separated English-notice paragraphs. Both timestamps, advertised capacity, compression and dealer-line limits and citations are legible without overlap."
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "theme": "dark",
+        "pages": [
+          "Models/GBA/2005_EZ-Flash_III/#20303",
+          "Hardware/Revisions/ez-flash-iii-2-gbit/"
+        ],
+        "observed": "Actual screenshots show wrapped localized notice paragraphs and a complete readable revised period summary. Measured model document width375 at viewport390, with no horizontal document overflow."
+      },
+      "viewport_override_reset": true,
+      "original_theme_preserved": "dark",
+      "temporary_preview_tab_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 420,
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ],
+      "scope": "Fresh isolated Windows/MkDocs workflow-equivalent checks; actual Ubuntu CI and live verification recorded separately after commit."
+    },
+    "limit": "No cartridge testing or exhaustive-research claim."
+  },
+  "hardware_json_sha256": "fe7daa106b1dde2b47e5ea7f5037f2df1e1bb1a28e16a15df943ff9f26392f52"
+}

@@ -1786,7 +1786,9 @@
     "source_id": "SRC-e243dc1bc122faaa",
     "url": "http://web.archive.org/web/20050810081817id_/http://www.ezflash.cn:80/shownewse.asp?id=73",
     "referenced_by": [
-      "claim:LEG-CLIENT-314-NAV"
+      "claim:LEG-CLIENT-314-NAV",
+      "claim:LEG-III-2GB-ENGLISH-NOTICE-20050706",
+      "revision-ez-flash-iii-2-gbit"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -1825,6 +1827,7 @@
     "url": "http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp",
     "referenced_by": [
       "claim:LEG-III-206-CN-INDEX",
+      "claim:LEG-III-2GB-ENGLISH-NOTICE-20050706",
       "claim:LEG-III-2GB-MAKER-INDEX-20050706",
       "revision-ez-flash-iii-2-gbit"
     ],
