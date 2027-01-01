@@ -1851,7 +1851,11 @@
       "1024 MiB nominal NAND library, reduced by system/save reservations."
     ],
     "image_ids": [
-      "LEG-IMG-DSDB-1242"
+      "LEG-IMG-DSDB-1242",
+      "LEG-IMG-III-8G-MENU-01",
+      "LEG-IMG-III-8G-MENU-02",
+      "LEG-IMG-III-8G-MENU-03",
+      "LEG-IMG-III-8G-MENU-04"
     ],
     "technical_overrides": {
       "storage": "8 Gbit NAND / 1024 MiB nominal; no memory card.",
@@ -1869,6 +1873,8 @@
       "update_file": "Observed family-package layouts differ: the captured 2.05 bundle has sysbin/loader.bin; the package labelled 2.22 has sysbin/loader_GBA.bin and sysbin/loader_NDS.bin. These are manager-side members, not SD-root files or a verified upgrade pair for this exact capacity/PCB.",
       "repair": "In a supported matching-manager workflow, the old manual’s Read command exports selected EZ-Disk files; Format EZ-DISK erases everything including Saver. Complete pending backup and preserve exports before maintenance. This documents software precautions, not a qualified cell/board repair or universal manager pairing.",
       "filesystem": "The capacity-identified 8 Gbit review reports an eight-letter filename restriction in its EZ-Manager workflow. This is a documented file-naming constraint, not proof of FAT16/FAT32 or a reason to reformat the cartridge with a PC SD-card tool.",
+      "save_location": "In the reviewed 8 Gbit context, EZManager 2.22 (driver 1.54) shows a capital-S Saver folder at NAND root and separate .inv files alongside ROM entries. This is an observed client listing, not proof of every loader, Saver contents or physical memory capacity.",
+      "save_format": "The same 1024MB EZ-DISK listing displays .inv filenames with literal 512 KBytes sizes. These are visible filename/size examples, not independently parsed ordinary-save or state encoding; Saver contents, wrappers and slot formats remain unresolved.",
       "entry_type": "Capacity variant",
       "accessory_fit": "Parent product: EZ-Flash III",
       "save_backup_requirements": "Finish pending SRAM-to-NAND backup before manager export. Preserve normal/numbered/state data, including root-level state examples. NAND size does not enlarge PSRAM.",
@@ -1921,6 +1927,14 @@
       {
         "url": "https://dsdatabase.org/ezflashiii.html",
         "locator": "PharaohsVizier December 25, 2007 capacity-identified8G review, Software paragraph: eight-letter filename restriction. No FAT16/FAT32 label or complete save-file layout is supplied."
+      },
+      {
+        "url": "https://web.archive.org/web/20160613094022id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg",
+        "locator": "Actual original 1024MB EZ-DISK screenshot: EZManager 2.22/driver 1.54, Saver folder and root .inv/512 KBytes examples. Static listing only."
+      },
+      {
+        "url": "https://web.archive.org/web/20160613093558id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg",
+        "locator": "Actual original 1024MB EZ-DISK screenshot: EZManager 2.22/driver 1.54, Saver folder and root .inv/512 KBytes examples. Static listing only."
       }
     ],
     "catalog_id": "revision-ez-flash-iii-8-gbit",
@@ -2172,6 +2186,7 @@
       "nor": "The identified 2015 sample reports 32 MiB / 256 Mbit usable game NOR. Its attributed Spansion part is independently documented as 512 Mbit / 64 MiB physical NOR; the M6M part contains a separate 32 Mbit / 4 MiB flash die. These package figures are not added into usable game capacity or applied to every IV.",
       "sram": "The reviewer transcribes M6MGT321S4TP on the native-MicroSD EZ402TF sample. The acquired Renesas M6MGB/T321S4TP datasheet specifies 4 Mbit / 512 KiB SRAM plus 32 Mbit flash. The photo confirms board identity but is too faint for independent full-suffix confirmation; no all-board claim follows.",
       "save_memory": "For the reviewer-transcribed M6MGT321S4TP on this identified native-MicroSD sample, Renesas documents 4 Mbit / 512 KiB SRAM. This is component-documented total SRAM linked through the author’s part reading, not measured usable slots, each game file or a universal IV fitted-memory value.",
+      "manufacturing_status": "The manufacturer Products index and IV product heading read EZ-FLASH IV (discontinued), observed January 1, 2027. The product page pictures the later black MICROSDHC cartridge and explicitly lists MicroSDHC up to 32 GB, so this is not solely the old miniSD notice. Exact production-end day, each PCB batch and dealer stock remain unestablished.",
       "entry_type": "Hardware revision",
       "accessory_fit": "Parent product: EZ-Flash IV",
       "save_backup_requirements": "Pending battery-backed save copied on subsequent loader boot, not direct SD writes during play.",
@@ -2228,6 +2243,14 @@
       {
         "url": "https://www.radioradar.net/en/files.html?fid=547937",
         "locator": "Actually acquired 95,025-byte mirrored Renesas M6MGB/T321S4TP datasheet, page 1 title/Description: 32 Mbit DINOR flash plus4Mbit SRAM. Author-transcribed fitted part linkage is distinct from chip-density documentation. No programming/security procedure is analyzed."
+      },
+      {
+        "url": "https://www.ezflash.cn/products/",
+        "locator": "Current Products index labels EZ-FLASH IV (discontinued) beside the later black cartridge image, observed January 1, 2027."
+      },
+      {
+        "url": "https://www.ezflash.cn/product/ez-flash-iv/",
+        "locator": "H1 EZ-FLASH IV (discontinued); actual visible MicroSDHC support up to 32 GB and black MICROSDHC cartridge image. Old miniSD upgrade notice is separately labelled below."
       }
     ],
     "catalog_id": "revision-ez-flash-iv-fullsize-microsd",

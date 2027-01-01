@@ -62,12 +62,13 @@
         "CATIMG-MOD-001"
       ],
       "availability": {
-        "status": "unknown",
-        "note": "GBASP reports production discontinued and replacement by Air in mid-2025. A manufacturer production-end notice and exact final-production day are not established here; official software remains listed.",
+        "status": "discontinued",
+        "note": "The manufacturer Products page labels original OMEGA discontinued, observed January 1, 2027. This establishes the maker's status label, not an exact production-end day, software-support end or remaining retailer stock. GBASP separately reports replacement by Air in mid-2025; official software was still listed at the dated download review.",
         "sources": [
           "https://gbasp.ru/ezflashomega-en.html",
           "https://gbasp.ru/flashgba-en.html",
-          "https://www.ezflash.cn/download/"
+          "https://www.ezflash.cn/download/",
+          "https://www.ezflash.cn/products/"
         ]
       },
       "historical": true,

@@ -84,6 +84,8 @@ OMEGA loads GBA software from microSD into PSRAM or persistent NOR. Its direct-t
 
 OMEGA followed Reform, removing the normal requirement for the older PC patching client. EZ-FLASH published its kernel under Apache-2.0. Air later replaced it in the retailer lineup but uses NOR-only game loading. [Original source][code], [Air listing][air].
 
+As observed January 1, 2027, the [manufacturer Products page](https://www.ezflash.cn/products/) labels original OMEGA **discontinued**. This dated label does not establish the exact production-end day, software-support end or remaining retailer stock.
+
 <a id="20603"></a>
 ## [20603] Release Date
 

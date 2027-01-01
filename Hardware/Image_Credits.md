@@ -885,6 +885,54 @@ Generated from the original source ledgers and permission-backed local photo man
 
 **Limits:** The differing fitted cells do not establish a safe substitute, common charging circuit or universal cell specification.
 
+### LEG-IMG-III-8G-MENU-01 · EZ-Flash III
+
+[EZManager NAND listing and open System Setting menu](https://dsdatabase.org/ezflashiii.html) · [Original image](http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
+
+**Verification:** Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.. **Access date:** 2027-01-01.
+
+**Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+
+### LEG-IMG-III-8G-MENU-02 · EZ-Flash III
+
+[EZManager NAND listing during a transfer](https://dsdatabase.org/ezflashiii.html) · [Original image](http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
+
+**Verification:** Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.. **Access date:** 2027-01-01.
+
+**Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+
+### LEG-IMG-III-8G-MENU-03 · EZ-Flash III
+
+[Photographed NDSLoader V1.72 screen](https://dsdatabase.org/ezflashiii.html) · [Original image](http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1264FIXED.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
+
+**Verification:** Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.. **Access date:** 2027-01-01.
+
+**Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+
+### LEG-IMG-III-8G-MENU-04 · EZ-Flash III
+
+[Photographed GBA-mode file list](https://dsdatabase.org/ezflashiii.html) · [Original image](http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
+
+**Verification:** Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.. **Access date:** 2027-01-01.
+
+**Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+
 ### image_air_1 · Air
 
 [Packaging and cartridge](http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/) · [Original image](https://www.ezflash.cn/wp-content/uploads/2025/07/air01.jpg) · Manufacturer-hosted source

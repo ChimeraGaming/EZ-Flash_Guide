@@ -35,7 +35,7 @@ Actual first sale/shipment despite the 2004-09-16 retail advertisement; untouche
 
 Current 2.05/1.78 manufacturer listings read December 30 after earlier automatic failures; exact PCB list, cell chemistry by board, quantitative power and complete kernel release dates/changelogs remain unresolved
 
-**Image gaps:** [Gallery and missing views](Galleries/ez-flash-iv.md). **Production status:** Historical hardware. No model-specific official production-end date or current-production commitment was established. A preserved software download is not current hardware manufacture.
+**Image gaps:** [Gallery and missing views](Galleries/ez-flash-iv.md). **Production status:** Manufacturer labels IV discontinued on the Products index and later-MicroSD product page, observed January 1, 2027. Exact final production date, batch coverage and dealer stock are not established.
 
 [Full model and sources](../Models/GBA/2005_EZ-Flash_IV.md) | [Revision entries](Revisions/README.md#model-20400)
 
@@ -75,7 +75,7 @@ Exact PCB list, exact Lite applicability of current IV MicroSD downloads, cell c
 
 Full production revision map, per-revision power, schematics, accessory matrix; no hardware tests; exact older package first-publication/source-version bounds; universal revision/source-version downgrade matrix and five new replay/CDX digest differences remain unresolved
 
-**Image gaps:** [Gallery and missing views](Galleries/ez-flash-omega.md). **Production status:** GBASP reports production discontinued and replacement by Air in mid-2025. A manufacturer production-end notice and exact final-production day are not established here; official software remains listed.
+**Image gaps:** [Gallery and missing views](Galleries/ez-flash-omega.md). **Production status:** The manufacturer Products page labels original OMEGA discontinued, observed January 1, 2027. This establishes the maker's status label, not an exact production-end day, software-support end or remaining retailer stock. GBASP separately reports replacement by Air in mid-2025; official software was still listed at the dated download review.
 
 [Full model and sources](../Models/GBA/2018_EZ-Flash_Omega.md) | [Revision entries](Revisions/README.md#model-20600)
 

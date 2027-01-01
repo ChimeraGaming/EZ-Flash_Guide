@@ -67,7 +67,7 @@ def render_homepage(markdown: str, root: Path) -> str:
 </section>
 
 <aside class="hardware-home-research" aria-labelledby="guide-research-title"><h2 id="guide-research-title">Research and recent updates</h2>
-<p>Reviewed {html.escape(db['reviewed_on'])}. {len(db['models'])} parent products, with documented revision, capacity and edition distinctions kept separate. Research remains active.</p>
+<p>Research updated {html.escape(db['reviewed_on'])}. {len(db['models'])} parent products, with documented revision, capacity and edition distinctions kept separate. Research remains active.</p>
 <p><a href="RESEARCH_STATUS/">Current findings and open questions</a> · <a href="Hardware/Research_Gaps/">Gaps by model</a> · <a href="CHANGELOG/">Recent changes</a> · <a href="Hardware/Testing/">Testing report</a></p></aside>
 
 <p class="hardware-home-links"><a href="Resources/Community/">Community projects</a> · <a href="Hardware/Image_Credits/">Photograph credits</a> · <a href="Resources/Chimera_EZ_Flash_Guide.txt">Classic plain-text edition</a> · <a href="https://github.com/ChimeraGaming/EZ-Flash_Guide">GitHub source</a></p>

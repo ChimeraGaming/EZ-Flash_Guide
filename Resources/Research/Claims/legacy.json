@@ -3917,5 +3917,29 @@
     "source_access": "accessed",
     "checked_on": "2026-12-31",
     "limitations": "Documentary author/link evidence only. No RAR bytes, member inventory, embedded labels, payload size/hash or equivalence to a manufacturer package or Marco75 retailer ez3manager221_fix.rar was established. It is not a qualified recovery/update procedure or universal board pairing. The exact hostname request failed resolution and one exact archive-index query returned no 200-status rows; those bounded outcomes do not prove historical nonavailability."
+  },
+  {
+    "claim_id": "LEG-III-8G-MANAGER-SAVE-LIST-20270101",
+    "model": "EZ-Flash III",
+    "category": "Save Management",
+    "statement": "The original III 8G review links two screenshots whose title is EZManager 2.22 (Driver Version:1.54). The selected NAND Manager shows a Saver folder and separate root .inv entries labelled 512 KBytes; the footer reports 1024MB EZ-DISK.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://web.archive.org/web/20160613094022id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg",
+    "source_locator": "Original DS Database review dated December 25, 2007, Software section image untitled12.jpg; second screenshot untitled1-1.jpg independently repeats the listing. Received image digests match recorded CDX captures.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "limitations": "Actual static pixels in a capacity-identified review context, not a fitted NAND measurement or every-loader test. Saver contents and raw formats are not visible. The second screenshot transfer is only 71%; no write completion is inferred. No software or game/save payload was acquired or executed."
+  },
+  {
+    "claim_id": "LEG-IV-MICROSD-DISCONTINUED-20270101",
+    "model": "EZ-Flash IV",
+    "category": "Hardware Revisions",
+    "statement": "The actual manufacturer Products index and IV product page label EZ-FLASH IV discontinued; the product page visibly pictures a black MICROSDHC cartridge and explicitly advertises MicroSDHC support up to 32 GB.",
+    "evidence_class": "Officially Documented",
+    "source_url": "https://www.ezflash.cn/product/ez-flash-iv/",
+    "source_locator": "Ordinary browser read on January 1, 2027: H1, visible Features list and product carousel first image ez4-new-1-740x492.jpg; Products index separately has the same discontinued label.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "limitations": "Maker lifecycle classification as observed, including the later MicroSD presentation; it does not date the original status change, last manufacturing day, every internal PCB, software support end or remaining dealer stock. The separately labelled old-white-miniSD upgrade notice does not define the whole page."
   }
 ]

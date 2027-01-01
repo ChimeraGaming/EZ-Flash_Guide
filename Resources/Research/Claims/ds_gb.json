@@ -2644,5 +2644,48 @@
     "checked_on": "2026-12-31",
     "access_method": "Relevant original public source text actually read through the web text tool; attributed report only. No linked program, firmware or game/media acquired or executed.",
     "limitations": "Attributed old-version anecdote, not a controlled repair test, complete accepted-source range, exact PCB pairing or current update recommendation. No transfer to H705 or unidentified Standard/Express packages."
+  },
+  {
+    "claim_id": "21000-064",
+    "model": "EZ-FLASH Junior, lukesau community kernel",
+    "category": "Community kernel release and documented qualification",
+    "statement": "The original developer published Kernel 1.06 mod 1.4 on December 30, 2026 at 17:13:29 UTC, with a kernel, manifest and README and no new firmware updater. Release notes describe FAT32 new-file-delay improvements and RTC drift calibration, with the calibration explicitly emulator-tested only. The technical README leaves stock FW4/FW5 untested, attributes limited FW6 and community-FW5 tests, and does not qualify the separate manufacturer K1.07/public FW7 pair.",
+    "evidence_class": "Officially Documented",
+    "source_url": "https://github.com/lukesau/ezgb/releases/tag/k1.06-mod-1.4",
+    "source_locator": "Original release metadata published_at; Kernel 1.06 mod 1.4, Install and Assets sections; actual README sections 2–4.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Read-only connected GitHub release/issue metadata and one ordinary HTTPS retrieval of the author-linked plain-text README. Only documentary version/configuration/qualification text used; no implementation or executable inspected or run.",
+    "limitations": "The 262144-byte kernel and SHA256 d83b82bf4180f6d52528e9ff6928e517c397a2e8ca03b06d92a54e5d2527ab81 are GitHub-published metadata, not received kernel bytes. Only README bytes were independently hashed. No archive/member verification, source build, independent cartridge benchmark, component pairing, accepted-source minimum, universal recovery or public 1.07/FW7 compatibility follows. Officially Documented means the original community developer's statement, not manufacturer endorsement.",
+    "supporting_sources": [
+      {
+        "url": "https://api.github.com/repos/lukesau/ezgb/releases/latest",
+        "locator": "Tag k1.06-mod-1.4, publication timestamp and three asset metadata rows",
+        "access": "accessed"
+      },
+      {
+        "url": "https://github.com/lukesau/ezgb/releases/download/k1.06-mod-1.4/README.txt",
+        "locator": "3797-byte technical text, independently computed SHA256 c8a0160da7315badcb577d950c5c4578f3a939d1514078fa8d97010adcf3ed62",
+        "access": "accessed"
+      },
+      {
+        "url": "https://github.com/lukesau/ezgb/issues/15#issuecomment-8228655653",
+        "locator": "lukesau December 30 calibration explanation and emulator-only test qualification",
+        "access": "accessed"
+      }
+    ]
+  },
+  {
+    "claim_id": "21000-065",
+    "model": "EZ-FLASH Junior, attributed community software test",
+    "category": "Reported FAT32 new-file delays",
+    "statement": "In issue 23, syboxez identifies a Micro Center 32 GB card with about 4 GiB used and reports roughly 25 minutes for a setting change, 15 minutes for an initial load and 16 minutes for a save backup under the reported FW6/community-kernel setup. On December 30 the same user reports improved settings and new-save behavior with the developer's second test kernel. This supports a scoped software/card symptom history rather than a universal hardware fault or repair.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://github.com/lukesau/ezgb/issues/23",
+    "source_locator": "Original issue; syboxez comments 8197400840, 8207897813 and 8215138435; author's subsequent release pointer 8228633168.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Original issue and all eleven current comments read through connected GitHub tools; only the attributed version/card/outcome passages used. No attached test kernel downloaded or run.",
+    "limitations": "Original setup names kernel 1.06 mod 1.3 and FW6 mod 1.2, with GBA SP and DMG; it does not identify the fitted Junior RAM suffix or PCB. Timing is the user's estimate. The successful attachment is a test build, not independently byte-matched to published mod 1.4. No physical diagnosis, full save persistence, arbitrary card/cluster compatibility, official K1.07/FW7 qualification or safe updater path is inferred."
   }
 ]

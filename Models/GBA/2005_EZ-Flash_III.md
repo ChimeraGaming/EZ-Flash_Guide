@@ -277,6 +277,8 @@ Normal game data uses `.sav`; the original manual also documents `.s01` through 
 
 **Include state files outside `Saver` where present.** The original Chinese manual's EZ-Disk screenshot shows a root-level `.inv` example alongside `Saver`. Exporting the entire readable EZ-Disk avoids omitting that kind of state file. The displayed 512 KBytes is one sample, not a required size for every state. [Original package/manual screenshot](http://web.archive.org/web/20060113153042/http://www.ezflash.cn:80/zip/ez3manager205.zip).
 
+**Capacity-identified 8 Gbit example:** the [original DS Database review](https://dsdatabase.org/ezflashiii.html) links an [EZManager 2.22 / driver 1.54 screenshot](https://web.archive.org/web/20160613094022id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg) showing a `1024MB EZ-DISK` footer, capital-S `Saver` folder and separate root `.inv` entries labelled `512 KBytes`. A [second capture](https://web.archive.org/web/20160613093558id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg) repeats the listing but only shows a transfer at 71%. These are visible software examples from the reviewed capacity, not parsed file formats, completed-transfer proof, fitted memory measurements or every-loader qualification. The folder contents and raw-save wrappers remain unshown.
+
 <a id="20329"></a>
 ## [20329] Cheat Support
 

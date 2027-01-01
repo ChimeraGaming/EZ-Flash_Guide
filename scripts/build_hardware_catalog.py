@@ -256,7 +256,7 @@ def make_database(*, check=False):
         matched=[m['id'] for m in models if name==normalize_name(m['name'])]
         if not matched:matched=[m['id'] for m in models if name in {normalize_name(n) for n in m.get('aliases',[])}]
         record['model_id']=matched[0] if len(matched)==1 else None
-    return {'schema_version':1,'reviewed_on':'2026-12-30','models':models,'variants':variants,'accessories':accessories,'images':images,'timeline':timeline,'firmware':firmware,'comparison_fields':[{'key':k,'label':label} for k,label in FIELDS], 'platforms':PLATFORMS,'limits':'Documented inventory, not a complete manufacturing register. Unknown is not unsupported. Source links, inspected pixels and physical tests are distinct.'}
+    return {'schema_version':1,'reviewed_on':'2027-01-01','models':models,'variants':variants,'accessories':accessories,'images':images,'timeline':timeline,'firmware':firmware,'comparison_fields':[{'key':k,'label':label} for k,label in FIELDS], 'platforms':PLATFORMS,'limits':'Documented inventory, not a complete manufacturing register. Unknown is not unsupported. Source links, inspected pixels and physical tests are distinct.'}
 
 
 def catalog_fallback(db, page):

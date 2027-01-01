@@ -802,3 +802,12 @@ This qualifies that owner's April 18, 2026 context more precisely than the initi
 
 A separate ordinary-browser visit to the actual manufacturer-linked Air history folder again exposed `air20250802.zip`, 546.16 KB, displayed August 2, 2025. Its normal browser transfer progressed to "Save attempted", and the actual `Save manually` link carried that filename. Saving through the documented download control timed out after 20 seconds, without a completed file path. A matching-prefix check of the expected Downloads directory found no file. This is a bounded save failure, not proof that the publisher package is absent or blocked. No signed link or browser blob identifier is republished. The already inspected community copy keeps its verified kernel-member checksum association; whole original publisher-container identity and the 1.02 firmware pairing remain unestablished.
 
+<a id="16466"></a>
+## [16466] Original OMEGA manufacturer discontinuation label
+
+Checked **2027-01-01**. The [manufacturer Products page](https://www.ezflash.cn/products/) was read in an ordinary browser and visibly names **EZ-FLASH OMEGA (discontinued)**. This primary dated classification supports changing the original OMEGA catalog availability from Unknown to discontinued. The model's [product history](../../Models/GBA/2018_EZ-Flash_Omega.md#20602) now distinguishes this label from the earlier independent replacement-by-Air report.
+
+The label establishes neither an exact production-end day nor a software-support end, remaining manufacturer/retailer stock or every physical variant's status. Existing original-DE Chinese lifecycle evidence and the Air/BLUE records are preserved. No firmware, fitted-component or compatibility claim changes.
+
+A separate independent text-reader attempt could not access the Products page, and one ordinary exact HTTPS request returned **403**. Those failures remain separately recorded; the primary passage above is the successful ordinary-browser reading, not a claimed static retrieval. No authentication, challenge or TLS barrier was bypassed. One claim, **20600-038**, was appended; earlier claims and log text remain unchanged. No package/image record, asset, generated output, commit or deployment was changed.
+

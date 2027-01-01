@@ -1,7 +1,7 @@
 {
-  "reviewed_on": "2026-12-31",
+  "reviewed_on": "2027-01-01",
   "ledger": "Resources/Research/Claims/legacy_images.json",
-  "ledger_sha256": "687f24ffc2262e421778da95275c9110a1e36142efc8a1a434bf10f00b5e957a",
+  "ledger_sha256": "73e472f66cebbcb4c547bbfa0214b56c04cfe2f2aed44f0e284e6ffa9d7949b6",
   "meaning": "Reviewed source-context associations; not extra product, component or variant qualification. Empty associations remain explicit.",
   "records": [
     {
@@ -612,6 +612,38 @@
       ],
       "accessory_ids": [],
       "association_scope": "One identified native-microSD IV review sample; comparison panels include a separate green miniSD unit. No automatic batch/component qualification."
+    },
+    {
+      "image_id": "LEG-IMG-III-8G-MENU-01",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [],
+      "association_scope": "Original DS Database III8G review context; screenshots are software-visible examples, not every-capacity or fitted-component qualification."
+    },
+    {
+      "image_id": "LEG-IMG-III-8G-MENU-02",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [],
+      "association_scope": "Original DS Database III8G review context; screenshots are software-visible examples, not every-capacity or fitted-component qualification."
+    },
+    {
+      "image_id": "LEG-IMG-III-8G-MENU-03",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [],
+      "association_scope": "Original DS Database III8G review context; screenshots are software-visible examples, not every-capacity or fitted-component qualification."
+    },
+    {
+      "image_id": "LEG-IMG-III-8G-MENU-04",
+      "model_ids": [
+        20300
+      ],
+      "accessory_ids": [],
+      "association_scope": "Original DS Database III8G review context; screenshots are software-visible examples, not every-capacity or fitted-component qualification."
     }
   ]
 }

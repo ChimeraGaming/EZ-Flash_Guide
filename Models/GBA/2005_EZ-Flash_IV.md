@@ -91,6 +91,8 @@ The original Chinese announcement prints **2006-04-15 01:49** and schedules ship
 
 The manufacturer's August 31 retrospective confirms an April 2006 debut. Dirtie's independent review was published May 18 and subsequently updated July 13, so its later software details must not all be dated to May. The retained `2005_` URL is a historical path, not a verified release year. [Original manufacturer retrospective](http://web.archive.org/web/20061109073954id_/http://www.ezflash.cn:80/en/article.asp?id=39); [Dirtie's review](https://gbatemp.net/threads/ez-flash-iv-review.32250/).
 
+**Manufacturer lifecycle status, checked January 1, 2027:** the [Products index](https://www.ezflash.cn/products/) and [IV product page](https://www.ezflash.cn/product/ez-flash-iv/) label IV **discontinued**. The latter visibly pictures the later black `MICROSDHC` cartridge and lists MicroSDHC support up to 32 GB, alongside a separately labelled old-white-miniSD upgrade notice. The status therefore includes the later product presentation; it does not establish the last manufacturing day of each PCB, support end or remaining dealer stock.
+
 <a id="20404"></a>
 ## [20404] Hardware Revisions
 

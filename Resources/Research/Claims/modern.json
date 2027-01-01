@@ -2552,5 +2552,18 @@
         "access": "accessed"
       }
     ]
+  },
+  {
+    "claim_id": "20600-038",
+    "model": "EZ-FLASH OMEGA",
+    "category": "Product Lifecycle",
+    "statement": "The manufacturer Products page visibly labels the original product EZ-FLASH OMEGA (discontinued), as observed January 1, 2027. This is a dated manufacturer discontinuation classification.",
+    "evidence_class": "Officially Documented",
+    "source_url": "https://www.ezflash.cn/products/",
+    "source_locator": "Products page original-OMEGA product-name link: EZ-FLASH OMEGA (discontinued). The separately named original Definitive Edition is a different product entry.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Original primary Products page read in an ordinary browser on January 1, 2027. A separate independent text-reader attempt was inaccessible and one ordinary exact HTTPS GET returned 403; those failures are retained separately and are not represented as successful independent retrieval.",
+    "limitations": "The label does not establish an exact final production day, software-support end date, remaining manufacturer or retailer stock, or the status of every shell/revision/batch. It does not identify a physical board or change the original-DE, Air or BLUE records. No access barrier bypass, software execution or hardware test was performed."
   }
 ]

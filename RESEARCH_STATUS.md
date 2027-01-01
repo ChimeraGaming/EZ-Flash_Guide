@@ -74,6 +74,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [remaining-188 pass](Resources/Research/Community_and_Visual_Research_Log.md#16760) individually reviews every cell and adds **39 direct qualified values or partial contexts** and two derived display projections, leaving **147 generic cells** with specific proof needs. Seven inspected board/diagnostic references and a separately identified community 2.21 repack improve identification and provenance. Unreadable parts, physical qualification and unrecovered package bytes remain explicit; Writer3 photo research is deferred. [Current dated validation](Resources/Research/Remaining_188_Validation.json).
 
+- The [January 1 continuation](Resources/Research/Community_and_Visual_Research_Log.md#16761) adds capacity-identified III menu examples, explicit manufacturer IV/OMEGA lifecycle labels and Junior community mod 1.4 documentation. **Three comparison cells gain qualified context; 144 generic cells remain**, alongside explicitly retained physical and raw-format questions. Four new source-photo references preserve authorship and reuse limits. [Current continuation checks](Resources/Research/Continuation_2027_01_01.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

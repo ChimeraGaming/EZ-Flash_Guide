@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-12-30",
+  "reviewed_on": "2027-01-01",
   "models": [
     {
       "release": "2002; May shipments are secondary history; distributor reports EZ-Flash product sold out by June 5 capture; manufacturer stock notice captured September 27; exact first sale unknown",
@@ -734,6 +734,10 @@
         "LEG-IMG-III-MANUAL-INV",
         "LEG-IMG-OFFICIAL-PRODUCT-III",
         "LEG-IMG-OPIUM-WRITER",
+        "LEG-IMG-III-8G-MENU-01",
+        "LEG-IMG-III-8G-MENU-02",
+        "LEG-IMG-III-8G-MENU-03",
+        "LEG-IMG-III-8G-MENU-04",
         "REF-007",
         "CATIMG-HIST-003",
         "CAT-DSGB-EZPASS"
@@ -895,9 +899,18 @@
         "REF-009"
       ],
       "availability": {
-        "status": "unknown",
-        "note": "Historical hardware. No model-specific official production-end date or current-production commitment was established. A preserved software download is not current hardware manufacture.",
-        "sources": []
+        "status": "discontinued",
+        "note": "Manufacturer labels IV discontinued on the Products index and later-MicroSD product page, observed January 1, 2027. Exact final production date, batch coverage and dealer stock are not established.",
+        "sources": [
+          {
+            "url": "https://www.ezflash.cn/products/",
+            "locator": "Current IV product-list label."
+          },
+          {
+            "url": "https://www.ezflash.cn/product/ez-flash-iv/",
+            "locator": "Discontinued heading with explicit MicroSDHC feature and black native-microSD product photograph."
+          }
+        ]
       },
       "historical": true,
       "identification_notes": "Native miniSD versus later native microSD warrants separate hardware entries. An adapter does not change original hardware. Exact later launch and complete PCB/BOM map are Unknown. Lite, Compact, Deluxe and Reform retain separate parent references. Independent asie notes name EZ402TF 2014.08.14 and S71WS512ND0 / M6MGT321S4TP. Newly inspected staff-source photographs now tie that blue board code to one native-microSD review sample; full IC suffixes remain author-transcribed, and no complete revision/BOM or every-board qualification follows.",
@@ -987,7 +1000,7 @@
         "CATIMG-MOD-004"
       ],
       "cartridge_slot": "GBA / DS Slot-2",
-      "manufacturing_status": "Unknown. Historical hardware. No model-specific official production-end date or current-production commitment was established. A preserved software download is not current hardware manufacture.",
+      "manufacturing_status": "Discontinued. Manufacturer labels IV discontinued on the Products index and later-MicroSD product page, observed January 1, 2027. Exact final production date, batch coverage and dealer stock are not established.",
       "documentation": "Full 47-category model reference with source-linked findings; complete manufacturing and revision inventories remain unresolved.",
       "entry_type": "Cartridge product",
       "accessory_fit": "Not applicable; this entry describes the complete product. See console and slot qualifications.",
@@ -1998,12 +2011,13 @@
         "CATIMG-MOD-001"
       ],
       "availability": {
-        "status": "unknown",
-        "note": "GBASP reports production discontinued and replacement by Air in mid-2025. A manufacturer production-end notice and exact final-production day are not established here; official software remains listed.",
+        "status": "discontinued",
+        "note": "The manufacturer Products page labels original OMEGA discontinued, observed January 1, 2027. This establishes the maker's status label, not an exact production-end day, software-support end or remaining retailer stock. GBASP separately reports replacement by Air in mid-2025; official software was still listed at the dated download review.",
         "sources": [
           "https://gbasp.ru/ezflashomega-en.html",
           "https://gbasp.ru/flashgba-en.html",
-          "https://www.ezflash.cn/download/"
+          "https://www.ezflash.cn/download/",
+          "https://www.ezflash.cn/products/"
         ]
       },
       "historical": true,
@@ -2083,7 +2097,7 @@
         "CATIMG-MOD-010"
       ],
       "cartridge_slot": "GBA / DS Slot-2",
-      "manufacturing_status": "Unknown. GBASP reports production discontinued and replacement by Air in mid-2025. A manufacturer production-end notice and exact final-production day are not established here; official software remains listed.",
+      "manufacturing_status": "Discontinued. The manufacturer Products page labels original OMEGA discontinued, observed January 1, 2027. This establishes the maker's status label, not an exact production-end day, software-support end or remaining retailer stock. GBASP separately reports replacement by Air in mid-2025; official software was still listed at the dated download review.",
       "documentation": "Full 47-category model reference with source-linked findings; complete manufacturing and revision inventories remain unresolved.",
       "entry_type": "Cartridge product",
       "accessory_fit": "Not applicable; this entry describes the complete product. See console and slot qualifications.",
@@ -6367,7 +6381,11 @@
         "1024 MiB nominal NAND library, reduced by system/save reservations."
       ],
       "image_ids": [
-        "LEG-IMG-DSDB-1242"
+        "LEG-IMG-DSDB-1242",
+        "LEG-IMG-III-8G-MENU-01",
+        "LEG-IMG-III-8G-MENU-02",
+        "LEG-IMG-III-8G-MENU-03",
+        "LEG-IMG-III-8G-MENU-04"
       ],
       "technical_overrides": {
         "storage": "8 Gbit NAND / 1024 MiB nominal; no memory card.",
@@ -6385,6 +6403,8 @@
         "update_file": "Observed family-package layouts differ: the captured 2.05 bundle has sysbin/loader.bin; the package labelled 2.22 has sysbin/loader_GBA.bin and sysbin/loader_NDS.bin. These are manager-side members, not SD-root files or a verified upgrade pair for this exact capacity/PCB.",
         "repair": "In a supported matching-manager workflow, the old manual’s Read command exports selected EZ-Disk files; Format EZ-DISK erases everything including Saver. Complete pending backup and preserve exports before maintenance. This documents software precautions, not a qualified cell/board repair or universal manager pairing.",
         "filesystem": "The capacity-identified 8 Gbit review reports an eight-letter filename restriction in its EZ-Manager workflow. This is a documented file-naming constraint, not proof of FAT16/FAT32 or a reason to reformat the cartridge with a PC SD-card tool.",
+        "save_location": "In the reviewed 8 Gbit context, EZManager 2.22 (driver 1.54) shows a capital-S Saver folder at NAND root and separate .inv files alongside ROM entries. This is an observed client listing, not proof of every loader, Saver contents or physical memory capacity.",
+        "save_format": "The same 1024MB EZ-DISK listing displays .inv filenames with literal 512 KBytes sizes. These are visible filename/size examples, not independently parsed ordinary-save or state encoding; Saver contents, wrappers and slot formats remain unresolved.",
         "entry_type": "Capacity variant",
         "accessory_fit": "Parent product: EZ-Flash III",
         "save_backup_requirements": "Finish pending SRAM-to-NAND backup before manager export. Preserve normal/numbered/state data, including root-level state examples. NAND size does not enlarge PSRAM.",
@@ -6437,6 +6457,14 @@
         {
           "url": "https://dsdatabase.org/ezflashiii.html",
           "locator": "PharaohsVizier December 25, 2007 capacity-identified8G review, Software paragraph: eight-letter filename restriction. No FAT16/FAT32 label or complete save-file layout is supplied."
+        },
+        {
+          "url": "https://web.archive.org/web/20160613094022id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg",
+          "locator": "Actual original 1024MB EZ-DISK screenshot: EZManager 2.22/driver 1.54, Saver folder and root .inv/512 KBytes examples. Static listing only."
+        },
+        {
+          "url": "https://web.archive.org/web/20160613093558id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg",
+          "locator": "Actual original 1024MB EZ-DISK screenshot: EZManager 2.22/driver 1.54, Saver folder and root .inv/512 KBytes examples. Static listing only."
         }
       ],
       "catalog_id": "revision-ez-flash-iii-8-gbit",
@@ -6688,6 +6716,7 @@
         "nor": "The identified 2015 sample reports 32 MiB / 256 Mbit usable game NOR. Its attributed Spansion part is independently documented as 512 Mbit / 64 MiB physical NOR; the M6M part contains a separate 32 Mbit / 4 MiB flash die. These package figures are not added into usable game capacity or applied to every IV.",
         "sram": "The reviewer transcribes M6MGT321S4TP on the native-MicroSD EZ402TF sample. The acquired Renesas M6MGB/T321S4TP datasheet specifies 4 Mbit / 512 KiB SRAM plus 32 Mbit flash. The photo confirms board identity but is too faint for independent full-suffix confirmation; no all-board claim follows.",
         "save_memory": "For the reviewer-transcribed M6MGT321S4TP on this identified native-MicroSD sample, Renesas documents 4 Mbit / 512 KiB SRAM. This is component-documented total SRAM linked through the author’s part reading, not measured usable slots, each game file or a universal IV fitted-memory value.",
+        "manufacturing_status": "The manufacturer Products index and IV product heading read EZ-FLASH IV (discontinued), observed January 1, 2027. The product page pictures the later black MICROSDHC cartridge and explicitly lists MicroSDHC up to 32 GB, so this is not solely the old miniSD notice. Exact production-end day, each PCB batch and dealer stock remain unestablished.",
         "entry_type": "Hardware revision",
         "accessory_fit": "Parent product: EZ-Flash IV",
         "save_backup_requirements": "Pending battery-backed save copied on subsequent loader boot, not direct SD writes during play.",
@@ -6744,6 +6773,14 @@
         {
           "url": "https://www.radioradar.net/en/files.html?fid=547937",
           "locator": "Actually acquired 95,025-byte mirrored Renesas M6MGB/T321S4TP datasheet, page 1 title/Description: 32 Mbit DINOR flash plus4Mbit SRAM. Author-transcribed fitted part linkage is distinct from chip-density documentation. No programming/security procedure is analyzed."
+        },
+        {
+          "url": "https://www.ezflash.cn/products/",
+          "locator": "Current Products index labels EZ-FLASH IV (discontinued) beside the later black cartridge image, observed January 1, 2027."
+        },
+        {
+          "url": "https://www.ezflash.cn/product/ez-flash-iv/",
+          "locator": "H1 EZ-FLASH IV (discontinued); actual visible MicroSDHC support up to 32 GB and black MICROSDHC cartridge image. Old miniSD upgrade notice is separately labelled below."
         }
       ],
       "catalog_id": "revision-ez-flash-iv-fullsize-microsd",
@@ -12823,6 +12860,178 @@
       "archive_url": "http://web.archive.org/web/20150505150822id_/http://s2.filetrip.net/p/46/256201-EZ4%20old%20and%20new%20comp%202.JPG.big.jpg",
       "usage_permissions": "No affirmative image-reuse grant established. Credited original-source/recorded-archive links only; no public local asset.",
       "date_accessed": "2026-12-31"
+    },
+    {
+      "image_id": "LEG-IMG-III-8G-MENU-01",
+      "model": "EZ-Flash III",
+      "model_ids": [
+        20300
+      ],
+      "source_page": "https://dsdatabase.org/ezflashiii.html",
+      "direct_image_url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg",
+      "archive_image_url": "https://web.archive.org/web/20160613094022id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg",
+      "archive_timestamp": "20160613094022",
+      "source_origin": "Original DS Database review headed December 25, 2007; linked PharaohsVizier Photobucket album. Later image captures do not independently date image publication.",
+      "source_author": "DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.",
+      "source_locator": "Software / Use sections; actual linked untitled12.jpg original.",
+      "view": "EZManager NAND listing and open System Setting menu",
+      "kind": "Original review interface screenshot or device photograph",
+      "caption": "EZManager 2.22 (Driver Version:1.54) displays the NAND Manager, a Saver folder, root .inv entries labelled 512 KBytes and a 1024MB EZ-DISK footer.",
+      "identification": "The article identifies its reviewed kit as III 8G; the desktop screenshots independently display a 1024MB EZ-DISK label, not a fitted-chip measurement.",
+      "source_access": "accessed",
+      "asset_access": "accessed",
+      "checked_on": "2027-01-01",
+      "visual_checked_on": "2027-01-01",
+      "visual_status": "Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.",
+      "image_access_method": "Actual article image href, exact returned CDX timestamp/original, received original SHA1 matched CDX; original bytes viewed without editing.",
+      "license": "No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.",
+      "limitations": "Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.",
+      "image_sha256": "197498fa4bd633e47e19535534a6df1bbd137651ac38cf92f72f8c41ea7d62bc",
+      "image_bytes": 145002,
+      "width": 889,
+      "height": 700,
+      "exif_orientation": null,
+      "dimension_basis": "Encoded original image dimensions; original EXIF orientation is retained.",
+      "ledger": "Resources/Research/Claims/legacy_images.json",
+      "image_url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg",
+      "association_scope": "Original DS Database III8G review context; screenshots are software-visible examples, not every-capacity or fitted-component qualification.",
+      "accessory_ids": [],
+      "copyright_holder": "Unknown; see original source and permission terms",
+      "photographer": "DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.",
+      "official_manufacturer": false,
+      "verification_status": "Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.",
+      "archive_url": "https://web.archive.org/web/20160613094022id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg",
+      "usage_permissions": "No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.",
+      "date_accessed": "2027-01-01"
+    },
+    {
+      "image_id": "LEG-IMG-III-8G-MENU-02",
+      "model": "EZ-Flash III",
+      "model_ids": [
+        20300
+      ],
+      "source_page": "https://dsdatabase.org/ezflashiii.html",
+      "direct_image_url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg",
+      "archive_image_url": "https://web.archive.org/web/20160613093558id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg",
+      "archive_timestamp": "20160613093558",
+      "source_origin": "Original DS Database review headed December 25, 2007; linked PharaohsVizier Photobucket album. Later image captures do not independently date image publication.",
+      "source_author": "DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.",
+      "source_locator": "Software / Use sections; actual linked untitled1-1.jpg original.",
+      "view": "EZManager NAND listing during a transfer",
+      "kind": "Original review interface screenshot or device photograph",
+      "caption": "The same client/driver labels and NAND listing are visible; the progress bar says Writing... 71%, which is not a completed-transfer result.",
+      "identification": "The article identifies its reviewed kit as III 8G; the desktop screenshots independently display a 1024MB EZ-DISK label, not a fitted-chip measurement.",
+      "source_access": "accessed",
+      "asset_access": "accessed",
+      "checked_on": "2027-01-01",
+      "visual_checked_on": "2027-01-01",
+      "visual_status": "Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.",
+      "image_access_method": "Actual article image href, exact returned CDX timestamp/original, received original SHA1 matched CDX; original bytes viewed without editing.",
+      "license": "No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.",
+      "limitations": "Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.",
+      "image_sha256": "c5e175ecd86c5ce977f60375a0e3ee52239e90be9a0d1ed9d1ba0b5ac5d9fc0c",
+      "image_bytes": 148232,
+      "width": 892,
+      "height": 702,
+      "exif_orientation": null,
+      "dimension_basis": "Encoded original image dimensions; original EXIF orientation is retained.",
+      "ledger": "Resources/Research/Claims/legacy_images.json",
+      "image_url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg",
+      "association_scope": "Original DS Database III8G review context; screenshots are software-visible examples, not every-capacity or fitted-component qualification.",
+      "accessory_ids": [],
+      "copyright_holder": "Unknown; see original source and permission terms",
+      "photographer": "DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.",
+      "official_manufacturer": false,
+      "verification_status": "Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.",
+      "archive_url": "https://web.archive.org/web/20160613093558id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg",
+      "usage_permissions": "No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.",
+      "date_accessed": "2027-01-01"
+    },
+    {
+      "image_id": "LEG-IMG-III-8G-MENU-03",
+      "model": "EZ-Flash III",
+      "model_ids": [
+        20300
+      ],
+      "source_page": "https://dsdatabase.org/ezflashiii.html",
+      "direct_image_url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1264FIXED.jpg",
+      "archive_image_url": "https://web.archive.org/web/20160613093017id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1264FIXED.jpg",
+      "archive_timestamp": "20160613093017",
+      "source_origin": "Original DS Database review headed December 25, 2007; linked PharaohsVizier Photobucket album. Later image captures do not independently date image publication.",
+      "source_author": "DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.",
+      "source_locator": "Software / Use sections; actual linked IMG_1264FIXED.jpg original.",
+      "view": "Photographed NDSLoader V1.72 screen",
+      "kind": "Original review interface screenshot or device photograph",
+      "caption": "The device screen visibly labels NDSLoader V1.72; it is a pictured loader label in the review context, not a recovered updater or release date.",
+      "identification": "The article identifies its reviewed kit as III 8G; the desktop screenshots independently display a 1024MB EZ-DISK label, not a fitted-chip measurement.",
+      "source_access": "accessed",
+      "asset_access": "accessed",
+      "checked_on": "2027-01-01",
+      "visual_checked_on": "2027-01-01",
+      "visual_status": "Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.",
+      "image_access_method": "Actual article image href, exact returned CDX timestamp/original, received original SHA1 matched CDX; original bytes viewed without editing.",
+      "license": "No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.",
+      "limitations": "Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.",
+      "image_sha256": "456d3e20848561a3e9d596f6e3ef3ed95fe61b9fd8e0ed879b72a02e860f9d8f",
+      "image_bytes": 933467,
+      "width": 3072,
+      "height": 2304,
+      "exif_orientation": null,
+      "dimension_basis": "Encoded original image dimensions; original EXIF orientation is retained.",
+      "ledger": "Resources/Research/Claims/legacy_images.json",
+      "image_url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1264FIXED.jpg",
+      "association_scope": "Original DS Database III8G review context; screenshots are software-visible examples, not every-capacity or fitted-component qualification.",
+      "accessory_ids": [],
+      "copyright_holder": "Unknown; see original source and permission terms",
+      "photographer": "DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.",
+      "official_manufacturer": false,
+      "verification_status": "Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.",
+      "archive_url": "https://web.archive.org/web/20160613093017id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1264FIXED.jpg",
+      "usage_permissions": "No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.",
+      "date_accessed": "2027-01-01"
+    },
+    {
+      "image_id": "LEG-IMG-III-8G-MENU-04",
+      "model": "EZ-Flash III",
+      "model_ids": [
+        20300
+      ],
+      "source_page": "https://dsdatabase.org/ezflashiii.html",
+      "direct_image_url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg",
+      "archive_image_url": "https://web.archive.org/web/20160613031830id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg",
+      "archive_timestamp": "20160613031830",
+      "source_origin": "Original DS Database review headed December 25, 2007; linked PharaohsVizier Photobucket album. Later image captures do not independently date image publication.",
+      "source_author": "DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.",
+      "source_locator": "Software / Use sections; actual linked IMG_1252FIXED.jpg original.",
+      "view": "Photographed GBA-mode file list",
+      "kind": "Original review interface screenshot or device photograph",
+      "caption": "The device root listing contains GBA filenames and a TXT item; it does not expose the Saver folder contents, component markings or fitted RAM density.",
+      "identification": "The article identifies its reviewed kit as III 8G; the desktop screenshots independently display a 1024MB EZ-DISK label, not a fitted-chip measurement.",
+      "source_access": "accessed",
+      "asset_access": "accessed",
+      "checked_on": "2027-01-01",
+      "visual_checked_on": "2027-01-01",
+      "visual_status": "Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.",
+      "image_access_method": "Actual article image href, exact returned CDX timestamp/original, received original SHA1 matched CDX; original bytes viewed without editing.",
+      "license": "No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.",
+      "limitations": "Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.",
+      "image_sha256": "3c7bed0b1fec62f6d111c358a4c2fc64c12d4f9dd36ba7c28ed276da91e43a40",
+      "image_bytes": 1033163,
+      "width": 3072,
+      "height": 2304,
+      "exif_orientation": null,
+      "dimension_basis": "Encoded original image dimensions; original EXIF orientation is retained.",
+      "ledger": "Resources/Research/Claims/legacy_images.json",
+      "image_url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg",
+      "association_scope": "Original DS Database III8G review context; screenshots are software-visible examples, not every-capacity or fitted-component qualification.",
+      "accessory_ids": [],
+      "copyright_holder": "Unknown; see original source and permission terms",
+      "photographer": "DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.",
+      "official_manufacturer": false,
+      "verification_status": "Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.",
+      "archive_url": "https://web.archive.org/web/20160613031830id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg",
+      "usage_permissions": "No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.",
+      "date_accessed": "2027-01-01"
     },
     {
       "image_id": "image_air_1",

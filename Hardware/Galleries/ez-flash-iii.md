@@ -174,6 +174,78 @@ Amber USB writer and inserted III cartridge in Opium's original GBAtemp review. 
 
 <!-- hardware-photo:LEG-IMG-OPIUM-WRITER:end -->
 
+<!-- hardware-photo:LEG-IMG-III-8G-MENU-01:start -->
+
+### EZManager NAND listing and open System Setting menu · LEG-IMG-III-8G-MENU-01
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://dsdatabase.org/ezflashiii.html) · [Original image](http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg) · [Recorded archive](https://web.archive.org/web/20160613094022id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg)
+
+EZManager 2.22 (Driver Version:1.54) displays the NAND Manager, a Saver folder, root .inv entries labelled 512 KBytes and a 1024MB EZ-DISK footer.
+
+**View/revision:** Unknown.
+
+**Credit:** DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.. **Inspection:** Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.
+
+**Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+
+**Reuse:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
+
+<!-- hardware-photo:LEG-IMG-III-8G-MENU-01:end -->
+
+<!-- hardware-photo:LEG-IMG-III-8G-MENU-02:start -->
+
+### EZManager NAND listing during a transfer · LEG-IMG-III-8G-MENU-02
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://dsdatabase.org/ezflashiii.html) · [Original image](http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg) · [Recorded archive](https://web.archive.org/web/20160613093558id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg)
+
+The same client/driver labels and NAND listing are visible; the progress bar says Writing... 71%, which is not a completed-transfer result.
+
+**View/revision:** Unknown.
+
+**Credit:** DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.. **Inspection:** Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.
+
+**Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+
+**Reuse:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
+
+<!-- hardware-photo:LEG-IMG-III-8G-MENU-02:end -->
+
+<!-- hardware-photo:LEG-IMG-III-8G-MENU-03:start -->
+
+### Photographed NDSLoader V1.72 screen · LEG-IMG-III-8G-MENU-03
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://dsdatabase.org/ezflashiii.html) · [Original image](http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1264FIXED.jpg) · [Recorded archive](https://web.archive.org/web/20160613093017id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1264FIXED.jpg)
+
+The device screen visibly labels NDSLoader V1.72; it is a pictured loader label in the review context, not a recovered updater or release date.
+
+**View/revision:** Unknown.
+
+**Credit:** DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.. **Inspection:** Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.
+
+**Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+
+**Reuse:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
+
+<!-- hardware-photo:LEG-IMG-III-8G-MENU-03:end -->
+
+<!-- hardware-photo:LEG-IMG-III-8G-MENU-04:start -->
+
+### Photographed GBA-mode file list · LEG-IMG-III-8G-MENU-04
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://dsdatabase.org/ezflashiii.html) · [Original image](http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg) · [Recorded archive](https://web.archive.org/web/20160613031830id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg)
+
+The device root listing contains GBA filenames and a TXT item; it does not expose the Saver folder contents, component markings or fitted RAM density.
+
+**View/revision:** Unknown.
+
+**Credit:** DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.. **Inspection:** Unchanged original pixels inspected on January 1, 2027; both desktop views were independently inspected by a second researcher.
+
+**Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+
+**Reuse:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
+
+<!-- hardware-photo:LEG-IMG-III-8G-MENU-04:end -->
+
 <!-- hardware-photo:CATIMG-HIST-003:start -->
 
 ### Complete III 8 Gb kit, including amber USB writer · CATIMG-HIST-003

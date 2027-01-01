@@ -1,0 +1,349 @@
+{
+  "generated_at_utc": "2027-01-01T17:05:52+00:00",
+  "status": "passed",
+  "research_status": "Active. 144 generic comparison cells and explicitly qualified physical/raw-format questions remain. Writer3 photos are deferred.",
+  "scope": "Focused January 1 source continuation: identified III 8G software views, current manufacturer IV/OMEGA lifecycle labels, Junior community 1.4 release/docs and bounded fresh physical-source searches. Not a fresh individual assessment of all 147 baseline cells.",
+  "comparison_cells": {
+    "entries": 70,
+    "display_cells": 2520,
+    "baseline_generic_cells": 147,
+    "newly_assessed_generic_cells": 3,
+    "source_qualified_display_changes": 3,
+    "remaining_generic_cells": 144,
+    "remaining_evidence_groups": {
+      "fitted_or_matched_hardware": 121,
+      "capacity": 3,
+      "unit_specific_maintenance": 14,
+      "documentary": 6
+    },
+    "other_qualified_display_changes": 2,
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 492,
+      "generic_unknown_cells": 144,
+      "accessory_generic_unknown_cells": 0
+    },
+    "all_current_generic_cells_retain_individual_proof_needs": true,
+    "meaning": "A display replacement can be partial documentary context. Raw-save encoding, universal compatibility and fitted-component questions are not marked solved by screenshots."
+  },
+  "evidence": {
+    "claim_counts": {
+      "legacy": 324,
+      "modern": 192,
+      "ds_gb": 199,
+      "community_and_visuals": 76,
+      "torii": 19
+    },
+    "total_claims": 810,
+    "source_image_counts": {
+      "legacy_images": 76,
+      "modern_images": 47,
+      "ds_gb_images": 90,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "total_source_image_records": 232,
+    "consolidated_image_records": 270,
+    "new_source_image_references": 4,
+    "new_images_scope": "Four original review menu/device views; received SHA256 and archive SHA1 identities checked, unchanged pixels inspected. Source links only, with no new reuse grant or public source JPEG.",
+    "canonical_photo_assets_unchanged": 114,
+    "canonical_asset_script_style_ascii_files_unchanged": 28,
+    "manufacturer_history_package_observations": {
+      "legacy_packages": 32,
+      "modern_packages": 29,
+      "ds_gb_packages": 38
+    },
+    "total_manufacturer_history_package_observations": 99,
+    "community_release_followup": "Junior 1.06 mod 1.4 release metadata and original issues/readme; no new firmware. Only 3,797-byte plain-text README acquired; binary digests are publisher metadata, not independently computed payload hashes.",
+    "writer3_photo": "Deferred at user request."
+  },
+  "source_changes": [
+    {
+      "topic": "III 8G save listing",
+      "record": "LEG-III-8G-MANAGER-SAVE-LIST-20270101",
+      "basis": "Actual EZManager 2.22 / driver 1.54 screenshot with Saver at NAND root, separate .inv/512KBytes examples and 1024MB footer. Ordinary folder contents and encoding remain unshown."
+    },
+    {
+      "topic": "Later MicroSD IV lifecycle",
+      "record": "LEG-IV-MICROSD-DISCONTINUED-20270101",
+      "basis": "Current maker discontinued heading beside native-MicroSD product photograph and explicit MicroSDHC feature; no exact status-change/last-production/support-end day."
+    },
+    {
+      "topic": "Original OMEGA lifecycle",
+      "record": "20600-038",
+      "basis": "Current maker Products label, separate from original-DE/Air/BLUE and dealer inventory."
+    },
+    {
+      "topic": "Junior community release",
+      "record": "21000-064 /21000-065",
+      "basis": "Current1.4 release, author README, issue 23 attributed test-build result and issue 15 emulator-only calibration limit. No official 1.07/FW7 compatibility inference."
+    }
+  ],
+  "validation": {
+    "hardware": {
+      "status": "passed",
+      "errors": []
+    },
+    "guide": {
+      "status": "passed",
+      "errors": []
+    },
+    "claim_schema": {
+      "passed": true
+    },
+    "preservation": {
+      "checked_at_utc": "2027-01-01T17:01:57+00:00",
+      "status": "passed",
+      "checks": {
+        "frozen_baseline_assets_pdf": {
+          "frozen_source_fingerprints": 101,
+          "unchanged_raster_assets": 114,
+          "unchanged_asset_script_style_ascii_sources": 28,
+          "unchanged_pdf_sha256": "ce075e1dc61bc95a584d618b5bee4e4996a13427af7b53ac7c762b2d99cd2b64"
+        },
+        "claims_packages": {
+          "before": 805,
+          "after": 810,
+          "families": {
+            "legacy": {
+              "old_objects_preserved": 322,
+              "new_ids": [
+                "LEG-III-8G-MANAGER-SAVE-LIST-20270101",
+                "LEG-IV-MICROSD-DISCONTINUED-20270101"
+              ]
+            },
+            "modern": {
+              "old_objects_preserved": 191,
+              "new_ids": [
+                "20600-038"
+              ]
+            },
+            "ds_gb": {
+              "old_objects_preserved": 197,
+              "new_ids": [
+                "21000-064",
+                "21000-065"
+              ]
+            },
+            "community_and_visuals": {
+              "old_objects_preserved": 76,
+              "new_ids": []
+            },
+            "torii": {
+              "old_objects_preserved": 19,
+              "new_ids": []
+            }
+          },
+          "other_ledgers_byte_identical": [
+            "Resources/Research/Claims/community_images.json",
+            "Resources/Research/Claims/ds_gb_datasheets.json",
+            "Resources/Research/Claims/ds_gb_images.json",
+            "Resources/Research/Claims/ds_gb_packages.json",
+            "Resources/Research/Claims/dssmm_packages.json",
+            "Resources/Research/Claims/legacy_packages.json",
+            "Resources/Research/Claims/modern_images.json",
+            "Resources/Research/Claims/modern_packages.json",
+            "Resources/Research/Claims/official_download_listings.json",
+            "Resources/Research/Claims/redux_image_candidates.json"
+          ],
+          "prior_junior_1_3_object_preserved": true,
+          "junior_extension": "One metadata/document follow-up, no binary acquisition"
+        },
+        "source_image_records_associations": {
+          "old_legacy_image_objects_preserved": 72,
+          "appended_ids": [
+            "LEG-IMG-III-8G-MENU-01",
+            "LEG-IMG-III-8G-MENU-02",
+            "LEG-IMG-III-8G-MENU-03",
+            "LEG-IMG-III-8G-MENU-04"
+          ],
+          "old_associations_prefix_preserved": 72,
+          "new_private_original_hashes_match": 4,
+          "full_source_registry_records": 270
+        },
+        "exact_catalog_scope": {
+          "exact_legacy_technical_additions": 3,
+          "iii_8g_images_appended": 4,
+          "iii_8g_sources_appended": 2,
+          "microsd_sources_appended": 2,
+          "only_parent_availability_changes": [
+            20400,
+            20600
+          ],
+          "all_other_catalog_objects_preserved": true
+        },
+        "old_log_byte_prefixes": {
+          "Resources/Research/Legacy_Research_Log.md": {
+            "old_bytes": 184409,
+            "current_bytes": 186802,
+            "old_byte_prefix_preserved": true
+          },
+          "Resources/Research/DS_GB_Research_Log.md": {
+            "old_bytes": 133609,
+            "current_bytes": 137715,
+            "old_byte_prefix_preserved": true
+          },
+          "Resources/Research/Modern_Research_Log.md": {
+            "old_bytes": 157892,
+            "current_bytes": 159262,
+            "old_byte_prefix_preserved": true
+          },
+          "Resources/Research/Community_and_Visual_Research_Log.md": {
+            "old_bytes": 133663,
+            "current_bytes": 135911,
+            "old_byte_prefix_preserved": true
+          }
+        },
+        "proof_history_actual_matrix": {
+          "frozen_queue_preserved": 1202,
+          "older_281_and_188_stages_preserved": true,
+          "baseline_generic_proofs_preserved": 147,
+          "newly_assessed_display_cells": 3,
+          "current_generic_cells_with_proof_needs": 144,
+          "other_display_changes": 2,
+          "actual_node_matrix_matches": true,
+          "unchanged_historical_reports": [
+            "Resources/Research/Remaining_281_Validation.json",
+            "Resources/Research/Remaining_188_Validation.json"
+          ]
+        }
+      },
+      "errors": [],
+      "log_prefix_details": {
+        "Resources/Research/Legacy_Research_Log.md": {
+          "old_bytes": 184409,
+          "current_bytes": 186802,
+          "old_byte_prefix_preserved": true
+        },
+        "Resources/Research/DS_GB_Research_Log.md": {
+          "old_bytes": 133609,
+          "current_bytes": 137715,
+          "old_byte_prefix_preserved": true
+        },
+        "Resources/Research/Modern_Research_Log.md": {
+          "old_bytes": 157892,
+          "current_bytes": 159262,
+          "old_byte_prefix_preserved": true
+        },
+        "Resources/Research/Community_and_Visual_Research_Log.md": {
+          "old_bytes": 133663,
+          "current_bytes": 135911,
+          "old_byte_prefix_preserved": true
+        }
+      },
+      "scope": "Exact preservation and approved change accounting only. No claim-truth, hardware, repair, executable, network, generator or deployment test. This helper writes only this private receipt."
+    },
+    "fresh_production_build": {
+      "checked_at_utc": "2027-01-01T17:00:05.290596+00:00",
+      "status": "passed",
+      "source_files": 399,
+      "source_bytes": 97404278,
+      "python": ".guide-tools\\remaining-188\\clean-env\\Scripts\\python.exe",
+      "scope": "Fresh public-source copy, isolated Python3.12/MkDocs1.6.1 environment without Pillow or private dependency overlay; same maintained checks and boundary as Pages workflow. This Windows run is distinct from the later actual Ubuntu Actions run.",
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0,
+          "log": "clean-build_image_catalog.log"
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0,
+          "log": "clean-build_reference.log"
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0,
+          "log": "clean-build_firmware_packages.log"
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0,
+          "log": "clean-add_banners.log"
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0,
+          "log": "clean-build_plain_text.log"
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0,
+          "log": "clean-validate_guide.log"
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0,
+          "log": "clean-validate_hardware_catalog.log"
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0,
+          "log": "clean-workflow-evidence-and-hardware-pages.log"
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0,
+          "log": "clean-workflow-hardware-page-bodies.log"
+        },
+        {
+          "label": "site",
+          "exit_code": 0,
+          "log": "clean-site.log"
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0,
+          "log": "clean-publication-boundary.log"
+        }
+      ]
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-01T17:05:51.476570+00:00",
+      "target": "http://127.0.0.1:8014/EZ-Flash_Guide/",
+      "method": "Actual in-app browser screenshots, DOM/accessibility state and user controls on the fresh production-source copy.",
+      "viewports": [
+        [
+          1280,
+          900
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "checks": [
+        {
+          "page": "Homepage",
+          "result": "Approved photo-led layout remains readable at desktop size; current research-update wording appears in DOM. Search retains the normal project prefix."
+        },
+        {
+          "page": "Hardware/Revisions/ez-flash-iii-8-gbit/",
+          "result": "Desktop heading, identification context and model navigation render cleanly. Precise save examples are additionally in the generated comparator data and complete model guide; original-source links retain scope."
+        },
+        {
+          "page": "Resources/Community/Junior/",
+          "result": "Phone view stacks Field/Record table rows readably. Current1.4 release and prior1.3/optionalFW6mod1.2 are distinct, with no horizontal page overflow (375 CSSpx scrollwidth at390px viewport). Light theme persists across navigation."
+        },
+        {
+          "page": "Homepage search",
+          "query": "RTCCAL",
+          "matching_sections": 4,
+          "result": "All4 results appear, including new community1533 and research16553 sections; result excerpts retain emulator-only qualification. No console errors observed."
+        }
+      ],
+      "viewport_override_reset": true,
+      "limits": "Selected pages and two sizes, not an all-page/device accessibility or physical-compatibility certification. Final small availability-date spacing correction is covered by fresh generation and the final clean build."
+    }
+  },
+  "current_field_inventory": "Unknown_Field_Audit.json",
+  "hardware_json_sha256": "97ea9c28d426296e33aac48708fdcc387ceaf5976d6669937e0ca2f973c494eb",
+  "limits": [
+    "Earlier 1202/519/281/188 proof stages and dated reports remain preserved; only the three newly supported generic cells get a new assessment in this focused stage.",
+    "No matching PCB identifiers or independently reproduced repair/BOM facts were established by the rejected dealer/owner leads.",
+    "No historical executable, updater, driver, game/save payload or hardware write was run.",
+    "Selected rendering checks do not certify all pages/devices or physical compatibility."
+  ]
+}

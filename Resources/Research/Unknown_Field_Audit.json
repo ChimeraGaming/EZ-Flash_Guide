@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T02:48:06+00:00",
+  "generated_at_utc": "2027-01-01T17:01:29+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -12,11 +12,11 @@
   "current_counts": {
     "entries": 70,
     "cells": 2520,
-    "cells_containing_unresolved_text": 495,
-    "generic_unknown_cells": 147,
+    "cells_containing_unresolved_text": 492,
+    "generic_unknown_cells": 144,
     "accessory_generic_unknown_cells": 0
   },
-  "generic_placeholders_replaced": 768,
+  "generic_placeholders_replaced": 771,
   "accessory_generic_placeholders_replaced": 114,
   "count_meaning": "These are displayed cells and keyword matches, not independent missing facts, resolved facts, releases or physical tests. Source-specific text may still state genuine unresolved limits.",
   "feature_convention": "No means no listed/documented capability for the selected entry. It does not mean every undocumented fitted component is absent.",
@@ -35,9 +35,9 @@
   },
   "later_followup_scope": "All 519 generic cells after the initial source pass were assessed individually. Applied documentary context and exact remaining evidence requirements are attached to the matching current fields, with source references and no private cache paths.",
   "later_followup_cells": 519,
-  "current_generic_cells_with_specific_proof_needs": 147,
+  "current_generic_cells_with_specific_proof_needs": 144,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "b3424d7380903a21264ead99419fc04dcc0607532f8b1ee557da2282ca8f60a2",
+  "current_hardware_json_sha256": "97ea9c28d426296e33aac48708fdcc387ceaf5976d6669937e0ca2f973c494eb",
   "entries": [
     {
       "id": "model-20100",
@@ -1433,11 +1433,12 @@
         {
           "key": "manufacturing_status",
           "label": "Manufacturing and listing status",
-          "text": "Unknown. Historical hardware. No model-specific official production-end date or current-production commitment was established. A preserved software download is not current hardware manufacture.",
+          "text": "Discontinued. Manufacturer labels IV discontinued on the Products index and later-MicroSD product page, observed January 1, 2027. Exact final production date, batch coverage and dealer stock are not established.",
           "parent_id": null,
-          "text_changed": false,
+          "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": false
+          "changed_in_latest_followup": true,
+          "latest_previous_display_text": "Unknown. Historical hardware. No model-specific official production-end date or current-production commitment was established. A preserved software download is not current hardware manufacture."
         },
         {
           "key": "documentation",
@@ -3179,11 +3180,12 @@
         {
           "key": "manufacturing_status",
           "label": "Manufacturing and listing status",
-          "text": "Unknown. GBASP reports production discontinued and replacement by Air in mid-2025. A manufacturer production-end notice and exact final-production day are not established here; official software remains listed.",
+          "text": "Discontinued. The manufacturer Products page labels original OMEGA discontinued, observed January 1, 2027. This establishes the maker's status label, not an exact production-end day, software-support end or remaining retailer stock. GBASP separately reports replacement by Air in mid-2025; official software was still listed at the dated download review.",
           "parent_id": null,
-          "text_changed": false,
+          "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": false
+          "changed_in_latest_followup": true,
+          "latest_previous_display_text": "Unknown. GBASP reports production discontinued and replacement by Air in mid-2025. A manufacturer production-end notice and exact final-production day are not established here; official software remains listed."
         },
         {
           "key": "documentation",
@@ -7746,7 +7748,7 @@
             "proof_needed": "Need entry-specific save-store presence/density evidence, separate from each game export length and the other capacities. Do not scale the unresolved 768 Mbit case.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -7930,7 +7932,7 @@
             "proof_needed": "Need entry-specific save-store function/density evidence; do not substitute a software save format or other-board specification.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -10479,7 +10481,7 @@
             "proof_needed": "Need a qualified NOR specification or readable fitted part/capacity for this entry. A family-common chip or a different labeled unit is not a complete variant mapping.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -11320,7 +11322,7 @@
             "proof_needed": "Need a qualified NOR specification or readable fitted part/capacity for this entry. A family-common chip or a different labeled unit is not a complete variant mapping.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -17583,7 +17585,7 @@
             "proof_needed": "Need entry-specific save-store presence/density evidence, separate from each game export length and the other capacities. Do not scale the unresolved 768 Mbit case.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -17759,7 +17761,7 @@
             "proof_needed": "Need entry-specific save-store function/density evidence; do not substitute a software save format or other-board specification.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -18177,7 +18179,7 @@
           "parent_id": null,
           "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_previous_display_text": "1 Gbit offer reported December 2004; later 1/2/4/8 options documented. Individual launch days Unknown.",
           "previous_display_text": "1 Gbit offer reported December 2004; later 1/2/4/8 options documented. Individual launch days Unknown."
         },
@@ -18326,7 +18328,7 @@
             "proof_needed": "Need entry/loader-specific filesystem evidence. Eight-character names do not prove FAT16; a removable-card opening does not qualify every FAT/cluster/SDHC combination.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "documentary_workflow_or_identification",
@@ -19227,7 +19229,7 @@
             "proof_needed": "Need a directly attributed issue report or original notice for this named type and software era. Generic family bugs do not establish a fault in every capacity or board.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "documentary_workflow_or_identification",
@@ -19580,7 +19582,7 @@
             "proof_needed": "Need entry/loader-specific filesystem evidence. Eight-character names do not prove FAT16; a removable-card opening does not qualify every FAT/cluster/SDHC combination.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "documentary_workflow_or_identification",
@@ -19661,7 +19663,7 @@
             "proof_needed": "Need a readable fitted part or manufacturer specification tied to this exact capacity/PCB. Program execution limit, NAND size and another capacity do not establish PSRAM density.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -19742,7 +19744,7 @@
             "proof_needed": "Need a qualified NOR specification or readable fitted part/capacity for this entry. A family-common chip or a different labeled unit is not a complete variant mapping.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -20013,7 +20015,7 @@
             "proof_needed": "Need entry-specific save-store function/density evidence; do not substitute a software save format or other-board specification.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -20455,6 +20457,14 @@
         {
           "url": "https://dsdatabase.org/ezflashiii.html",
           "locator": "PharaohsVizier December 25, 2007 capacity-identified8G review, Software paragraph: eight-letter filename restriction. No FAT16/FAT32 label or complete save-file layout is supplied."
+        },
+        {
+          "url": "https://web.archive.org/web/20160613094022id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg",
+          "locator": "Actual original 1024MB EZ-DISK screenshot: EZManager 2.22/driver 1.54, Saver folder and root .inv/512 KBytes examples. Static listing only."
+        },
+        {
+          "url": "https://web.archive.org/web/20160613093558id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg",
+          "locator": "Actual original 1024MB EZ-DISK screenshot: EZManager 2.22/driver 1.54, Saver folder and root .inv/512 KBytes examples. Static listing only."
         }
       ],
       "fields": [
@@ -20577,7 +20587,7 @@
             "proof_needed": "Need entry/loader-specific filesystem evidence. Eight-character names do not prove FAT16; a removable-card opening does not qualify every FAT/cluster/SDHC combination.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "documentary_workflow_or_identification",
@@ -21075,43 +21085,33 @@
         {
           "key": "save_location",
           "label": "Save directory",
-          "text": "Unknown for this revision; see parent model.",
-          "parent_id": 20300,
-          "text_changed": false,
-          "generic_placeholder": true,
+          "text": "In the reviewed 8 Gbit context, EZManager 2.22 (driver 1.54) shows a capital-S Saver folder at NAND root and separate .inv files alongside ROM entries. This is an observed client listing, not proof of every loader, Saver contents or physical memory capacity.",
+          "parent_id": null,
+          "text_changed": true,
+          "generic_placeholder": false,
           "followup_assessment": {
             "assessment": "remaining_scoped_proof_need",
             "proof_group": "documentary_workflow_or_identification",
             "proof_needed": "Need capacity/PCB/loader-specific directory/export evidence. Do not project reviewed 1 Gbit Saver or generic manual state paths onto 8 Gbit/2 Gbit/4 Gbit/EZ395.",
             "source_references": []
           },
-          "changed_in_latest_followup": false,
+          "changed_in_latest_followup": true,
           "latest_followup_assessment": {
-            "status": "unresolved_documentary_scope",
-            "kind": "documentary_workflow_or_identification",
-            "proofs": [
-              {
-                "url": "https://gbatemp.net/threads/ez-flash-iii-1gbit-review.24569/",
-                "locator": "Opium, March 13, 2005, reviewed 1 Gbit III architecture and GBA operation.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
-              },
+            "assessment_id": "continuation-2027-01-01",
+            "assessment_pass": "Focused January1 source continuation",
+            "source_group": "legacy",
+            "applied": true,
+            "assessment_outcome": "qualified_partial_context",
+            "value": "In the reviewed 8 Gbit context, EZManager 2.22 (driver 1.54) shows a capital-S Saver folder at NAND root and separate .inv files alongside ROM entries. This is an observed client listing, not proof of every loader, Saver contents or physical memory capacity.",
+            "proof_needed": "The captured client listing establishes this sample context. Saver contents, every loader and normal/state backup completion are not shown; require a matched version and identified sample for broader claims.",
+            "physical_question_resolved": false,
+            "sources": [
               {
                 "url": "https://dsdatabase.org/ezflashiii.html",
-                "locator": "PharaohsVizier, December 25, 2007, reviewed 8 Gbit kit; packaging lists 1/2/4/8 Gbit options.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
-              },
-              {
-                "url": "https://wiki.gbatemp.net/wiki/EZ-Flash_III",
-                "locator": "Community revision notes including EZ395 2005.12; not a factory revision register.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
+                "locator": "Actually inspected original 1024MB EZ-DISK screenshots and software-visible listing."
               }
             ],
-            "source_group": "legacy",
-            "assessment_pass": "Remaining 188 comparison cells, December 31, 2026",
-            "assessment_id": "remaining-188-2026-12-31",
-            "applied": false,
-            "assessment_outcome": "generic_value_retained",
-            "proof_needed": "The original 8G review describes save settings but not a precise directory/state layout. Need an identified 8G/loader example rather than copying the 1G Saver statement."
+            "limits": "A supported display value or partial context is not a universal physical qualification. Earlier unresolved questions remain in history."
           },
           "followup_assessment_history": [
             {
@@ -21164,49 +21164,57 @@
               "applied": false,
               "assessment_outcome": "generic_value_retained",
               "proof_needed": "The original 8G review describes save settings but not a precise directory/state layout. Need an identified 8G/loader example rather than copying the 1G Saver statement."
+            },
+            {
+              "assessment_id": "continuation-2027-01-01",
+              "assessment_pass": "Focused January1 source continuation",
+              "source_group": "legacy",
+              "applied": true,
+              "assessment_outcome": "qualified_partial_context",
+              "value": "In the reviewed 8 Gbit context, EZManager 2.22 (driver 1.54) shows a capital-S Saver folder at NAND root and separate .inv files alongside ROM entries. This is an observed client listing, not proof of every loader, Saver contents or physical memory capacity.",
+              "proof_needed": "The captured client listing establishes this sample context. Saver contents, every loader and normal/state backup completion are not shown; require a matched version and identified sample for broader claims.",
+              "physical_question_resolved": false,
+              "sources": [
+                {
+                  "url": "https://dsdatabase.org/ezflashiii.html",
+                  "locator": "Actually inspected original 1024MB EZ-DISK screenshots and software-visible listing."
+                }
+              ],
+              "limits": "A supported display value or partial context is not a universal physical qualification. Earlier unresolved questions remain in history."
             }
-          ]
+          ],
+          "latest_previous_display_text": "Unknown for this revision; see parent model."
         },
         {
           "key": "save_format",
           "label": "Save format",
-          "text": "Unknown for this revision; see parent model.",
-          "parent_id": 20300,
-          "text_changed": false,
-          "generic_placeholder": true,
+          "text": "The same 1024MB EZ-DISK listing displays .inv filenames with literal 512 KBytes sizes. These are visible filename/size examples, not independently parsed ordinary-save or state encoding; Saver contents, wrappers and slot formats remain unresolved.",
+          "parent_id": null,
+          "text_changed": true,
+          "generic_placeholder": false,
           "followup_assessment": {
             "assessment": "remaining_scoped_proof_need",
             "proof_group": "documentary_workflow_or_identification",
             "proof_needed": "Need capacity/PCB/client-specific export documentation or artifact metadata. Generic III manual formats and other-capacity reviews are family context, not validation of exact wrappers, lengths or state formats.",
             "source_references": []
           },
-          "changed_in_latest_followup": false,
+          "changed_in_latest_followup": true,
           "latest_followup_assessment": {
-            "status": "unresolved_documentary_scope",
-            "kind": "documentary_workflow_or_identification",
-            "proofs": [
-              {
-                "url": "https://gbatemp.net/threads/ez-flash-iii-1gbit-review.24569/",
-                "locator": "Opium, March 13, 2005, reviewed 1 Gbit III architecture and GBA operation.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
-              },
+            "assessment_id": "continuation-2027-01-01",
+            "assessment_pass": "Focused January1 source continuation",
+            "source_group": "legacy",
+            "applied": true,
+            "assessment_outcome": "qualified_partial_context",
+            "value": "The same 1024MB EZ-DISK listing displays .inv filenames with literal 512 KBytes sizes. These are visible filename/size examples, not independently parsed ordinary-save or state encoding; Saver contents, wrappers and slot formats remain unresolved.",
+            "proof_needed": "Require actual capacity/loader-scoped save metadata or documentation of Saver contents, wrappers, slot structure and byte encoding; displayed .inv filenames and literal size labels do not settle these.",
+            "physical_question_resolved": false,
+            "sources": [
               {
                 "url": "https://dsdatabase.org/ezflashiii.html",
-                "locator": "PharaohsVizier, December 25, 2007, reviewed 8 Gbit kit; packaging lists 1/2/4/8 Gbit options.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
-              },
-              {
-                "url": "https://wiki.gbatemp.net/wiki/EZ-Flash_III",
-                "locator": "Community revision notes including EZ395 2005.12; not a factory revision register.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
+                "locator": "Actually inspected original 1024MB EZ-DISK screenshots and software-visible listing."
               }
             ],
-            "source_group": "legacy",
-            "assessment_pass": "Remaining 188 comparison cells, December 31, 2026",
-            "assessment_id": "remaining-188-2026-12-31",
-            "applied": false,
-            "assessment_outcome": "generic_value_retained",
-            "proof_needed": "The actual 8G review does not establish ordinary-save extensions, wrapper, lengths or numbered/state formats. Need exact source/loader or labelled files for this capacity."
+            "limits": "A supported display value or partial context is not a universal physical qualification. Earlier unresolved questions remain in history."
           },
           "followup_assessment_history": [
             {
@@ -21259,8 +21267,26 @@
               "applied": false,
               "assessment_outcome": "generic_value_retained",
               "proof_needed": "The actual 8G review does not establish ordinary-save extensions, wrapper, lengths or numbered/state formats. Need exact source/loader or labelled files for this capacity."
+            },
+            {
+              "assessment_id": "continuation-2027-01-01",
+              "assessment_pass": "Focused January1 source continuation",
+              "source_group": "legacy",
+              "applied": true,
+              "assessment_outcome": "qualified_partial_context",
+              "value": "The same 1024MB EZ-DISK listing displays .inv filenames with literal 512 KBytes sizes. These are visible filename/size examples, not independently parsed ordinary-save or state encoding; Saver contents, wrappers and slot formats remain unresolved.",
+              "proof_needed": "Require actual capacity/loader-scoped save metadata or documentation of Saver contents, wrappers, slot structure and byte encoding; displayed .inv filenames and literal size labels do not settle these.",
+              "physical_question_resolved": false,
+              "sources": [
+                {
+                  "url": "https://dsdatabase.org/ezflashiii.html",
+                  "locator": "Actually inspected original 1024MB EZ-DISK screenshots and software-visible listing."
+                }
+              ],
+              "limits": "A supported display value or partial context is not a universal physical qualification. Earlier unresolved questions remain in history."
             }
-          ]
+          ],
+          "latest_previous_display_text": "Unknown for this revision; see parent model."
         },
         {
           "key": "states",
@@ -21700,7 +21726,7 @@
             "proof_needed": "Need entry/loader-specific filesystem evidence. Eight-character names do not prove FAT16; a removable-card opening does not qualify every FAT/cluster/SDHC combination.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "documentary_workflow_or_identification",
@@ -21776,7 +21802,7 @@
             "proof_needed": "Need a readable fitted part or manufacturer specification tied to this exact capacity/PCB. Program execution limit, NAND size and another capacity do not establish PSRAM density.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -21852,7 +21878,7 @@
             "proof_needed": "Need a qualified NOR specification or readable fitted part/capacity for this entry. A family-common chip or a different labeled unit is not a complete variant mapping.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -22088,7 +22114,7 @@
             "proof_needed": "Need entry-specific save-store function/density evidence; do not substitute a software save format or other-board specification.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -22679,7 +22705,7 @@
             "proof_needed": "Need a readable fitted part or manufacturer specification tied to this exact capacity/PCB. Program execution limit, NAND size and another capacity do not establish PSRAM density.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -22760,7 +22786,7 @@
             "proof_needed": "Need a qualified NOR specification or readable fitted part/capacity for this entry. A family-common chip or a different labeled unit is not a complete variant mapping.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -22841,7 +22867,7 @@
             "proof_needed": "Need entry-specific save-store presence/density evidence, separate from each game export length and the other capacities. Do not scale the unresolved 768 Mbit case.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -23017,7 +23043,7 @@
             "proof_needed": "Need entry-specific save-store function/density evidence; do not substitute a software save format or other-board specification.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -23365,6 +23391,14 @@
         {
           "url": "https://www.radioradar.net/en/files.html?fid=547937",
           "locator": "Actually acquired 95,025-byte mirrored Renesas M6MGB/T321S4TP datasheet, page 1 title/Description: 32 Mbit DINOR flash plus4Mbit SRAM. Author-transcribed fitted part linkage is distinct from chip-density documentation. No programming/security procedure is analyzed."
+        },
+        {
+          "url": "https://www.ezflash.cn/products/",
+          "locator": "Current Products index labels EZ-FLASH IV (discontinued) beside the later black cartridge image, observed January 1, 2027."
+        },
+        {
+          "url": "https://www.ezflash.cn/product/ez-flash-iv/",
+          "locator": "H1 EZ-FLASH IV (discontinued); actual visible MicroSDHC support up to 32 GB and black MICROSDHC cartridge image. Old miniSD upgrade notice is separately labelled below."
         }
       ],
       "fields": [
@@ -23384,7 +23418,7 @@
           "parent_id": null,
           "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_previous_display_text": "Native-microSD IV advertised in a manufacturer page captured February 13, 2015, already carrying kernel 1.75. Exact publication, first sale and manufacture dates remain Unknown.",
           "previous_display_text": "Later than original miniSD IV; exact physical launch day/year not established by inspected primary chronology."
         },
@@ -23467,7 +23501,7 @@
           "parent_id": null,
           "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_previous_display_text": "pcb markings: Unknown unless specifically identified below.; pcb color: Unknown by exact variant.; shell color: Black pictured MICROSDHC-labelled full-size presentation.; shell dimensions: Verified numeric cartridge dimensions Unknown.; storage interface: Native microSD opening, not miniSD adapter and not short IV Lite.; memory components: Complete fitted component inventory Unknown.; battery type: Identify actual cell, terminals and charging circuit.; battery function: Parent-model save retention; no new RTC capability inferred.",
           "previous_display_text": "pcb markings: Unknown unless specifically identified below.; pcb color: Unknown by exact variant.; shell color: Black pictured MICROSDHC-labelled full-size presentation.; shell dimensions: Verified numeric cartridge dimensions Unknown.; storage interface: Native microSD opening, not miniSD adapter and not short IV Lite.; memory components: Complete fitted component inventory Unknown.; battery type: Identify actual cell, terminals and charging circuit.; battery function: Parent-model save retention; no new RTC capability inferred."
         },
@@ -23607,7 +23641,7 @@
             "proof_needed": "Need a readable fitted part or manufacturer specification tied to this exact capacity/PCB. Program execution limit, NAND size and another capacity do not establish PSRAM density.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -23699,7 +23733,7 @@
             "proof_needed": "Need a qualified NOR specification or readable fitted part/capacity for this entry. A family-common chip or a different labeled unit is not a complete variant mapping.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -23799,7 +23833,7 @@
             "proof_needed": "Need entry-specific save-store presence/density evidence, separate from each game export length and the other capacities. Do not scale the unresolved 768 Mbit case.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -23979,7 +24013,7 @@
             "proof_needed": "Need entry-specific save-store function/density evidence; do not substitute a software save format or other-board specification.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -24083,7 +24117,7 @@
           "text_changed": true,
           "previous_display_text": "Unknown for this revision; see parent model.",
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_previous_display_text": "Identify actual cell, terminals and charging circuit.; Parent-model save retention; no new RTC capability inferred."
         },
         {
@@ -24274,7 +24308,7 @@
           "parent_id": null,
           "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_previous_display_text": "Photograph/source context establish interface/presentation, not exact PCB ID, date, BOM or all historical DS-mode support.",
           "previous_display_text": "Photograph/source context establish interface/presentation, not exact PCB ID, date, BOM or all historical DS-mode support."
         },
@@ -24349,36 +24383,37 @@
         {
           "key": "manufacturing_status",
           "label": "Manufacturing and listing status",
-          "text": "Unknown for this revision; see parent model.",
-          "parent_id": 20400,
-          "text_changed": false,
-          "generic_placeholder": true,
+          "text": "The manufacturer Products index and IV product heading read EZ-FLASH IV (discontinued), observed January 1, 2027. The product page pictures the later black MICROSDHC cartridge and explicitly lists MicroSDHC up to 32 GB, so this is not solely the old miniSD notice. Exact production-end day, each PCB batch and dealer stock remain unestablished.",
+          "parent_id": null,
+          "text_changed": true,
+          "generic_placeholder": false,
           "followup_assessment": {
             "assessment": "remaining_scoped_proof_need",
             "proof_group": "production_source",
             "proof_needed": "The remaining native-microSD IV postdates the old maker stop list, whose original IV is explicitly miniSD. Need a later explicit production/status source; a software download listing is not manufacturing evidence.",
             "source_references": []
           },
-          "changed_in_latest_followup": false,
+          "changed_in_latest_followup": true,
           "latest_followup_assessment": {
-            "status": "unresolved_current_production",
-            "kind": "production_source",
-            "proofs": [
+            "assessment_id": "continuation-2027-01-01",
+            "assessment_pass": "Focused January1 source continuation",
+            "source_group": "legacy",
+            "applied": true,
+            "assessment_outcome": "maker_lifecycle_classification_established",
+            "value": "The manufacturer Products index and IV product heading read EZ-FLASH IV (discontinued), observed January 1, 2027. The product page pictures the later black MICROSDHC cartridge and explicitly lists MicroSDHC up to 32 GB, so this is not solely the old miniSD notice. Exact production-end day, each PCB batch and dealer stock remain unestablished.",
+            "proof_needed": "The maker now explicitly classifies the later MicroSD presentation as discontinued. Exact status-change date, final production day for each PCB, support end and remaining stock remain separate, unestablished questions.",
+            "physical_question_resolved": false,
+            "sources": [
               {
-                "url": "http://web.archive.org/web/20150213041028id_/http://www.ezflash.cn:80/ez-flash-iv-microsd/",
-                "locator": "Actual named product body; advertising bound only."
+                "url": "https://www.ezflash.cn/product/ez-flash-iv/",
+                "locator": "Actual browser read: discontinued heading, visible MicroSDHC feature and native-MicroSD product photograph."
               },
               {
-                "url": "http://web.archive.org/web/20110326014503id_/http://www.ezflash.cn:80/discontinued/",
-                "locator": "Explicit original-miniSD IV family. Coexists with an original-IV product page in the same crawl; does not classify later native-MicroSD hardware."
+                "url": "https://www.ezflash.cn/products/",
+                "locator": "Current IV discontinued label."
               }
             ],
-            "source_group": "legacy",
-            "assessment_pass": "Remaining 188 comparison cells, December 31, 2026",
-            "assessment_id": "remaining-188-2026-12-31",
-            "applied": false,
-            "assessment_outcome": "generic_value_retained",
-            "proof_needed": "The 2015 MicroSD advertisement proves a dated product listing, not current production or an exact per-board manufacturing end. Need an explicit later-native-MicroSD maker lifecycle statement; old-miniSD discontinued pages do not apply."
+            "limits": "A supported display value or partial context is not a universal physical qualification. Earlier unresolved questions remain in history."
           },
           "followup_assessment_history": [
             {
@@ -24417,8 +24452,30 @@
               "applied": false,
               "assessment_outcome": "generic_value_retained",
               "proof_needed": "The 2015 MicroSD advertisement proves a dated product listing, not current production or an exact per-board manufacturing end. Need an explicit later-native-MicroSD maker lifecycle statement; old-miniSD discontinued pages do not apply."
+            },
+            {
+              "assessment_id": "continuation-2027-01-01",
+              "assessment_pass": "Focused January1 source continuation",
+              "source_group": "legacy",
+              "applied": true,
+              "assessment_outcome": "maker_lifecycle_classification_established",
+              "value": "The manufacturer Products index and IV product heading read EZ-FLASH IV (discontinued), observed January 1, 2027. The product page pictures the later black MICROSDHC cartridge and explicitly lists MicroSDHC up to 32 GB, so this is not solely the old miniSD notice. Exact production-end day, each PCB batch and dealer stock remain unestablished.",
+              "proof_needed": "The maker now explicitly classifies the later MicroSD presentation as discontinued. Exact status-change date, final production day for each PCB, support end and remaining stock remain separate, unestablished questions.",
+              "physical_question_resolved": false,
+              "sources": [
+                {
+                  "url": "https://www.ezflash.cn/product/ez-flash-iv/",
+                  "locator": "Actual browser read: discontinued heading, visible MicroSDHC feature and native-MicroSD product photograph."
+                },
+                {
+                  "url": "https://www.ezflash.cn/products/",
+                  "locator": "Current IV discontinued label."
+                }
+              ],
+              "limits": "A supported display value or partial context is not a universal physical qualification. Earlier unresolved questions remain in history."
             }
-          ]
+          ],
+          "latest_previous_display_text": "Unknown for this revision; see parent model."
         },
         {
           "key": "documentation",
@@ -24437,7 +24494,7 @@
           "text_changed": true,
           "previous_display_text": "Unknown for this revision; see parent model.",
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_previous_display_text": "Photograph/source context establish interface/presentation, not exact PCB ID, date, BOM or all historical DS-mode support."
         }
       ]
@@ -24758,7 +24815,7 @@
             "proof_needed": "Need a readable fitted part or manufacturer specification tied to this exact capacity/PCB. Program execution limit, NAND size and another capacity do not establish PSRAM density.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -24842,7 +24899,7 @@
             "proof_needed": "Need a qualified NOR specification or readable fitted part/capacity for this entry. A family-common chip or a different labeled unit is not a complete variant mapping.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -24926,7 +24983,7 @@
             "proof_needed": "Need entry-specific save-store presence/density evidence, separate from each game export length and the other capacities. Do not scale the unresolved 768 Mbit case.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -25098,7 +25155,7 @@
             "proof_needed": "Need entry-specific save-store function/density evidence; do not substitute a software save format or other-board specification.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "status": "source_backed_applied",
             "kind": "fitted_component",
@@ -28352,7 +28409,7 @@
             "proof_needed": "Same-unit PCB and complete fitted part/primary type-density data with role mapping. No package, other-sample or manager-bank inheritance.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "classification": "source_backed_partial_context_projection",
             "inspected_context": "Existing component photographs and manager labels remain unpaired with this exact typed entry. Root separately checks owner-photo pages; no cross-sample parts transfer.",
@@ -28780,7 +28837,7 @@
             "proof_needed": "Same-unit PCB and complete fitted part/primary type-density data with role mapping. No package, other-sample or manager-bank inheritance.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "classification": "source_backed_partial_context",
             "inspected_context": "Existing component photographs and manager labels remain unpaired with this exact typed entry. Root separately checks owner-photo pages; no cross-sample parts transfer.",
@@ -30314,7 +30371,7 @@
             "proof_needed": "Non-Plus3in1 needs same-unit density plus manager mapping; original V/NYE needs explicit media limit. Arithmetic/package names are insufficient.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "classification": "source_backed_partial_context",
             "inspected_context": "Existing documented manager capacities and original 2-Mbit/later 4-Mbit save-store statements do not map this source sample to a complete physical density/usable-capacity pair.",
@@ -30530,7 +30587,7 @@
             "proof_needed": "Same-unit PCB and complete fitted part/primary type-density data with role mapping. No package, other-sample or manager-bank inheritance.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "classification": "source_backed_partial_context",
             "inspected_context": "Existing component photographs and manager labels remain unpaired with this exact typed entry. Root separately checks owner-photo pages; no cross-sample parts transfer.",
@@ -30892,7 +30949,7 @@
             "proof_needed": "Same-unit PCB and complete fitted part/primary type-density data with role mapping. No package, other-sample or manager-bank inheritance.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "classification": "source_backed_partial_context_projection",
             "inspected_context": "Existing component photographs and manager labels remain unpaired with this exact typed entry. Root separately checks owner-photo pages; no cross-sample parts transfer.",
@@ -31380,7 +31437,7 @@
             "proof_needed": "Same-unit PCB and complete fitted part/primary type-density data with role mapping. No package, other-sample or manager-bank inheritance.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "classification": "source_backed_partial_context",
             "inspected_context": "Existing component photographs and manager labels remain unpaired with this exact typed entry. Root separately checks owner-photo pages; no cross-sample parts transfer.",
@@ -31779,7 +31836,7 @@
             "proof_needed": "Need unit/revision-specific fault, repair and replacement prerequisites. Existing backup/manager advice is not a universal component/recovery specification.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "classification": "source_backed_partial_context",
             "inspected_context": "Existing backup/manager/version precautions preserve data but do not establish unit-specific repair, replacement compatibility or guaranteed recovery.",
@@ -33645,7 +33702,7 @@
             "proof_needed": "Non-Plus3in1 needs same-unit density plus manager mapping; original V/NYE needs explicit media limit. Arithmetic/package names are insufficient.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "classification": "source_backed_partial_context",
             "inspected_context": "Existing documented manager capacities and original 2-Mbit/later 4-Mbit save-store statements do not map this source sample to a complete physical density/usable-capacity pair.",
@@ -38761,7 +38818,7 @@
             "proof_needed": "Need unit/revision-specific fault, repair and replacement prerequisites. Existing backup/manager advice is not a universal component/recovery specification.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "classification": "source_backed_partial_context",
             "inspected_context": "Existing backup/manager/version precautions preserve data but do not establish unit-specific repair, replacement compatibility or guaranteed recovery.",
@@ -39885,7 +39942,7 @@
             "proof_needed": "Need unit/revision-specific fault, repair and replacement prerequisites. Existing backup/manager advice is not a universal component/recovery specification.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "classification": "source_backed_partial_context",
             "inspected_context": "Existing backup/manager/version precautions preserve data but do not establish unit-specific repair, replacement compatibility or guaranteed recovery.",
@@ -42255,7 +42312,7 @@
             "proof_needed": "Need unit/revision-specific fault, repair and replacement prerequisites. Existing backup/manager advice is not a universal component/recovery specification.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "classification": "source_backed_partial_context",
             "inspected_context": "Existing backup/manager/version precautions preserve data but do not establish unit-specific repair, replacement compatibility or guaranteed recovery.",
@@ -52532,7 +52589,7 @@
             "proof_needed": "Non-Plus3in1 needs same-unit density plus manager mapping; original V/NYE needs explicit media limit. Arithmetic/package names are insufficient.",
             "source_references": []
           },
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "latest_followup_assessment": {
             "classification": "source_backed_partial_context",
             "inspected_context": "Existing documented manager capacities and original 2-Mbit/later 4-Mbit save-store statements do not map this source sample to a complete physical density/usable-capacity pair.",
@@ -88742,12 +88799,12 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "All 188 generic cells at the next December 31 checkpoint were assessed individually: 89 legacy and 99 DS/GB. Thirty-nine direct source-field additions and two renderer projections replace 41 generic display values; 147 remain with individual proof needs. Earlier 281-cell and 519-cell assessments and the frozen 1,202-cell queue remain preserved. The two projected SRAM cells repeat qualified same-entry whole-backup context; their fitted-density questions remain unresolved and no SRAM override is added. The separately deferred Writer3 photograph is not counted as a solved field.",
-  "latest_followup_cells": 188,
-  "latest_followup_changed_display_cells": 41,
-  "latest_followup_other_display_changes": 6,
-  "latest_followup_retained_generic_cells": 147,
-  "latest_followup_count_meaning": "A changed display cell can contain a documented value, useful partial context and an explicit remaining uncertainty; it is not necessarily one physically resolved component or independently tested fact.",
+  "latest_followup_scope": "Focused January1 continuation from147 generic cells: three cells gain identified source context;144 generic cells retain their existing individual proof needs. This is not a fresh individual review of every147 cell or a claim that partial raw-format/physical questions are solved.",
+  "latest_followup_cells": 3,
+  "latest_followup_changed_display_cells": 3,
+  "latest_followup_other_display_changes": 2,
+  "latest_followup_retained_generic_cells": 144,
+  "latest_followup_count_meaning": "Changed display cells can contain partial documentary context with remaining proof needs; they are not independently resolved physical facts.",
   "followup_stage_history": [
     {
       "stage_id": "remaining-281-2026-12-31",
@@ -88779,6 +88836,16 @@
       "other_display_changes": 6,
       "scope": "All 188 generic cells at the next December 31 checkpoint were assessed individually: 89 legacy and 99 DS/GB. Thirty-nine direct source-field additions and two renderer projections replace 41 generic display values; 147 remain with individual proof needs. Earlier 281-cell and 519-cell assessments and the frozen 1,202-cell queue remain preserved. The two projected SRAM cells repeat qualified same-entry whole-backup context; their fitted-density questions remain unresolved and no SRAM override is added. The separately deferred Writer3 photograph is not counted as a solved field.",
       "count_meaning": "A changed display cell can contain a documented value, useful partial context and an explicit remaining uncertainty; it is not necessarily one physically resolved component or independently tested fact."
+    },
+    {
+      "stage_id": "continuation-2027-01-01",
+      "baseline_generic_cells": 147,
+      "newly_assessed_generic_cells": 3,
+      "changed_display_cells": 3,
+      "retained_generic_cells": 144,
+      "other_display_changes": 2,
+      "scope": "Focused January1 continuation from147 generic cells: three cells gain identified source context;144 generic cells retain their existing individual proof needs. This is not a fresh individual review of every147 cell or a claim that partial raw-format/physical questions are solved."
     }
-  ]
+  ],
+  "latest_followup_baseline_generic_cells": 147
 }

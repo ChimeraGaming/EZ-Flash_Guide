@@ -1184,6 +1184,74 @@ Blue native-microSD sample above the green miniSD example; the lower photographe
 **Reuse:** No affirmative image-reuse grant established. Credited original-source/recorded-archive links only; no public local asset.
 
 
+### <a id="image-leg-img-iii-8g-menu-01"></a>EZ-Flash III: EZManager NAND listing and open System Setting menu (`LEG-IMG-III-8G-MENU-01`)
+
+[Source page](https://dsdatabase.org/ezflashiii.html), [image](http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg), [actual archived image](https://web.archive.org/web/20160613094022id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg)
+
+**Credit:** DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.
+
+EZManager 2.22 (Driver Version:1.54) displays the NAND Manager, a Saver folder, root .inv entries labelled 512 KBytes and a 1024MB EZ-DISK footer.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+
+**Reuse:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
+
+
+### <a id="image-leg-img-iii-8g-menu-02"></a>EZ-Flash III: EZManager NAND listing during a transfer (`LEG-IMG-III-8G-MENU-02`)
+
+[Source page](https://dsdatabase.org/ezflashiii.html), [image](http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg), [actual archived image](https://web.archive.org/web/20160613093558id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg)
+
+**Credit:** DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.
+
+The same client/driver labels and NAND listing are visible; the progress bar says Writing... 71%, which is not a completed-transfer result.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+
+**Reuse:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
+
+
+### <a id="image-leg-img-iii-8g-menu-03"></a>EZ-Flash III: Photographed NDSLoader V1.72 screen (`LEG-IMG-III-8G-MENU-03`)
+
+[Source page](https://dsdatabase.org/ezflashiii.html), [image](http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1264FIXED.jpg), [actual archived image](https://web.archive.org/web/20160613093017id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1264FIXED.jpg)
+
+**Credit:** DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.
+
+The device screen visibly labels NDSLoader V1.72; it is a pictured loader label in the review context, not a recovered updater or release date.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+
+**Reuse:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
+
+
+### <a id="image-leg-img-iii-8g-menu-04"></a>EZ-Flash III: Photographed GBA-mode file list (`LEG-IMG-III-8G-MENU-04`)
+
+[Source page](https://dsdatabase.org/ezflashiii.html), [image](http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg), [actual archived image](https://web.archive.org/web/20160613031830id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg)
+
+**Credit:** DS Database / linked PharaohsVizier album; individual image authorship and reuse grant not separately authenticated.
+
+The device root listing contains GBA filenames and a TXT item; it does not expose the Saver folder contents, component markings or fitted RAM density.
+
+**Image review:** Original pixels inspected on 2027-01-01.
+
+**Record checked:** 2027-01-01.
+
+**Limits:** Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+
+**Reuse:** No affirmative image-specific reuse grant established. Credited source/archive links only; no public local asset.
+
+
 
 <a id="1558"></a>
 ## [1558] Modern GBA sources

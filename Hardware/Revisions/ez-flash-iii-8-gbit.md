@@ -70,6 +70,10 @@ This is an identified distinction within the parent model. Missing attributes re
 
 **Filesystem:** The capacity-identified 8 Gbit review reports an eight-letter filename restriction in its EZ-Manager workflow. This is a documented file-naming constraint, not proof of FAT16/FAT32 or a reason to reformat the cartridge with a PC SD-card tool.
 
+**Save location:** In the reviewed 8 Gbit context, EZManager 2.22 (driver 1.54) shows a capital-S Saver folder at NAND root and separate .inv files alongside ROM entries. This is an observed client listing, not proof of every loader, Saver contents or physical memory capacity.
+
+**Save format:** The same 1024MB EZ-DISK listing displays .inv filenames with literal 512 KBytes sizes. These are visible filename/size examples, not independently parsed ordinary-save or state encoding; Saver contents, wrappers and slot formats remain unresolved.
+
 **Entry type:** Capacity variant
 
 **Accessory fit:** Parent product: EZ-Flash III
@@ -82,6 +86,10 @@ This is an identified distinction within the parent model. Missing attributes re
 ## [41174] Photographic references
 
 - [Writer with the reviewed III cartridge (LEG-IMG-DSDB-1242)](http://web.archive.org/web/20160613093045id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1242FIXED.jpg): The review calls its writer EZ Writer II, but the photograph does not expose a readable underside hardware identifier. Do not identify Writer2 versus Writer3 from the amber shell alone.
+- [EZManager NAND listing and open System Setting menu (LEG-IMG-III-8G-MENU-01)](https://web.archive.org/web/20160613094022id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg): Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+- [EZManager NAND listing during a transfer (LEG-IMG-III-8G-MENU-02)](https://web.archive.org/web/20160613093558id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg): Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+- [Photographed NDSLoader V1.72 screen (LEG-IMG-III-8G-MENU-03)](https://web.archive.org/web/20160613093017id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1264FIXED.jpg): Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
+- [Photographed GBA-mode file list (LEG-IMG-III-8G-MENU-04)](https://web.archive.org/web/20160613031830id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg): Static review context does not establish every loader or board, raw-save encoding, physical fitted density, a qualified firmware transition or completed transfer. Desktop captures also include unrelated local filenames; only the relevant client labels/listing are used as evidence.
 
 [Parent gallery](../Galleries/ez-flash-iii.md). A gallery includes other samples; use the image IDs assigned above for this entry.
 
@@ -104,4 +112,6 @@ Capacity labels are not four proven electrical generations. Current images do no
 - [Acquired package labelled 2.22, manifest sysbin/loader_GBA.bin and sysbin/loader_NDS.bin. No equivalent usage manual member; container label/loader names do not establish a universal hardware pairing.](http://web.archive.org/web/20110605040242/http://www.ezflash.cn/zip/ez3manager222.rar)
 - [EZ-FLASH 3 Usage.mht, Software Usage 2b/2c and Console Usage 3a. FAT16/8.3 example explicitly names 1 Gbit NAND. Read exports selected EZ-Disk files; Format erases all data including Saver. Identical manual hash is observed through several 2.10-era packages, not in 2.22.](http://web.archive.org/web/20060113153042/http://www.ezflash.cn:80/zip/ez3manager205.zip)
 - [PharaohsVizier December 25, 2007 capacity-identified8G review, Software paragraph: eight-letter filename restriction. No FAT16/FAT32 label or complete save-file layout is supplied.](https://dsdatabase.org/ezflashiii.html)
+- [Actual original 1024MB EZ-DISK screenshot: EZManager 2.22/driver 1.54, Saver folder and root .inv/512 KBytes examples. Static listing only.](https://web.archive.org/web/20160613094022id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg)
+- [Actual original 1024MB EZ-DISK screenshot: EZManager 2.22/driver 1.54, Saver folder and root .inv/512 KBytes examples. Static listing only.](https://web.archive.org/web/20160613093558id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg)
 

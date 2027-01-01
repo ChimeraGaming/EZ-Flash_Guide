@@ -69,6 +69,8 @@ This is an identified distinction within the parent model. Missing attributes re
 
 **Save memory:** For the reviewer-transcribed M6MGT321S4TP on this identified native-MicroSD sample, Renesas documents 4 Mbit / 512 KiB SRAM. This is component-documented total SRAM linked through the author’s part reading, not measured usable slots, each game file or a universal IV fitted-memory value.
 
+**Manufacturing status:** The manufacturer Products index and IV product heading read EZ-FLASH IV (discontinued), observed January 1, 2027. The product page pictures the later black MICROSDHC cartridge and explicitly lists MicroSDHC up to 32 GB, so this is not solely the old miniSD notice. Exact production-end day, each PCB batch and dealer stock remain unestablished.
+
 **Entry type:** Hardware revision
 
 **Accessory fit:** Parent product: EZ-Flash IV
@@ -111,4 +113,6 @@ The identified 2015 sample establishes EZ402TF 2014.08.14, not every PCB in this
 - [Actual FileTrip gallery-linked source JPEG, blue EZ402TF 2014.08.14 silkscreen clearly inspected. Companion socket view256205 establishes native microSD; full IC suffixes too faint for independent complete transcription.](http://web.archive.org/web/20150505151831id_/http://s2.filetrip.net/p/46/256202-EZ4%20new%20PCB%20Back%201.JPG.big.jpg)
 - [Retained actual publisher HTML, EZ402TF 2014.08.14 component subsection: S71WS512ND0 =512 Mbit NOR +128 Mbit PSRAM; M6MGT321S4TP =32 Mbit NOR +4 Mbit SRAM. Independent technical note, not a new measured density or every-IV assignment.](https://wiki.asie.pl/doku.php?id=flashcart:ezflash)
 - [Actually acquired 95,025-byte mirrored Renesas M6MGB/T321S4TP datasheet, page 1 title/Description: 32 Mbit DINOR flash plus4Mbit SRAM. Author-transcribed fitted part linkage is distinct from chip-density documentation. No programming/security procedure is analyzed.](https://www.radioradar.net/en/files.html?fid=547937)
+- [Current Products index labels EZ-FLASH IV (discontinued) beside the later black cartridge image, observed January 1, 2027.](https://www.ezflash.cn/products/)
+- [H1 EZ-FLASH IV (discontinued); actual visible MicroSDHC support up to 32 GB and black MICROSDHC cartridge image. Old miniSD upgrade notice is separately labelled below.](https://www.ezflash.cn/product/ez-flash-iv/)
 

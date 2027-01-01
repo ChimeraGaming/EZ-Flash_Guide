@@ -52,7 +52,7 @@ Maintenance observations are dated. A repository not marked archived is not a pr
 | [DS Style, FrankieT19](DS_Style.md) | Model-specific official source and Simple lineage; replacement launcher | v8.2 for original Omega/DE; a separate experimental BLUE Test 7 project has its own installation, save paths and rollback limits |
 | [slot. advance, FrankieT19](DS_Style.md#1526) | slot. interface adapted through DS Style | v1.4.1 documented for Omega/original DE; no blue DE B support |
 | [DSSMM, Merkin / voluptuary](DSSMM.md) | DS Style/Simple/official-source derivative | v8.5.0 tags first published December 10; current kernel assets created December 23; exact model qualifications apply |
-| [ezgb, lukesau](Junior.md#1533) | Junior software research and custom kernels/optional firmware | Kernel 1.06 mod 1.3 and FW6 mod 1.2 release dated 2026-12-16; older branch retained separately |
+| [ezgb, lukesau](Junior.md#1533) | Junior software research and custom kernels/optional firmware | Kernel 1.06 mod 1.4 released 2026-12-30; no new firmware. Optional FW6 mod 1.2 remains in the separate 1.3 release |
 | [SGB Enabler, nitro2k01](Junior.md#1534) | Historical Junior 1.04e kernel modification | Original 2021 beta instructions reviewed; does not update FPGA firmware |
 | [SuperFW-EZ4, kaleb112494](Tools_and_Legacy.md#1538) | Unofficial port of David Guillen Fandos's SuperFW | beta 1.2 dated 2026-12-27; non-flashing Launcher available; board/feature test limits apply |
 | [BLUE RTS loading patch, Robert1991](BLUE_RTS_Fix.md) | Manufacturer BLUE K1.02/FW3 fork with a specific state-loading patch | `k1.02-fw3-rts1`, December 4, 2026; author-tested SD/addon path, unresolved NOR/sleep cases |

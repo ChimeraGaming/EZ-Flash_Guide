@@ -730,10 +730,42 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-68df2f0b55327170",
+    "url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg",
+    "referenced_by": [
+      "LEG-IMG-III-8G-MENU-04"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-2087f5c90eff9dc9",
+    "url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1264FIXED.jpg",
+    "referenced_by": [
+      "LEG-IMG-III-8G-MENU-03"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-71f2c75f9811d3ad",
     "url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/screenshot.png",
     "referenced_by": [
       "LEG-IMG-DELUXE-DSDB-06"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-06e144be09b9d756",
+    "url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg",
+    "referenced_by": [
+      "LEG-IMG-III-8G-MENU-02"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-4468b0c3003fa1b2",
+    "url": "http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg",
+    "referenced_by": [
+      "LEG-IMG-III-8G-MENU-01"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -5951,6 +5983,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-5f799a50dc2dd528",
+    "url": "https://api.github.com/repos/lukesau/ezgb/releases/latest",
+    "referenced_by": [
+      "claim:21000-064"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-5764c6e330f1eb7b",
     "url": "https://api.github.com/repos/voluptuary/dssmm/releases/tags/v8.5.0",
     "referenced_by": [
@@ -6341,6 +6381,10 @@
       "LEG-IMG-DSDB-1239",
       "LEG-IMG-DSDB-1242",
       "LEG-IMG-DSDB-1243",
+      "LEG-IMG-III-8G-MENU-01",
+      "LEG-IMG-III-8G-MENU-02",
+      "LEG-IMG-III-8G-MENU-03",
+      "LEG-IMG-III-8G-MENU-04",
       "accessory-ez-writer2",
       "claim:LEG-WRITER-III-REVIEW-PHOTO",
       "model-20300",
@@ -9204,6 +9248,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-90118633c8cd7df4",
+    "url": "https://github.com/lukesau/ezgb/issues/15#issuecomment-8228655653",
+    "referenced_by": [
+      "claim:21000-064"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-6df0b8c8e4ad686e",
     "url": "https://github.com/lukesau/ezgb/issues/16",
     "referenced_by": [
@@ -9244,11 +9296,35 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-05471400ae390311",
+    "url": "https://github.com/lukesau/ezgb/issues/23",
+    "referenced_by": [
+      "claim:21000-065"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-87905890c0461272",
+    "url": "https://github.com/lukesau/ezgb/releases/download/k1.06-mod-1.4/README.txt",
+    "referenced_by": [
+      "claim:21000-064"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-649ccff16bbccfa0",
     "url": "https://github.com/lukesau/ezgb/releases/tag/k1.06-mod-1.3",
     "referenced_by": [
       "claim:COM-JUNIOR-001",
       "claim:COM-JUNIOR-002"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-a02511c06d56f279",
+    "url": "https://github.com/lukesau/ezgb/releases/tag/k1.06-mod-1.4",
+    "referenced_by": [
+      "claim:21000-064"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -9855,6 +9931,41 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-ae675f14b2a6a1e0",
+    "url": "https://web.archive.org/web/20160613031830id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg",
+    "referenced_by": [
+      "LEG-IMG-III-8G-MENU-04"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-1f76755e10ab07bf",
+    "url": "https://web.archive.org/web/20160613093017id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1264FIXED.jpg",
+    "referenced_by": [
+      "LEG-IMG-III-8G-MENU-03"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-2a9e07fa33eebac5",
+    "url": "https://web.archive.org/web/20160613093558id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled1-1.jpg",
+    "referenced_by": [
+      "LEG-IMG-III-8G-MENU-02",
+      "revision-ez-flash-iii-8-gbit"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-aebc32dc7200a442",
+    "url": "https://web.archive.org/web/20160613094022id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/untitled12.jpg",
+    "referenced_by": [
+      "LEG-IMG-III-8G-MENU-01",
+      "claim:LEG-III-8G-MANAGER-SAVE-LIST-20270101",
+      "revision-ez-flash-iii-8-gbit"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-42e8e39211fdf20e",
     "url": "https://wiki.asie.pl/doku.php?id=flashcart:ezflash",
     "referenced_by": [
@@ -10288,10 +10399,31 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-3e7d9a9766c1dd2f",
+    "url": "https://www.ezflash.cn/product/ez-flash-iv/",
+    "referenced_by": [
+      "claim:LEG-IV-MICROSD-DISCONTINUED-20270101",
+      "model-20400",
+      "revision-ez-flash-iv-fullsize-microsd"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-2d72c50aab0b3587",
     "url": "https://www.ezflash.cn/product/ezflash-junior/",
     "referenced_by": [
       "model-21000"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-8fbb707b2196424d",
+    "url": "https://www.ezflash.cn/products/",
+    "referenced_by": [
+      "claim:20600-038",
+      "model-20400",
+      "model-20600",
+      "revision-ez-flash-iv-fullsize-microsd"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
