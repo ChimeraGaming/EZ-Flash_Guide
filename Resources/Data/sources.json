@@ -3390,6 +3390,18 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-9eafa789e1346a2e",
+    "url": "http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar",
+    "referenced_by": [
+      "EZ-FLASH V",
+      "EZ-FLASH V Plus",
+      "EZ-FLASH Vi",
+      "claim:21500-048",
+      "ds_gb_packages:41"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-cd73aa058656e551",
     "url": "http://web.archive.org/web/20120708013715/http://www.ezflash.cn/zip/3.0%20OB8.rar",
     "referenced_by": [
@@ -3503,6 +3515,16 @@
       "model-20300",
       "revision-ez-flash-iii-4-gbit",
       "revision-ez-flash-iii-ez395"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-b97edd465f72d725",
+    "url": "http://web.archive.org/web/20141006040241id_/http://www.ezflash.cn/zip/3.0%20OB4.rar",
+    "referenced_by": [
+      "EZ-FLASH Vi",
+      "claim:21500-049",
+      "ds_gb_packages:42"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -5688,6 +5710,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-34b46ca444a7199e",
+    "url": "http://www.ezflash.cn/zip/3.0%20OB4.rar",
+    "referenced_by": [
+      "ds_gb_packages:42"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-aa170680abbbb785",
     "url": "http://www.ezflash.cn/zip/3.0%20OB6.rar",
     "referenced_by": [
@@ -5764,6 +5794,14 @@
     "url": "http://www.ezflash.cn/zip/EZVi_kernelV3_OB1_Firmware_V101.7z",
     "referenced_by": [
       "ds_gb_packages:15"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-76ae1589512a6e9a",
+    "url": "http://www.ezflash.cn/zip/RC16.rar",
+    "referenced_by": [
+      "ds_gb_packages:41"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -8097,6 +8135,30 @@
     "url": "https://gbatemp.net/threads/ez-flash-omega-de-freezing.667050/",
     "referenced_by": [
       "de_revb_jham_fit_attachment_candidate"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-bd9b2cbde0226937",
+    "url": "https://gbatemp.net/threads/ez-flash-omega-de-visual-glitches-when-running-games-off-sd-card-but-work-fine-from-nor-memory.665552/",
+    "referenced_by": [
+      "claim:DE-CENCIL-DEALER-EXCHANGE-ADVICE-20250115"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-02dec4bbd0e81e81",
+    "url": "https://gbatemp.net/threads/ez-flash-omega-de-visual-glitches-when-running-games-off-sd-card-but-work-fine-from-nor-memory.665552/post-10574271",
+    "referenced_by": [
+      "claim:DE-CENCIL-DEALER-EXCHANGE-ADVICE-20250115"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-c21200de2a3d3af1",
+    "url": "https://gbatemp.net/threads/ez-flash-omega-de-visual-glitches-when-running-games-off-sd-card-but-work-fine-from-nor-memory.665552/post-10574296",
+    "referenced_by": [
+      "claim:DE-CENCIL-DEALER-EXCHANGE-ADVICE-20250115"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

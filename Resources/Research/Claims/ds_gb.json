@@ -2830,5 +2830,31 @@
   "supporting_sources": [
     "http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1"
   ]
+},
+{
+  "claim_id": "21500-048",
+  "model": "EZ-FLASH V / V Plus / Vi",
+  "category": "Historical kernel archive contents and literal version",
+  "statement": "The actual publisher RC16.rar capture is a RAR4 with 51 entries (44 files and 7 directories), root ez5sys.bin, RC16logs.txt and EZ5Shell. Its kernel contains literal 2.0 RC16; the bundled log reports fixes for some soft-reset issues and retains RC15 notes.",
+  "evidence_class": "Independently Verified",
+  "source_url": "http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar",
+  "source_locator": "1502168 raw bytes, SHA256 2098898978f85b0c1ae0f339699fe3bc238cb435ffb27d6e126aa40461e92b58; SHA1/base32 matches CDX 2VQ2KETYLOLZOZIA5N547GVYKGAB3QCW. ez5sys.bin 479296 bytes, CRC32 F38D1C2B, SHA256 145523303a2b1ee94b3fee4d64fdb5b006fae3a58b155421c628c486426a9462; literal 2.0 RC16 at byte offset 393764. RC16logs.txt 2597 bytes, CRC32 C2A61F42, SHA256 319e426716cc67387140201713a65d745aa2cc200d6e51fb1e0c32bc3921a4c6.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-01",
+  "access_method": "One normal raw replay of the actual retained capture/original pair; installed 7-Zip static listing and selected extraction, with byte counts/CRC verification and literal version inspection. No archive payload execution.",
+  "limitations": "Kernel/log members April 30, 2010; capture February 5, 2012. Member timezone and first publication unestablished. Bundled notes are documentary reports, not reproduced game compatibility. No separate .nds updater file or prerequisite README is listed, which does not establish absence of embedded routines. No accepted firmware range or safe transition/recovery is inferred. A reported fix for some reset issues is not a universal reset guarantee."
+},
+{
+  "claim_id": "21500-049",
+  "model": "EZ-FLASH Vi",
+  "category": "Historical kernel archive contents and literal version",
+  "statement": "The actual publisher encoded-space 3.0 OB4.rar capture is a RAR4 with 60 entries (53 files and 7 directories), root ez5isys.bin, logs.txt and EZ5Shell. Its kernel contains literal 3.0 OB4; the bundled log is a title-fix list without a dedicated prerequisite README.",
+  "evidence_class": "Independently Verified",
+  "source_url": "http://web.archive.org/web/20141006040241id_/http://www.ezflash.cn/zip/3.0%20OB4.rar",
+  "source_locator": "3974737 raw bytes, SHA256 dc6eb8fa79f983a267b4ac98d8272dd885fa9a68f951ff13b9d802aa304d5b5d; SHA1/base32 matches CDX ZKB2TOV7WVUVMTXB2NPNF277LJKWB5NS. ez5isys.bin 472640 bytes, CRC32 8283E25B, SHA256 a78ceb51b87bcf255ff0df09430ab46d95dc1eb791632847c8ec38c36a8b34a9; literal 3.0 OB4 at byte offset 393133. logs.txt 1100 bytes, CRC32 76C94ADF, SHA256 8c8e411db8684d7eb940220a22246bb24d76928b9ac2bf77e377489168e290ec.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-01",
+  "access_method": "One normal raw replay of the actual retained capture/original pair; installed 7-Zip static listing and selected extraction, with byte counts/CRC verification and literal version inspection. No archive payload execution.",
+  "limitations": "Kernel/log members December 24, 2010; capture October 6, 2014. Member timezone and first publication unestablished. Bundled notes are documentary reports, not reproduced game compatibility. No separate .nds updater file or prerequisite README is listed, which does not establish absence of embedded routines. No accepted firmware range or safe transition/recovery is inferred. Encoded-space URL retained exactly; earlier OB2 issue omission is not a resolution claim."
 }
 ]

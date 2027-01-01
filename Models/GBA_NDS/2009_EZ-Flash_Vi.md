@@ -211,6 +211,10 @@ A manufacturer-hosted support post by **听风** (displayed supermoderator), dat
 
 The separate OB2 RAR4 has **60 entries: 53 files and 7 directories**, root `ez5isys.bin` (469,056 bytes), `changelog.txt` and `EZ5Shell/`; its kernel literal is `3.0 OB2`. Bundled notes report reset/combined-RTS freezes, truncated big-icon names and a startup-animation setting hang. These are historical OB2 warnings, not reproduced hardware results or later-kernel guarantees. [Inspected OB2 archive][V61].
 
+A later January 1, 2027 static follow-up recovered the original-host **RC16.rar**: **51 entries (44 files/seven directories)**, root `ez5sys.bin` (479,296 bytes), `RC16logs.txt` and `EZ5Shell/`. The kernel contains **2.0 RC16**. The cumulative notes report fixes for **some soft-reset issues** and retain RC15 history; this is not a universal reset result. April 30, 2010 member dates and the February 2012 capture do not establish first publication or a safe update path. [Inspected RC16 archive][V62].
+
+The actual **space-named 3.0 OB4.rar** has **60 entries (53 files/seven directories)**, root `ez5isys.bin` (472,640 bytes), `logs.txt` and `EZ5Shell/`. Its kernel contains **3.0 OB4**. The log lists title fixes; it does not establish that earlier OB2 issues are resolved. The encoded-space publisher URL is preserved. December 24, 2010 member dates and the October 2014 capture are not first-release proof. No `.nds` updater file or separate prerequisite README is listed. Accepted source-version and transition safety remain unestablished. [Inspected space-named OB4 archive][V63].
+
 <a id="21518"></a>
 ## [21518] Official Downloads
 
@@ -399,6 +403,7 @@ Inspect dry contacts, shell fit and the microSD connector with power off. No uni
 <a id="21546"></a>
 ## [21546] Sources
 
+- [Actual RC16 archive][V62] and [exact encoded-space OB4 archive][V63]: static versions and narrowly scoped bundled notes
 - [Actual original-host RC17 archive][V60] and [OB2 archive][V61]: verified static manifests, root filename/version split and version-scoped bundled notes
 - [Original manufacturer-hosted August 20, 2010 RC17/F101 kernel-branch announcement][V59]: forum-staff attribution and actual September 6 capture; earlier notice-only review; package evidence recorded separately
 - [Exact review-linked socket-facing thumbnail][V57] and [current DSi system-menu photograph][V58]: limited pixels, no numerical HELP pairing; three separate GUI URLs returned HTML rather than images
@@ -430,6 +435,8 @@ January 1, 2027 additional follow-up: all five previously uninspected exact link
 January 1, 2027 source follow-up: the historical RC17/OB2 support announcement was read and its capture verified. At that notice-only stage, the archive links were documented without acquiring their payloads. The later package follow-up records those inspections separately; earlier package and hardware checks retain their own dates.
 
 Later January 1, 2027 follow-up statically inspected the RC17/OB2 archives and selected text/version metadata. Prior notice-only observations remain dated history; no historical software or cartridge was executed.
+
+Later January 1, 2027 static follow-up checked the original RC16/space-named OB4 archives, selected original text and literal versions; no runtime or hardware qualification.
 
 [V1]: https://gbatemp.net/threads/new-ds-flash-kit-ez-flash-v.40536/ "Original 2006 EZ V announcement quoting the team"
 [V2]: https://gbatemp.net/threads/ez-flash-v-new-year-edition.69827/ "EZ V New Year Edition contemporary announcement"
@@ -503,3 +510,6 @@ Later January 1, 2027 follow-up statically inspected the RC17/OB2 archives and s
 
 [V60]: http://web.archive.org/web/20150114041334id_/http://www.ezflash.cn/zip/2.0RC17.rar "Actual original-host RC17 RAR4; static manifest, root kernel and cumulative notes inspected"
 [V61]: http://web.archive.org/web/20150114041352id_/http://www.ezflash.cn/zip/3.0OB2.rar "Actual original-host OB2 RAR4; static manifest and version-specific bundled known issues"
+
+[V62]: http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar "Actual original-host RC16 RAR4, static member/version inspection and scoped soft-reset notes"
+[V63]: http://web.archive.org/web/20141006040241id_/http://www.ezflash.cn/zip/3.0%20OB4.rar "Actual encoded-space original-host OB4 RAR4; static member/version/log scope only"

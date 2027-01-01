@@ -176,6 +176,8 @@ A manufacturer-hosted support post by **听风** (displayed supermoderator), dat
 
 **Later January 1, 2027 package follow-up:** the actual RC17 RAR4 contains **52 entries: 45 files and 7 directories**, with root `ez5sys.bin` (481,856 bytes), `RC17logs.txt` and `EZ5Shell/`. The kernel contains the literal `2.0 RC17`. The log includes RC17/RC16/RC15 sections and has an August 23, 2010 member date, later than the August 20 notice; neither member nor January 2015 capture dates authenticate first publication. No `.nds` updater file or separate prerequisite README is listed. [Inspected RC17 archive][V36].
 
+A later January 1, 2027 static follow-up recovered the original-host **RC16.rar**: **51 entries (44 files/seven directories)**, root `ez5sys.bin` (479,296 bytes), `RC16logs.txt` and `EZ5Shell/`. The kernel contains **2.0 RC16**. The cumulative notes report fixes for **some soft-reset issues** and retain RC15 history; this is not a universal reset result. April 30, 2010 member dates and the February 2012 capture do not establish first publication or a safe update path. [Inspected RC16 archive][V37].
+
 <a id="21418"></a>
 ## [21418] Official Downloads
 
@@ -353,6 +355,7 @@ Inspect dry contacts, shell fit and the microSD connector with power off. No uni
 <a id="21446"></a>
 ## [21446] Sources
 
+- [Actual RC16 archive][V37]: static version identity and scoped soft-reset notes
 - [Actual original-host RC17 archive][V36]: verified static manifest, root filename/version and cumulative notes
 - [Original manufacturer-hosted August 20, 2010 RC17/F101 kernel-branch announcement][V35]: forum-staff attribution and actual September 6 capture; earlier notice-only review; package evidence recorded separately
 - [Actual 1.90OB11 package, manifest and shipped English help][V34]
@@ -375,6 +378,8 @@ Archived primary pages and package manifests supersede unsupported generic filen
 January 1, 2027 source follow-up: the historical RC17/OB2 support announcement was read and its capture verified. At that notice-only stage, the archive links were documented without acquiring their payloads. The later package follow-up records those inspections separately; earlier package and hardware checks retain their own dates.
 
 Later January 1, 2027 follow-up statically inspected the RC17 archive and selected text/version metadata. Prior notice-only observations remain dated history; no historical software or cartridge was executed.
+
+Later January 1, 2027 static follow-up checked the original RC16 archive, selected original text and literal versions; no runtime or hardware qualification.
 
 [V1]: https://gbatemp.net/threads/new-ds-flash-kit-ez-flash-v.40536/ "Original 2006 EZ V announcement quoting the team"
 [V2]: https://gbatemp.net/threads/ez-flash-v-new-year-edition.69827/ "EZ V New Year Edition contemporary announcement"
@@ -418,3 +423,5 @@ Later January 1, 2027 follow-up statically inspected the RC17 archive and select
 [V35]: http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1 "Original manufacturer-hosted support post by 听风 (supermoderator), August 20, 2010 at 09:16; actual September 6 capture; RC17 versus Vi firmware[101] OB2 branches"
 
 [V36]: http://web.archive.org/web/20150114041334id_/http://www.ezflash.cn/zip/2.0RC17.rar "Actual original-host RC17 RAR4; static manifest, root kernel and cumulative notes inspected"
+
+[V37]: http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar "Actual original-host RC16 RAR4, static member/version inspection and scoped soft-reset notes"

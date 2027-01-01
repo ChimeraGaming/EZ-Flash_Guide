@@ -417,6 +417,8 @@ RTC-cell replacement is holder-based; FRAM saves do not rely on the cell. Missin
 
 In a separate [original-DE discussion](https://www.reddit.com/r/Gameboy/comments/1kdx4gu/), InfiniteAir [reports a replacement working in May 2025](https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/mulj8tk/) and [reconfirms its operation in March 2026](https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/o90tqbn/). No specific failed part or qualified component repair is established. Another contributor's [annotated EZODE preview](https://www.reddit.com/r/Gameboy/comments/1kdx4gu/comment/p7bjs5e/) remains a source-only derivative; it is not paired to the owner's unit or a complete Rev.B component inventory.
 
+In a separate [January 2025 report](https://gbatemp.net/threads/ez-flash-omega-de-visual-glitches-when-running-games-off-sd-card-but-work-fine-from-nor-memory.665552/), Cencil describes graphical errors during normal SD loading that were absent when running the same titles from NOR, across several hosts and cards. [EZ-Flash2 conditionally suggests a poor BGA joint and recommends contacting the dealer for a replacement](https://gbatemp.net/threads/ez-flash-omega-de-visual-glitches-when-running-games-off-sd-card-but-work-fine-from-nor-memory.665552/post-10574271). The [owner's final reply](https://gbatemp.net/threads/ez-flash-omega-de-visual-glitches-when-running-games-off-sd-card-but-work-fine-from-nor-memory.665552/post-10574296) states an intention to obtain one; it does not establish a completed exchange, confirmed failed part or repair. The hardware revision and exact version pairs are unspecified.
+
 <a id="20744"></a>
 ## [20744] Frequently Asked Questions
 
@@ -459,6 +461,8 @@ In a separate [original-DE discussion](https://www.reddit.com/r/Gameboy/comments
 2026-12-30 historical-package follow-up; earlier checks retain their own dates. Full official user/programming PDFs, original revision announcement, pinned source, three distinct K1.03 updater archives labelled FW4, FW5 and FW6, plus actual 1.04/1.05/1.06 archives were retrieved. Historical payload SHA1s match the corresponding manufacturer pages, and 1.05 confirms the stale retailer checksum mapping; the current 1.06 binary was compared with the original repository. The FW5 page explicitly qualifies both original revisions; the earlier FW4 page's Rev.B scope remains unestablished. No firmware execution, physical testing or exhaustive batch verification occurred. A later independent test now supplies a revision-specific power comparison. Remaining work includes exact historical release/source-version bounds, production BOMs, broader per-batch power tests, peripheral matrices and recovery/downgrade validation. In particular, a legible original Rev.B board pair independently linking `EZODE`/`XC6SLX16` to complete S71/S98 part markings remains open; the [focused photo-search record](../../Resources/Research/Modern_Research_Log.md#16420) documents examined leads. [Claim-level audit](../../Resources/Research/Modern_Research_Log.md).
 
 Focused document recheck: **2027-01-01**, Spansion A6 ordering and package-marking notes on printed pages 14 and 16. Earlier board/software evidence retains its own dates; no cartridge was tested.
+
+Focused support-source recheck: **2027-01-01**, original January 2025 three-post DE discussion. The conditional dealer-replacement advice is separate from a confirmed repair or completed exchange.
 
 [Return to Index](../../README.md) | [Previous Section: Omega](2018_EZ-Flash_Omega.md) | [Next Section: Air](2025_EZ-Flash_Air.md)
 

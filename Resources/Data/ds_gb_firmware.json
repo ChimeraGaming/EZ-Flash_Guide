@@ -221,7 +221,7 @@
     "installation": "Complete matched card kernel; internal updater requires exact hardware/readme",
     "known_issues": "No SDHC; NYE historical card/save issues; old bootloader",
     "recovery": "Matched kernel/card first; identified original V bootstrap transition only. No universal hardware unbrick verified.",
-    "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry.",
+    "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry. Later January 1, 2027 static inspection also recovered RC16 with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows.",
     "verified": "2027-01-01",
     "status": "2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Original 2007/2008 manufacturer loader/kernel pairs statically fingerprinted. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Original maker-linked 1.33 one-member loader ZIP statically fingerprinted; required separate shell payload remains unacquired. Maker-linked January 2 manual documentation archive inspected separately from kernel releases; early filesystem/resource/save-path evidence remains version-scoped. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. Later January 1, 2027 follow-up statically inspected the original-host RC17 RAR4 capture with CDX/Memento matching, selected CRC/hash and literal version checks. Prior notice-only observations remain historical; no runtime/hardware qualification.",
     "package_history": [
@@ -301,6 +301,13 @@
         "filename": "2.0RC17.rar; ez5sys.bin",
         "source": "http://web.archive.org/web/20150114041334id_/http://www.ezflash.cn/zip/2.0RC17.rar",
         "scope": "52 entries (45 files/7 directories); Cumulative RC17/RC16/RC15 notes; RC17 section labels splash-animation support. The selected notes supply no installed-source minimum or updater procedure. No historical execution or complete transition/recovery range established."
+      },
+      {
+        "date": "Kernel/log members April 30, 2010; capture February 5, 2012. Member timezone and first publication unestablished.",
+        "kernel": "2.0RC16, literal verified in archived artifact",
+        "filename": "RC16.rar; ez5sys.bin",
+        "source": "http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar",
+        "scope": "51 entries; RC16logs.txt labels RC16 and RC15 sections and reports fixes for some soft-reset issues; these are bundled release-note assertions, not a reproduced general reset test. No .nds updater file or separate prerequisite README is listed; no accepted source range or safe transition inferred."
       }
     ],
     "documentation_history": [
@@ -325,7 +332,7 @@
     "installation": "Complete matched card kernel only; original-V bootstrap and Vi internal updater are not V Plus procedures",
     "known_issues": "Wrong original-V updater or mixed kernel files",
     "recovery": "Matched kernel/card first; do not use original V bootstrap or Vi recovery tools. No universal hardware unbrick verified.",
-    "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry.",
+    "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry. Later January 1, 2027 static inspection also recovered RC16 with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows.",
     "verified": "2027-01-01",
     "status": "2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. Later January 1, 2027 follow-up statically inspected the original-host RC17 RAR4 capture with CDX/Memento matching, selected CRC/hash and literal version checks. Prior notice-only observations remain historical; no runtime/hardware qualification.",
     "package_history": [
@@ -356,6 +363,13 @@
         "filename": "2.0RC17.rar; ez5sys.bin",
         "source": "http://web.archive.org/web/20150114041334id_/http://www.ezflash.cn/zip/2.0RC17.rar",
         "scope": "52 entries (45 files/7 directories); Cumulative RC17/RC16/RC15 notes; RC17 section labels splash-animation support. The selected notes supply no installed-source minimum or updater procedure. No historical execution or complete transition/recovery range established."
+      },
+      {
+        "date": "Kernel/log members April 30, 2010; capture February 5, 2012. Member timezone and first publication unestablished.",
+        "kernel": "2.0RC16, literal verified in archived artifact",
+        "filename": "RC16.rar; ez5sys.bin",
+        "source": "http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar",
+        "scope": "51 entries; RC16logs.txt labels RC16 and RC15 sections and reports fixes for some soft-reset issues; these are bundled release-note assertions, not a reproduced general reset test. No .nds updater file or separate prerequisite README is listed; no accepted source range or safe transition inferred."
       }
     ]
   },
@@ -371,7 +385,7 @@
     "installation": "Record H/F/kernel; obey exact readme minimum; no firmware downgrade assurance or inferred intermediate-version ladder",
     "known_issues": "Kernel-name mismatch; 106A filename dependency/write-loop history; 108 white screens; stale 107 text in Unbricker 2.0",
     "recovery": "Vi-only DS/DSLite readme scope; 1.01 target 107 versus2.0 target 108; later directory requires 3.0OB8 for Vi host; no universal success",
-    "archived_versions": "Official 1.33/1.61/1.86 are V-family history; 1.90OB11 includes Vi; 1.86H excludes Vi; 2.0RC20 pre-v101 kernel branch; 3.0OB8 post-v101 kernel generation on H705/H805. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) pairs installed firmware[101] with 3.0OB2 and assigns old-firmware Vi to 2.0RC17. Both captured packages have since been inspected; their separate histories do not establish safe updater transitions.",
+    "archived_versions": "Official 1.33/1.61/1.86 are V-family history; 1.90OB11 includes Vi; 1.86H excludes Vi; 2.0RC20 pre-v101 kernel branch; 3.0OB8 post-v101 kernel generation on H705/H805. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) pairs installed firmware[101] with 3.0OB2 and assigns old-firmware Vi to 2.0RC17. Both captured packages have since been inspected; their separate histories do not establish safe updater transitions. Later January 1, 2027 static inspection also recovered RC16 and the exact encoded-space OB4 container with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows.",
     "verified": "2027-01-01",
     "status": "Original v5/v9/v15/v101/v103/v104/v105/106A and recovery payload/readmes inspected statically with 7-Zip; no execution. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. Later January 1, 2027 follow-up statically inspected the original-host RC17/OB2 RAR4 captures with CDX/Memento matching, selected CRC/hash and literal version checks. Prior notice-only observations remain historical; no runtime/hardware qualification.",
     "package_history": [
@@ -496,6 +510,20 @@
         "filename": "3.0OB2.rar; ez5isys.bin",
         "source": "http://web.archive.org/web/20150114041352id_/http://www.ezflash.cn/zip/3.0OB2.rar",
         "scope": "60 entries (53 files/7 directories); Notes list big-icon mode/R control and version-specific in-game reset/combined-RTS freezes, truncated big-icon names and a startup-animation hang. These are bundled reports, not reproduced runtime tests. A v101 feature mention is not a complete updater prerequisite. No historical execution or complete transition/recovery range established."
+      },
+      {
+        "date": "Kernel/log members April 30, 2010; capture February 5, 2012. Member timezone and first publication unestablished.",
+        "kernel": "2.0RC16, literal verified in archived artifact",
+        "filename": "RC16.rar; ez5sys.bin",
+        "source": "http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar",
+        "scope": "51 entries; RC16logs.txt labels RC16 and RC15 sections and reports fixes for some soft-reset issues; these are bundled release-note assertions, not a reproduced general reset test. No .nds updater file or separate prerequisite README is listed; no accepted source range or safe transition inferred."
+      },
+      {
+        "date": "Kernel/log members December 24, 2010; capture October 6, 2014. Member timezone and first publication unestablished.",
+        "kernel": "3.0OB4, literal verified in space-named archived artifact",
+        "filename": "3.0 OB4.rar; ez5isys.bin",
+        "source": "http://web.archive.org/web/20141006040241id_/http://www.ezflash.cn/zip/3.0%20OB4.rar",
+        "scope": "60 entries; logs.txt is a title-fix list under fixed; it does not state a separate source-version/update procedure. Omission of earlier OB2 known issues is not proof they were resolved. No .nds updater file or separate prerequisite README is listed; no accepted source range or safe transition inferred."
       }
     ]
   }

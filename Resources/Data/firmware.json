@@ -454,7 +454,7 @@
       "installation": "Complete matched card kernel; internal updater requires exact hardware/readme",
       "known_issues": "No SDHC; NYE historical card/save issues; old bootloader",
       "recovery": "Matched kernel/card first; identified original V bootstrap transition only. No universal hardware unbrick verified.",
-      "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry.",
+      "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry. Later January 1, 2027 static inspection also recovered RC16 with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows.",
       "verified": "2027-01-01",
       "status": "2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Original 2007/2008 manufacturer loader/kernel pairs statically fingerprinted. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Original maker-linked 1.33 one-member loader ZIP statically fingerprinted; required separate shell payload remains unacquired. Maker-linked January 2 manual documentation archive inspected separately from kernel releases; early filesystem/resource/save-path evidence remains version-scoped. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. Later January 1, 2027 follow-up statically inspected the original-host RC17 RAR4 capture with CDX/Memento matching, selected CRC/hash and literal version checks. Prior notice-only observations remain historical; no runtime/hardware qualification.",
       "package_history": [
@@ -534,6 +534,13 @@
           "filename": "2.0RC17.rar; ez5sys.bin",
           "source": "http://web.archive.org/web/20150114041334id_/http://www.ezflash.cn/zip/2.0RC17.rar",
           "scope": "52 entries (45 files/7 directories); Cumulative RC17/RC16/RC15 notes; RC17 section labels splash-animation support. The selected notes supply no installed-source minimum or updater procedure. No historical execution or complete transition/recovery range established."
+        },
+        {
+          "date": "Kernel/log members April 30, 2010; capture February 5, 2012. Member timezone and first publication unestablished.",
+          "kernel": "2.0RC16, literal verified in archived artifact",
+          "filename": "RC16.rar; ez5sys.bin",
+          "source": "http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar",
+          "scope": "51 entries; RC16logs.txt labels RC16 and RC15 sections and reports fixes for some soft-reset issues; these are bundled release-note assertions, not a reproduced general reset test. No .nds updater file or separate prerequisite README is listed; no accepted source range or safe transition inferred."
         }
       ],
       "documentation_history": [
@@ -560,7 +567,7 @@
       "installation": "Complete matched card kernel only; original-V bootstrap and Vi internal updater are not V Plus procedures",
       "known_issues": "Wrong original-V updater or mixed kernel files",
       "recovery": "Matched kernel/card first; do not use original V bootstrap or Vi recovery tools. No universal hardware unbrick verified.",
-      "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry.",
+      "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry. Later January 1, 2027 static inspection also recovered RC16 with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows.",
       "verified": "2027-01-01",
       "status": "2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. Later January 1, 2027 follow-up statically inspected the original-host RC17 RAR4 capture with CDX/Memento matching, selected CRC/hash and literal version checks. Prior notice-only observations remain historical; no runtime/hardware qualification.",
       "package_history": [
@@ -591,6 +598,13 @@
           "filename": "2.0RC17.rar; ez5sys.bin",
           "source": "http://web.archive.org/web/20150114041334id_/http://www.ezflash.cn/zip/2.0RC17.rar",
           "scope": "52 entries (45 files/7 directories); Cumulative RC17/RC16/RC15 notes; RC17 section labels splash-animation support. The selected notes supply no installed-source minimum or updater procedure. No historical execution or complete transition/recovery range established."
+        },
+        {
+          "date": "Kernel/log members April 30, 2010; capture February 5, 2012. Member timezone and first publication unestablished.",
+          "kernel": "2.0RC16, literal verified in archived artifact",
+          "filename": "RC16.rar; ez5sys.bin",
+          "source": "http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar",
+          "scope": "51 entries; RC16logs.txt labels RC16 and RC15 sections and reports fixes for some soft-reset issues; these are bundled release-note assertions, not a reproduced general reset test. No .nds updater file or separate prerequisite README is listed; no accepted source range or safe transition inferred."
         }
       ],
       "family": "ds_gb",
@@ -608,7 +622,7 @@
       "installation": "Record H/F/kernel; obey exact readme minimum; no firmware downgrade assurance or inferred intermediate-version ladder",
       "known_issues": "Kernel-name mismatch; 106A filename dependency/write-loop history; 108 white screens; stale 107 text in Unbricker 2.0",
       "recovery": "Vi-only DS/DSLite readme scope; 1.01 target 107 versus2.0 target 108; later directory requires 3.0OB8 for Vi host; no universal success",
-      "archived_versions": "Official 1.33/1.61/1.86 are V-family history; 1.90OB11 includes Vi; 1.86H excludes Vi; 2.0RC20 pre-v101 kernel branch; 3.0OB8 post-v101 kernel generation on H705/H805. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) pairs installed firmware[101] with 3.0OB2 and assigns old-firmware Vi to 2.0RC17. Both captured packages have since been inspected; their separate histories do not establish safe updater transitions.",
+      "archived_versions": "Official 1.33/1.61/1.86 are V-family history; 1.90OB11 includes Vi; 1.86H excludes Vi; 2.0RC20 pre-v101 kernel branch; 3.0OB8 post-v101 kernel generation on H705/H805. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) pairs installed firmware[101] with 3.0OB2 and assigns old-firmware Vi to 2.0RC17. Both captured packages have since been inspected; their separate histories do not establish safe updater transitions. Later January 1, 2027 static inspection also recovered RC16 and the exact encoded-space OB4 container with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows.",
       "verified": "2027-01-01",
       "status": "Original v5/v9/v15/v101/v103/v104/v105/106A and recovery payload/readmes inspected statically with 7-Zip; no execution. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. Later January 1, 2027 follow-up statically inspected the original-host RC17/OB2 RAR4 captures with CDX/Memento matching, selected CRC/hash and literal version checks. Prior notice-only observations remain historical; no runtime/hardware qualification.",
       "package_history": [
@@ -733,6 +747,20 @@
           "filename": "3.0OB2.rar; ez5isys.bin",
           "source": "http://web.archive.org/web/20150114041352id_/http://www.ezflash.cn/zip/3.0OB2.rar",
           "scope": "60 entries (53 files/7 directories); Notes list big-icon mode/R control and version-specific in-game reset/combined-RTS freezes, truncated big-icon names and a startup-animation hang. These are bundled reports, not reproduced runtime tests. A v101 feature mention is not a complete updater prerequisite. No historical execution or complete transition/recovery range established."
+        },
+        {
+          "date": "Kernel/log members April 30, 2010; capture February 5, 2012. Member timezone and first publication unestablished.",
+          "kernel": "2.0RC16, literal verified in archived artifact",
+          "filename": "RC16.rar; ez5sys.bin",
+          "source": "http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar",
+          "scope": "51 entries; RC16logs.txt labels RC16 and RC15 sections and reports fixes for some soft-reset issues; these are bundled release-note assertions, not a reproduced general reset test. No .nds updater file or separate prerequisite README is listed; no accepted source range or safe transition inferred."
+        },
+        {
+          "date": "Kernel/log members December 24, 2010; capture October 6, 2014. Member timezone and first publication unestablished.",
+          "kernel": "3.0OB4, literal verified in space-named archived artifact",
+          "filename": "3.0 OB4.rar; ez5isys.bin",
+          "source": "http://web.archive.org/web/20141006040241id_/http://www.ezflash.cn/zip/3.0%20OB4.rar",
+          "scope": "60 entries; logs.txt is a title-fix list under fixed; it does not state a separate source-version/update procedure. Omission of earlier OB2 known issues is not proof they were resolved. No .nds updater file or separate prerequisite README is listed; no accepted source range or safe transition inferred."
         }
       ],
       "family": "ds_gb",
@@ -11973,6 +12001,1149 @@
       "limitations": "Kernel-archive acquisition observation, separate from the earlier notice-only documentary claim. No historical updater, driver, kernel or hardware operation executed. No game/music/source payload evident in the manifest. No installed-source minimum, complete firmware acceptance range, safe transition/downgrade/recovery or production-wide compatibility inferred from filenames, member dates, notes or literal versions.",
       "dataset": "ds_gb_packages",
       "catalog_observation_id": "9c11b3fe8913"
+    },
+    {
+      "model": "V/V Plus/Vi, historical 2.0 kernel artifact",
+      "artifact_type": "kernel_archive",
+      "original_url": "http://www.ezflash.cn/zip/RC16.rar",
+      "capture": "20120205223717",
+      "archive_url": "http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar",
+      "filename": "RC16.rar",
+      "status": "accessed",
+      "checked_on": "2027-01-01",
+      "download_method": "One normal HTTP raw replay GET of the actual retained timestamp/original pair; encoded space kept exactly; no URL variant or retry",
+      "size": 1502168,
+      "sha1": "d561a512785b97976500eb7bcf9ab851801dc056",
+      "sha256": "2098898978f85b0c1ae0f339699fe3bc238cb435ffb27d6e126aa40461e92b58",
+      "observed_format": "RAR4",
+      "member_count": 51,
+      "file_count": 44,
+      "directory_count": 7,
+      "root_entries": [
+        "ez5sys.bin",
+        "RC16logs.txt",
+        "EZ5Shell"
+      ],
+      "encrypted_members": 0,
+      "selected_members": [
+        {
+          "member": "ez5sys.bin",
+          "size": 479296,
+          "member_date": "2010-04-30 12:43:20.7167968; timezone unspecified",
+          "sha1": "806a0329d9956d574b3612fd656e1a7ab4796529",
+          "sha256": "145523303a2b1ee94b3fee4d64fdb5b006fae3a58b155421c628c486426a9462",
+          "crc32": "f38d1c2b"
+        },
+        {
+          "member": "RC16logs.txt",
+          "size": 2597,
+          "member_date": "2010-04-30 12:47:56.3486328; timezone unspecified",
+          "sha1": "19a1f12146807e0c7804f81c23e9dfb485221870",
+          "sha256": "319e426716cc67387140201713a65d745aa2cc200d6e51fb1e0c32bc3921a4c6",
+          "crc32": "c2a61f42"
+        },
+        {
+          "member": "EZ5Shell\\language\\English.ini",
+          "size": 1931,
+          "member_date": "2009-10-21 14:59:32.0000000; timezone unspecified",
+          "sha1": "1db261ad1a91fa958059adf7f7417b51dc722886",
+          "sha256": "36cdb67811873d5a43b8760a1cfec09249bf12e5ca21df8394ed6baa9d60cc8e",
+          "crc32": "54c8fe43"
+        }
+      ],
+      "member_manifest": [
+        {
+          "member": "ez5sys.bin",
+          "directory": false,
+          "size": 479296,
+          "member_date": "2010-04-30 12:43:20.7167968",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "f38d1c2b",
+          "encrypted": false
+        },
+        {
+          "member": "RC16logs.txt",
+          "directory": false,
+          "size": 2597,
+          "member_date": "2010-04-30 12:47:56.3486328",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "c2a61f42",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\bgbmp.dat",
+          "directory": false,
+          "size": 4,
+          "member_date": "2009-04-01 11:31:52.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "2144df1c",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\boot\\booting_bottom.bin",
+          "directory": false,
+          "size": 98310,
+          "member_date": "2009-10-19 16:25:42.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "7f4d44a8",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\boot\\booting_up.bin",
+          "directory": false,
+          "size": 98310,
+          "member_date": "2009-10-13 10:26:04.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "04bab40d",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\boot\\splash.ani",
+          "directory": false,
+          "size": 440174,
+          "member_date": "2009-10-19 15:56:28.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "590ee628",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\boot\\Thumbs.db",
+          "directory": false,
+          "size": 11776,
+          "member_date": "2009-06-02 15:11:08.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "7af7f84f",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\extlink.dat",
+          "directory": false,
+          "size": 4624,
+          "member_date": "2009-08-28 12:04:48.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "3eceef60",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\EZ5V2.dldi",
+          "directory": false,
+          "size": 3272,
+          "member_date": "2009-06-26 10:45:12.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "0b1fa675",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\French\\system.ank",
+          "directory": false,
+          "size": 256,
+          "member_date": "2008-06-06 12:43:36.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "d26c4cc5",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\French\\system.fon",
+          "directory": false,
+          "size": 107570,
+          "member_date": "2009-04-28 04:24:34.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "8088ec4c",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\French\\system.l2u",
+          "directory": false,
+          "size": 131026,
+          "member_date": "2008-06-06 12:43:38.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "237e5245",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\Korean\\system.ank",
+          "directory": false,
+          "size": 256,
+          "member_date": "2008-06-06 12:43:36.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "d26c4cc5",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\Korean\\system.fon",
+          "directory": false,
+          "size": 508724,
+          "member_date": "2009-03-01 03:39:20.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "aa661c53",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\Korean\\system.l2u",
+          "directory": false,
+          "size": 131026,
+          "member_date": "2008-06-06 12:43:38.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "237e5245",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\gbatmp.bin",
+          "directory": false,
+          "size": 544,
+          "member_date": "2009-07-20 13:45:46.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "23d1afa6",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\brazil.ini",
+          "directory": false,
+          "size": 2064,
+          "member_date": "2009-12-07 14:44:56.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "0eae77e4",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Dutch.ini",
+          "directory": false,
+          "size": 2018,
+          "member_date": "2009-10-21 15:00:52.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "fa17d53a",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\English.ini",
+          "directory": false,
+          "size": 1931,
+          "member_date": "2009-10-21 14:59:32.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "54c8fe43",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\French.ini",
+          "directory": false,
+          "size": 2076,
+          "member_date": "2010-04-08 21:31:09.5041485",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "afff0e80",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\German.ini",
+          "directory": false,
+          "size": 1670,
+          "member_date": "2009-12-07 14:45:34.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "7a4430a3",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Hungaria.ini",
+          "directory": false,
+          "size": 1954,
+          "member_date": "2010-04-09 09:01:27.4045391",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "9ddbbb97",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Italian.ini",
+          "directory": false,
+          "size": 2032,
+          "member_date": "2009-12-08 15:16:14.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "f2f46cce",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Japanese.ini",
+          "directory": false,
+          "size": 2247,
+          "member_date": "2009-12-25 15:04:35.8544921",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "ca2e1159",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Korean.ini",
+          "directory": false,
+          "size": 2132,
+          "member_date": "2009-10-21 15:02:04.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "10c98ec9",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Russian.ini",
+          "directory": false,
+          "size": 2439,
+          "member_date": "2009-10-21 15:02:54.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "b722bdd0",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\SChinese.ini",
+          "directory": false,
+          "size": 1968,
+          "member_date": "2009-10-21 15:03:14.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "6c2d6365",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\spanish.ini",
+          "directory": false,
+          "size": 1942,
+          "member_date": "2009-10-21 15:03:38.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "a66cdf0c",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Swedish.ini",
+          "directory": false,
+          "size": 1952,
+          "member_date": "2009-10-21 15:04:00.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "16cfd72f",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\launch.dat",
+          "directory": false,
+          "size": 98,
+          "member_date": "2009-08-28 12:04:48.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "cc11eb10",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\message.WLK",
+          "directory": false,
+          "size": 98816,
+          "member_date": "2009-08-28 16:22:50.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "74c38647",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\mingk.dat",
+          "directory": false,
+          "size": 1800,
+          "member_date": "2009-07-20 15:36:42.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "83a6bd88",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\miscneed.bin",
+          "directory": false,
+          "size": 1120,
+          "member_date": "2010-04-30 10:22:30.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "a6fc8b45",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\mscdat.dat",
+          "directory": false,
+          "size": 36452,
+          "member_date": "2009-04-13 21:34:02.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "a0da41fe",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\mys.dat",
+          "directory": false,
+          "size": 98304,
+          "member_date": "2009-08-28 13:50:14.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "39927a3a",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\resume.dat",
+          "directory": false,
+          "size": 512,
+          "member_date": "2008-02-24 16:43:50.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "b2aa7578",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\shell.dat",
+          "directory": false,
+          "size": 512,
+          "member_date": "2009-12-11 18:44:46.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "99e1adf4",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\kde4.dat",
+          "directory": false,
+          "size": 229340,
+          "member_date": "2009-10-14 22:58:58.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "8e1495de",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\pkmn.dat",
+          "directory": false,
+          "size": 118576,
+          "member_date": "2009-08-31 11:59:52.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "5712e1b8",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\skin.dat",
+          "directory": false,
+          "size": 77352,
+          "member_date": "2009-08-28 15:19:00.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "fe6bd041",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\Vista.dat",
+          "directory": false,
+          "size": 311520,
+          "member_date": "2009-09-22 17:52:40.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "65b5906a",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\system.ank",
+          "directory": false,
+          "size": 256,
+          "member_date": "2009-04-28 19:59:40.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "d26c4cc5",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\system.fon",
+          "directory": false,
+          "size": 630604,
+          "member_date": "2009-01-01 16:54:12.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "99eee6b3",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\system.l2u",
+          "directory": false,
+          "size": 131024,
+          "member_date": "2009-04-28 19:59:48.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "784116e8",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\French",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-04-30 10:48:43.3740234",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\Korean",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-04-30 10:48:43.4873046",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\boot",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-04-30 10:48:43.2500000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-04-30 10:48:43.3808593",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-04-30 10:48:43.7128906",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-04-30 10:48:44.2128906",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-04-30 10:48:43.7177734",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        }
+      ],
+      "version_metadata": [
+        {
+          "literal": "2.0 RC16",
+          "offset": 393764,
+          "encoding": "ASCII"
+        }
+      ],
+      "documentation": {
+        "root_main": "ez5sys.bin",
+        "resources": "EZ5Shell/",
+        "notes_member": "RC16logs.txt",
+        "notes_scope": "RC16logs.txt labels RC16 and RC15 sections and reports fixes for some soft-reset issues; these are bundled release-note assertions, not a reproduced general reset test.",
+        "updater_file_scope": "No .nds updater file or separate prerequisite README is listed in the manifest."
+      },
+      "date_basis": "Kernel/log members April 30, 2010; capture February 5, 2012. Member timezone and first publication unestablished.",
+      "archive_digest_comparison": "Raw received SHA1/base32 2VQ2KETYLOLZOZIA5N547GVYKGAB3QCW matches retained CDX digest; Memento-Datetime matches actual capture and Content-Length matches received bytes. These are inspection fingerprints, not a publisher signature. CDX length is not asserted as payload size.",
+      "inspection": "Installed 7-Zip listed all members and extracted only the kernel, ordinary log and English menu INI. All six selected member sizes/CRCs across both archives match listings. Static literal version labels only; no archive payload executed.",
+      "limitations": "Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No source-version minimum, accepted updater range, transition/downgrade/recovery safety or exact first-publication date follows. Generic RC16 publisher filename is corroborated by kernel literal 2.0 RC16, not assumed beforehand.",
+      "dataset": "ds_gb_packages",
+      "catalog_observation_id": "9ba7f557943d"
+    },
+    {
+      "model": "Vi, historical 3.0 kernel artifact",
+      "artifact_type": "kernel_archive",
+      "original_url": "http://www.ezflash.cn/zip/3.0%20OB4.rar",
+      "capture": "20141006040241",
+      "archive_url": "http://web.archive.org/web/20141006040241id_/http://www.ezflash.cn/zip/3.0%20OB4.rar",
+      "filename": "3.0 OB4.rar",
+      "status": "accessed",
+      "checked_on": "2027-01-01",
+      "download_method": "One normal HTTP raw replay GET of the actual retained timestamp/original pair; encoded space kept exactly; no URL variant or retry",
+      "size": 3974737,
+      "sha1": "ca83a9babfb569564ee1d35ed2ebff5a5560f5b2",
+      "sha256": "dc6eb8fa79f983a267b4ac98d8272dd885fa9a68f951ff13b9d802aa304d5b5d",
+      "observed_format": "RAR4",
+      "member_count": 60,
+      "file_count": 53,
+      "directory_count": 7,
+      "root_entries": [
+        "ez5isys.bin",
+        "logs.txt",
+        "EZ5Shell"
+      ],
+      "encrypted_members": 0,
+      "selected_members": [
+        {
+          "member": "ez5isys.bin",
+          "size": 472640,
+          "member_date": "2010-12-24 17:05:04.5904555; timezone unspecified",
+          "sha1": "f3de481c73446954856ec1494cac797512605dd9",
+          "sha256": "a78ceb51b87bcf255ff0df09430ab46d95dc1eb791632847c8ec38c36a8b34a9",
+          "crc32": "8283e25b"
+        },
+        {
+          "member": "logs.txt",
+          "size": 1100,
+          "member_date": "2010-12-24 17:22:31.4028808; timezone unspecified",
+          "sha1": "fc999dd8c007ad0337ff28447d0a8d22a62c96b5",
+          "sha256": "8c8e411db8684d7eb940220a22246bb24d76928b9ac2bf77e377489168e290ec",
+          "crc32": "76c94adf"
+        },
+        {
+          "member": "EZ5Shell\\language\\English.ini",
+          "size": 2007,
+          "member_date": "2010-05-25 13:20:34.0000000; timezone unspecified",
+          "sha1": "31acc1a513ae3dad76c018035fa1dbf0676dbdf2",
+          "sha256": "b45eedf72abece2ffb19ff854e229becc6cc3cde013d4c277c14f8b396594d8f",
+          "crc32": "07d9fa64"
+        }
+      ],
+      "member_manifest": [
+        {
+          "member": "ez5isys.bin",
+          "directory": false,
+          "size": 472640,
+          "member_date": "2010-12-24 17:05:04.5904555",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "8283e25b",
+          "encrypted": false
+        },
+        {
+          "member": "logs.txt",
+          "directory": false,
+          "size": 1100,
+          "member_date": "2010-12-24 17:22:31.4028808",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "76c94adf",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\bgbmp.dat",
+          "directory": false,
+          "size": 4,
+          "member_date": "2009-04-01 12:31:52.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "2144df1c",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\boot\\booting_bottom.bin",
+          "directory": false,
+          "size": 98310,
+          "member_date": "2009-10-19 17:25:42.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "7f4d44a8",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\boot\\booting_up.bin",
+          "directory": false,
+          "size": 98310,
+          "member_date": "2009-10-13 11:26:04.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "04bab40d",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\boot\\splash.ani",
+          "directory": false,
+          "size": 440174,
+          "member_date": "2009-10-19 16:56:28.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "590ee628",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\boot\\Thumbs.db",
+          "directory": false,
+          "size": 11776,
+          "member_date": "2009-06-02 16:11:08.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "7af7f84f",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\extlink.dat",
+          "directory": false,
+          "size": 4624,
+          "member_date": "2009-08-28 13:04:48.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "3eceef60",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\EZ5iV3.dldi",
+          "directory": false,
+          "size": 3420,
+          "member_date": "2010-05-31 17:42:20.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "fb8538ce",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\EZ5V2.dldi",
+          "directory": false,
+          "size": 3272,
+          "member_date": "2009-06-26 11:45:12.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "0b1fa675",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\French\\system.ank",
+          "directory": false,
+          "size": 256,
+          "member_date": "2008-06-06 13:43:36.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "d26c4cc5",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\French\\system.fon",
+          "directory": false,
+          "size": 107570,
+          "member_date": "2009-04-28 05:24:34.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "8088ec4c",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\French\\system.l2u",
+          "directory": false,
+          "size": 131026,
+          "member_date": "2008-06-06 13:43:38.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "237e5245",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\Korean\\system.ank",
+          "directory": false,
+          "size": 256,
+          "member_date": "2008-06-06 13:43:36.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "d26c4cc5",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\Korean\\system.fon",
+          "directory": false,
+          "size": 508724,
+          "member_date": "2009-03-01 04:39:20.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "aa661c53",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\Korean\\system.l2u",
+          "directory": false,
+          "size": 131026,
+          "member_date": "2008-06-06 13:43:38.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "237e5245",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\fpath.bin",
+          "directory": false,
+          "size": 256,
+          "member_date": "2010-05-06 22:17:48.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "308bfb2b",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\gbatmp.bin",
+          "directory": false,
+          "size": 544,
+          "member_date": "2009-07-20 14:45:46.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "23d1afa6",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\brazil.ini",
+          "directory": false,
+          "size": 2100,
+          "member_date": "2010-05-25 13:50:34.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "98bb2970",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Dutch.ini",
+          "directory": false,
+          "size": 2084,
+          "member_date": "2010-05-25 14:28:04.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "b2076286",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\English.ini",
+          "directory": false,
+          "size": 2007,
+          "member_date": "2010-05-25 13:20:34.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "07d9fa64",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\French.ini",
+          "directory": false,
+          "size": 2156,
+          "member_date": "2010-05-25 13:24:56.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "b277f5f3",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\German.ini",
+          "directory": false,
+          "size": 2028,
+          "member_date": "2010-05-25 14:04:00.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "ad6fe34b",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Hungaria.ini",
+          "directory": false,
+          "size": 2036,
+          "member_date": "2010-05-25 13:39:40.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "a7f69905",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Italian.ini",
+          "directory": false,
+          "size": 2115,
+          "member_date": "2010-05-25 14:22:00.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "dc038861",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Japanese.ini",
+          "directory": false,
+          "size": 2324,
+          "member_date": "2010-05-24 16:40:56.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "027cccc4",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Korean.ini",
+          "directory": false,
+          "size": 2209,
+          "member_date": "2010-05-24 16:41:06.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "e5376336",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Russian.ini",
+          "directory": false,
+          "size": 2525,
+          "member_date": "2010-05-25 13:27:00.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "50c3c609",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\SChinese.ini",
+          "directory": false,
+          "size": 2047,
+          "member_date": "2010-05-24 16:36:30.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "d4d224ab",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\spanish.ini",
+          "directory": false,
+          "size": 2020,
+          "member_date": "2010-05-25 13:28:20.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "6ab4b34f",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language\\Swedish.ini",
+          "directory": false,
+          "size": 2020,
+          "member_date": "2010-05-25 14:31:24.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "5f7dace3",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\launch.dat",
+          "directory": false,
+          "size": 98,
+          "member_date": "2009-08-28 13:04:48.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "cc11eb10",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\message.WLK",
+          "directory": false,
+          "size": 98816,
+          "member_date": "2009-08-28 17:22:50.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "74c38647",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\mingk.dat",
+          "directory": false,
+          "size": 1404,
+          "member_date": "2009-09-04 17:24:58.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "558f939b",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\miscneed.bin",
+          "directory": false,
+          "size": 1120,
+          "member_date": "2010-04-30 11:22:30.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "a6fc8b45",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\mscdat.dat",
+          "directory": false,
+          "size": 36452,
+          "member_date": "2009-04-13 22:34:02.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "a0da41fe",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\mys.dat",
+          "directory": false,
+          "size": 98304,
+          "member_date": "2009-08-28 14:50:14.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "39927a3a",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\resume.dat",
+          "directory": false,
+          "size": 512,
+          "member_date": "2008-02-24 17:43:50.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "b2aa7578",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\shell.dat",
+          "directory": false,
+          "size": 512,
+          "member_date": "2009-12-11 19:44:46.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "99e1adf4",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\huan.dat",
+          "directory": false,
+          "size": 1032108,
+          "member_date": "2010-07-27 02:19:52.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "8fad3e64",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\huan_bottom.bin",
+          "directory": false,
+          "size": 98310,
+          "member_date": "2010-07-27 02:27:08.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "ae12def1",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\huan_up.bin",
+          "directory": false,
+          "size": 98310,
+          "member_date": "2010-07-27 01:38:20.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "0d91f9a4",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\kde4.dat",
+          "directory": false,
+          "size": 604220,
+          "member_date": "2010-07-26 22:27:48.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "49f5087f",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\skin.ani",
+          "directory": false,
+          "size": 76448,
+          "member_date": "2009-10-22 14:42:38.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "995598df",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\skin.dat",
+          "directory": false,
+          "size": 503016,
+          "member_date": "2010-07-27 01:02:28.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "10efad02",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\skin_bottom.bin",
+          "directory": false,
+          "size": 98310,
+          "member_date": "2010-05-08 13:42:12.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "96f207da",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\skin_up.bin",
+          "directory": false,
+          "size": 98310,
+          "member_date": "2010-05-08 13:43:30.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "0d39c9ea",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\Vista.dat",
+          "directory": false,
+          "size": 837396,
+          "member_date": "2010-07-26 23:39:44.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "2b1e61d5",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\vista_bottom.bin",
+          "directory": false,
+          "size": 98310,
+          "member_date": "2010-05-30 10:00:40.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "d7e16b56",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin\\vista_up.bin",
+          "directory": false,
+          "size": 98310,
+          "member_date": "2010-05-30 10:00:20.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "8f1846aa",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\system.ank",
+          "directory": false,
+          "size": 256,
+          "member_date": "2009-04-28 20:59:40.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "d26c4cc5",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\system.fon",
+          "directory": false,
+          "size": 630604,
+          "member_date": "2009-01-01 17:54:12.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "99eee6b3",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\system.l2u",
+          "directory": false,
+          "size": 131024,
+          "member_date": "2009-04-28 20:59:48.0000000",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "784116e8",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\French",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-12-24 17:07:38.2599288",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font\\Korean",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-12-24 17:07:38.3067288",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\boot",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-12-24 17:07:38.1975286",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\font",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-12-24 17:07:38.2599288",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\language",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-12-24 17:07:38.3535289",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell\\skin",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-12-24 17:07:38.5251292",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        },
+        {
+          "member": "EZ5Shell",
+          "directory": true,
+          "size": 0,
+          "member_date": "2010-12-24 17:07:38.3535289",
+          "timestamp_timezone": "Unspecified in archive metadata",
+          "crc32": "00000000",
+          "encrypted": false
+        }
+      ],
+      "version_metadata": [
+        {
+          "literal": "3.0 OB4",
+          "offset": 393133,
+          "encoding": "ASCII"
+        }
+      ],
+      "documentation": {
+        "root_main": "ez5isys.bin",
+        "resources": "EZ5Shell/",
+        "notes_member": "logs.txt",
+        "notes_scope": "logs.txt is a title-fix list under fixed; it does not state a separate source-version/update procedure. Omission of earlier OB2 known issues is not proof they were resolved.",
+        "updater_file_scope": "No .nds updater file or separate prerequisite README is listed in the manifest."
+      },
+      "date_basis": "Kernel/log members December 24, 2010; capture October 6, 2014. Member timezone and first publication unestablished.",
+      "archive_digest_comparison": "Raw received SHA1/base32 ZKB2TOV7WVUVMTXB2NPNF277LJKWB5NS matches retained CDX digest; Memento-Datetime matches actual capture and Content-Length matches received bytes. These are inspection fingerprints, not a publisher signature. CDX length is not asserted as payload size.",
+      "inspection": "Installed 7-Zip listed all members and extracted only the kernel, ordinary log and English menu INI. All six selected member sizes/CRCs across both archives match listings. Static literal version labels only; no archive payload executed.",
+      "limitations": "Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No source-version minimum, accepted updater range, transition/downgrade/recovery safety or exact first-publication date follows. The actual encoded-space original URL is preserved; no equality with a nonspace URL/container is assumed. Logs omission does not close earlier known issues.",
+      "dataset": "ds_gb_packages",
+      "catalog_observation_id": "147000417aee"
     }
   ],
   "meaning": "Acquisition observations are not unique releases. No firmware is mirrored; source, archive and selected-member identities retain their original limits."

@@ -468,6 +468,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16471](Research/Modern_Research_Log.md#16471) | Original OMEGA archive-catalog and backend-tree follow-through | Resources/Research/Modern_Research_Log.md |
 | [16472](Research/Modern_Research_Log.md#16472) | Version-qualified Air menu improvement and continuing failures | Resources/Research/Modern_Research_Log.md |
 | [16473](Research/Modern_Research_Log.md#16473) | S71PL ordering-name and package-marking limits | Resources/Research/Modern_Research_Log.md |
+| [16474](Research/Modern_Research_Log.md#16474) | Conditional original-DE dealer-replacement response | Resources/Research/Modern_Research_Log.md |
 | [16500](Research/DS_GB_Research_Log.md#16500) | DS and GB research log | Resources/Research/DS_GB_Research_Log.md |
 | [16501](Research/DS_GB_Research_Log.md#16501) | Scope and evidence handling | Resources/Research/DS_GB_Research_Log.md |
 | [16502](Research/DS_GB_Research_Log.md#16502) | Archive transport and actual capture discovery | Resources/Research/DS_GB_Research_Log.md |
@@ -530,6 +531,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16559](Research/DS_GB_Research_Log.md#16559) | Exact mercluke thumbnail and GUI-link outcomes | Resources/Research/DS_GB_Research_Log.md |
 | [16560](Research/DS_GB_Research_Log.md#16560) | Original 2010 RC17 and Vi firmware-101 kernel branch notice | Resources/Research/DS_GB_Research_Log.md |
 | [16561](Research/DS_GB_Research_Log.md#16561) | Actual RC17 and OB2 archives, file identities and bundled limitations | Resources/Research/DS_GB_Research_Log.md |
+| [16562](Research/DS_GB_Research_Log.md#16562) | Actual RC16 and encoded-space OB4 archive observations | Resources/Research/DS_GB_Research_Log.md |
 | [16600](Community/EZFlash_II_Writer.md#16600) | EZ-Flash II Writer by tinaut1986 | Resources/Community/EZFlash_II_Writer.md |
 | [16601](Community/EZFlash_II_Writer.md#16601) | Original project and release record | Resources/Community/EZFlash_II_Writer.md |
 | [16602](Community/EZFlash_II_Writer.md#16602) | Exact compatibility and test boundaries | Resources/Community/EZFlash_II_Writer.md |
@@ -639,6 +641,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16771](Research/Community_and_Visual_Research_Log.md#16771) | Component-marking interpretation and bounded manual/repair avenues | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16772](Research/Community_and_Visual_Research_Log.md#16772) | Historical kernel branches and attributed runtime evidence | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16773](Research/Community_and_Visual_Research_Log.md#16773) | Captured RC17 and OB2 package identities | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16774](Research/Community_and_Visual_Research_Log.md#16774) | RC16/OB4 archive follow-through and scoped DE support advice | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |

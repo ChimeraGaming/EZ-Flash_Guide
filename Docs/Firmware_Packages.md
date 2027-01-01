@@ -3,7 +3,7 @@
 
 [Return to Index](../README.md#0000) | [Previous Section: firmware directory](Firmware.md) | [Next Section: storage](Directory_Structure.md) | [Related Guides: models](../Models/README.md)
 
-This index makes 102 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
+This index makes 104 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
 
 Observation IDs provide stable navigation locators; file comparisons use the separate full Archive SHA-256 recorded below.
 
@@ -2121,6 +2121,50 @@ The detailed ledger retains all 19 recorded member names and any per-member fing
 **Inspection:** Installed 7-Zip static listing and selected-member extraction only. Six selected file CRCs across both archives match listings; main-kernel literal version labels inspected without execution or implementation analysis.
 
 **Limit:** Kernel-archive acquisition observation, separate from the earlier notice-only documentary claim. No historical updater, driver, kernel or hardware operation executed. No game/music/source payload evident in the manifest. No installed-source minimum, complete firmware acceptance range, safe transition/downgrade/recovery or production-wide compatibility inferred from filenames, member dates, notes or literal versions.
+
+### `RC16.rar` (observation 9ba7f557943d)
+
+**Recorded target:** V/V Plus/Vi, historical 2.0 kernel artifact
+
+[Original address](http://www.ezflash.cn/zip/RC16.rar) | [Recorded archive copy](http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar)
+
+**Recorded archive size:** 1,502,168 bytes.
+
+**Archive SHA-256:** `2098898978f85b0c1ae0f339699fe3bc238cb435ffb27d6e126aa40461e92b58`
+
+**Archive capture:** `20120205223717` (archive timestamp, not a release date).
+
+**Record checked:** 2027-01-01.
+
+**Observed container:** RAR4.
+
+**File highlights:** `ez5sys.bin`; `RC16logs.txt`; `EZ5Shell\language\English.ini`.
+
+**Inspection:** Installed 7-Zip listed all members and extracted only the kernel, ordinary log and English menu INI. All six selected member sizes/CRCs across both archives match listings. Static literal version labels only; no archive payload executed.
+
+**Limit:** Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No source-version minimum, accepted updater range, transition/downgrade/recovery safety or exact first-publication date follows. Generic RC16 publisher filename is corroborated by kernel literal 2.0 RC16, not assumed beforehand.
+
+### `3.0 OB4.rar` (observation 147000417aee)
+
+**Recorded target:** Vi, historical 3.0 kernel artifact
+
+[Original address](http://www.ezflash.cn/zip/3.0%20OB4.rar) | [Recorded archive copy](http://web.archive.org/web/20141006040241id_/http://www.ezflash.cn/zip/3.0%20OB4.rar)
+
+**Recorded archive size:** 3,974,737 bytes.
+
+**Archive SHA-256:** `dc6eb8fa79f983a267b4ac98d8272dd885fa9a68f951ff13b9d802aa304d5b5d`
+
+**Archive capture:** `20141006040241` (archive timestamp, not a release date).
+
+**Record checked:** 2027-01-01.
+
+**Observed container:** RAR4.
+
+**File highlights:** `ez5isys.bin`; `logs.txt`; `EZ5Shell\language\English.ini`.
+
+**Inspection:** Installed 7-Zip listed all members and extracted only the kernel, ordinary log and English menu INI. All six selected member sizes/CRCs across both archives match listings. Static literal version labels only; no archive payload executed.
+
+**Limit:** Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No source-version minimum, accepted updater range, transition/downgrade/recovery safety or exact first-publication date follows. The actual encoded-space original URL is preserved; no equality with a nonspace URL/container is assumed. Logs omission does not close earlier known issues.
 
 <a id="0534"></a>
 ## [0534] Compare a download with a recorded package

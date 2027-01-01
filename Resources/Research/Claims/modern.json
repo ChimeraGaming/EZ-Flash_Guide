@@ -2756,4 +2756,28 @@
     "access_method": "New focused visual review of printed pages 14/16 in the already retained manufacturer PDF. Private ordinary page rasterization using the existing local PyMuPDF runtime; source PDF unchanged SHA256 7dd249d42f02eb0742a63b0ccbc5d00432e75281c8122a30e4600dba7d07e9df. No new PDF acquisition or firmware/operating/protection implementation inspection.",
     "limitations": "Advance-information component nomenclature only. The text-only owner report remains Community Reported; no identified Rev.B unit, complete photographed marking, actual batch availability, cartridge-accessible allocation, fitted-part authentication or replacement compatibility is established. An author using the full ordering name is not assumed to have copied a literal chip marking."
   }
+,
+  {
+    "claim_id": "DE-CENCIL-DEALER-EXCHANGE-ADVICE-20250115",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "category": "Support-account maintenance response",
+    "statement": "In reply to Cencil's report of graphical errors during normal SD loading that were absent when running the same titles from NOR, EZ-Flash2 conditionally suggests a poor BGA solder joint and directs the owner to contact the dealer for a replacement. The owner's final thread reply states an intention to obtain a replacement, not a completed exchange or repair.",
+    "evidence_class": "Officially Documented",
+    "source_url": "https://gbatemp.net/threads/ez-flash-omega-de-visual-glitches-when-running-games-off-sd-card-but-work-fine-from-nor-memory.665552/",
+    "source_locator": "EZ-Flash2 post 2, post-10574271, displayed January 15, 2025; Cencil post 1 post-10574017 displayed January 14 and post 3 post-10574296 displayed January 15. All three post bodies read on the complete canonical thread. Exact datetime/timezone attributes were not inspected in this review.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-01",
+    "access_method": "Complete canonical thread read through the public web reader and independently by the parent reviewer through that reader. Actual exposed permalinks were recorded; separate permalink reader failures did not supply additional content. No attachment, diagnostic program, protected game or save was retrieved or executed, and no hardware operation was performed.",
+    "limitations": "A conditional support-account response to one owner report, not an independently confirmed BGA fault, fitted-part identification, repair procedure or universal symptom diagnosis. Original-DE hardware revision, exact installed kernel/firmware pairs and accepted update transitions remain unestablished. The owner reports several hosts/cards and unsuccessful firmware attempts without reproducible package identities. Replacement completion is not established by this thread. A related Reddit search result was not adopted: web-reader retrieval failed and one ordinary direct HTTPS response contained only an HTML shell.",
+    "supporting_sources": [
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-omega-de-visual-glitches-when-running-games-off-sd-card-but-work-fine-from-nor-memory.665552/post-10574271",
+        "locator": "Actual exposed post 2 permalink; body read on the canonical thread, separate permalink reader retrieval failed."
+      },
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-omega-de-visual-glitches-when-running-games-off-sd-card-but-work-fine-from-nor-memory.665552/post-10574296",
+        "locator": "Actual exposed post 3 permalink; future intention only, not a completed replacement."
+      }
+    ]
+  }
 ]
