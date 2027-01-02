@@ -1,0 +1,220 @@
+{
+  "generated_at_utc": "2027-01-02T04:49:30+00:00",
+  "status": "passed",
+  "research_status": "Active. One attributed Air correction adds troubleshooting context. Comparison values and remaining proof needs remain unchanged. Writer3 photographs deferred.",
+  "scope": "Same-author September2025 Air test and correction; no safe transition, confirmed contact diagnosis, durable repair, fitted-part evidence or new package identity.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 343,
+      "modern": 206,
+      "ds_gb": 217,
+      "community_and_visuals": 85,
+      "torii": 19
+    },
+    "total_claims": 870,
+    "prior_claims_preserved": 869,
+    "new_claims": 1,
+    "package_counts": {
+      "legacy_packages": 32,
+      "modern_packages": 31,
+      "ds_gb_packages": 49
+    },
+    "total_acquisition_observations": 112,
+    "new_acquisition_observations": 0,
+    "source_image_counts": {
+      "legacy_images": 88,
+      "modern_images": 54,
+      "ds_gb_images": 99,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "source_image_records": 260,
+    "new_source_image_records": 0,
+    "consolidated_image_records": 301,
+    "new_public_binary_or_image_assets": 0,
+    "meaning": "One owner-attributed narrative observation, not an independent physical test or distinct firmware release."
+  },
+  "source": {
+    "url": "https://gbatemp.net/threads/ez-flash-air-new-960mb-nor-flashcart.673557/page-4",
+    "author": "Paluding; public source account",
+    "locators": "Post66/10731639, displayed September22,2025, names FW3/K1.04 and earlier1.03. Same-author post68/10735106, displayed September29, corrects the initial failure report on unchangedK1.04 after repeated NOR rewrites.",
+    "access": "Actual original post bodies read on the ordinary canonical page4 reader; independently reviewed. Direct GET403 and separate permalink-reader failures remain failures, not successful HTML retrieval.",
+    "retained_reader_representation_bytes": 24101,
+    "retained_reader_representation_sha256": "8aa965538cd7dea9c36bab6da14da63e0df43d38db7276597bff551b05f99072",
+    "identity_scope": "Retained reader representation only; no raw publisher HTML or photograph bytes.",
+    "limits": "Displayed dates lack independently inspected datetime/timezone metadata. Earlier1.03 does not identify source firmware. No immutable source/target package, accepted transition, HELP photograph, confirmed contact fault, universal fix, duration or independent physical retest. Another contributor endorsement is not a second qualified experiment."
+  },
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 140,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_texts": 2520,
+    "whole_audit_bytes_preserved": true,
+    "new_audit_stages": 0,
+    "full_format_questions_resolved": 0,
+    "physical_questions_resolved": 0,
+    "original_proof_queue_entries_preserved": 1202,
+    "remaining_proof_needed": "Existing component/capacity, maintenance, exact software and binary-format requirements remain open; no display wording changes in this pass."
+  },
+  "additional_avenues": [
+    {
+      "source": "Later exact replay of III save discussion57214",
+      "outcome": "Actual20230530175805 replay returned225027 HTML bytes, SHA25648669195deef969f6bd16a3a26bd64f5cac63dd328b2cc2246de8b1966d17cef and matchingCDX SHA1PGZ2WQRMUAUKXH65YD7RYMUYGAR4K2L2. All five main post bodies match the earlier capture after markup/entity/whitespace normalization; the final manager-version question remains unanswered. Added timestamp markup supplies no new software/format proof."
+    },
+    {
+      "source": "Component-specific maintenance outcome discovery",
+      "outcome": "The broad result resurfaced known346004/C11-v4 material; one reader attempt failed. FocusedC10/Janni9009 discovery supplied only the previously known failure and unrelated results. No new completed repair, readable part, retention result or photograph. No absence inference or generic closure."
+    }
+  ],
+  "preservation_scope": "All869 earlier claim objects and serialized items, all2520 comparison values, whole audit/history, Data/Catalog except3 exactly reviewed new source records, images/artifacts/assets/permissions/PDF, source code/workflow, old log bytes and31 historical reports retained. Only Air note, one modern claim, append-only reporting and associated generated references change.",
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T04:47:48.481978+00:00",
+      "checks": {
+        "frozen": {
+          "head": "c00ba65bd4ee8d1c79149cae4131292551206b81",
+          "frozen_inputs": 78,
+          "historical_reports": 31
+        },
+        "evidence": {
+          "old_claim_objects_and_serialized_items_exact": 869,
+          "new_Community_Reported_claims": 1,
+          "total_claims": 870,
+          "package_observations_exact": 112,
+          "source_images_exact": 260,
+          "all_other_evidence_ledgers_byte_exact": true
+        },
+        "data": {
+          "all_hardware_firmware_Catalog_and_comparison_inputs_byte_exact": true,
+          "consolidated_image_objects_and_order_exact": 301,
+          "source_registry_new_records_exactly_reviewed": 3,
+          "old_source_records_and_backlinks_exact": true
+        },
+        "markdown_and_code": {
+          "exact_raw_model_inverses": 1,
+          "model_categories_each": 47,
+          "sibling_Markdown_and_script_content_unchanged": true,
+          "status_exact_approved_inverse": true
+        },
+        "assets_logs_reports": {
+          "Assets_exact": 152,
+          "permissions_exact": 7,
+          "PDF_exact": true,
+          "historical_reports_exact": 31,
+          "old_log_prefixes_exact": true,
+          "appended_log_bytes": {
+            "Legacy": 0,
+            "Modern": 1018,
+            "DS_GB": 0,
+            "Community_and_Visual": 2450
+          }
+        },
+        "fields": {
+          "comparison_cells_exact": 2520,
+          "audit_complete_bytes_and_history_exact": true,
+          "initial_proof_queue_exact": 1202,
+          "new_audit_stages": 0,
+          "generic_cells": 140,
+          "unresolved_wording_cells": 491,
+          "fully_resolved_physical_questions": 0
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T04:49:29.531654+00:00",
+      "scope": "Actual selected fresh production-preview screenshots of the changed Air troubleshooting paragraph; not every device/page/theme.",
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "page": "Models/GBA/2025_EZ-Flash_Air/#20842",
+        "theme": "dark",
+        "observed": "New paragraph and both links wrap within the phone column; attribution, unchangedK1.04 and contact-hypothesis/update limits remain readable. Separate prior owner case and following Hardware Repairs heading remain distinct."
+      },
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "page": "Models/GBA/2025_EZ-Flash_Air/#20842",
+        "theme": "light",
+        "observed": "New paragraph fits the established reading column beside the navigation; links, paragraph spacing and following Repairs heading are clear. No observed document horizontal overflow."
+      },
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 437,
+      "checks": [
+        {
+          "label": "reviewed-text-tests",
+          "exit_code": 0
+        },
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ]
+    },
+    "scope": "Fresh isolated workflow-equivalent production build and selected actual rendering; actual Ubuntu CI and live verification follow after commit. No physical qualification or exhaustive research claim."
+  },
+  "hardware_json_hash_mode": "utf8-lf-sha256-v1",
+  "hardware_json_sha256": "2a933f04a5b79698d5f9fed081050a74b10c796d7419b1810a3165f7d7241b31"
+}

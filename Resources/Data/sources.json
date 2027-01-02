@@ -8250,6 +8250,30 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-fc4aeaa06c14e4c9",
+    "url": "https://gbatemp.net/threads/ez-flash-air-new-960mb-nor-flashcart.673557/page-4",
+    "referenced_by": [
+      "claim:AIR-PALUDING-K104-CORRECTED-TEST-20250929"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-cf07f0a0ec938119",
+    "url": "https://gbatemp.net/threads/ez-flash-air-new-960mb-nor-flashcart.673557/post-10731639",
+    "referenced_by": [
+      "claim:AIR-PALUDING-K104-CORRECTED-TEST-20250929"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-47bc026e0b756e8f",
+    "url": "https://gbatemp.net/threads/ez-flash-air-new-960mb-nor-flashcart.673557/post-10735106",
+    "referenced_by": [
+      "claim:AIR-PALUDING-K104-CORRECTED-TEST-20250929"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-9a8590d82765358e",
     "url": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/",
     "referenced_by": [

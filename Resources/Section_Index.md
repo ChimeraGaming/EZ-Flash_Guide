@@ -479,6 +479,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16477](Research/Modern_Research_Log.md#16477) | Pinned Air Kernel Fix file identity after the documentary checkpoint | Resources/Research/Modern_Research_Log.md |
 | [16478](Research/Modern_Research_Log.md#16478) | An attributed OMEGA S71 replacement outcome | Resources/Research/Modern_Research_Log.md |
 | [16479](Research/Modern_Research_Log.md#16479) | Original-DE support outcome without an identified transition | Resources/Research/Modern_Research_Log.md |
+| [16480](Research/Modern_Research_Log.md#16480) | Air owner corrects an earlier FW3/K1.04 test | Resources/Research/Modern_Research_Log.md |
 | [16500](Research/DS_GB_Research_Log.md#16500) | DS and GB research log | Resources/Research/DS_GB_Research_Log.md |
 | [16501](Research/DS_GB_Research_Log.md#16501) | Scope and evidence handling | Resources/Research/DS_GB_Research_Log.md |
 | [16502](Research/DS_GB_Research_Log.md#16502) | Archive transport and actual capture discovery | Resources/Research/DS_GB_Research_Log.md |
@@ -665,6 +666,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16781](Research/Community_and_Visual_Research_Log.md#16781) | II capacity-label and rear-print source photographs | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16782](Research/Community_and_Visual_Research_Log.md#16782) | Portable reviewed-source validation and retained research limits | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16783](Research/Community_and_Visual_Research_Log.md#16783) | A 2Gb owner's save-file report and remaining format limits | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16784](Research/Community_and_Visual_Research_Log.md#16784) | An Air test correction and unresolved maintenance evidence | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |

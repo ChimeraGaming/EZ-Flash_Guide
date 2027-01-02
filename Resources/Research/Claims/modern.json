@@ -2861,5 +2861,28 @@
         "access": "accessed"
       }
     ]
+  },
+  {
+    "claim_id": "AIR-PALUDING-K104-CORRECTED-TEST-20250929",
+    "model": "EZ-Flash Air, owner-reported test",
+    "category": "Version-qualified corrected owner test",
+    "statement": "Paluding's September 2025 Air test names FW3/K1.04 and a move from 1.03. A later correction reports the previously problematic titles working after repeated NOR rewrites on unchanged K1.04. Suspected contact trouble is the author's hypothesis, not an established cause.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://gbatemp.net/threads/ez-flash-air-new-960mb-nor-flashcart.673557/page-4",
+    "source_locator": "Paluding posts 66/10731639 and 68/10735106, displayed September 22 and 29, 2025; canonical page 4, lines 369-380 and 444-477. Datetime attributes/timezone uninspected.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Actual original canonical-page bodies read through the ordinary web reader. Separate permalink-reader failures and one stopped direct HTTP 403 request supply no additional bodies.",
+    "supporting_sources": [
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-air-new-960mb-nor-flashcart.673557/post-10731639",
+        "locator": "Earlier test by Paluding, post66."
+      },
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-air-new-960mb-nor-flashcart.673557/post-10735106",
+        "locator": "Same-author correction, post68; actual body read on canonical page4."
+      }
+    ],
+    "limitations": "No immutable package, HELP screen, installed source firmware, acceptance sequence or durability evidence is supplied. Rewriting/contact effects are confounded; no universal fix, safe transition, component diagnosis or repair procedure follows. No payload, image or hardware operation was acquired or performed."
   }
 ]

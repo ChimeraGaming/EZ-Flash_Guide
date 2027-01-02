@@ -381,6 +381,8 @@ A [later rechargeable-battery change together with that kernel](https://gbatemp.
 
 The author's [diagnostic attachment](https://gbatemp.net/attachments/1758544167691-png.529204/) shows a CRC32 error and B-button return instruction, with no installed/target version; FW3 appears only in the surrounding owner text.
 
+Paluding's [initial Air test](https://gbatemp.net/threads/ez-flash-air-new-960mb-nor-flashcart.673557/post-10731639) and [same-author correction](https://gbatemp.net/threads/ez-flash-air-new-960mb-nor-flashcart.673557/post-10735106) name FW3/K1.04. The later report describes the previously problematic titles working after repeated NOR rewrites on unchanged K1.04. Contact trouble remained the author's hypothesis. These reports establish neither immutable packages or installed source firmware nor a universal fix or safe update path.
+
 <a id="20843"></a>
 ## [20843] Hardware Repairs
 

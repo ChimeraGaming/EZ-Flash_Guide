@@ -120,6 +120,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [2Gb owner save-file follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16783) adds a capacity-scoped report of saving/restoring `.sav` files. Exact encoding, size, location, state formats and installed software remain unverified. One generic fallback gains qualified documentary context: **140 generic / 491 unresolved-wording comparison cells remain**, with no complete-format or physical closure. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_21.json).
 
+- The [Air owner correction](Resources/Research/Community_and_Visual_Research_Log.md#16784) records a later successful report on unchanged K1.04 after repeated NOR rewrites. Suspected contact trouble remains the author's hypothesis; no universal remedy or safe update transition follows. All **2,520 comparison values and 140 generic / 491 unresolved-wording cells remain unchanged**. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_22.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 
