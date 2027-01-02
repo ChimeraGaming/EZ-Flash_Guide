@@ -235,7 +235,7 @@
     "cheats": "Supported; version-specific database; later Vi EZ5Shell/USRCHEAT.DAT",
     "themes": "Supported matched kernel skin assets; not Omega .skn",
     "thumbnails": "DS icons; general box-art format Unknown",
-    "states": "Later original-V2.0RC20 InstantSave independently documented; early branches not universal",
+    "states": "GBASP's 1.90 beta11 account describes InstantSave; article warns it may not work on 2.0RC20. Reviewer report; no all-board/game/version test.",
     "reset": "Supported loader patch, game-dependent",
     "sleep": "Game/kernel dependent; complete matrix Unknown",
     "rumble": "Separate 3in1 only",

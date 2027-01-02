@@ -130,7 +130,7 @@ Do not copy 3in1's NOR/PSRAM figures into this card's specifications. [Product o
 <a id="21410"></a>
 ## [21410] Hardware Components
 
-The official launch article identifies ACTEL **`A3P250`** logic. It calls the family ProASIC2, while the device name should be checked against the actual part datasheet rather than repeating that family label uncritically. Full board-memory identification across all batches remains unresolved. A bundled 3in1 has its own NOR, PSRAM, SRAM and cell; those capacities do not belong to the Slot-1 V Plus. [Primary part marking claim][V22], [contemporary board review][V8].
+The official launch article identifies ACTEL **`A3P250`** logic. Although the launch article calls the family ProASIC2, Microchip's **ProASIC 3** datasheet explicitly lists **A3P250** in that family. This clarifies the advertised part name, not the complete fitted-board inventory. [Primary component datasheet][V43]. Full board-memory identification across all batches remains unresolved. A bundled 3in1 has its own NOR, PSRAM, SRAM and cell; those capacities do not belong to the Slot-1 V Plus. [Primary part marking claim][V22], [contemporary board review][V8].
 
 <a id="21411"></a>
 ## [21411] Memory Specifications
@@ -454,3 +454,5 @@ January 2, 2027 static inspection checked the original 1.86 container and select
 [V41]: http://web.archive.org/web/20150124180051id_/http://www.ezflash.cn/zip/ez5kernel080806.zip "Actual original V/V Plus 1.86 ZIP; static version, complete manifest and ordinary settings/menu scope"
 
 [V42]: https://web.archive.org/web/20081227085728id_/http://www.ezflash.cn/faq-c.htm "Historical manufacturer-hosted Wiki-derived Plus/kernel 1.72 usage page; conflicting restore labels"
+
+[V43]: https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/ProductDocuments/DataSheets/ProASIC%C2%AE3-Flash-Family-FPGAs-with-Optimal-Soft-ARM-Datasheet-DS50003269.pdf "Microchip DS50003269C, printed pages 2 and 5; A3P250 is a ProASIC 3 device"

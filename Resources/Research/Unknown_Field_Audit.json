@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-02T04:18:08+00:00",
+  "generated_at_utc": "2027-01-02T06:18:09+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -37,7 +37,7 @@
   "later_followup_cells": 519,
   "current_generic_cells_with_specific_proof_needs": 140,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "2a933f04a5b79698d5f9fed081050a74b10c796d7419b1810a3165f7d7241b31",
+  "current_hardware_json_sha256": "131788c8cecf5812fece25c173790ea4dde222f62b4eee86cb3bd467a128617e",
   "entries": [
     {
       "id": "model-20100",
@@ -5566,11 +5566,55 @@
         {
           "key": "states",
           "label": "Real-time save",
-          "text": "Later original-V2.0RC20 InstantSave independently documented; early branches not universal",
+          "text": "GBASP's 1.90 beta11 account describes InstantSave; article warns it may not work on 2.0RC20. Reviewer report; no all-board/game/version test.",
           "parent_id": null,
-          "text_changed": false,
+          "text_changed": true,
           "generic_placeholder": false,
-          "changed_in_latest_followup": false
+          "changed_in_latest_followup": true,
+          "followup_assessment_history": [
+            {
+              "status": "documentary_scope_correction",
+              "kind": "documentary_workflow_or_identification",
+              "assessment_id": "continuation-2027-01-02-heartbeat25",
+              "assessment_outcome": "documentary_factual_scope_correction",
+              "applied": true,
+              "entry_id": "model-21300",
+              "field": "states",
+              "evidence_class": "Community Reported",
+              "proof_needed": "The reviewer filename/version label does not establish immutable package identity, every board/game/version outcome or accepted update/recovery transitions. Independent, version- and unit-qualified RTS evidence remains needed; the RC20 caveat is not universal failure proof.",
+              "proofs": [
+                {
+                  "url": "https://gbasp.ru/ezflashv-en.html",
+                  "locator": "Retained UTF-8 article lines 350, 382–384, 426 and 446–453 explicitly scope following operation to ez5_v1.90beta11, require SoftReset for InstantSave and warn instant saves may not work on ez5_v2.0RC20. 52,225 bytes, SHA256 c3733ae09597c72ce2b6ecbc0532bc53e8f4042f6206cfb5cf5b0574e256afe2. Source reread; no new package or runtime test."
+                }
+              ],
+              "generic_display_placeholder_replaced": false,
+              "generic_question_fully_resolved": false,
+              "physical_question_resolved": false,
+              "full_format_specification_resolved": false
+            }
+          ],
+          "latest_followup_assessment": {
+            "status": "documentary_scope_correction",
+            "kind": "documentary_workflow_or_identification",
+            "assessment_id": "continuation-2027-01-02-heartbeat25",
+            "assessment_outcome": "documentary_factual_scope_correction",
+            "applied": true,
+            "entry_id": "model-21300",
+            "field": "states",
+            "evidence_class": "Community Reported",
+            "proof_needed": "The reviewer filename/version label does not establish immutable package identity, every board/game/version outcome or accepted update/recovery transitions. Independent, version- and unit-qualified RTS evidence remains needed; the RC20 caveat is not universal failure proof.",
+            "proofs": [
+              {
+                "url": "https://gbasp.ru/ezflashv-en.html",
+                "locator": "Retained UTF-8 article lines 350, 382–384, 426 and 446–453 explicitly scope following operation to ez5_v1.90beta11, require SoftReset for InstantSave and warn instant saves may not work on ez5_v2.0RC20. 52,225 bytes, SHA256 c3733ae09597c72ce2b6ecbc0532bc53e8f4042f6206cfb5cf5b0574e256afe2. Source reread; no new package or runtime test."
+              }
+            ],
+            "generic_display_placeholder_replaced": false,
+            "generic_question_fully_resolved": false,
+            "physical_question_resolved": false,
+            "full_format_specification_resolved": false
+          }
         },
         {
           "key": "reset",
@@ -89067,10 +89111,10 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "One source-qualified partial documentary context replaces the generic III2G save-format display: an identified owner reports .sav save/restore. Exact manager/loader, folder, byte lengths/encoding and numbered/instant-save formats remain unknown. One display replacement, zero fully resolved physical or complete-format questions; all earlier proof history and the initial1202 queue remain intact.",
-  "latest_followup_cells": 1,
+  "latest_followup_scope": "Documentary factual correction of the original-V save-state summary: the retained GBASP account explicitly scopes its InstantSave description to 1.90 beta11 and warns it may not work on 2.0RC20. One existing nongeneric comparison value is corrected; the other 2,519 values, 140 generic cells, 491 unresolved-wording cells and all prior proof/history records remain preserved. This is not a new physical, generic or full-format closure, an all-board/game/version test or an update recommendation.",
+  "latest_followup_cells": 0,
   "latest_followup_changed_display_cells": 1,
-  "latest_followup_other_display_changes": 0,
+  "latest_followup_other_display_changes": 1,
   "latest_followup_retained_generic_cells": 140,
   "latest_followup_count_meaning": "Changed display cells can contain partial documentary context with remaining proof needs; they are not independently resolved physical facts.",
   "followup_stage_history": [
@@ -89393,8 +89437,32 @@
       "nongeneric_display_changes": [],
       "approved_scope_sha256": "bae35b56becad6c239b2ea07fa35874d07038fee5ce8cf5eb0669216fe5b0c65",
       "scope": "One source-qualified partial documentary context replaces the generic III2G save-format display: an identified owner reports .sav save/restore. Exact manager/loader, folder, byte lengths/encoding and numbered/instant-save formats remain unknown. One display replacement, zero fully resolved physical or complete-format questions; all earlier proof history and the initial1202 queue remain intact."
+    },
+    {
+      "stage_id": "continuation-2027-01-02-heartbeat25",
+      "baseline_generic_cells": 140,
+      "newly_assessed_generic_cells": 0,
+      "changed_display_cells": 1,
+      "retained_generic_cells": 140,
+      "other_display_changes": 1,
+      "generic_display_placeholders_replaced": 0,
+      "fully_resolved_physical_questions": 0,
+      "fully_resolved_format_questions": 0,
+      "partial_documentary_context_cells": 0,
+      "documentary_scope_correction_cells": 1,
+      "nongeneric_display_changes": [
+        {
+          "entry_id": "model-21300",
+          "field": "states",
+          "before": "Later original-V2.0RC20 InstantSave independently documented; early branches not universal",
+          "after": "GBASP's 1.90 beta11 account describes InstantSave; article warns it may not work on 2.0RC20. Reviewer report; no all-board/game/version test.",
+          "classification": "documentary_factual_scope_correction"
+        }
+      ],
+      "approved_scope_sha256": "e487bb966f469ab779ef6dd280f05d9978e73c5cdb070873d9a30780b7836471",
+      "scope": "Documentary factual correction of the original-V save-state summary: the retained GBASP account explicitly scopes its InstantSave description to 1.90 beta11 and warns it may not work on 2.0RC20. One existing nongeneric comparison value is corrected; the other 2,519 values, 140 generic cells, 491 unresolved-wording cells and all prior proof/history records remain preserved. This is not a new physical, generic or full-format closure, an all-board/game/version test or an update recommendation."
     }
   ],
-  "latest_followup_baseline_generic_cells": 141,
+  "latest_followup_baseline_generic_cells": 140,
   "current_hardware_json_hash_mode": "utf8-lf-sha256-v1"
 }

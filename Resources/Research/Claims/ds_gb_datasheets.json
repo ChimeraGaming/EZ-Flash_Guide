@@ -35,5 +35,18 @@
     "revision": "Body: S71GL032A_00_A0, March 31, 2005",
     "inspection": "Read mirrored manufacturer document body: ordering page 10 and combinations page 11 distinguish 08 (8 Mbit SRAM) from 40 (pSRAM).",
     "limitations": "Mirror page title incorrectly labels GL064A; document body is GL032A. Correct GL064A selector PDF indexed at pdf.dzsc.com, but ordinary HTTP/HTTPS retrieval timed out and CDX had no capture. Alldatasheet/ManualLib PDF requests returned403. No unqualified substitute PDF used."
-  }
+  },
+{
+  "part": "A3P250",
+  "manufacturer": "Microchip Technology (Actel/Microsemi product family)",
+  "source_page": "https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/ProductDocuments/DataSheets/ProASIC%C2%AE3-Flash-Family-FPGAs-with-Optimal-Soft-ARM-Datasheet-DS50003269.pdf",
+  "document_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/ProductDocuments/DataSheets/ProASIC%C2%AE3-Flash-Family-FPGAs-with-Optimal-Soft-ARM-Datasheet-DS50003269.pdf",
+  "source_access": "accessed",
+  "checked_on": "2027-01-02",
+  "bytes": 2878175,
+  "sha256": "9d59b0b65e9d7b7bc0c917849199486dbab2bac365a018e666e5e3f4ec4a4ea3",
+  "revision": "DS50003269C; document copyright 2023",
+  "inspection": "Unchanged primary-publisher PDF retrieved through one ordinary HTTPS GET; rendered and visually inspected printed pages 2 and 5. Table 1, ordering information and Table 4 explicitly classify A3P250 as ProASIC 3. Only benign family/device-table metadata was used.",
+  "limitations": "Manufacturer component specification, not an inspected V Plus board or complete BOM. The 2023 document copyright and HTTP Last-Modified header do not date V Plus manufacture, first sale or fitting. No cartridge storage capacity, programmed function, support/recovery path or component substitution follows."
+}
 ]

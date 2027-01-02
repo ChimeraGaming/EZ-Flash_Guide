@@ -2961,5 +2961,33 @@
   "access_method": "One ordinary exact replay of an actual retained CDX capture/original pair; the requested December 12 replay redirected normally to December 27. Original received bytes retained and strictly decoded as declared GB18030. Selected ordinary usage passages read; no program or hardware execution.",
   "evidence_detail": "Manufacturer-hosted wiki-derived public-use documentation, not an independent engineering measurement or verified original corporate authorship.",
   "limitations": "The separately inspected 1.86/1.90 shipped help labels remain version-specific evidence and are not changed. No universal chosen control, installed-source minimum, accepted updater/recovery path, Vi H705/H805 map, fitted parts/capacity or current runtime qualification follows. Main-body publication date and exact first publication are unknown; requested/received archive dates and the 1.72 adaptation label remain distinct. Referenced images were uninspected in this pass; no image-absence claim. No payload, media or image was acquired."
+},
+{
+  "claim_id": "21400-011",
+  "model": "EZ-FLASH V Plus; advertised A3P250 component identity",
+  "category": "Component family qualification",
+  "statement": "Microchip's primary DS50003269C datasheet places A3P250 in the ProASIC 3 family. This clarifies the V Plus launch article's advertised A3P250 part name despite that article calling the family ProASIC2; it does not establish a complete fitted-board inventory.",
+  "evidence_class": "Officially Documented",
+  "source_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/ProductDocuments/DataSheets/ProASIC%C2%AE3-Flash-Family-FPGAs-with-Optimal-Soft-ARM-Datasheet-DS50003269.pdf",
+  "source_locator": "Printed PDF page 2, Table 1: ProASIC 3 Devices column A3P250; printed page 5, ProASIC 3 ordering information and Table 4. Actual primary PDF 2,878,175 bytes; SHA256 9d59b0b65e9d7b7bc0c917849199486dbab2bac365a018e666e5e3f4ec4a4ea3.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-02",
+  "access_method": "One ordinary HTTPS GET of the actual Microchip-hosted datasheet; original PDF bytes retained. Rendered printed pages 2 and 5 inspected visually.",
+  "evidence_detail": "Primary semiconductor-manufacturer device classification, read separately from the historical cartridge launch advertisement.",
+  "limitations": "Advertised component identity is not a complete V Plus PCB/sample or all-batch BOM. Nominal FPGA logic resources are not cartridge ROM, save memory or user microSD storage. This review does not transfer the original V review sample's photographed package suffix onto V Plus or establish a firmware/update/recovery path. Document copyright 2023 and HTTP modification metadata are not cartridge production or first-sale dates."
+},
+{
+  "claim_id": "21300-025",
+  "model": "EZ-FLASH V; reviewer-scoped InstantSave account",
+  "category": "Save-state version attribution correction",
+  "statement": "GBASP explicitly scopes the following original-V operation account to ez5_v1.90beta11, describes InstantSave with SoftReset required, and warns that instant saves may not work on ez5_v2.0RC20. The account does not establish successful RC20 save-state operation.",
+  "evidence_class": "Community Reported",
+  "source_url": "https://gbasp.ru/ezflashv-en.html",
+  "source_locator": "Retained original UTF-8 HTML lines 350, 382-384, 426 and 446-453; Preparation for Use, How to Use the Cartridge, and How to Save. 52,225 bytes, SHA256 c3733ae09597c72ce2b6ecbc0532bc53e8f4042f6206cfb5cf5b0574e256afe2.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-02",
+  "access_method": "Read the unchanged retained publisher HTML; its earlier ordinary retrieval is recorded in v-family-images/page_access.json. This pass did not retrieve or execute the linked historical packages.",
+  "evidence_detail": "An attributed reviewer account and its own explicit version boundary; not an independently reproduced runtime test.",
+  "limitations": "The article does not establish immutable package identity, a complete board/revision/game matrix, universal RC20 failure, an accepted updater source range or a safe transition/recovery path. Its ordinary save/InstantSave descriptions remain separate. Publication date is not established by this retained retrieval receipt."
 }
 ]

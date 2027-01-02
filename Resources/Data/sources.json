@@ -7317,6 +7317,7 @@
       "REF-014",
       "REF-015",
       "REF-016",
+      "claim:21300-025",
       "model-21300",
       "model-21400",
       "model-21500",
@@ -11161,6 +11162,14 @@
       "model-21300",
       "model-21400",
       "model-21500"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-ef39206f9a53f081",
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/ProductDocuments/DataSheets/ProASIC%C2%AE3-Flash-Family-FPGAs-with-Optimal-Soft-ARM-Datasheet-DS50003269.pdf",
+    "referenced_by": [
+      "claim:21400-011"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

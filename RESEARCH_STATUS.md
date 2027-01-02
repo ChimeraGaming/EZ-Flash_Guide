@@ -124,6 +124,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [historical packaging and save-control follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16785) documents the maker's February 2006 disc/sticker policy and a conflicting restore shortcut inside its Chinese V Plus guide. These improve identification and source interpretation; **all 2,520 comparison values and 140 generic / 491 unresolved-wording cells remain unchanged**. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_24.json).
 
+- The [component and RTS source correction](Resources/Research/Community_and_Visual_Research_Log.md#16786) identifies the advertised A3P250 as ProASIC 3 and corrects the original-V reviewer's InstantSave version context to `ez5_v1.90beta11`, preserving its RC20 caution. One comparison value changes; no physical or firmware-transition question is closed. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_25.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

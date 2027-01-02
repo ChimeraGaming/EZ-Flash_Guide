@@ -1,0 +1,272 @@
+{
+  "generated_at_utc": "2027-01-02T06:22:48+00:00",
+  "status": "passed",
+  "research_status": "Active. One component-family caveat is documented and one original-V RTS attribution is corrected. Physical, full-format and safe firmware-transition proof needs remain open. Writer3 photography deferred.",
+  "scope": "Primary A3P250 family classification and a reviewer-scoped original-V InstantSave version correction. Exactly one comparison text changes; no physical test or universal capability is asserted.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 344,
+      "modern": 206,
+      "ds_gb": 220,
+      "community_and_visuals": 85,
+      "torii": 19
+    },
+    "total_claims": 874,
+    "prior_claims_preserved": 872,
+    "new_claims": 2,
+    "new_claims_by_class": {
+      "Officially Documented": 1,
+      "Community Reported": 1
+    },
+    "total_acquisition_observations": 112,
+    "source_image_records": 260,
+    "consolidated_image_records": 301,
+    "new_acquisition_observations": 0,
+    "new_source_image_records": 0,
+    "new_public_binary_or_image_assets": 0,
+    "new_component_datasheet_records": 1,
+    "meaning": "Documentary classification and factual source-attribution correction; not independent physical tests or new releases."
+  },
+  "sources": [
+    {
+      "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/ProductDocuments/DataSheets/ProASIC%C2%AE3-Flash-Family-FPGAs-with-Optimal-Soft-ARM-Datasheet-DS50003269.pdf",
+      "publisher": "Microchip Technology Inc.",
+      "document": "DS50003269C; copyright2023",
+      "locators": "Printed page 2 Table 1 and printed page 5 ordering/Table 4 classify A3P250 as ProASIC 3.",
+      "access": "One ordinary successful GET of the maker-hosted PDF; original bytes and actual rendered pages independently inspected. Opening the discovery product page failed separately.",
+      "received_bytes": 2878175,
+      "received_sha256": "9d59b0b65e9d7b7bc0c917849199486dbab2bac365a018e666e5e3f4ec4a4ea3",
+      "limits": "Advertised component classification, not complete fitted VPlus parts, everybatch, usable memory, repair fit, cartridge production/release date or accepted firmware transition. No cryptographic/security feature analysis."
+    },
+    {
+      "url": "https://gbasp.ru/ezflashv-en.html",
+      "publisher": "GBASP; illustrated original-V reviewer",
+      "locators": "Retained HTML lines 382–383: explicit 1.90 beta11 scope and RC20 caution; 425–426: SoftReset/InstantSave; 446–453: in-game menu.",
+      "access": "Re-read actual retained UTF-8 HTML; root and independent reviewer matched the source context. This does not assert a new upstream version.",
+      "received_bytes": 52225,
+      "received_sha256": "c3733ae09597c72ce2b6ecbc0532bc53e8f4042f6206cfb5cf5b0574e256afe2",
+      "limits": "Reviewer setup and documentary report only; no test across every board/game/kernel or universal RC20 failure. A literal file label is not an inspected archive hash; no installation, downgrade, formatting or safe transition advice follows."
+    }
+  ],
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 140,
+      "accessory_generic_unknown_cells": 0
+    },
+    "changed_texts": 1,
+    "unchanged_texts": 2519,
+    "changed_cell": {
+      "entry_id": "model-21300",
+      "field": "states",
+      "kind": "documentary_factual_correction"
+    },
+    "new_audit_stages": 1,
+    "generic_placeholders_replaced": 0,
+    "physical_capacity_full_format_or_transition_questions_resolved": 0,
+    "original_proof_queue_entries_preserved": 1202,
+    "remaining_proof_needed": "All outstanding fitted-component/capacity, maintenance, exact-software and binary-format requirements remain open. Display wording counts overlap and are not independent physical facts."
+  },
+  "additional_avenues": [
+    {
+      "source": "Historical article 239 driver-manual lead",
+      "outcome": "Novelty check found the prior HB9 acquisition; no repeated fetch. The heading and help.zip link do not establish OS, subtype, Writer2 or save facts."
+    },
+    {
+      "source": "Infineon/Cypress FM28V100 datasheet ordering table",
+      "outcome": "Existing density evidence was already correct. Package and packing context was reviewed privately; no canonical capacity correction or physical closure. Ordinary PDF-reader access is distinct from the failed raw GET; no raw hash or pixel-inspection claim."
+    }
+  ],
+  "preservation_scope": "All 872 earlier claim objects and serialized items, 2,520 cell identities and 2,519 untouched values, the original 1,202 proof entries, prior audit stages and 33 historical reports are preserved. Changes comprise the approved DS claims and datasheet append, two model paragraphs, one base states value, generated projections and source backlinks, and appended logs/status. Assets, photographs, permissions, photo PDF, Catalog, firmware/artifact data, styles, scripts and workflow are unchanged.",
+  "hardware_json_hash_mode": "utf8-lf-sha256-v1",
+  "hardware_json_sha256": "131788c8cecf5812fece25c173790ea4dde222f62b4eee86cb3bd467a128617e",
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T06:21:30.535345+00:00",
+      "checks": {
+        "frozen": {
+          "head": "47cb640f148c218c16b781af8f55e57e1f130e73",
+          "frozen_inputs": 80,
+          "historical_reports": 33
+        },
+        "evidence": {
+          "old_claim_objects_and_serialized_items_exact": 872,
+          "new_claims": 2,
+          "total_claims": 874,
+          "old_datasheet_objects_and_serialized_items_exact": 3,
+          "new_datasheet_metadata": 1,
+          "package_observations_exact": 112,
+          "source_images_exact": 260,
+          "all_other_evidence_bytes_exact": true
+        },
+        "data": {
+          "base_parent_states_exact_raw_inverse": 21300,
+          "hardware_UI_exact_single_parent_projection": true,
+          "all_other_Data_Catalog_bytes_exact": true,
+          "old_sources": 1305,
+          "new_source_records": 1,
+          "exact_existing_backlink_additions": 1,
+          "consolidated_images_exact": 301
+        },
+        "markdown_and_code": {
+          "exact_raw_model_inverses": 2,
+          "model_categories_each": 47,
+          "sibling_Markdown_and_script_content_unchanged": true,
+          "status_exact_approved_inverse": true
+        },
+        "assets_logs_reports": {
+          "Assets_exact": 152,
+          "permissions_exact": 7,
+          "PDF_exact": true,
+          "historical_reports_exact": 33,
+          "old_log_prefixes_exact": true,
+          "appended_log_bytes": {
+            "Legacy": 0,
+            "Modern": 0,
+            "DS_GB": 2363,
+            "Community_and_Visual": 3229
+          }
+        },
+        "fields": {
+          "unchanged_field_objects": 2519,
+          "documentary_nongeneric_scope_corrections": 1,
+          "initial_proof_queue_exact": 1202,
+          "old_histories_and_stages_preserved": true,
+          "new_documentary_stages": 1,
+          "generic_remaining": 140,
+          "unresolved_wording": 491,
+          "physical_generic_or_complete_format_questions_resolved": 0
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T06:18:12.234526+00:00",
+      "scope": "Actual selected fresh production-preview screenshots of both corrected model paragraphs and the interactive comparison row; not exhaustive device coverage.",
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "theme": "dark",
+        "checks": [
+          {
+            "page": "Models/GBA_NDS/2006_EZ-Flash_V/#21332",
+            "observed": "Complete corrected beta11 scope, RC20 warning, separate save-file caution and source links fit the reading column between adjoining headings."
+          },
+          {
+            "page": "Models/GBA_NDS/2008_EZ-Flash_V_Plus/#21410",
+            "observed": "A3P250/ProASIC3 clarification and source link remain readable beside unchanged fitted-memory qualifications."
+          },
+          {
+            "page": "Hardware/Compare/?models=model-21300,model-21400",
+            "observed": "Corrected original-V real-time-save text remains clear beside unchanged Plus scope; phone uses stacked labeled cells and desktop aligns model columns."
+          }
+        ]
+      },
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "theme": "light",
+        "checks": [
+          {
+            "page": "Models/GBA_NDS/2006_EZ-Flash_V/#21332",
+            "observed": "Complete corrected beta11 scope, RC20 warning, separate save-file caution and source links fit the reading column between adjoining headings."
+          },
+          {
+            "page": "Models/GBA_NDS/2008_EZ-Flash_V_Plus/#21410",
+            "observed": "A3P250/ProASIC3 clarification and source link remain readable beside unchanged fitted-memory qualifications."
+          },
+          {
+            "page": "Hardware/Compare/?models=model-21300,model-21400",
+            "observed": "Corrected original-V real-time-save text remains clear beside unchanged Plus scope; phone uses stacked labeled cells and desktop aligns model columns."
+          }
+        ]
+      },
+      "no_observed_document_horizontal_overflow": true,
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 439,
+      "checks": [
+        {
+          "label": "reviewed-text-tests",
+          "exit_code": 0,
+          "log": "clean-reviewed-text-tests.log"
+        },
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0,
+          "log": "clean-build_image_catalog.log"
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0,
+          "log": "clean-build_reference.log"
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0,
+          "log": "clean-build_firmware_packages.log"
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0,
+          "log": "clean-add_banners.log"
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0,
+          "log": "clean-build_plain_text.log"
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0,
+          "log": "clean-validate_guide.log"
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0,
+          "log": "clean-validate_hardware_catalog.log"
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0,
+          "log": "clean-workflow-evidence-and-hardware-pages.log"
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0,
+          "log": "clean-workflow-hardware-page-bodies.log"
+        },
+        {
+          "label": "site",
+          "exit_code": 0,
+          "log": "clean-site.log"
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0,
+          "log": "clean-publication-boundary.log"
+        }
+      ]
+    },
+    "scope": "Fresh isolated maintained checks and selected actual phone/desktop rendering; actual Ubuntu CI and live verification follow separately."
+  }
+}

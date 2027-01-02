@@ -316,7 +316,7 @@ The menu can display DS header icons and themed graphics. **Unknown:** a general
 <a id="21332"></a>
 ## [21332] Save State Support
 
-**Independently documented for a later original-V setup:** the illustrated review using 2.0RC20 shows `InstantSave`, with soft reset enabled, and an in-game save/load menu. The early 1.x feature set does not establish this for every kernel or board. Keep ordinary in-game saves and any RTS files separately; test an expendable game before relying on the feature. [Later operation review][V7], [early version scope][V3].
+**Reported for the reviewer's 1.90 beta11 setup:** GBASP scopes its operation account to `ez5_v1.90beta11` and describes `InstantSave`, with `SoftReset` required, plus an in-game save/load menu. The article warns that instant saves may not work on `ez5_v2.0RC20`; it does not establish RC20 save-state success or support for every kernel or board. Keep ordinary in-game saves and any RTS files separately; test an expendable game before relying on the feature. [Version-scoped operation review][V7], [early version scope][V3].
 
 <a id="21333"></a>
 ## [21333] Soft Reset Support

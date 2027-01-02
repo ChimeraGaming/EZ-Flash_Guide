@@ -635,7 +635,7 @@ These rows are not a power-efficiency ranking. Whole-system current, a cartridge
 | [EZ-Flash II](../Models/GBA/2003_EZ-Flash_II.md) ([Evidence](../Models/GBA/2003_EZ-Flash_II.md#20232)) | Unsupported in manufacturer 2005 comparison; no later stock implementation verified; SMS is normal-save backup |
 | [EZ-Flash III](../Models/GBA/2005_EZ-Flash_III.md) ([Evidence](../Models/GBA/2005_EZ-Flash_III.md#20332)) | Instant Save; game-dependent |
 | [EZ-Flash IV](../Models/GBA/2005_EZ-Flash_IV.md) ([Evidence](../Models/GBA/2005_EZ-Flash_IV.md#20432)) | Unsupported stock |
-| [EZ-FLASH V](../Models/GBA_NDS/2006_EZ-Flash_V.md) ([Evidence](../Models/GBA_NDS/2006_EZ-Flash_V.md#21332)) | Later original-V2.0RC20 InstantSave independently documented; early branches not universal |
+| [EZ-FLASH V](../Models/GBA_NDS/2006_EZ-Flash_V.md) ([Evidence](../Models/GBA_NDS/2006_EZ-Flash_V.md#21332)) | GBASP's 1.90 beta11 account describes InstantSave; article warns it may not work on 2.0RC20. Reviewer report; no all-board/game/version test. |
 | [EZ-Flash IV Lite](../Models/GBA/2006_EZ-Flash_IV_Lite.md) ([Evidence](../Models/GBA/2006_EZ-Flash_IV_Lite.md#22032)) | Unsupported stock |
 | [EZ-Flash IV Lite Compact](../Models/GBA/2006_EZ-Flash_IV_Lite_Compact.md) ([Evidence](../Models/GBA/2006_EZ-Flash_IV_Lite_Compact.md#22132)) | Unsupported stock |
 | [EZ-Flash IV Lite Deluxe](../Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md) ([Evidence](../Models/GBA/2006_EZ-Flash_IV_Lite_Deluxe.md#22232)) | Unsupported stock |
