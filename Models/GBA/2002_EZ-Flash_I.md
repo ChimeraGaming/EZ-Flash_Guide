@@ -246,6 +246,8 @@ Add a clean GBA executable to EZClient, check its reported save type and capacit
 
 The original Client displays a save allocation for each added program. Its manual warns that zero or insufficient allocation can overwrite another program's save, especially for unrecognized homebrew or multi-game emulator compilations. Confirm actual requirements before writing; a historical example size is not a universal default. [Original manual, Main Grid item 5](http://web.archive.org/web/20021208052856id_/http://www.ezflash.com.cn:80/help_eng.htm).
 
+A [maker FAQ captured on April 6, 2004](http://web.archive.org/web/20040406072322id_/http://www.ezflash.cn:80/showfaqc.asp?id=9) attributes that historical cartridge workflow's arbitrary-ROM deletion limitation to contiguous FLASHROM storage and writes, distinguishing it from an ordinary USB flash drive. The answer gives no exact deletion order or rebuild procedure and does not enumerate every model, capacity or client version. Keep this as 2004 I/II-era documentation, rather than a universal flash-device rule.
+
 <a id="20125"></a>
 ## [20125] Launching Games
 

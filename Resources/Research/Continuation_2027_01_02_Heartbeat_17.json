@@ -1,0 +1,241 @@
+{
+  "generated_at_utc": "2027-01-02T02:22:30+00:00",
+  "status": "passed",
+  "research_status": "Active. Fitted-memory/component inventories, exact documentary/publication bounds, accepted firmware transitions and qualified physical maintenance/recovery remain unresolved; Writer3 photographs deferred.",
+  "scope": "Historical manufacturer contiguous-storage/write explanation and one separately attributed original-OMEGA replacement outcome. No comparison-value, firmware-package, image or physical-capacity change.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 340,
+      "modern": 204,
+      "ds_gb": 217,
+      "community_and_visuals": 85,
+      "torii": 19
+    },
+    "total_claims": 865,
+    "prior_claims_preserved": 863,
+    "new_claims": 2,
+    "package_counts": {
+      "legacy_packages": 32,
+      "modern_packages": 31,
+      "ds_gb_packages": 49
+    },
+    "total_acquisition_observations": 112,
+    "new_acquisition_observations": 0,
+    "source_image_records_unchanged": 258,
+    "consolidated_image_records_unchanged": 299,
+    "permission_recorded_originals_unchanged": 41,
+    "new_public_image_or_binary_assets": 0,
+    "count_meaning": "Claims, acquisition observations and display cells are not independent physical facts, distinct releases, tested units or successful repairs reproduced by this guide."
+  },
+  "manufacturer_FAQ": {
+    "source": "http://web.archive.org/web/20040406072322id_/http://www.ezflash.cn:80/showfaqc.asp?id=9",
+    "author": "EZ-FLASH manufacturer site / EZ project team",
+    "capture": "20040406072322",
+    "source_access": "Actual original response retained; GB18030 main question/answer independently read.",
+    "bytes": 11772,
+    "sha256": "b2388a527e9103add332fcac7df685ef1b522dfb98c5c62fa55a579ce2ad255a",
+    "sha1_base32_matches_actual_CDX": "7PVE4RCUQAN74UYVVHAVSJX256C6MHBF",
+    "memento_matches_actual_capture": true,
+    "documentary_finding": "An early manufacturer FAQ attributes the arbitrary-ROM-deletion restriction to contiguous FLASHROM storage and writes, unlike a conventional USB drive.",
+    "scope": "Historical I/II-era client context, not a per-version or per-capacity component specification.",
+    "limits": "No exact deletion order, erase granularity, rebuild algorithm, save-erasure behavior, full hardware range, publication day or present-client qualification is inferred. The original bytes remain private; only evidence/source links are published."
+  },
+  "reported_OMEGA_outcome": {
+    "source": "https://gbatemp.net/threads/basic-repair-guide-of-current-ez-flash-products.601332/page-5",
+    "author": "Sock_",
+    "locators": [
+      "post81/post-10442854",
+      "post85/post-10442871"
+    ],
+    "displayed_date": "June19,2024; UTC instants uninspected",
+    "source_access": "Both complete original post bodies read through ordinary public web reader and independently checked by root; failed direct/permalink requests remain separately recorded.",
+    "finding": "One owner reports resolving their OMEGA fault by replacing an unspecified S71 after unsuccessful reballing; same-author follow-up reconfirms it.",
+    "limits": "Owner-labelled model only; exact fitted/donor part, revision, console, software, measured defect, process settings, save validation and durability remain unestablished. This is no replacement-part prescription, diagnosis, success-rate estimate or generally qualified repair procedure."
+  },
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_texts": 2520,
+    "generic_cells_replaced": 0,
+    "physical_questions_resolved": 0,
+    "all_generic_cells_keep_specific_proof_needs": true
+  },
+  "additional_avenues": [
+    {
+      "source": "http://dsdatabase.org:80/ezflash3in1.html",
+      "access": "Actual current HTML200/17389bytes; exact review-linked image URLs.",
+      "outcome": "The two selected unchanged photographs show a closed black Lite shell and an uncompleted NOR utility menu. They supply no readable PCB/component code or measured result. Other source image links remain uninspected. Review-level quantities have no typed-board or measured mapping; no capacity adoption.",
+      "credits_and_rights": "DSDatabase and PharaohsVizier-hosted image context; no explicit individual byline/date/reuse grant observed. Upstream watermarks and source bytes retained privately; no rehosting or historical-byte authenticity assumed."
+    },
+    {
+      "source": "https://www.metagames-eu.com/forums/linkers-3ds-ds-i-gba/gros-plan-sur-nos-linkers-grandes-images-inside-102935.html",
+      "outcome": "Indexed excerpt exposed a new discussion lane, but exact web-reader body was inaccessible and one ordinary exact HTTPS GET returned403/stopped. No photo, complete component or fitted capacity was adopted; no guessed image/source or access workaround."
+    },
+    {
+      "source": "Focused NYE/Vi and III capacity-specific source searches",
+      "outcome": "Other returned sources mainly repeat already recorded reviews/taxonomy or are unrelated product false positives. They do not close an inventory gap; known failed endpoints were not repeated."
+    }
+  ],
+  "preservation_scope": "All earlier claim/package/image objects, log prefixes, assets/permissions/PDF, 26 historical reports and comparison proof histories retained. Only additive I/II/Omega notes and two narrow claims plus current research reporting; production styling/search/theme unchanged.",
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T02:22:29.186507+00:00",
+      "checks": {
+        "frozen": {
+          "head": "637dac1fd918e81a237aa389effd3edd04f88846",
+          "frozen_inputs": 73,
+          "historical_reports": 26
+        },
+        "evidence": {
+          "old_claim_objects": 863,
+          "new_claims": 2,
+          "total_claims": 865,
+          "old_claim_serialized_items_exact": true,
+          "package_observations_exact": 112,
+          "source_images_exact": 258,
+          "other_evidence_ledgers_byte_exact": true
+        },
+        "data": {
+          "all_other_Data_Catalog_bytes_exact": true,
+          "old_source_records": 1287,
+          "new_source_records": 4,
+          "old_backlink_changes": 0
+        },
+        "markdown_and_code": {
+          "exact_raw_model_inverses": 3,
+          "model_categories_each": 47,
+          "sibling_Markdown_and_script_content_unchanged": true,
+          "status_exact_approved_inverse": true
+        },
+        "assets_logs_reports": {
+          "Assets_exact": 152,
+          "permissions_exact": 7,
+          "PDF_exact": true,
+          "historical_reports_exact": 26,
+          "old_log_prefixes_exact": true,
+          "appended_log_bytes": {
+            "Legacy": 2487,
+            "Modern": 1358,
+            "DS_GB": 0,
+            "Community_and_Visual": 1726
+          }
+        },
+        "fields": {
+          "texts_unchanged": 2520,
+          "original_proof_queue_preserved": 1202,
+          "generic_proof_needs": 141,
+          "unresolved_wording": 491,
+          "physical_or_generic_closures": 0
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T02:19:12.048726+00:00",
+      "scope": "Actual selected fresh production-preview screenshots, not all pages/devices/themes.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "checks": [
+          {
+            "page": "Models/GBA/2002_EZ-Flash_I/#20124",
+            "theme": "light",
+            "observed": "Complete historical FAQ paragraph and source link sit cleanly between existing installation and launching text; no clipping or document horizontal overflow. Existing left navigation retained."
+          }
+        ]
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "checks": [
+          {
+            "page": "Models/GBA/2018_EZ-Flash_Omega/#20643",
+            "theme": "dark",
+            "observed": "Complete Sock_ paragraph wraps its error labels/source links and retains unspecified-part/revision/software/durability and procedure limits, separated from the earlier owner report."
+          },
+          {
+            "page": "Models/GBA/2003_EZ-Flash_II/#20224",
+            "theme": "dark",
+            "observed": "Complete new FAQ paragraph, source link, historical scope and no-algorithm limits readable alongside existing installation and launching headings."
+          }
+        ]
+      },
+      "observed_limit": "Initial phone-light II screenshot showed the footer after a late position change, so it is not counted as inspection of the note. A fresh tab without a fragment, explicit paragraph scroll and subsequent dark screenshot actually verified the complete II note.",
+      "no_observed_document_horizontal_overflow": true,
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "temporary_preview_tabs_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 430,
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ],
+      "scope": "Fresh isolated Windows workflow-equivalent production build/boundary. Actual Ubuntu CI/live validation follows separately after commit."
+    },
+    "limit": "No physical qualification or exhaustive-research claim."
+  },
+  "hardware_json_sha256": "83e7e7e6322d82a96f80b979f1af4bd76f33d002e25c527444d60aaf4d444879"
+}

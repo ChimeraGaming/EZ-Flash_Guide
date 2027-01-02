@@ -1441,6 +1441,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-6082200e6c893193",
+    "url": "http://web.archive.org/web/20040406072322id_/http://www.ezflash.cn:80/showfaqc.asp?id=9",
+    "referenced_by": [
+      "claim:LEG-I-II-FAQ-CONTIGUOUS-DELETION-20040406"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-98ef17f9877df0fd",
     "url": "http://web.archive.org/web/20040406074009id_/http://www.ezflash.cn:80/shownewsc.asp?id=3",
     "referenced_by": [
@@ -8133,6 +8141,30 @@
     "referenced_by": [
       "DSGB-IMG-089",
       "DSGB-IMG-090"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-81344e2d04cbea4f",
+    "url": "https://gbatemp.net/threads/basic-repair-guide-of-current-ez-flash-products.601332/page-5",
+    "referenced_by": [
+      "claim:OMEGA-SOCK-S71-REPLACEMENT-20240619"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-144d4fc3f5d8f098",
+    "url": "https://gbatemp.net/threads/basic-repair-guide-of-current-ez-flash-products.601332/post-10442854",
+    "referenced_by": [
+      "claim:OMEGA-SOCK-S71-REPLACEMENT-20240619"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-9d72dd2964427541",
+    "url": "https://gbatemp.net/threads/basic-repair-guide-of-current-ez-flash-products.601332/post-10442871",
+    "referenced_by": [
+      "claim:OMEGA-SOCK-S71-REPLACEMENT-20240619"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

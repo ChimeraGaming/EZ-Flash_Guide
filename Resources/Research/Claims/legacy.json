@@ -4176,4 +4176,18 @@
       }
     ]
   }
+,
+  {
+    "claim_id": "LEG-I-II-FAQ-CONTIGUOUS-DELETION-20040406",
+    "model": "EZ-Flash I / II historical client workflow",
+    "category": "Historical fixed-cartridge file management",
+    "statement": "An original Chinese EZ-Flash FAQ asks why an arbitrary individual ROM cannot be deleted from the cartridge and attributes the limitation to its FLASHROM layout: data and writes must remain contiguous, unlike an ordinary USB flash drive. This is the maker's explanation of its historical cartridge-management workflow.",
+    "evidence_class": "Officially Documented",
+    "source_url": "http://web.archive.org/web/20040406072322id_/http://www.ezflash.cn:80/showfaqc.asp?id=9",
+    "source_locator": "Main question at GB18030 HTML line 146 and answer line 150; actual April 6, 2004 07:23:22 capture. Received 11772 bytes, SHA256 b2388a527e9103add332fcac7df685ef1b522dfb98c5c62fa55a579ce2ad255a; received SHA1/base32 7PVE4RCUQAN74UYVVHAVSJX256C6MHBF matches actual CDX row; Memento agrees.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Followed the actual FAQ9 link in retained maker FAQ-index HTML. One bounded exact archive-index query and the earliest actually returned successful HTML replay were read. Independent reviewer verified unchanged bytes, GB18030 main Q/A, archive digest and capture headers. No software or hardware operation.",
+    "limitations": "The FAQ body is undated and does not enumerate individual cartridge models/capacities/PCB revisions or an exact client version. It supplies 2004 I/II-era documentary context, not a universal statement about all later clients or flash devices. It gives no exact deletion order, required rebuild algorithm, ROM/save erase granularity, save-file path/format, fitted component/density, driver/update pairing or recovery prescription. The sidebar's software labels are not an explicit version qualification for this answer. Capture time is an archive bound, not first publication. No erase, write or runtime test was performed."
+  }
 ]

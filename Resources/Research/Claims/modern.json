@@ -2806,5 +2806,30 @@
         "locator": "Previously inspected manufacturer comparison establishes EZODE/LX16 as original-DE Rev.B, distinct from separate EZODE-B/BLUE. No fresh access claimed for this already verified reference."
       }
     ]
+  },
+  {
+    "claim_id": "OMEGA-SOCK-S71-REPLACEMENT-20240619",
+    "model": "EZ-FLASH OMEGA",
+    "category": "Reported Maintenance Outcome",
+    "statement": "On June 19, 2024, Sock_ reports that their OMEGA initially entered safe mode with BAD NOR ID/S71 ID ERROR, that reballing did not resolve it, and that replacing an unspecified S71 chip resolved the issue. Post 85 reconfirms the fix.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://gbatemp.net/threads/basic-repair-guide-of-current-ez-flash-products.601332/post-10442854",
+    "source_locator": "Sock_, page 5 post 81; same-author post 85/post-10442871. Both display June 19, 2024; exact UTC instants were not inspected.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Ordinary public web-reader canonical page 5, complete relevant post bodies read. Separate permalink reader failures and a single direct-page HTTP 403 are retained; no retry or bypass.",
+    "limitations": "The model name is the owner's text, not photographed hardware identification. Exact chip ordering code, donor provenance, board revision, console, kernel/firmware, measured defect, process settings, save validation and long-term observation are not established. This is an attributed individual outcome, not qualified component-selection, diagnosis or rework guidance, a success rate, or proof that the same errors always have the same cause.",
+    "supporting_sources": [
+      {
+        "url": "https://gbatemp.net/threads/basic-repair-guide-of-current-ez-flash-products.601332/post-10442871",
+        "locator": "Same-author post 85 reconfirms the reported fix.",
+        "access": "accessed"
+      },
+      {
+        "url": "https://gbatemp.net/threads/basic-repair-guide-of-current-ez-flash-products.601332/page-5",
+        "locator": "Canonical page exposes both original post bodies and permalink targets.",
+        "access": "accessed"
+      }
+    ]
   }
 ]

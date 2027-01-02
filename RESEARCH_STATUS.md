@@ -110,6 +110,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [earlier-Junior and pinned-file follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16778) adds an inspected historical FW2/K1.01 package and an exact community-kernel file fingerprint. The raw-file label stays separate from archive/container metadata. **All 2,520 comparison texts and 141 generic proof needs remain unchanged.** [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_16.json).
 
+- The [historical workflow and repair-outcome follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16779) adds an actual early manufacturer deletion FAQ and a separately attributed original-OMEGA replacement outcome. **All 2,520 comparison texts and 141 generic / 491 unresolved-wording proof needs remain unchanged.** [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_17.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

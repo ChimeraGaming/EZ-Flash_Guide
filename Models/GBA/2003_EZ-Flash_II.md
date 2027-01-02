@@ -263,6 +263,8 @@ There is no removable-card directory tree. Keep the complete original client/dri
 
 Add a clean GBA executable to EZClient, check its reported save type and capacity, select required loader/patch options, then write through the USB writer. Leave enough capacity for the menu. Test without optional cheats first. Before replacing the game list, export existing saves. [EZ-Flash I/II setup research and screenshots](https://gbasp.ru/ezflash1-en.html)
 
+A [maker FAQ captured on April 6, 2004](http://web.archive.org/web/20040406072322id_/http://www.ezflash.cn:80/showfaqc.asp?id=9) attributes that historical cartridge workflow's arbitrary-ROM deletion limitation to contiguous FLASHROM storage and writes, distinguishing it from an ordinary USB flash drive. The answer gives no exact deletion order or rebuild procedure and does not enumerate every model, capacity or client version. Keep this as 2004 I/II-era documentation, rather than a universal flash-device rule.
+
 <a id="20225"></a>
 ## [20225] Launching Games
 

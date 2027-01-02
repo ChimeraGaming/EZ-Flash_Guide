@@ -377,6 +377,8 @@ Battery replacement requires soldering existing tabs, not heating a bare lithium
 
 A [January 2022 original-OMEGA owner report](https://www.reddit.com/r/consolerepair/comments/rv26x6/ez_flash_omega/) describes save failures and intermittent `SRAM Error!`. The owner relays an S71 solder-joint diagnosis and refund option from the manufacturer; the original correspondence is not supplied. The [same owner later reports saves working after a friend performed hot-air reflow](https://www.reddit.com/r/consolerepair/comments/rv26x6/comment/hskc7gt/). This is one attributed outcome, without a confirmed joint fault, exact reworked package, process settings, installed software or long-term result. It does not establish a general reflow procedure. The [owner-linked board photographs](../../Hardware/Galleries/ez-flash-omega.md) show three angles of the same component face, with source and image-access limits retained.
 
+Sock_ [reports an OMEGA safe-mode failure with `BAD NOR ID`/`S71 ID ERROR`](https://gbatemp.net/threads/basic-repair-guide-of-current-ez-flash-products.601332/post-10442854), unsuccessful reballing, then successful replacement of an unspecified S71 chip in June 2024; [post 85 reconfirms the fix](https://gbatemp.net/threads/basic-repair-guide-of-current-ez-flash-products.601332/post-10442871). Exact part, revision, software configuration and durable save testing are unestablished. This individual report does not qualify a component replacement procedure.
+
 <a id="20644"></a>
 ## [20644] Frequently Asked Questions
 
