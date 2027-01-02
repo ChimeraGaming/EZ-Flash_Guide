@@ -126,6 +126,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [component and RTS source correction](Resources/Research/Community_and_Visual_Research_Log.md#16786) identifies the advertised A3P250 as ProASIC 3 and corrects the original-V reviewer's InstantSave version context to `ez5_v1.90beta11`, preserving its RC20 caution. One comparison value changes; no physical or firmware-transition question is closed. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_25.json).
 
+- The [English 1.72 quickstart comparison](Resources/Research/Community_and_Visual_Research_Log.md#16787) documents internally consistent English backup/restoration labels alongside the retained Chinese conflict. All **2,520 comparison values and 140 generic / 491 unresolved-wording cells remain unchanged**; no universal control or hardware conclusion follows. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_26.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

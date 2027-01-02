@@ -550,6 +550,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16566](Research/DS_GB_Research_Log.md#16566) | Earlier Junior package, FW2/K1.01 labels and filename encoding | Resources/Research/DS_GB_Research_Log.md |
 | [16567](Research/DS_GB_Research_Log.md#16567) | Historical Plus 1.72 FAQ and conflicting restore labels | Resources/Research/DS_GB_Research_Log.md |
 | [16568](Research/DS_GB_Research_Log.md#16568) | A3P250 family classification and original-V InstantSave version scope | Resources/Research/DS_GB_Research_Log.md |
+| [16569](Research/DS_GB_Research_Log.md#16569) | English Plus 1.72 FAQ and consistent restore labels | Resources/Research/DS_GB_Research_Log.md |
 | [16600](Community/EZFlash_II_Writer.md#16600) | EZ-Flash II Writer by tinaut1986 | Resources/Community/EZFlash_II_Writer.md |
 | [16601](Community/EZFlash_II_Writer.md#16601) | Original project and release record | Resources/Community/EZFlash_II_Writer.md |
 | [16602](Community/EZFlash_II_Writer.md#16602) | Exact compatibility and test boundaries | Resources/Community/EZFlash_II_Writer.md |
@@ -672,6 +673,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16784](Research/Community_and_Visual_Research_Log.md#16784) | An Air test correction and unresolved maintenance evidence | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16785](Research/Community_and_Visual_Research_Log.md#16785) | Packaging identification and conflicting historical save controls | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16786](Research/Community_and_Visual_Research_Log.md#16786) | Component family and original-V RTS source correction | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16787](Research/Community_and_Visual_Research_Log.md#16787) | English 1.72 quickstart and bounded documentary follow-up | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |

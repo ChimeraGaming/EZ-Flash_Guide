@@ -2989,5 +2989,19 @@
   "access_method": "Read the unchanged retained publisher HTML; its earlier ordinary retrieval is recorded in v-family-images/page_access.json. This pass did not retrieve or execute the linked historical packages.",
   "evidence_detail": "An attributed reviewer account and its own explicit version boundary; not an independently reproduced runtime test.",
   "limitations": "The article does not establish immutable package identity, a complete board/revision/game matrix, universal RC20 failure, an accepted updater source range or a safe transition/recovery path. Its ordinary save/InstantSave descriptions remain separate. Publication date is not established by this retained retrieval receipt."
+},
+{
+  "claim_id": "21400-012",
+  "model": "EZ-FLASH V Plus; historical 1.72 documentation",
+  "category": "Historical save-control document comparison",
+  "statement": "The maker-hosted English quickstart explicitly credits an EZ Wiki adaptation for EZ5 Plus/kernel 1.72. Its detailed instructions and final hotkey list consistently assign R+X to backup and R+Y to copying a save into the 3in1, unlike the Chinese page's internal R+X/R+Y restoration conflict.",
+  "evidence_class": "Officially Documented",
+  "source_url": "https://web.archive.org/web/20081109012311id_/http://www.ezflash.cn:80/faq.htm",
+  "source_locator": "Original HTML line 48 (Plus/kernel 1.72 adaptation); lines 438-455 (backup and writing a save), especially 442 and 452; lines 489-494 (3in1 hotkeys). Exact November 9, 2008 capture/Memento; 32,341 bytes; SHA256 aee53add7ab894a94d151eb4ba8a9ed71dc455076df1d2bfb933b0f164e339c8; SHA1/base32 4BPUND642ALLQMUXS32LCEN63XE67CIB matches retained CDX.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-02",
+  "access_method": "One ordinary exact raw archive replay; HTTP200, no redirects, matching Memento and indexed entity digest. Original entity retained and decoded as declared ISO-8859-1; all received bytes are ASCII. Selected ordinary intro/save/help/hotkey context read; no linked programs or images fetched.",
+  "evidence_detail": "Manufacturer-hosted Wiki-derived usage documentation, not independently authenticated original corporate authorship or a reproduced cartridge test. The HTML author metadata is site markup, not separate proof of manual authorship.",
+  "limitations": "The Chinese page remains internally conflicting; this comparison does not identify the cause, editorial sequence or a universally correct control. Version labels, capture time, server Last-Modified metadata and first publication remain distinct. No all-board/kernel runtime matrix, fitted component/capacity, accepted updater-source range or safe transition/recovery follows. English and Chinese adaptations are not independent engineering corroboration."
 }
 ]

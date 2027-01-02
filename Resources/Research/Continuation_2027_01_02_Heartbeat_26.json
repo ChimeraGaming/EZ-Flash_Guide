@@ -1,0 +1,257 @@
+{
+  "generated_at_utc": "2027-01-02T16:47:30+00:00",
+  "status": "passed",
+  "research_status": "Active. English and Chinese Plus1.72 documentary controls are compared; all physical, format and safe-transition proof needs remain open. Writer3 photography is deferred.",
+  "scope": "One maker-hosted English quickstart adds documentary contrast to the existing Chinese internal conflict. No comparison value, physical finding or universal control changes.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 344,
+      "modern": 206,
+      "ds_gb": 221,
+      "community_and_visuals": 85,
+      "torii": 19
+    },
+    "total_claims": 875,
+    "prior_claims_preserved": 874,
+    "new_claims": 1,
+    "new_claim_class": "Officially Documented",
+    "total_acquisition_observations": 112,
+    "source_image_records": 260,
+    "consolidated_image_records": 301,
+    "new_acquisition_observations": 0,
+    "new_source_image_records": 0,
+    "new_public_binary_or_image_assets": 0,
+    "meaning": "One historical document observation, not an independent cartridge test, newly qualified firmware release or resolved physical question."
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20081109012311id_/http://www.ezflash.cn:80/faq.htm",
+      "publisher": "Manufacturer-hosted EZ Wiki-derived English quickstart; original individual/corporate authorship not independently authenticated",
+      "locators": "Original HTML line48: Plus/kernel1.72 adaptation;442: backupR+X;452: restoreR+Y;489–494: consistent final hotkey list.",
+      "access": "One ordinary exact archive replay, no redirect; original entity, declared ISO-8859-1/all-ASCII bytes and actual Memento independently checked. No linked program or image fetched.",
+      "received_bytes": 32341,
+      "received_sha256": "aee53add7ab894a94d151eb4ba8a9ed71dc455076df1d2bfb933b0f164e339c8",
+      "received_SHA1_matches_CDX": "4BPUND642ALLQMUXS32LCEN63XE67CIB",
+      "actual_capture_UTC": "2008-11-09T01:23:11Z",
+      "limits": "The Chinese restoration subsection still conflicts with its own final table. Neither cause, editorial sequence nor universal runtime behavior is established. Server dates and version labels do not authenticate first publication; the adaptations are not independent engineering corroboration."
+    }
+  ],
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 140,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_texts": 2520,
+    "whole_audit_bytes_preserved": true,
+    "new_audit_stages": 0,
+    "original_proof_queue_entries_preserved": 1202,
+    "physical_capacity_full_format_or_transition_questions_resolved": 0,
+    "remaining_proof_needed": "Existing component inventories, capacity, version-qualified software/maintenance outcomes, full binary formats and transition/recovery ranges remain open. Display wording counts overlap and are not independent physical facts."
+  },
+  "additional_avenues": [
+    {
+      "source": "Actually observed Vi support-thread page2 URL",
+      "outcome": "One exact archive-index request returned HTTP200 and zero captures. No page2 body, same-unit outcome or HELP/PCB pairing was inspected; no global source-absence conclusion."
+    },
+    {
+      "source": "Deluxe U8 candidate component documentation",
+      "outcome": "Prior ACN2547 and vendor-list work was checked first. New index descriptions do not identify a fitted stack; ordinary reader failed and a single HTTPS GET stopped at certificate hostname validation, without bypass/retry. No neighboring-part density, aggregate subtraction or replacement inference."
+    },
+    {
+      "source": "Manufacturer-linked Chinese Air manual row",
+      "outcome": "The observed air-cn.pdf listing remains a concrete document lead. Ordinary reader access failed; child/root browser inventory exposed no enabled browser surface and root native-window selection did not yield a usable UI. No manual bytes, instructions, version or first-publication claim adopted."
+    }
+  ],
+  "preservation_scope": "All 874 earlier serialized claims, all 2,520 comparison values and the complete audit/history, the original 1,202 proof entries, 81 frozen inputs and 34 historical reports are preserved. Changes comprise one additive Plus note/source binding, one DS claim, one exact source-registry record and appended logs/status; generated references are synchronized. Assets, photographs, permissions, photo PDF, Catalog, hardware, firmware/artifact data, scripts, styles and workflow remain unchanged.",
+  "hardware_json_hash_mode": "utf8-lf-sha256-v1",
+  "hardware_json_sha256": "131788c8cecf5812fece25c173790ea4dde222f62b4eee86cb3bd467a128617e",
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T16:44:39.389712+00:00",
+      "checks": {
+        "frozen": {
+          "head": "0cac07d1cd7ef77a0612dc439c13978f6075e05d",
+          "frozen_inputs": 81,
+          "historical_reports": 34
+        },
+        "evidence": {
+          "old_claim_objects_and_serialized_items_exact": 874,
+          "new_documentary_claims": 1,
+          "total_claims": 875,
+          "package_observations_exact": 112,
+          "source_images_exact": 260,
+          "all_other_evidence_ledgers_byte_exact": true
+        },
+        "data": {
+          "all_Catalog_hardware_firmware_and_comparison_inputs_byte_exact": true,
+          "old_sources": 1306,
+          "exact_new_sources": 1,
+          "exact_old_backlink_targets": 0,
+          "consolidated_image_objects_exact": 301
+        },
+        "markdown_and_code": {
+          "exact_raw_model_inverses": 1,
+          "model_categories_each": 47,
+          "sibling_Markdown_and_script_content_unchanged": true,
+          "status_exact_approved_inverse": true
+        },
+        "assets_logs_reports": {
+          "Assets_exact": 152,
+          "permissions_exact": 7,
+          "PDF_exact": true,
+          "historical_reports_exact": 34,
+          "old_log_prefixes_exact": true,
+          "appended_log_bytes": {
+            "Legacy": 0,
+            "Modern": 0,
+            "DS_GB": 1802,
+            "Community_and_Visual": 4056
+          }
+        },
+        "fields": {
+          "comparison_cells_exact": 2520,
+          "audit_complete_bytes_and_history_exact": true,
+          "initial_proof_queue_exact": 1202,
+          "new_audit_stages": 0,
+          "generic_cells": 140,
+          "unresolved_wording_cells": 491,
+          "fully_resolved_physical_questions": 0
+        }
+      },
+      "errors": []
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 440,
+      "checks": [
+        {
+          "label": "reviewed-text-tests",
+          "exit_code": 0,
+          "log": "clean-reviewed-text-tests.log"
+        },
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0,
+          "log": "clean-build_image_catalog.log"
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0,
+          "log": "clean-build_reference.log"
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0,
+          "log": "clean-build_firmware_packages.log"
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0,
+          "log": "clean-add_banners.log"
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0,
+          "log": "clean-build_plain_text.log"
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0,
+          "log": "clean-validate_guide.log"
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0,
+          "log": "clean-validate_hardware_catalog.log"
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0,
+          "log": "clean-workflow-evidence-and-hardware-pages.log"
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0,
+          "log": "clean-workflow-hardware-page-bodies.log"
+        },
+        {
+          "label": "site",
+          "exit_code": 0,
+          "log": "clean-site.log"
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0,
+          "log": "clean-publication-boundary.log"
+        }
+      ]
+    },
+    "comparison": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T16:30:47.039573+00:00",
+      "current_counts": {
+        "entries": 70,
+        "cells": 2520,
+        "cells_containing_unresolved_text": 491,
+        "generic_unknown_cells": 140,
+        "accessory_generic_unknown_cells": 0
+      },
+      "unchanged_renderer_cells": 2520,
+      "whole_canonical_audit_bytes_exact": true,
+      "canonical_audit_sha256": "c29c2194fe7d01c417158739e93ec19396b9beec7c7aedce9f1311148a60703c",
+      "new_audit_stage_or_timestamp": false,
+      "scope": "New historical-document notes do not change comparison values; preserve the entire previous partial-format assessment/history and its unresolved proof needs."
+    },
+    "actual_mobile_desktop_rendering": "selected actual screenshots inspected",
+    "scope": "Maintained structural, source, preservation and workflow-equivalent checks plus selected actual mobile/desktop rendering; publication follows separately.",
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T16:43:53.004946+00:00",
+      "scope": "Actual selected candidate preview screenshots after the browser became available in HB27; earlier unavailability is retained as history.",
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "theme": "dark",
+        "checks": [
+          {
+            "page": "Models/GBA_NDS/2008_EZ-Flash_V_Plus/#21428",
+            "observed": "Complete new English paragraph fits beside the Chinese-source conflict, with bold version/control labels, readable source links and distinct following Cheat Support heading. The English FAQ href matches the inspected exact capture."
+          }
+        ]
+      },
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "theme": "light",
+        "checks": [
+          {
+            "page": "Models/GBA_NDS/2008_EZ-Flash_V_Plus/#21428",
+            "observed": "Complete new English paragraph fits beside the Chinese-source conflict, with bold version/control labels, readable source links and distinct following Cheat Support heading. The English FAQ href matches the inspected exact capture."
+          }
+        ]
+      },
+      "no_observed_document_horizontal_overflow": true,
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true,
+      "user_tab_untouched": true,
+      "interaction_limit": "A mouse click timed out after scrolling the paragraph into view; the actual screenshot was then inspected. Documented keyboard input changed/restored the theme successfully. No DOM mutation script or substitute automation API was used.",
+      "assets_and_theme_styles_unchanged": true
+    }
+  },
+  "publication_status": "Validated local snapshot; actual Ubuntu CI and live publication verification follow separately after the authorized commit."
+}

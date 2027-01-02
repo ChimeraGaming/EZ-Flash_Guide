@@ -271,6 +271,8 @@ Finish the game save, power off after activity completes and copy every generate
 
 The manufacturer-hosted Chinese FAQ describes itself as a wiki adaptation for **EZ5 Plus/kernel 1.72**. Its restore subsection prints **R+X**, while its final hotkey list prints **R+Y** for loading. This internal historical-document conflict does not change the separately inspected 1.86/1.90 shipped-help evidence or establish a universal restore control. [Historical FAQ][V42].
 
+The maker-hosted English adaptation for **EZ5 Plus/kernel 1.72** consistently labels **R+X for backup** and **R+Y for restoration** in both its detailed instructions and hotkey list. This clarifies the documentary contrast, without resolving the Chinese inconsistency or proving runtime behavior. [English FAQ][V44].
+
 <a id="21429"></a>
 ## [21429] Cheat Support
 
@@ -456,3 +458,5 @@ January 2, 2027 static inspection checked the original 1.86 container and select
 [V42]: https://web.archive.org/web/20081227085728id_/http://www.ezflash.cn/faq-c.htm "Historical manufacturer-hosted Wiki-derived Plus/kernel 1.72 usage page; conflicting restore labels"
 
 [V43]: https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/ProductDocuments/DataSheets/ProASIC%C2%AE3-Flash-Family-FPGAs-with-Optimal-Soft-ARM-Datasheet-DS50003269.pdf "Microchip DS50003269C, printed pages 2 and 5; A3P250 is a ProASIC 3 device"
+
+[V44]: https://web.archive.org/web/20081109012311id_/http://www.ezflash.cn:80/faq.htm "Maker-hosted Wiki-derived English Plus/kernel 1.72 quickstart; consistent backup/restore labels"

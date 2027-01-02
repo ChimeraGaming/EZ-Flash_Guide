@@ -11014,6 +11014,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-70ee41d31b3b33cb",
+    "url": "https://web.archive.org/web/20081109012311id_/http://www.ezflash.cn:80/faq.htm",
+    "referenced_by": [
+      "claim:21400-012"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-9e4290a90433e88d",
     "url": "https://web.archive.org/web/20081227085728id_/http://www.ezflash.cn/faq-c.htm",
     "referenced_by": [
