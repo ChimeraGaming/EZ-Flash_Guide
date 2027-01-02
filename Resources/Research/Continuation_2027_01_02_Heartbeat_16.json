@@ -1,0 +1,341 @@
+{
+  "generated_at_utc": "2027-01-02T01:54:40+00:00",
+  "status": "passed",
+  "research_status": "Active. Complete fitted-memory/BOM, documentary/publication bounds, accepted transitions and physical maintenance/recovery qualifications remain; Writer3 photographs deferred.",
+  "scope": "Earlier original Junior FW2/K1.01 package documentation and exact committed Air Kernel Fix file provenance. Raw-file labels distinguish a binary from an archive without changing prior entry outputs. All 2,520 comparison texts remain unchanged; no generic or physical closure.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 339,
+      "modern": 203,
+      "ds_gb": 217,
+      "community_and_visuals": 85,
+      "torii": 19
+    },
+    "total_claims": 863,
+    "prior_claims_preserved": 861,
+    "new_claims": 2,
+    "package_counts": {
+      "legacy_packages": 32,
+      "modern_packages": 31,
+      "ds_gb_packages": 49
+    },
+    "total_acquisition_observations": 112,
+    "prior_acquisition_observations_preserved": 110,
+    "new_acquisition_observations": 2,
+    "new_model_history_projections": 1,
+    "source_image_records_unchanged": 258,
+    "consolidated_image_records_unchanged": 299,
+    "permission_recorded_originals_unchanged": 41,
+    "new_public_image_or_binary_assets": 0,
+    "count_meaning": "File/acquisition observations, per-model history projections and display cells are not unique releases, independent physical facts or specimens."
+  },
+  "Junior_archive": {
+    "status": "passed",
+    "checked_at_utc": "2027-01-02T01:40:16.175930+00:00",
+    "raw_bytes": 394916,
+    "raw_sha256": "7d82b72d53a4bf84acb26a7c9f7a1df9a5bfae3aac5d7be571c9c85a00e9e5f4",
+    "raw_CDX_digest": "UEJXYQV3JE2DYC46RNJFYBT4F2IPGKIV",
+    "decoded_ZIP_bytes": 396877,
+    "decoded_ZIP_sha256": "790721d5bd104e4c114951ea750546f76fcb6a29ccff85b1bed4a2cf2cb84b5d",
+    "members": 12,
+    "normal_members_checked": 6,
+    "sidecars_not_extracted": 6,
+    "selected": [
+      {
+        "member": "µ¢┤µû░σ▒ÑσÄå.txt",
+        "filename_bytes_hex": "e69bb4e696b0e5b1a5e58e862e747874",
+        "zip_utf8_flag": false,
+        "size": 744,
+        "crc32": "470094a8",
+        "sha256": "b25ee19e9d295afc81b26c85f6a1ab481b3e435ad4decb184220b73d4018adb3"
+      },
+      {
+        "member": "Σ╜┐τö¿σëìσ┐àΦ»╗.txt",
+        "filename_bytes_hex": "e4bdbfe794a8e5898de5bf85e8afbb2e747874",
+        "zip_utf8_flag": false,
+        "size": 982,
+        "crc32": "d9e8d7df",
+        "sha256": "138820db1b8ed800baa344e6ec3f272f40b324d0dd63c1f9c257827da9b4d628"
+      },
+      {
+        "member": "ezgb.dat",
+        "filename_bytes_hex": "657a67622e646174",
+        "zip_utf8_flag": false,
+        "size": 557056,
+        "crc32": "ac0673ff",
+        "sha256": "8adcfc5088fc0ab9d9bea9a3206afff6b54cf8e98e9318585456bd10720d5068"
+      },
+      {
+        "member": "Changelog.txt",
+        "filename_bytes_hex": "4368616e67656c6f672e747874",
+        "zip_utf8_flag": false,
+        "size": 549,
+        "crc32": "ed027f4b",
+        "sha256": "8557bd20ab342517dbbf9e126fffc533776c24d869a0018e4b24d72d0744a989"
+      },
+      {
+        "member": "readme.txt",
+        "filename_bytes_hex": "726561646d652e747874",
+        "zip_utf8_flag": false,
+        "size": 801,
+        "crc32": "b576324f",
+        "sha256": "a35518bab13b37d818a62910a8889500cc860ff84032ee3b76d068ef59fc3770"
+      },
+      {
+        "member": "Update_FW2.gb",
+        "filename_bytes_hex": "5570646174655f4657322e6762",
+        "zip_utf8_flag": false,
+        "size": 182284,
+        "crc32": "f48b36e6",
+        "sha256": "cbd6fba35db5b3af56c6d59e542ad01b85f9f1146ea31350f4ca835b16a2e206"
+      }
+    ],
+    "scope": "Independent raw/gzip/ZIP identities, original length/CRC/hash and exact UTF8 derivatives; original local-header filename bytes/flags/default-decoder and explicit strictUTF8 interpretation separately checked. Ordinary changelog/readme scope only; no execution, implementation, source build, hardware write, media playback or safe-transition/physical proof."
+  },
+  "Junior_scope": {
+    "original_url": "http://www.ezflash.cn/zip/juniorkernel20200104.zip",
+    "actual_capture": "20200106021255",
+    "transport": "Original raw gzip 394,916 bytes/CDX identity and separately decoded ZIP 396,877 bytes are two fingerprints of one acquisition. Content-Encoding declared gzip; raw retained before format validation.",
+    "documentation": "Both changelogs labelFW2/K1.01. Target updater/readme names do not establish an installed-source minimum or a kernel/runtime version. Historical limits of 32 root items, 100 files per folder and FAT32/32 KB clusters and prompted power-off/FW0 retry untilFW2 remain version-scoped, distinct from affectedFW6 loading precautions. Chinese MBC30 wording is experimental.",
+    "filename_scope": "UTF-8 flags unset. Exact original header bytes/hex and default CP437 representation remain recorded separately from explicit strict UTF-8 name interpretations; no silent name rewrite. Six normal members checked; six __MACOSX/._ sidecar-named entries not extracted.",
+    "limits": "Member/capture dates do not establish first publication. No K1.02 mapping, source range, safe transition/downgrade, interrupted-write recovery, execution, source build or hardware test."
+  },
+  "community_file": {
+    "profile": "Resources/Community/Air_Kernel_Fix.md",
+    "author": "TheMechanix",
+    "source_url": "https://github.com/The-Mechanix/ezairkernel/blob/50d4f0c54d0237aeec23cecbfd7ce00885b729e8/ezairkernel.bin",
+    "repository_pin": "50d4f0c54d0237aeec23cecbfd7ce00885b729e8",
+    "filename": "ezairkernel.bin",
+    "bytes": 2123424,
+    "sha256": "d22deaca7a14a00fd181e4ab17b8d2f87565c0adb6cf2c7dd2c9b23716b15ffa",
+    "sha1": "fb1496d5138d711e7271d2268f7252500ee15f4b",
+    "git_blob": "e0bc08af8eb8b2a1cb353724c298e87332ebc1e4",
+    "proof": "One ordinary HTTPS GET of API-returned pinned download_url retained unchanged; independent size/SHA/Git blob-header fingerprint matches actual metadata. Whole-file SHA1 and Git blob identity remain distinct.",
+    "limits": "Qualifies committed-file identity only. Forum ZIP equality, build/version/emulator composition, source functional correspondence, installed acceptance, physical repair/safety and rollback remain unverified. No binary parsing/version scan/disassembly/build/execution or hardware operation. Earlier same-day metadata-only claim/log checkpoint is preserved; commit time is not binary build/publication time.",
+    "public_distribution": "Only source links/fingerprints published; no binary rehosting or manufacturer-stock version change."
+  },
+  "package_presentation": {
+    "status": "passed",
+    "checked_at_utc": "2027-01-02T01:42:23.422621+00:00",
+    "prior_entry_outputs_byte_identical": 110,
+    "raw_binary_labels_verified": true,
+    "new_archive_members_invented": false,
+    "script_sha256": "144b64fa0696a52f73ad1265249cb53ab975ef8c606272c8a932552fd53d15bf",
+    "scope": "Narrow binary-only file/hash/format labels; all110 previous archive observations render exactly as before. No behavior/source/safety qualification."
+  },
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_texts": 2520,
+    "generic_cells_replaced": 0,
+    "physical_questions_resolved": 0,
+    "all_generic_cells_keep_specific_proof_needs": true,
+    "bounded_file_provenance_question_qualified": 1
+  },
+  "additional_avenues": [
+    {
+      "source": "Maker article43 separately exposed Vista061227 shell href",
+      "outcome": "One exact original-URL index query returned200/empty array. Previously queried normal061227 link was not repeated; this is not global absence or compatibility proof for another shell."
+    },
+    {
+      "source": "ELITEMT LP62S2048X original-document avenue",
+      "outcome": "No qualifying original sheet acquired. Strongest AMIC-labelled viewer inaccessible/403 on one exact normalGET; prior failed Datasheet4U URL not repeated. No cross-brand density/equivalence, full inventory or replacement qualification adopted."
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T01:54:36.798241+00:00",
+      "checks": {
+        "frozen": {
+          "frozen_files": 73,
+          "historical_reports": 25,
+          "baseline_head": "fc12e3bd9e12d5549661db33119cd5555f4716ab"
+        },
+        "evidence": {
+          "prior_claim_objects_preserved": 861,
+          "new_claims": 2,
+          "claim_counts": {
+            "legacy": 339,
+            "modern": 203,
+            "ds_gb": 217,
+            "community_and_visuals": 85,
+            "torii": 19
+          },
+          "total_claims": 863,
+          "prior_acquisition_observations_preserved": 110,
+          "new_acquisitions": 2,
+          "package_counts": {
+            "legacy_packages": 32,
+            "modern_packages": 31,
+            "ds_gb_packages": 49
+          },
+          "total_acquisitions": 112,
+          "prior_source_images_preserved": 258,
+          "new_source_images": 0,
+          "source_image_counts": {
+            "legacy_images": 86,
+            "modern_images": 54,
+            "ds_gb_images": 99,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          },
+          "old_serialized_items_exact": true
+        },
+        "catalog": {
+          "catalog_inputs_UI_revisions_images_exact": true,
+          "consolidated_images_unchanged": 299,
+          "firmware_rows_changed": 1,
+          "new_model_history_projections": 1,
+          "old_acquisition_projections_preserved": 110,
+          "new_acquisition_projections": 2,
+          "modern_group_insertion_and_DS_append_exact": true,
+          "new_source_records": 5,
+          "old_source_records_with_added_backlinks": 0,
+          "other_data_files_exact": 20
+        },
+        "assets_and_history": {
+          "assets_exact": 152,
+          "permission_manifests_exact": 7,
+          "photo_pdf_exact": true,
+          "old_log_byte_prefixes_preserved": true,
+          "appended_log_bytes": {
+            "Legacy": 0,
+            "Modern": 3048,
+            "DS_GB": 3533,
+            "Community_and_Visual": 2828
+          },
+          "historical_reports_exact": 25
+        },
+        "fields": {
+          "comparison_texts_unchanged": 2520,
+          "generic_cells_with_proof_needs": 141,
+          "unresolved_wording_cells": 491,
+          "generic_or_physical_closures": 0,
+          "old_1202_queue_and_per_cell_histories_preserved": true
+        },
+        "models_profile_and_renderer": {
+          "existing_Markdown_with_exact_approved_changes": 3,
+          "new_profiles": 0,
+          "other_model_and_community_Markdown_exact": 44,
+          "status_only_approved_addition": true,
+          "renderer_hash_approved": true,
+          "prior_110_entry_renders_independently_equal": true,
+          "raw_binary_labels_and_no_invented_members": true,
+          "new_prose_public_path_pattern_check": true
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T01:54:13.183589+00:00",
+      "scope": "Actual selected fresh production-preview screenshots, not all pages/devices/themes.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "checks": [
+          {
+            "page": "Docs/Firmware_Packages/#ezairkernelbin-observation-74ca7d867cb3",
+            "theme": "light",
+            "observed": "Unofficial target scope, source links, recorded file size, complete FileSHA256 and raw file-format label fit cleanly; no archive/member fiction."
+          },
+          {
+            "page": "Models/GB/2019_EZ-Flash_Junior/#21017",
+            "theme": "dark",
+            "observed": "Complete earlier FW2/K1.01 history paragraph, AUTO SAVE/experimental MBC30 context, sidecar counts, readme limits and retained FW6/source-minimum/recovery qualifications readable beside prior FW3 history."
+          }
+        ]
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "checks": [
+          {
+            "page": "Resources/Community/Air_Kernel_Fix/#17303",
+            "theme": "dark",
+            "observed": "Dated earlier/later provenance paragraph, full fileSHA256 and Gitblob wrap inside content column, with complete file-only/runtime/rollback qualifications visible."
+          },
+          {
+            "page": "Docs/Firmware_Packages/#juniorkernel20200104zip-observation-b747d910dfae",
+            "theme": "light",
+            "observed": "ZIP target/links, decoded size396877, complete archiveSHA256 and capture/checkdate readable. Additional scroll showed all six selected filenames with two explicit strictUTF8/flag-unset aliases and scoped inspection text; no document overflow."
+          }
+        ]
+      },
+      "no_observed_document_horizontal_overflow": true,
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 429,
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ],
+      "scope": "Fresh isolated Windows workflow-equivalent production build/boundary. Actual Ubuntu CI/live validation follows separately after commit."
+    },
+    "limit": "No physical qualification or exhaustive-research claim."
+  },
+  "hardware_json_sha256": "83e7e7e6322d82a96f80b979f1af4bd76f33d002e25c527444d60aaf4d444879"
+}

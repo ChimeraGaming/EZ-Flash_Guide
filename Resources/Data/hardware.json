@@ -23380,7 +23380,7 @@
       "installation": "Commit pending save and back up. Existing affected November 27 stock FW6 needs 16 KB-or-smaller clusters before an updater load. Maker says repeat if upgrade returns to FW4 until FW7 is displayed; ZIP has no separate source-minimum/migration readme. This does not establish every safe transition.",
       "known_issues": "New public pair has no independent specific 32 KiB-cluster-fix, per-board or community-mod qualification. Pinned public source still identifies 1.06 and is not a reproduced 1.07 build. Older replacement FW6 large-cluster load fault remains documented.",
       "recovery": "Matched kernel/card first. FW5-to 4 is described, but universal FW6/FW7 downgrade or unbrick safety is unverified.",
-      "archived_versions": "K1.04e/FW4; distinct K1.05e 0731/0918 FW5 builds; withdrawn November 24 FW6; replacement November 27 K1.06e/FW6; separate private December 16 FW7. January 2, 2027 actual-container follow-up inspected the historical FW3/K1.03 package and its version-scoped readme. No accepted source range or recovery guarantee follows.",
+      "archived_versions": "K1.04e/FW4; distinct K1.05e 0731/0918 FW5 builds; withdrawn November 24 FW6; replacement November 27 K1.06e/FW6; separate private December 16 FW7. January 2, 2027 actual-container follow-up inspected the historical FW3/K1.03 package and its version-scoped readme. No accepted source range or recovery guarantee follows. January 2, 2027 follow-up inspected an earlier original-host package whose changelogs label FW2/K1.01 and whose readme names Update_FW2.gb. This does not establish binary/runtime version equality, an installed-source minimum or a safe transition/recovery.",
       "verified": "2026-12-30",
       "status": "English and manufacturer-linked Chinese archives independently inspected: public FW7 updater members match; Chinese 491520-byte and English 163840-byte kernels differ. Actual visible-link receipts and hashes retained; no execution or private-build equality test. Historical FW4 and both dated FW5 ZIPs also recovered and fingerprinted separately; FW4 original readme/changelog inspected.",
       "package_history": [
@@ -23474,6 +23474,14 @@
           "filename": "juniorkernel20200112.zip; ezgb.dat; Update_FW3.gb; four UTF-8 documents",
           "source": "http://web.archive.org/web/20200119035210id_/http://www.ezflash.cn/zip/juniorkernel20200112.zip",
           "scope": "Historical <=32 root items including kernel/saver and <=100 files per folder; FAT32/32 KB clusters. Names Update_FW3.gb and prompt-directed power-off rather than reset; SELECT/HELP FW0 retry text until FW3. No explicit installed-source minimum or independently validated interrupted-write recovery. The 32 KB instruction remains historical/version-scoped and does not override affected FW6 loading precautions. Raw gzip and decoded ZIP hashes are distinct identities of one observation."
+        },
+        {
+          "date": "Updater member December 31, 2019; kernel January 3, 2020; documents January 3/4; actual January 6, 2020 capture. Member timezones and first-publication dates are unestablished.",
+          "kernel": "1.01, shipped changelog label; not a kernel literal/runtime identification",
+          "firmware": "2, named updater/readme target; installed-source minimum unestablished",
+          "filename": "juniorkernel20200104.zip; ezgb.dat; Update_FW2.gb; four text documents and six sidecar-named entries",
+          "source": "http://web.archive.org/web/20200106021255id_/http://www.ezflash.cn/zip/juniorkernel20200104.zip",
+          "scope": "Historical <=32 root items including kernel/saver and <=100 files per folder; FAT32/32 KB clusters. Names Update_FW2.gb and prompt-directed power-off rather than reset; SELECT/HELP FW0 retry wording until FW2, without an explicit installed-source minimum. Chinese changelog calls MBC30 experimental; no K1.02 attribution from filename. Raw gzip and decoded ZIP fingerprints are distinct identities of one artifact observation, and historical 32 KB advice does not override affected FW6 loading precautions."
         }
       ],
       "package_sha256": "36baaf0c029b6fd0b8fd85f40846eff2b706fd16a19fe6077d8db10083ce1d33",

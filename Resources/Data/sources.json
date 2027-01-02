@@ -4386,6 +4386,16 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-cc4a7cee2f2233f8",
+    "url": "http://web.archive.org/web/20200106021255id_/http://www.ezflash.cn/zip/juniorkernel20200104.zip",
+    "referenced_by": [
+      "EZ-FLASH Junior",
+      "claim:21000-067",
+      "ds_gb_packages:49"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-a9504dc5fb8465d6",
     "url": "http://web.archive.org/web/20200119035210id_/http://www.ezflash.cn/zip/juniorkernel20200112.zip",
     "referenced_by": [
@@ -6130,6 +6140,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-b96f737860299ef3",
+    "url": "http://www.ezflash.cn/zip/juniorkernel20200104.zip",
+    "referenced_by": [
+      "ds_gb_packages:49"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-f4548dfd3a387440",
     "url": "http://www.ezflash.cn/zip/juniorkernel20200112.zip",
     "referenced_by": [
@@ -6484,6 +6502,15 @@
     "url": "https://api.github.com/repos/Robert1991/ezbluekernel",
     "referenced_by": [
       "claim:BLUE-RTS-ISSUE-TRACKING"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-8343073c1afb8f64",
+    "url": "https://api.github.com/repos/The-Mechanix/ezairkernel/contents/?ref=50d4f0c54d0237aeec23cecbfd7ce00885b729e8",
+    "referenced_by": [
+      "claim:COM-AIR-MECHANIX-PINNED-FILE-20261206",
+      "modern_packages:31"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -9225,6 +9252,15 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-278c6c26c040b90f",
+    "url": "https://github.com/The-Mechanix/ezairkernel/blob/50d4f0c54d0237aeec23cecbfd7ce00885b729e8/ezairkernel.bin",
+    "referenced_by": [
+      "claim:COM-AIR-MECHANIX-PINNED-FILE-20261206",
+      "modern_packages:31"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-1eaef46031f41792",
     "url": "https://github.com/YoshKoz/ez-flash-ii-usb-flasher",
     "referenced_by": [
@@ -10575,6 +10611,14 @@
     "url": "https://raw.githubusercontent.com/Excalica/Satoru/288928bc5d1283784d900fc943883be28d566bff/docs/satoru_languages.png",
     "referenced_by": [
       "COMM-IMG-SATORU-LANGUAGES"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-0ba99a96412a0e42",
+    "url": "https://raw.githubusercontent.com/The-Mechanix/ezairkernel/50d4f0c54d0237aeec23cecbfd7ce00885b729e8/ezairkernel.bin",
+    "referenced_by": [
+      "modern_packages:31"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

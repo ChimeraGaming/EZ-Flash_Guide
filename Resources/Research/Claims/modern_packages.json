@@ -2434,5 +2434,27 @@
       "sha256": "0f35b39878952638103b450a5ba0a3bccd48e879b36ae4c341a34ea9606c6ce1",
       "scope": "Direct complete-byte equality, not merely a matching kernel member."
     }
+  },
+  {
+    "model": "EZ-FLASH Air",
+    "artifact_type": "community_kernel_binary",
+    "target_scope": "Unofficial TheMechanix Air Kernel Fix. The developer documents an installed FW5/K1.06 prerequisite; this observation identifies a pinned committed file, not stock firmware, tested acceptance or a safe transition.",
+    "original_url": "https://raw.githubusercontent.com/The-Mechanix/ezairkernel/50d4f0c54d0237aeec23cecbfd7ce00885b729e8/ezairkernel.bin",
+    "source_page": "https://github.com/The-Mechanix/ezairkernel/blob/50d4f0c54d0237aeec23cecbfd7ce00885b729e8/ezairkernel.bin",
+    "api_metadata_url": "https://api.github.com/repos/The-Mechanix/ezairkernel/contents/?ref=50d4f0c54d0237aeec23cecbfd7ce00885b729e8",
+    "repository_commit": "50d4f0c54d0237aeec23cecbfd7ce00885b729e8",
+    "filename": "ezairkernel.bin",
+    "status": "accessed",
+    "checked_on": "2027-01-02",
+    "download_method": "One ordinary exact HTTPS GET of the pinned download_url actually returned by the repository directory API; default TLS verification, no custom headers, URL variants or retries.",
+    "size": 2123424,
+    "sha1": "fb1496d5138d711e7271d2268f7252500ee15f4b",
+    "sha256": "d22deaca7a14a00fd181e4ab17b8d2f87565c0adb6cf2c7dd2c9b23716b15ffa",
+    "git_blob_sha": "e0bc08af8eb8b2a1cb353724c298e87332ebc1e4",
+    "git_blob_comparison": "Recomputed SHA1 of Git's blob header plus the retained exact bytes matches the pinned directory entry. The ordinary whole-file SHA1 is a distinct fingerprint, not the Git blob identifier.",
+    "observed_format": "raw binary",
+    "date_basis": "Static acquisition January 2, 2027. The pinned snapshot commit is dated December 6, 2026 at 03:10:23 UTC; that date does not establish this binary's build, upload or first-publication time.",
+    "inspection": "Opaque file-byte length, whole-file SHA1/SHA256 and Git blob identity only. No archive or member inventory applies. No version-string scan, instruction/disassembly/data parsing, emulator/media extraction, source build, payload execution or hardware operation.",
+    "limitations": "Identifies the file committed at this exact repository pin only. No forum ZIP equality, reproducible source/build correspondence, embedded emulator composition, named runtime version, physical test, accepted firmware-source range, installation, repair or rollback qualification follows. The earlier same-day metadata-only checkpoint remains historical. The forum displays ezairkernel.zip, but its actual attachment href/bytes were not recovered in this pass; an exact canonical-thread GET returned 403 and stopped. No binary is rehosted by this record, and this is not a new official stock version."
   }
 ]

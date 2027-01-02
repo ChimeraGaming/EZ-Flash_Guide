@@ -1160,5 +1160,24 @@
     "checked_on": "2027-01-02",
     "access_method": "Original pinned developer README retained through GitHub connector and its Git blob identity checked. Only original documentation, directory and release metadata were read; no save, media, program, payload, source implementation, build or hardware test.",
     "limitations": "Officially Documented refers to this community developer's own documentation, not EZ-FLASH approval. Not independent verification of runtime behavior, all stock defects, data-loss prevention, custom save-directory layout, conversion/RTC/state compatibility or return-to-stock handoff. The displayed forum ZIP and repository binary bytes were not acquired or equated with this source. The empty checked GitHub releases collection does not establish absence of forum/other distribution. Repository Apache-2.0 declaration is not a separate grant for every included asset."
+  },
+  {
+    "claim_id": "COM-AIR-MECHANIX-PINNED-FILE-20261206",
+    "model": "EZ-FLASH Air",
+    "category": "Community Kernel File Provenance",
+    "statement": "The ezairkernel.bin file committed in TheMechanix's Air Kernel Fix repository at 50d4f0c54d0237aeec23cecbfd7ce00885b729e8 is 2,123,424 bytes, SHA256 d22deaca7a14a00fd181e4ab17b8d2f87565c0adb6cf2c7dd2c9b23716b15ffa. Its recomputed Git blob identifier matches e0bc08af8eb8b2a1cb353724c298e87332ebc1e4 in the actual pinned API directory entry.",
+    "evidence_class": "Independently Verified",
+    "source_url": "https://github.com/The-Mechanix/ezairkernel/blob/50d4f0c54d0237aeec23cecbfd7ce00885b729e8/ezairkernel.bin",
+    "source_locator": "Pinned directory contents entry ezairkernel.bin, size 2,123,424 and Git blob e0bc08af8eb8b2a1cb353724c298e87332ebc1e4; actual API-returned raw download_url retained January 2, 2027. Whole-file SHA1 fb1496d5138d711e7271d2268f7252500ee15f4b differs by definition from the Git blob-header fingerprint.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Original pinned directory metadata through GitHub connector, then one ordinary exact returned download_url HTTPS GET with default TLS verification. Static length/hashes/Git blob identity only; no payload parsing, version scan, build, execution or hardware operation.",
+    "limitations": "Community file-provenance evidence only, not manufacturer approval, source-to-binary functional correspondence, exact emulator/build version, forum ZIP identity or physical installation/repair/safe-transition/rollback proof. The old metadata-only checkpoint is retained with its original scope. The commit's December 6, 2026 metadata does not establish binary build/upload/publication time. The forum attachment remains unacquired; no archive-member description is invented for this raw file.",
+    "supporting_sources": [
+      {
+        "url": "https://api.github.com/repos/The-Mechanix/ezairkernel/contents/?ref=50d4f0c54d0237aeec23cecbfd7ce00885b729e8",
+        "locator": "Actually accessed pinned directory entry and its returned download_url, not a guessed raw path."
+      }
+    ]
   }
 ]

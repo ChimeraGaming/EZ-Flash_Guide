@@ -86,6 +86,7 @@ def package_entry(record, dataset):
     if digest and not re.fullmatch(r'[0-9a-fA-F]{64}', digest):
         raise ValueError(f'Invalid SHA-256 record: {filename}')
     size = record.get('size', record.get('bytes'))
+    raw_binary = record.get('artifact_type', '').endswith('_binary')
     text = f'### `{clean(filename)}` (observation {observation_id(record, dataset)})\n\n'
     target = record.get('target_scope') or record.get('model')
     if target:
@@ -110,13 +111,16 @@ def package_entry(record, dataset):
         text += f' | [Source page]({url(record["source_page"])})'
     text += '\n\n'
     if size is not None:
-        text += '**Recorded archive size:** ' + clean(f'{size:,}' if isinstance(size, int) else size) + ' bytes.\n\n'
-    text += '**Archive SHA-256:** ' + (f'`{digest.lower()}`' if digest else 'not recorded in this ledger') + '\n\n'
+        size_label = 'Recorded file size' if raw_binary else 'Recorded archive size'
+        text += '**' + size_label + ':** ' + clean(f'{size:,}' if isinstance(size, int) else size) + ' bytes.\n\n'
+    hash_label = 'File SHA-256' if raw_binary else 'Archive SHA-256'
+    text += '**' + hash_label + ':** ' + (f'`{digest.lower()}`' if digest else 'not recorded in this ledger') + '\n\n'
     if record.get('capture'):
         text += '**Archive capture:** `' + clean(record['capture']) + '` (archive timestamp, not a release date).\n\n'
     text += '**Record checked:** ' + clean(record.get('checked_on', 'not recorded')) + '.\n\n'
     if record.get('observed_format'):
-        text += '**Observed container:** ' + clean(record['observed_format']) + '.\n\n'
+        format_label = 'Observed file format' if raw_binary else 'Observed container'
+        text += '**' + format_label + ':** ' + clean(record['observed_format']) + '.\n\n'
     members = selected_members(record)
     if members:
         highlights = member_highlights(members)

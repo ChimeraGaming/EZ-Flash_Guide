@@ -2934,5 +2934,18 @@
   "checked_on": "2027-01-02",
   "access_method": "Independent retained exact raw replay followed by standard gzip Content-Encoding decoding, complete ZIP metadata/CRC inspection and plain documents. First reader earlier retained metadata only; no repeat by that reader. No payload execution.",
   "limitations": "Kernel member January 10, 2020; updater/docs January 11; actual January 19, 2020 capture. Member timezones and first publication unestablished. Historical readme instructions do not establish an accepted source-version range, safe transitions/downgrades, uninterrupted or interrupted-write recovery, universal directory/media support, or equivalence to later FW4/FW5/FW6/public-private FW7. The 32 KB recommendation is package-specific and does not override the affected November 27 FW6 loading precautions. No K1.03 ASCII kernel label was found in the bounded candidate-label search; version pairing is documented by the shipped changelogs. Updater bytes were fingerprinted only, without implementation/UI/control-flow analysis or execution."
+},
+{
+  "claim_id": "21000-067",
+  "model": "EZ-FLASH Junior",
+  "category": "Early changelog-labelled FW2/K1.01 archive and historical readme",
+  "statement": "The actual early Junior HTTP response decodes through declared gzip Content-Encoding into a 12-file ZIP: six normal kernel/updater/text members and six __MACOSX/._ sidecar-named entries. Both changelogs label FW2 K1.01. The readme supplies historical directory/formatting and target-FW2 prompt/HELP wording without an installed-source minimum.",
+  "evidence_class": "Independently Verified",
+  "source_url": "http://web.archive.org/web/20200106021255id_/http://www.ezflash.cn/zip/juniorkernel20200104.zip",
+  "source_locator": "Raw gzip 394916 bytes SHA256 7d82b72d53a4bf84acb26a7c9f7a1df9a5bfae3aac5d7be571c9c85a00e9e5f4, matching retained CDX UEJXYQV3JE2DYC46RNJFYBT4F2IPGKIV; decoded ZIP 396877 bytes SHA256 790721d5bd104e4c114951ea750546f76fcb6a29ccff85b1bed4a2cf2cb84b5d. ezgb.dat 557056 CRC AC0673FF; Update_FW2.gb 182284 CRC F48B36E6. Changelog.txt 549 CRC ED027F4B; readme.txt 801 CRC B576324F. FW2 K1.01 at byte offset 11 in original English changelog; raw filename bytes/flags separately verified for all 12 entries.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-02",
+  "access_method": "One ordinary exact raw replay, retained before format validation; standard declared gzip decoding; ZIP header/filename metadata, six original-member fingerprints and four ordinary text documents. No firmware/UI implementation analysis or execution.",
+  "limitations": "Updater member December 31, 2019; kernel January 3, 2020; documents January 3/4; actual January 6, 2020 capture. Member timezones and first-publication dates are unestablished. The FW2/K1.01 attribution is a shipped-document label, not a matched ASCII kernel version or hardware run. No K1.02 identity is inferred from the filename. Historical directory/media and prompt/HELP instructions do not establish an installed-source minimum, accepted update/downgrade range or interrupted-write recovery. The 32 KB cluster instruction does not override affected November 27 FW6 loading precautions. Six __MACOSX/._ entries are sidecar-named metadata whose bodies were not extracted. Only six normal kernel/updater/text members were selected; updater bytes were fingerprinted without implementation/UI/control-flow analysis or execution. ZIP name bytes were not rewritten; legacy CP437 default names and strict UTF-8 interpretations are separate metadata views because UTF-8 flags are unset."
 }
 ]

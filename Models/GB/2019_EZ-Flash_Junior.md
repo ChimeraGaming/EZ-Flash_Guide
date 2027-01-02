@@ -239,6 +239,8 @@ A December 30 repository recheck still returned head `5dc2758e5cdfce28ed0cbb1a3b
 
 The inspected early **juniorkernel20200112.zip** is a six-file ZIP with `ezgb.dat` (557,056 bytes), `Update_FW3.gb` (182,284 bytes) and four text documents. Its changelogs label **FW3/K1.03** and report MBC1M support; the version attribution is documentary. The historical English readme specifies at most 32 root items including the kernel/saver, at most 100 files per folder, FAT32/32 KB clusters, prompt-directed power-off rather than reset, and SELECT/HELP FW0 retry wording until FW3. These are package-specific instructions without an installed-source minimum or independently validated interrupted-write recovery, and do not override the affected FW6 loading precautions. Kernel January 10, 2020 and other-member January 11 dates, plus the January 19 capture, are not first-release proof. [Inspected original FW3 package][J47].
 
+The inspected early **juniorkernel20200104.zip** contains **12 files: six normal kernel/updater/text members and six `__MACOSX/._` sidecar entries**. Its changelogs label **FW2/K1.01**. The notes describe AUTO SAVE as SRAM-to-SD backup at kernel boot; the Chinese changelog calls MBC30 support experimental. This package's historical readme names `Update_FW2.gb`, limits the root to 32 items including kernel/saver and each folder to 100 files, gives FAT32/32 KB instructions, and describes prompt-directed power-off plus SELECT/HELP FW0 retry wording until FW2. It gives no installed-source minimum or independently validated interrupted-write recovery and does not override affected FW6 loading precautions. Kernel/updater version attribution remains documentary, and member/capture dates do not establish first publication. [Inspected early FW2 package][J48].
+
 <a id="21018"></a>
 ## [21018] Official Downloads
 
@@ -500,12 +502,16 @@ Historical manufacturer pages were recovered through actual CDX-returned HTTP ar
 
 - [Inspected early FW3/K1.03 package][J47]: original member fingerprints, decoded ZIP/raw HTTP identity and historical readme scope
 
+- [Inspected early FW2/K1.01 package][J48]: documentary version/readme scope, raw gzip/decoded ZIP fingerprints and explicit filename-encoding metadata
+
 <a id="21047"></a>
 ## [21047] Last Verified Date
 
 2026-12-30 for the JoepVK component-face PNG, recovered FW4/FW5 archive identities and original readme, newly observed public K1.07e/FW7 package and notes, bounded official-source recheck, original announcement, website chronology, public-folder receipt and targeted power/infrared reviews; earlier source and package checks retain their December 29 dates in the ledger. No cartridge testing. Remaining gaps: exact first-sale day; a complete manufacturer revision map; the CR1220 versus later research holder-description conflict; a revision-controlled console-power series with a complete written setup; physical validation and byte equivalence of private/public FW7; exact historical/current first-publication times; matching 1.07 source; new-pair cluster/mod compatibility; accepted historical source-version bounds; and exhaustive peripheral/link compatibility. The guide distinguishes physical RAM from its smaller active address map and public releases from privately supplied updates.
 
 January 2, 2027 static inspection checked the early FW3/K1.03 documentation package, raw gzip versus decoded ZIP identity and original-member fingerprints; no runtime, source-minimum or recovery qualification.
+
+January 2, 2027 static inspection checked the earlier changelog-labelled FW2/K1.01 package, raw gzip/decoded ZIP identities, original member fingerprints and filename bytes; no runtime, source-minimum or recovery qualification.
 
 [J1]: https://www.ezflash.cn/product/ezflash-junior/ "Manufacturer Junior product page"
 [J2]: https://github.com/daid/ezflashjr/blob/master/doc/General.md "Daid Junior general architecture"
@@ -569,3 +575,5 @@ January 2, 2027 static inspection checked the early FW3/K1.03 documentation pack
 [J46]: https://gbatemp.net/threads/rapid-battery-drain-ez-flash-junior.620759/post-10529411 "Original JoepVK Junior component-face attachment 468185; post 26 on the same page corrects the initial marking interpretation"
 
 [J47]: http://web.archive.org/web/20200119035210id_/http://www.ezflash.cn/zip/juniorkernel20200112.zip "Actual early Junior response/decoded ZIP; FW3 K1.03 documentary label and version-specific readme scope"
+
+[J48]: http://web.archive.org/web/20200106021255id_/http://www.ezflash.cn/zip/juniorkernel20200104.zip "Actual early Junior raw/decoded archive; FW2 K1.01 documentary label and historical readme/filename scope"

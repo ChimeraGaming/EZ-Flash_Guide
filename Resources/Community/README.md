@@ -59,7 +59,7 @@ Maintenance observations are dated. A repository not marked archived is not a pr
 | [ZaindORp enhanced original-DE kernel](ZaindORp.md) | Original-DE stock-layout derivative; optional backup, NOR and theme features | `Stable_v8_k1.06`, June 14, 2026; BLUE excluded, exact backup/theme wording and return from its optional NOR layout remain qualified |
 | [Torii, Erik Båvenstrand](Torii.md) | Original DE 1.06 derivative with its own library, save slots, backups and artwork | v1.0.0 published November 15, 2026; later compatibility warnings distinguish original Rev A, Rev B and blue DE B |
 | [Oxygen, CouchCoOpRedux](Oxygen.md) | Separate Air custom kernel/menu using model-specific stock components | beta-1 prerelease published December 6, 2026; exact firmware build, pending-save handling and Prepare requirements apply |
-| [Air Kernel Fix, TheMechanix](Air_Kernel_Fix.md) | Air replacement kernel documented for an existing FW5/K1.06 baseline | Pinned December 6, 2026 README describes separate save extensions; compiled identity, hardware matrix and stock-return handoff remain unqualified |
+| [Air Kernel Fix, TheMechanix](Air_Kernel_Fix.md) | Air replacement kernel documented for an existing FW5/K1.06 baseline | Pinned December 6, 2026 README describes separate save extensions; forum-ZIP/source correspondence, hardware matrix and stock-return handoff remain unqualified |
 
 Profiles contain original source and release links. This repository does not rehost their binaries.
 

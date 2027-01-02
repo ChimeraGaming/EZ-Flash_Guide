@@ -3,7 +3,7 @@
 
 [Return to Index](../README.md#0000) | [Previous Section: firmware directory](Firmware.md) | [Next Section: storage](Directory_Structure.md) | [Related Guides: models](../Models/README.md)
 
-This index makes 110 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
+This index makes 112 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
 
 Observation IDs provide stable navigation locators; file comparisons use the separate full Archive SHA-256 recorded below.
 
@@ -1379,6 +1379,24 @@ The detailed ledger retains all 19 recorded member names and any per-member fing
 
 **Limit:** Whole current publisher/community ZIP identity is established for these two received artifacts. Low-level firmware pairing for 1.02, exact installed-source minimum, revision transitions and safe downgrade/recovery remain unqualified by the bundled texts. Earlier community-only access observations remain preserved as dated history.
 
+### `ezairkernel.bin` (observation 74ca7d867cb3)
+
+**Recorded target:** Unofficial TheMechanix Air Kernel Fix. The developer documents an installed FW5/K1.06 prerequisite; this observation identifies a pinned committed file, not stock firmware, tested acceptance or a safe transition.
+
+[Original address](https://raw.githubusercontent.com/The-Mechanix/ezairkernel/50d4f0c54d0237aeec23cecbfd7ce00885b729e8/ezairkernel.bin) | [Source page](https://github.com/The-Mechanix/ezairkernel/blob/50d4f0c54d0237aeec23cecbfd7ce00885b729e8/ezairkernel.bin)
+
+**Recorded file size:** 2,123,424 bytes.
+
+**File SHA-256:** `d22deaca7a14a00fd181e4ab17b8d2f87565c0adb6cf2c7dd2c9b23716b15ffa`
+
+**Record checked:** 2027-01-02.
+
+**Observed file format:** raw binary.
+
+**Inspection:** Opaque file-byte length, whole-file SHA1/SHA256 and Git blob identity only. No archive or member inventory applies. No version-string scan, instruction/disassembly/data parsing, emulator/media extraction, source build, payload execution or hardware operation.
+
+**Limit:** Identifies the file committed at this exact repository pin only. No forum ZIP equality, reproducible source/build correspondence, embedded emulator composition, named runtime version, physical test, accepted firmware-source range, installation, repair or rollback qualification follows. The earlier same-day metadata-only checkpoint remains historical. The forum displays ezairkernel.zip, but its actual attachment href/bytes were not recovered in this pass; an exact canonical-thread GET returned 403 and stopped. No binary is rehosted by this record, and this is not a new official stock version.
+
 <a id="0533"></a>
 ## [0533] Game Boy and DS packages
 
@@ -2297,6 +2315,28 @@ The detailed ledger retains all 19 recorded member names and any per-member fing
 **Inspection:** Six-member decoded ZIP inspected completely: kernel/updater fingerprints, four ordinary UTF-8 documents and only bounded candidate kernel-version strings. No archive payload executed. Raw HTTP gzip and decoded ZIP remain distinct identities of one artifact observation.
 
 **Limit:** Historical readme instructions do not establish an accepted source-version range, safe transitions/downgrades, uninterrupted or interrupted-write recovery, universal directory/media support, or equivalence to later FW4/FW5/FW6/public-private FW7. The 32 KB recommendation is package-specific and does not override the affected November 27 FW6 loading precautions. No K1.03 ASCII kernel label was found in the bounded candidate-label search; version pairing is documented by the shipped changelogs. Updater bytes were fingerprinted only, without implementation/UI/control-flow analysis or execution.
+
+### `juniorkernel20200104.zip` (observation b747d910dfae)
+
+**Recorded target:** EZ-FLASH Junior
+
+[Original address](http://www.ezflash.cn/zip/juniorkernel20200104.zip) | [Recorded archive copy](http://web.archive.org/web/20200106021255id_/http://www.ezflash.cn/zip/juniorkernel20200104.zip)
+
+**Recorded archive size:** 396,877 bytes.
+
+**Archive SHA-256:** `790721d5bd104e4c114951ea750546f76fcb6a29ccff85b1bed4a2cf2cb84b5d`
+
+**Archive capture:** `20200106021255` (archive timestamp, not a release date).
+
+**Record checked:** 2027-01-02.
+
+**Observed container:** ZIP.
+
+**File highlights:** `ezgb.dat`; `Update_FW2.gb`; `Changelog.txt`; `readme.txt`; `更新履历.txt (strict UTF-8 name interpretation; flag unset)`; `使用前必读.txt (strict UTF-8 name interpretation; flag unset)`.
+
+**Inspection:** Raw HTTP response retained before format validation; normal gzip decode to a separate ZIP; full 12-entry metadata inventory and raw central/local filename-byte/flag verification. Six normal member sizes/CRCs/hashes and four UTF-8 text documents inspected. No sidecar bodies or firmware implementation inspected, and no payload executed.
+
+**Limit:** The FW2/K1.01 attribution is a shipped-document label, not a matched ASCII kernel version or hardware run. No K1.02 identity is inferred from the filename. Historical directory/media and prompt/HELP instructions do not establish an installed-source minimum, accepted update/downgrade range or interrupted-write recovery. The 32 KB cluster instruction does not override affected November 27 FW6 loading precautions. Six __MACOSX/._ entries are sidecar-named metadata whose bodies were not extracted. Only six normal kernel/updater/text members were selected; updater bytes were fingerprinted without implementation/UI/control-flow analysis or execution. ZIP name bytes were not rewritten; legacy CP437 default names and strict UTF-8 interpretations are separate metadata views because UTF-8 flags are unset.
 
 <a id="0534"></a>
 ## [0534] Compare a download with a recorded package
