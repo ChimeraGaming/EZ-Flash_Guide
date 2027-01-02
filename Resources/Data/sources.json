@@ -642,6 +642,15 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-de1106ff4e7a1e65",
+    "url": "http://i.imgur.com/6zXFcZZ.jpg",
+    "referenced_by": [
+      "LEG-IMG-II-PSXPHILE-256-20130806",
+      "claim:LEG-II-PSXPHILE-256-POWERSTAR-PHOTO-20130806"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-e129333b8c8f8b30",
     "url": "http://i124.photobucket.com/albums/p4/dark_emty_soul2/20131004_192242.jpg",
     "referenced_by": [
@@ -3645,6 +3654,17 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-7ccb948b80a63806",
+    "url": "http://web.archive.org/web/20150124180051id_/http://www.ezflash.cn/zip/ez5kernel080806.zip",
+    "referenced_by": [
+      "EZ-FLASH V",
+      "EZ-FLASH V Plus",
+      "claim:21300-024",
+      "ds_gb_packages:47"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-f600713b148d1afd",
     "url": "http://web.archive.org/web/20150125175036/http://www.ezflash.cn/zip/ez5kernel071013.zip",
     "referenced_by": [
@@ -4362,6 +4382,16 @@
       "DSGB-IMG-094",
       "DSGB-IMG-095",
       "DSGB-IMG-096"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-a9504dc5fb8465d6",
+    "url": "http://web.archive.org/web/20200119035210id_/http://www.ezflash.cn/zip/juniorkernel20200112.zip",
+    "referenced_by": [
+      "EZ-FLASH Junior",
+      "claim:21000-066",
+      "ds_gb_packages:48"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -6068,6 +6098,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-da96cededdf92df8",
+    "url": "http://www.ezflash.cn/zip/ez5kernel080806.zip",
+    "referenced_by": [
+      "ds_gb_packages:47"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-fa737dfec4a4fa88",
     "url": "http://www.ezflash.cn/zip/ez5shell061227.zip",
     "referenced_by": [
@@ -6088,6 +6126,14 @@
     "url": "http://www.ezflash.cn/zip/ezfirmwareV9.rar",
     "referenced_by": [
       "ds_gb_packages:13"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-f4548dfd3a387440",
+    "url": "http://www.ezflash.cn/zip/juniorkernel20200112.zip",
+    "referenced_by": [
+      "ds_gb_packages:48"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -8103,6 +8149,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-3612c64b636b8a8f",
+    "url": "https://gbatemp.net/threads/ez-flash-air-kernel-fix.687280/",
+    "referenced_by": [
+      "claim:COM-AIR-MECHANIX-PREREQUISITE-20261205"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-9a8590d82765358e",
     "url": "https://gbatemp.net/threads/ez-flash-air-problem-menu-not-working-on-gba-works-on-nds.675492/",
     "referenced_by": [
@@ -8143,6 +8197,23 @@
       "claim:20800-047",
       "claim:AIR-102-PUBLISHER-CONTAINER-20270101",
       "modern_packages:18"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-d5fb6360114e3622",
+    "url": "https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730589",
+    "referenced_by": [
+      "claim:LEG-II-PSXPHILE-256-POWERSTAR-PHOTO-20130806"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-1b0f8248d9f48c06",
+    "url": "https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730955",
+    "referenced_by": [
+      "LEG-IMG-II-PSXPHILE-256-20130806",
+      "claim:LEG-II-PSXPHILE-256-POWERSTAR-PHOTO-20130806"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -9134,6 +9205,22 @@
     "url": "https://github.com/Sterophonick/omega-de-kernel/commit/b3cb2b49b313b4e9bae482057e5366c5bb3a515e",
     "referenced_by": [
       "claim:COM-SIMPLE-002"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-928c98f5cab1c303",
+    "url": "https://github.com/The-Mechanix/ezairkernel/blob/50d4f0c54d0237aeec23cecbfd7ce00885b729e8/README.md",
+    "referenced_by": [
+      "claim:COM-AIR-MECHANIX-SAVE-DOCS-20261206"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-8771fddebab20676",
+    "url": "https://github.com/The-Mechanix/ezairkernel/blob/50d4f0c54d0237aeec23cecbfd7ce00885b729e8/README.md#L1-L3",
+    "referenced_by": [
+      "claim:COM-AIR-MECHANIX-PREREQUISITE-20261205"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

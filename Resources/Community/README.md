@@ -34,7 +34,7 @@ Maintenance observations are dated. A repository not marked archived is not a pr
 | Original Omega DE Rev A/B | [SimpleDE](Simple.md#1522), [DS Style](DS_Style.md#1525), [DSSMM DE](DSSMM.md#1529), [ZaindORp](ZaindORp.md), slot. advance | These are the original DE revisions, not blue `EZODE-B` |
 | Original Omega DE Rev B / LX16 / firmware 7 | [Torii](Torii.md) | Author-tested combination only; Rev A has a black-screen report and current hold-off notice; blue DE B is unsupported |
 | Separate Omega DE B / BLUE | [Separate DS Style BLUE port](DS_Style.md#1525), [DSSMM BLUE](DSSMM.md#1529), [Robert1991 RTS patch](BLUE_RTS_Fix.md) | The BLUE launcher ports remain experimental; the RTS patch has a narrow author-tested SD/addon path. Original Omega/DE DS Style and SimpleDE binaries are not BLUE builds |
-| Air | [Oxygen beta](Oxygen.md), [DSSMM Air](DSSMM.md#1529) | Oxygen reports one FW3/K1.04 unit; its FW5/K1.06 build is untested and stock rollback requires its own Prepare handoff. DSSMM Air remains a separate experimental image |
+| Air | [TheMechanix's Air Kernel Fix](Air_Kernel_Fix.md#17301), [Oxygen beta](Oxygen.md), [DSSMM Air](DSSMM.md#1529) | Air Kernel Fix requires FW5/K1.06; its documented claims lack an independent hardware/rollback matrix. Oxygen reports one FW3/K1.04 unit; its FW5/K1.06 build is untested and stock rollback requires its own Prepare handoff. DSSMM Air remains a separate experimental image |
 | Junior | [ezgb mods, SGB Enabler and daid research](Junior.md) | Reviewed ezgb mods use the 1.06 baseline; compatibility with public stock 1.07/FW7 remains unqualified. Kernel-file replacement and flashed firmware are different operations |
 | Standard IV miniSD/microSD | [SuperFW-EZ4](Tools_and_Legacy.md#1538), [EZ4 skin/research project](Tools_and_Legacy.md#1539) | SuperFW-EZ4 is a separate custom workflow; its 16 MiB ceiling differs from stock NOR use |
 | Reform / IV Lite family | [EZ4 skin/research material](Tools_and_Legacy.md#1539) | SuperFW-EZ4's Reform/Lite support is explicitly untested; do not infer compatibility from shared stock software |
@@ -59,6 +59,7 @@ Maintenance observations are dated. A repository not marked archived is not a pr
 | [ZaindORp enhanced original-DE kernel](ZaindORp.md) | Original-DE stock-layout derivative; optional backup, NOR and theme features | `Stable_v8_k1.06`, June 14, 2026; BLUE excluded, exact backup/theme wording and return from its optional NOR layout remain qualified |
 | [Torii, Erik Båvenstrand](Torii.md) | Original DE 1.06 derivative with its own library, save slots, backups and artwork | v1.0.0 published November 15, 2026; later compatibility warnings distinguish original Rev A, Rev B and blue DE B |
 | [Oxygen, CouchCoOpRedux](Oxygen.md) | Separate Air custom kernel/menu using model-specific stock components | beta-1 prerelease published December 6, 2026; exact firmware build, pending-save handling and Prepare requirements apply |
+| [Air Kernel Fix, TheMechanix](Air_Kernel_Fix.md) | Air replacement kernel documented for an existing FW5/K1.06 baseline | Pinned December 6, 2026 README describes separate save extensions; compiled identity, hardware matrix and stock-return handoff remain unqualified |
 
 Profiles contain original source and release links. This repository does not rehost their binaries.
 

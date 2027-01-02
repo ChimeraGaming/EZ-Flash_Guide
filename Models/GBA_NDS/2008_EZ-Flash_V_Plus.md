@@ -184,6 +184,8 @@ The inspected **2.0RC6_9-18.rar** contains **34 entries (28 files/six directorie
 
 The inspected **190ob10.zip** contains **226 entries (214 files/12 directories)**, root `ez5sys.bin` (776,256 bytes) and `moonshl/`, rather than the later `EZ5Shell/` tree. Its kernel contains literal **1.90 beta 10**. The bundled English help identifies its own older **EZ5 Plus/kernel 1.72** adaptation and describes `SAVE` and `GBASAVE` backup locations; this is carried-forward documentation, not a beta10 or Vi-specific runtime test. March 18, 2009 kernel metadata and the February 2021 capture are not first-release proof. Neither archive lists a `.nds` updater or dedicated prerequisite README. Accepted source-version and transition safety remain unestablished. [Inspected beta10 archive][V40].
 
+The inspected **ez5kernel080806.zip**, linked as **1.86 for V/V Plus** by the original 2008 maker directory, contains **218 entries (207 files/11 directories)**, root `moonshl/` and `ez5sys.bin` (776,256 bytes). Its kernel contains the static title `Help EZ5 1.86`. The shipped English menu labels R+X as GBA-saver backup and R+Y as loading; `moonshl.ini` identifies `moonshl.sav` as MoonShell settings, not an NDS game-save path. August 6, 2008 kernel metadata and the January 2015 capture do not establish first publication, Vi applicability or a safe update path. [Inspected original 1.86 archive][V41].
+
 <a id="21418"></a>
 ## [21418] Official Downloads
 
@@ -378,6 +380,8 @@ Inspect dry contacts, shell fit and the microSD connector with power off. No uni
 - [Actual RC6 archive][V39] and [actual beta10 archive][V40]: static literal versions, complete manifests and older-scoped English help
 Archived primary pages and package manifests supersede unsupported generic filename/update assumptions. A package member timestamp is not automatically its first release date. The preserved V guide explicitly covers 1.60-1.90OB11, so later save paths remain version-scoped. No cartridge was tested for this guide. See the [claim ledger](../../Resources/Research/Claims/ds_gb.json) and [research log](../../Resources/Research/DS_GB_Research_Log.md). Credits: EZ-FLASH, Moonlight, FAST6191, ccosmos, GBASP and the cited original reviewers/wiki contributors.
 
+- [Inspected original 1.86 archive][V41]: exact ZIP member names, static help title and ordinary settings/menu scope
+
 <a id="21447"></a>
 ## [21447] Last Verified Date
 
@@ -392,6 +396,8 @@ Later January 1, 2027 static follow-up checked the original RC16 archive, select
 Further January 1, 2027 static inspection checked the original RC18 archive, selected ordinary text and literal versions; no runtime or hardware qualification.
 
 January 2, 2027 static inspection checked the original RC6/beta10 archives, selected ordinary English documentation and literal versions; no runtime or hardware qualification.
+
+January 2, 2027 static inspection checked the original 1.86 container and selected metadata/settings labels; no runtime or hardware qualification.
 
 [V1]: https://gbatemp.net/threads/new-ds-flash-kit-ez-flash-v.40536/ "Original 2006 EZ V announcement quoting the team"
 [V2]: https://gbatemp.net/threads/ez-flash-v-new-year-edition.69827/ "EZ V New Year Edition contemporary announcement"
@@ -442,3 +448,5 @@ January 2, 2027 static inspection checked the original RC6/beta10 archives, sele
 
 [V39]: http://web.archive.org/web/20150114131334id_/http://www.ezflash.cn/zip/2.0RC6_9-18.rar "Actual original-host RC6 RAR4; static kernel literal and full manifest"
 [V40]: http://web.archive.org/web/20210227044929id_/http://www.ezflash.cn/zip/190ob10.zip "Actual original-host beta10 ZIP; static kernel literal and older-scoped English help"
+
+[V41]: http://web.archive.org/web/20150124180051id_/http://www.ezflash.cn/zip/ez5kernel080806.zip "Actual original V/V Plus 1.86 ZIP; static version, complete manifest and ordinary settings/menu scope"

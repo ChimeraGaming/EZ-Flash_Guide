@@ -1045,6 +1045,18 @@ Generated from the original source ledgers and permission-backed local photo man
 
 **Limits:** Small source dimensions. No complete fitted memory stack, SRAM-density conclusion, cell/charge-circuit prescription, per-color BOM, universal board/loader support or additional physical-specimen count. The article’s client 1.03 / kernel 1.72 wording is a dated review setup, not universal compatibility. Archive captures and board print do not establish first publication, manufacture or launch.
 
+### LEG-IMG-II-PSXPHILE-256-20130806 · EZ-Flash II
+
+[Labelled front shell and one exposed battery-side PCB face in one photograph](https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730955) · [Original image](http://i.imgur.com/6zXFcZZ.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Posted by GBAtemp account Psxphile in his opened-cartridge reply. Photographer authorship/identity is not independently verified.. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown. No explicit applicable photograph reuse grant established.
+
+**Verification:** Unchanged original 966×1000 pixels independently inspected. **Access date:** 2027-01-02.
+
+**Limits:** One owner-presented labelled composition and one PCB face, not an authenticated complete pair or a measured memory inventory. No full U3 suffix/density, NOR identification, first/second PowerStar/A12 assignment, cell charging/replacement qualification, health test or universal BOM is established. Current post datetime is not an authenticated camera/manufacture date. The source does not document a completed replacement outcome.
+
 ### image_air_1 · Air
 
 [Packaging and cartridge](http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/) · [Original image](https://www.ezflash.cn/wp-content/uploads/2025/07/air01.jpg) · Manufacturer-hosted source

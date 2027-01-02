@@ -1409,6 +1409,25 @@ Review-linked Deluxe logic-side board with readable EZ414 / 2006.08 and ALTERA /
 **Reuse:** Unknown; no applicable image-reuse grant identified in the retrieved review. Source-link reference and private retention only.
 
 
+### <a id="image-leg-img-ii-psxphile-256-20130806"></a>EZ-Flash II: Labelled front shell and one exposed battery-side PCB face in one photograph (`LEG-IMG-II-PSXPHILE-256-20130806`)
+
+[Source page](https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730955), [image](http://i.imgur.com/6zXFcZZ.jpg)
+
+**Credit:** Posted by GBAtemp account Psxphile in his opened-cartridge reply. Photographer authorship/identity is not independently verified.
+
+The upper shell label visibly reads EZ-Flash II Power Star / EZ-Cart / 256Mb. The exposed lower board face shows U3 marked ELITEMT / LP62S2048X and a Panasonic VL2020 coin cell with metal tabs. The opposite board face and complete component suffixes are not shown or qualified.
+
+**Context:** Owner-presented PowerStar 256Mb sample; no first/second-generation or A12 board mapping established.
+
+**Image review:** Original pixels inspected on 2027-01-02.
+
+**Record checked:** 2027-01-02.
+
+**Limits:** One owner-presented labelled composition and one PCB face, not an authenticated complete pair or a measured memory inventory. No full U3 suffix/density, NOR identification, first/second PowerStar/A12 assignment, cell charging/replacement qualification, health test or universal BOM is established. Current post datetime is not an authenticated camera/manufacture date. The source does not document a completed replacement outcome.
+
+**Reuse:** Unknown. No explicit applicable photograph reuse grant established.
+
+
 
 <a id="1558"></a>
 ## [1558] Modern GBA sources

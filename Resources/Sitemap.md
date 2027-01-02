@@ -146,6 +146,7 @@ All canonical guide pages remain available alongside the visual tools. Generated
 
 ## Resources
 
+- [[17300] TheMechanix's Air Kernel Fix](Community/Air_Kernel_Fix.md)
 - [[16660] Robert1991 BLUE RTS loading patch](Community/BLUE_RTS_Fix.md)
 - [[1528] DS Style Merkin's Mix (DSSMM)](Community/DSSMM.md)
 - [[1524] DS Style, slot. advance and companion tools](Community/DS_Style.md)

@@ -394,6 +394,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16366](Research/Legacy_Research_Log.md#16366) | Newly examined 2Gb maker-index record and bounded software-host follow-up | Resources/Research/Legacy_Research_Log.md |
 | [16367](Research/Legacy_Research_Log.md#16367) | Full English 2Gb notice and localization-scope correction | Resources/Research/Legacy_Research_Log.md |
 | [16368](Research/Legacy_Research_Log.md#16368) | Attributed PowerStar runtime comparison | Resources/Research/Legacy_Research_Log.md |
+| [16369](Research/Legacy_Research_Log.md#16369) | Capacity-labelled PowerStar owner component photograph | Resources/Research/Legacy_Research_Log.md |
 | [16400](Research/Modern_Research_Log.md#16400) | Modern GBA primary-source audit | Resources/Research/Modern_Research_Log.md |
 | [16401](Research/Modern_Research_Log.md#16401) | What was examined | Resources/Research/Modern_Research_Log.md |
 | [16402](Research/Modern_Research_Log.md#16402) | Recovered manufacturer publication records | Resources/Research/Modern_Research_Log.md |
@@ -470,6 +471,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16473](Research/Modern_Research_Log.md#16473) | S71PL ordering-name and package-marking limits | Resources/Research/Modern_Research_Log.md |
 | [16474](Research/Modern_Research_Log.md#16474) | Conditional original-DE dealer-replacement response | Resources/Research/Modern_Research_Log.md |
 | [16475](Research/Modern_Research_Log.md#16475) | Original-DE EZODE/LX16 listing photographs with limited companion context | Resources/Research/Modern_Research_Log.md |
+| [16476](Research/Modern_Research_Log.md#16476) | Deeper Air Kernel Fix prerequisite and save-document review | Resources/Research/Modern_Research_Log.md |
 | [16500](Research/DS_GB_Research_Log.md#16500) | DS and GB research log | Resources/Research/DS_GB_Research_Log.md |
 | [16501](Research/DS_GB_Research_Log.md#16501) | Scope and evidence handling | Resources/Research/DS_GB_Research_Log.md |
 | [16502](Research/DS_GB_Research_Log.md#16502) | Archive transport and actual capture discovery | Resources/Research/DS_GB_Research_Log.md |
@@ -535,6 +537,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16562](Research/DS_GB_Research_Log.md#16562) | Actual RC16 and encoded-space OB4 archive observations | Resources/Research/DS_GB_Research_Log.md |
 | [16563](Research/DS_GB_Research_Log.md#16563) | Actual RC18 and OB7 archive observations | Resources/Research/DS_GB_Research_Log.md |
 | [16564](Research/DS_GB_Research_Log.md#16564) | Actual RC6 and beta10 archives, resource trees and carried-forward help | Resources/Research/DS_GB_Research_Log.md |
+| [16565](Research/DS_GB_Research_Log.md#16565) | Original V/V Plus 1.86 and early Junior FW3 documentation packages | Resources/Research/DS_GB_Research_Log.md |
 | [16600](Community/EZFlash_II_Writer.md#16600) | EZ-Flash II Writer by tinaut1986 | Resources/Community/EZFlash_II_Writer.md |
 | [16601](Community/EZFlash_II_Writer.md#16601) | Original project and release record | Resources/Community/EZFlash_II_Writer.md |
 | [16602](Community/EZFlash_II_Writer.md#16602) | Exact compatibility and test boundaries | Resources/Community/EZFlash_II_Writer.md |
@@ -647,6 +650,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16774](Research/Community_and_Visual_Research_Log.md#16774) | RC16/OB4 archive follow-through and scoped DE support advice | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16775](Research/Community_and_Visual_Research_Log.md#16775) | RC18/OB7 archive identities and bounded board-photo follow-through | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16776](Research/Community_and_Visual_Research_Log.md#16776) | Inspected EZODE/LX16 photographs and earlier V-family archives | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16777](Research/Community_and_Visual_Research_Log.md#16777) | Capacity-labelled PowerStar photo, early kernel identities and Air project documentation | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |
@@ -677,6 +681,12 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [17203](Community/ZaindORp.md#17203) | Save layout and return to another kernel | Resources/Community/ZaindORp.md |
 | [17204](Community/ZaindORp.md#17204) | Themes, plugins and source conflicts | Resources/Community/ZaindORp.md |
 | [17205](Community/ZaindORp.md#17205) | Sources and remaining limits | Resources/Community/ZaindORp.md |
+| [17300](Community/Air_Kernel_Fix.md#17300) | TheMechanix's Air Kernel Fix | Resources/Community/Air_Kernel_Fix.md |
+| [17301](Community/Air_Kernel_Fix.md#17301) | Identity and installed-version requirement | Resources/Community/Air_Kernel_Fix.md |
+| [17302](Community/Air_Kernel_Fix.md#17302) | Author-documented save changes | Resources/Community/Air_Kernel_Fix.md |
+| [17303](Community/Air_Kernel_Fix.md#17303) | Testing and feature limits | Resources/Community/Air_Kernel_Fix.md |
+| [17304](Community/Air_Kernel_Fix.md#17304) | Preserve progress before changing kernels | Resources/Community/Air_Kernel_Fix.md |
+| [17305](Community/Air_Kernel_Fix.md#17305) | Sources and outstanding qualification | Resources/Community/Air_Kernel_Fix.md |
 | [20000](../Models/GBA/2001_EZ-Flash_Advance.md#20000) | EZ-Flash Advance: identify the cartridge first | Models/GBA/2001_EZ-Flash_Advance.md |
 | [20001](../Models/GBA/2001_EZ-Flash_Advance.md#20001) | Choose the correct reference | Models/GBA/2001_EZ-Flash_Advance.md |
 | [20002](../Models/GBA/2001_EZ-Flash_Advance.md#20002) | Corrections and related guides | Models/GBA/2001_EZ-Flash_Advance.md |

@@ -2908,5 +2908,31 @@
   "checked_on": "2027-01-02",
   "access_method": "One normal raw replay of actual retained capture/original pair; installed 7-Zip static listing and selected extraction, byte counts/CRC checks, ordinary help scope and literal version metadata. No archive payload execution.",
   "limitations": "Kernel member March 18, 2009; English help member August 13, 2008; capture February 27, 2021. Member timezones and first publication unestablished. Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No accepted source-version range, transition/downgrade/recovery safety or exact first-publication date follows. Manifest observations do not establish absence of embedded routines. Only selected ordinary documents and kernel literal version metadata were inspected; other resources, plugins, settings/bookmark files and UI media were not extracted or played. The help text explicitly scopes itself to the older Plus/kernel 1.72 adaptation; it is not a fresh beta10 or Vi compatibility test. Equal selected menu INI bytes do not imply equal kernels or complete archives."
+},
+{
+  "claim_id": "21300-024",
+  "model": "EZ-FLASH V / V Plus",
+  "category": "Historical kernel archive identity and scoped settings documentation",
+  "statement": "The actual ez5kernel080806.zip capture contains 218 entries (207 files/11 directories), root moonshl/ and ez5sys.bin. Its kernel contains the static Help EZ5 1.86 title. The shipped English menu labels GBA backup/loading, while moonshl.ini identifies moonshl.sav as settings rather than an NDS game-save path.",
+  "evidence_class": "Independently Verified",
+  "source_url": "http://web.archive.org/web/20150124180051id_/http://www.ezflash.cn/zip/ez5kernel080806.zip",
+  "source_locator": "3032584 original ZIP bytes, SHA256 8bd8839752c98263a1b38006a88810d75499b8b8ab18356458bebec6e374f2b2; retained CDX AW4FE4FF26U3IXNEQZU5Z4E75ZO4LLLM and Memento agree. ez5sys.bin 776256 bytes, CRC32 11D7A020, SHA256 5c627d23702b13cbd65b86ffbac5216982b59a54c1b1adae1eed405a15f3380a; Help EZ5 1.86 at offset 235004. English.ini 1367 bytes and moonshl.ini 14829 bytes fingerprinted; settings comment and GBA shortcut labels only.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-02",
+  "access_method": "One ordinary exact raw replay, complete installed 7-Zip listing, selected original-member fingerprints and bounded plain settings/version text; no payload execution.",
+  "limitations": "Kernel member August 6, 2008; actual January 24, 2015 capture. Original2008 maker directory separately labels the target 1.86 for V/V Plus; member timezone/first publication unestablished. Static original V/V Plus 1.86 artifact only, bound to the original 2008 maker listing; not a Vi qualification or an identification of the separately listed 1.86H archive. No accepted source-version range, safe transition/recovery, actual save/cheat/3in1 outcome or exact first publication follows. Other plugins/UI resources were not extracted or played."
+},
+{
+  "claim_id": "21000-066",
+  "model": "EZ-FLASH Junior",
+  "category": "Historical FW3/K1.03 archive and package-specific readme",
+  "statement": "The retained January 2020 response decodes through its declared gzip Content-Encoding into a six-file ZIP with ezgb.dat, Update_FW3.gb and four text documents. Both shipped changelogs label FW3 K1.03. The historical readme specifies directory counts/formatting and prompt/HELP retry wording without an installed-source minimum.",
+  "evidence_class": "Independently Verified",
+  "source_url": "http://web.archive.org/web/20200119035210id_/http://www.ezflash.cn/zip/juniorkernel20200112.zip",
+  "source_locator": "Raw gzip 394142 bytes SHA256 033dbda842ccbbb43168ccc61b1e9f8a5d37918abefa23eb5cf4acffd092122d, matching retained CDX 5FQRVWEGQRGCAGMZIM2CYIHYB5NEIBO6; separately decoded ZIP 394838 bytes SHA256 0e4ed62f8f58ef92dc90ce26c1866a4618bb6dd0892bbaad656b135827d8bac7. ezgb.dat 557056 CRC 51B4C817, Update_FW3.gb 182284 CRC D2F33FF3; four UTF-8 docs, including readme 809 bytes CRC 7A518461 and Changelog 678 bytes CRC 4F60C1B6. FW3 K1.03 is a documentary label in Changelog.txt, not an observed kernel version string.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-02",
+  "access_method": "Independent retained exact raw replay followed by standard gzip Content-Encoding decoding, complete ZIP metadata/CRC inspection and plain documents. First reader earlier retained metadata only; no repeat by that reader. No payload execution.",
+  "limitations": "Kernel member January 10, 2020; updater/docs January 11; actual January 19, 2020 capture. Member timezones and first publication unestablished. Historical readme instructions do not establish an accepted source-version range, safe transitions/downgrades, uninterrupted or interrupted-write recovery, universal directory/media support, or equivalence to later FW4/FW5/FW6/public-private FW7. The 32 KB recommendation is package-specific and does not override the affected November 27 FW6 loading precautions. No K1.03 ASCII kernel label was found in the bounded candidate-label search; version pairing is documented by the shipped changelogs. Updater bytes were fingerprinted only, without implementation/UI/control-flow analysis or execution."
 }
 ]

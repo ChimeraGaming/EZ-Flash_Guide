@@ -1128,5 +1128,37 @@
     "checked_on": "2027-01-01",
     "access_method": "Connected GitHub fetch of the current public issue body/metadata in the actual 16-entry original-repository list. Original linked Discord correspondence not accessed; no outreach.",
     "limitations": "Secondhand public issue account, not an independently inspected unit or original private exchange. Exact capacity/PCB, actual writes, complete log, electrical diagnosis, cause and durable outcome remain unknown. Recognition/attempted fix versions do not establish successful writing, recovery or software-caused damage. No physical test performed."
+  },
+  {
+    "claim_id": "COM-AIR-MECHANIX-PREREQUISITE-20261205",
+    "model": "EZ-FLASH Air",
+    "category": "Custom Kernel Documented Prerequisite",
+    "statement": "TheMechanix's original Air Kernel Fix thread and pinned README require an Air already on FW5/K1.06. The author says the kernel is tested and working, but the inspected five-post discussion supplies no identified console/PCB specimen or reproducible test matrix. Its final reply asks about lower firmware without a loaded answer.",
+    "evidence_class": "Officially Documented",
+    "source_url": "https://gbatemp.net/threads/ez-flash-air-kernel-fix.687280/",
+    "source_locator": "Author posts 1 and 3, post-10961990 and post-10962030, displayed December 5, 2026; lower-FW request post-10962936 displayed December 7. Pinned README lines 1-3 at 50d4f0c54d0237aeec23cecbfd7ce00885b729e8. Forum datetime/timezone attributes were not inspected.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Complete canonical five-post public-reader discussion and original GitHub connector documentation/metadata. Exact pinned README bytes reproduce Git blob 1cea6d64e2b6515b86cc4deac471e509b18e40d9. No source implementation, compiled payload or hardware operation inspected/executed.",
+    "limitations": "Officially Documented means the community project's original developer statements, not manufacturer approval or independent physical qualification. No lower-FW support/absence, safe transition, downgrade/recovery, repair, all-batch or other-model capability follows. The project was already linked by the Air model; this is a deeper documentary review, not a first-discovery claim.",
+    "supporting_sources": [
+      {
+        "url": "https://github.com/The-Mechanix/ezairkernel/blob/50d4f0c54d0237aeec23cecbfd7ce00885b729e8/README.md#L1-L3",
+        "locator": "Author's explicit FW5/K1.06 prerequisite; commit metadata is not compiled release identity."
+      }
+    ]
+  },
+  {
+    "claim_id": "COM-AIR-MECHANIX-SAVE-DOCS-20261206",
+    "model": "EZ-FLASH Air",
+    "category": "Custom Kernel Documented Saves",
+    "statement": "The pinned Air Kernel Fix README describes checked save replacement, retaining pending-save flags after failed backup, three previous versions, and separate .sav GBA, .ssv GB/GBC and .nsv NES files. It describes importing matching progress from an older .esv while retaining that original. These remain attributed custom-kernel documentation.",
+    "evidence_class": "Officially Documented",
+    "source_url": "https://github.com/The-Mechanix/ezairkernel/blob/50d4f0c54d0237aeec23cecbfd7ce00885b729e8/README.md",
+    "source_locator": "Pinned README lines 13-19 (history, replacement, pending flag), 43 (Mode B save handling) and 71 (extensions/import); 7,908 exact UTF8 bytes, SHA256 20239ae7f1723d9e528b274f8ecc110c2ae56b7814c609375178135044352b38, Git blob 1cea6d64e2b6515b86cc4deac471e509b18e40d9. Current main commit is dated December 6, 2026 03:10:23 UTC, not an authenticated payload publication date.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Original pinned developer README retained through GitHub connector and its Git blob identity checked. Only original documentation, directory and release metadata were read; no save, media, program, payload, source implementation, build or hardware test.",
+    "limitations": "Officially Documented refers to this community developer's own documentation, not EZ-FLASH approval. Not independent verification of runtime behavior, all stock defects, data-loss prevention, custom save-directory layout, conversion/RTC/state compatibility or return-to-stock handoff. The displayed forum ZIP and repository binary bytes were not acquired or equated with this source. The empty checked GitHub releases collection does not establish absence of forum/other distribution. Repository Apache-2.0 declaration is not a separate grant for every included asset."
   }
 ]

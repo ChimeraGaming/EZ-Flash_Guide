@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-02T00:38:46+00:00",
+  "generated_at_utc": "2027-01-02T01:16:10+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -37,7 +37,7 @@
   "later_followup_cells": 519,
   "current_generic_cells_with_specific_proof_needs": 141,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "f566479f5dd9d2784a03e26d9af8847e98c07a43a1652303f1f1da32a28f5de5",
+  "current_hardware_json_sha256": "cf01d4b6d1f4451d14b2ec3f3b481f0c6b0e3ea29c7464d97d4036e660047a0f",
   "entries": [
     {
       "id": "model-20100",
@@ -26450,7 +26450,7 @@
           "parent_id": null,
           "text_changed": false,
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "non_generic_display_followup_history": [
             {
               "stage_id": "continuation-2027-01-02-heartbeat14",
@@ -26523,7 +26523,7 @@
           "text_changed": true,
           "previous_display_text": "Unknown for this revision; see parent model.",
           "generic_placeholder": false,
-          "changed_in_latest_followup": true,
+          "changed_in_latest_followup": false,
           "non_generic_display_followup_history": [
             {
               "stage_id": "continuation-2027-01-02-heartbeat14",
@@ -89048,10 +89048,10 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "An original-DE listing photograph now visibly identifies EZODE/XC6SLX16, while a companion photo reads RAMTRON/FM28V100-TG without serial-bound same-unit proof. Two qualified gap/limitation texts and source references acknowledge this new photographic evidence; no memory quantities or complete BOM are inferred. Two original RC6/beta10 archive observations also add static identities and older-help scope. Prior claims/images/packages, comparison assessments and frozen proof queue remain preserved. No generic comparison question or complete physical qualification is closed.",
+  "latest_followup_scope": "Two actual historical archive observations, one capacity-labelled PowerStar source photo and deeper original-author Air Kernel Fix documentation/profile. All 2520 comparison texts and generic proof needs remain unchanged; no fitted-density, safe-transition or physical repair closure.",
   "latest_followup_cells": 0,
   "latest_followup_changed_display_cells": 0,
-  "latest_followup_other_display_changes": 2,
+  "latest_followup_other_display_changes": 0,
   "latest_followup_retained_generic_cells": 141,
   "latest_followup_count_meaning": "Changed display cells can contain partial documentary context with remaining proof needs; they are not independently resolved physical facts.",
   "followup_stage_history": [
@@ -89288,6 +89288,18 @@
       ],
       "approved_scope_sha256": "29d8b10cc98b8c3830944e807052945c1691b23420ebc9b173433638771b1f1e",
       "scope": "An original-DE listing photograph now visibly identifies EZODE/XC6SLX16, while a companion photo reads RAMTRON/FM28V100-TG without serial-bound same-unit proof. Two qualified gap/limitation texts and source references acknowledge this new photographic evidence; no memory quantities or complete BOM are inferred. Two original RC6/beta10 archive observations also add static identities and older-help scope. Prior claims/images/packages, comparison assessments and frozen proof queue remain preserved. No generic comparison question or complete physical qualification is closed."
+    },
+    {
+      "stage_id": "continuation-2027-01-02-heartbeat15",
+      "baseline_generic_cells": 141,
+      "newly_assessed_generic_cells": 0,
+      "changed_display_cells": 0,
+      "retained_generic_cells": 141,
+      "other_display_changes": 0,
+      "fully_resolved_physical_questions": 0,
+      "nongeneric_display_changes": [],
+      "approved_scope_sha256": "fcd7ac80226e93dd3286823093b71203d52a93204443274a141b90b929085e73",
+      "scope": "Two actual historical archive observations, one capacity-labelled PowerStar source photo and deeper original-author Air Kernel Fix documentation/profile. All 2520 comparison texts and generic proof needs remain unchanged; no fitted-density, safe-transition or physical repair closure."
     }
   ],
   "latest_followup_baseline_generic_cells": 141

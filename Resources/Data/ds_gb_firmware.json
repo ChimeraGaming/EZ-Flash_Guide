@@ -11,7 +11,7 @@
     "installation": "Commit pending save and back up. Existing affected November 27 stock FW6 needs 16 KB-or-smaller clusters before an updater load. Maker says repeat if upgrade returns to FW4 until FW7 is displayed; ZIP has no separate source-minimum/migration readme. This does not establish every safe transition.",
     "known_issues": "New public pair has no independent specific 32 KiB-cluster-fix, per-board or community-mod qualification. Pinned public source still identifies 1.06 and is not a reproduced 1.07 build. Older replacement FW6 large-cluster load fault remains documented.",
     "recovery": "Matched kernel/card first. FW5-to 4 is described, but universal FW6/FW7 downgrade or unbrick safety is unverified.",
-    "archived_versions": "K1.04e/FW4; distinct K1.05e 0731/0918 FW5 builds; withdrawn November 24 FW6; replacement November 27 K1.06e/FW6; separate private December 16 FW7.",
+    "archived_versions": "K1.04e/FW4; distinct K1.05e 0731/0918 FW5 builds; withdrawn November 24 FW6; replacement November 27 K1.06e/FW6; separate private December 16 FW7. January 2, 2027 actual-container follow-up inspected the historical FW3/K1.03 package and its version-scoped readme. No accepted source range or recovery guarantee follows.",
     "verified": "2026-12-30",
     "status": "English and manufacturer-linked Chinese archives independently inspected: public FW7 updater members match; Chinese 491520-byte and English 163840-byte kernels differ. Actual visible-link receipts and hashes retained; no execution or private-build equality test. Historical FW4 and both dated FW5 ZIPs also recovered and fingerprinted separately; FW4 original readme/changelog inspected.",
     "package_history": [
@@ -97,6 +97,14 @@
         "filename": "Update_FW7_20261225.zip > Update_FW7_20261225.gb",
         "source": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=42098142&fk=924a55",
         "scope": "Actual Chinese-folder archive updater member is byte-identical to the English public member. No source-minimum readme, private December 16 equality or safe arbitrary transition is inferred."
+      },
+      {
+        "date": "Kernel member January 10, 2020; updater/docs January 11; actual January 19, 2020 capture. Member timezones and first publication unestablished.",
+        "kernel": "1.03, bundled changelog label",
+        "firmware": "3, bundled label; source minimum unestablished",
+        "filename": "juniorkernel20200112.zip; ezgb.dat; Update_FW3.gb; four UTF-8 documents",
+        "source": "http://web.archive.org/web/20200119035210id_/http://www.ezflash.cn/zip/juniorkernel20200112.zip",
+        "scope": "Historical <=32 root items including kernel/saver and <=100 files per folder; FAT32/32 KB clusters. Names Update_FW3.gb and prompt-directed power-off rather than reset; SELECT/HELP FW0 retry text until FW3. No explicit installed-source minimum or independently validated interrupted-write recovery. The 32 KB instruction remains historical/version-scoped and does not override affected FW6 loading precautions. Raw gzip and decoded ZIP hashes are distinct identities of one observation."
       }
     ],
     "package_sha256": "36baaf0c029b6fd0b8fd85f40846eff2b706fd16a19fe6077d8db10083ce1d33"
@@ -221,7 +229,7 @@
     "installation": "Complete matched card kernel; internal updater requires exact hardware/readme",
     "known_issues": "No SDHC; NYE historical card/save issues; old bootloader",
     "recovery": "Matched kernel/card first; identified original V bootstrap transition only. No universal hardware unbrick verified.",
-    "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry. Later January 1, 2027 static inspection also recovered RC16 with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows. Further January 1, 2027 static inspection recovered RC18 original-host container with literal versions and original-member fingerprints; dates remain member/capture metadata and no transition/recovery qualification follows. January 2, 2027 static inspection recovered RC6 and beta10 original-host containers with literal versions and original-member fingerprints; beta10 carries older Plus/kernel 1.72 help. Dates remain member/capture metadata and no transition/recovery qualification follows.",
+    "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry. Later January 1, 2027 static inspection also recovered RC16 with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows. Further January 1, 2027 static inspection recovered RC18 original-host container with literal versions and original-member fingerprints; dates remain member/capture metadata and no transition/recovery qualification follows. January 2, 2027 static inspection recovered RC6 and beta10 original-host containers with literal versions and original-member fingerprints; beta10 carries older Plus/kernel 1.72 help. Dates remain member/capture metadata and no transition/recovery qualification follows. January 2, 2027 actual-container follow-up inspected the historical V/V Plus 1.86 artifact and selected ordinary settings/menu text. No accepted source range or recovery guarantee follows.",
     "verified": "2027-01-01",
     "status": "2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Original 2007/2008 manufacturer loader/kernel pairs statically fingerprinted. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Original maker-linked 1.33 one-member loader ZIP statically fingerprinted; required separate shell payload remains unacquired. Maker-linked January 2 manual documentation archive inspected separately from kernel releases; early filesystem/resource/save-path evidence remains version-scoped. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. Later January 1, 2027 follow-up statically inspected the original-host RC17 RAR4 capture with CDX/Memento matching, selected CRC/hash and literal version checks. Prior notice-only observations remain historical; no runtime/hardware qualification.",
     "package_history": [
@@ -329,6 +337,14 @@
         "filename": "190ob10.zip; ez5sys.bin",
         "source": "http://web.archive.org/web/20210227044929id_/http://www.ezflash.cn/zip/190ob10.zip",
         "scope": "moonshl/help/english.txt explicitly identifies its own adaptation scope as EZ5 Plus and kernel 1.72. It documents SAVE and GBASAVE backup locations, but is carried-forward documentation rather than a new 1.90 runtime test or Vi-specific qualification. The selected English menu INI is byte-identical to the previously inspected 1.90OB11 menu INI, not whole-package equality. Resources: moonshl/. No .nds updater file or dedicated prerequisite README is listed in the manifest. Accepted source-version and transition safety remain unestablished."
+      },
+      {
+        "date": "Kernel member August 6, 2008; actual January 24, 2015 capture. Original2008 maker directory separately labels the target 1.86 for V/V Plus; member timezone/first publication unestablished.",
+        "kernel": "1.86, static help-title string",
+        "firmware": "Not an updater qualification",
+        "filename": "ez5kernel080806.zip; ez5sys.bin; moonshl/",
+        "source": "http://web.archive.org/web/20150124180051id_/http://www.ezflash.cn/zip/ez5kernel080806.zip",
+        "scope": "Shipped R+X GBA-saver backup and R+Y saver-loading labels, plus R+A 3in1 launch and overwrite prompts; not independently tested actions. Comment identifies moonshl.sav as MoonShell settings; this is not evidence of an NDS game-save path. V/V Plus scope only; no Vi or transition qualification."
       }
     ],
     "documentation_history": [
@@ -353,7 +369,7 @@
     "installation": "Complete matched card kernel only; original-V bootstrap and Vi internal updater are not V Plus procedures",
     "known_issues": "Wrong original-V updater or mixed kernel files",
     "recovery": "Matched kernel/card first; do not use original V bootstrap or Vi recovery tools. No universal hardware unbrick verified.",
-    "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry. Later January 1, 2027 static inspection also recovered RC16 with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows. Further January 1, 2027 static inspection recovered RC18 original-host container with literal versions and original-member fingerprints; dates remain member/capture metadata and no transition/recovery qualification follows. January 2, 2027 static inspection recovered RC6 and beta10 original-host containers with literal versions and original-member fingerprints; beta10 carries older Plus/kernel 1.72 help. Dates remain member/capture metadata and no transition/recovery qualification follows.",
+    "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry. Later January 1, 2027 static inspection also recovered RC16 with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows. Further January 1, 2027 static inspection recovered RC18 original-host container with literal versions and original-member fingerprints; dates remain member/capture metadata and no transition/recovery qualification follows. January 2, 2027 static inspection recovered RC6 and beta10 original-host containers with literal versions and original-member fingerprints; beta10 carries older Plus/kernel 1.72 help. Dates remain member/capture metadata and no transition/recovery qualification follows. January 2, 2027 actual-container follow-up inspected the historical V/V Plus 1.86 artifact and selected ordinary settings/menu text. No accepted source range or recovery guarantee follows.",
     "verified": "2027-01-01",
     "status": "2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. Later January 1, 2027 follow-up statically inspected the original-host RC17 RAR4 capture with CDX/Memento matching, selected CRC/hash and literal version checks. Prior notice-only observations remain historical; no runtime/hardware qualification.",
     "package_history": [
@@ -412,6 +428,14 @@
         "filename": "190ob10.zip; ez5sys.bin",
         "source": "http://web.archive.org/web/20210227044929id_/http://www.ezflash.cn/zip/190ob10.zip",
         "scope": "moonshl/help/english.txt explicitly identifies its own adaptation scope as EZ5 Plus and kernel 1.72. It documents SAVE and GBASAVE backup locations, but is carried-forward documentation rather than a new 1.90 runtime test or Vi-specific qualification. The selected English menu INI is byte-identical to the previously inspected 1.90OB11 menu INI, not whole-package equality. Resources: moonshl/. No .nds updater file or dedicated prerequisite README is listed in the manifest. Accepted source-version and transition safety remain unestablished."
+      },
+      {
+        "date": "Kernel member August 6, 2008; actual January 24, 2015 capture. Original2008 maker directory separately labels the target 1.86 for V/V Plus; member timezone/first publication unestablished.",
+        "kernel": "1.86, static help-title string",
+        "firmware": "Not an updater qualification",
+        "filename": "ez5kernel080806.zip; ez5sys.bin; moonshl/",
+        "source": "http://web.archive.org/web/20150124180051id_/http://www.ezflash.cn/zip/ez5kernel080806.zip",
+        "scope": "Shipped R+X GBA-saver backup and R+Y saver-loading labels, plus R+A 3in1 launch and overwrite prompts; not independently tested actions. Comment identifies moonshl.sav as MoonShell settings; this is not evidence of an NDS game-save path. V/V Plus scope only; no Vi or transition qualification."
       }
     ]
   },

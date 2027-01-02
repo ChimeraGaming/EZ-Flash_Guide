@@ -237,6 +237,8 @@ Luke Esau reports receiving manufacturer 1.06 source on November 18, 2026; that 
 
 A December 30 repository recheck still returned head `5dc2758e5cdfce28ed0cbb1a3b2ac204ca585ec7`; its `ui_text.h` labels the builds `K1.06e`/`K1.06c`. Matching K1.07 source publication was not established by this bounded default-history/header check. Do not assign the 1.06 source directory bound or community-mod compatibility to the new public pair. [Version header][J40].
 
+The inspected early **juniorkernel20200112.zip** is a six-file ZIP with `ezgb.dat` (557,056 bytes), `Update_FW3.gb` (182,284 bytes) and four text documents. Its changelogs label **FW3/K1.03** and report MBC1M support; the version attribution is documentary. The historical English readme specifies at most 32 root items including the kernel/saver, at most 100 files per folder, FAT32/32 KB clusters, prompt-directed power-off rather than reset, and SELECT/HELP FW0 retry wording until FW3. These are package-specific instructions without an installed-source minimum or independently validated interrupted-write recovery, and do not override the affected FW6 loading precautions. Kernel January 10, 2020 and other-member January 11 dates, plus the January 19 capture, are not first-release proof. [Inspected original FW3 package][J47].
+
 <a id="21018"></a>
 ## [21018] Official Downloads
 
@@ -496,10 +498,14 @@ Battery replacement is the least invasive hardware task after backups, but holde
 
 Historical manufacturer pages were recovered through actual CDX-returned HTTP archive snapshots after early automated access failed. A later ordinary parent-browser visit resolved current download access; the live November 27 ZIP and the newly listed December 30 K1.07e/FW7 ZIP were inspected separately, with displayed member checksums as recorded above. The official product list is advertising, not an exhaustive compatibility test. Community research distinguishes hardware measurements, simulation and static analysis. No cartridge was tested for this guide. The [claim ledger](../../Resources/Research/Claims/ds_gb.json) and [research log](../../Resources/Research/DS_GB_Research_Log.md) record source-specific limitations. Credits include EZ-FLASH, Daid, Luke Esau, moon_rabbit, Makho, GBASP and the named forum investigators.
 
+- [Inspected early FW3/K1.03 package][J47]: original member fingerprints, decoded ZIP/raw HTTP identity and historical readme scope
+
 <a id="21047"></a>
 ## [21047] Last Verified Date
 
 2026-12-30 for the JoepVK component-face PNG, recovered FW4/FW5 archive identities and original readme, newly observed public K1.07e/FW7 package and notes, bounded official-source recheck, original announcement, website chronology, public-folder receipt and targeted power/infrared reviews; earlier source and package checks retain their December 29 dates in the ledger. No cartridge testing. Remaining gaps: exact first-sale day; a complete manufacturer revision map; the CR1220 versus later research holder-description conflict; a revision-controlled console-power series with a complete written setup; physical validation and byte equivalence of private/public FW7; exact historical/current first-publication times; matching 1.07 source; new-pair cluster/mod compatibility; accepted historical source-version bounds; and exhaustive peripheral/link compatibility. The guide distinguishes physical RAM from its smaller active address map and public releases from privately supplied updates.
+
+January 2, 2027 static inspection checked the early FW3/K1.03 documentation package, raw gzip versus decoded ZIP identity and original-member fingerprints; no runtime, source-minimum or recovery qualification.
 
 [J1]: https://www.ezflash.cn/product/ezflash-junior/ "Manufacturer Junior product page"
 [J2]: https://github.com/daid/ezflashjr/blob/master/doc/General.md "Daid Junior general architecture"
@@ -561,3 +567,5 @@ Historical manufacturer pages were recovered through actual CDX-returned HTTP ar
 [J45]: http://web.archive.org/web/20220108101209id_/https://www.ezflash.cn/zip/ezjunior-fw5-0918.zip "Actual recovered manufacturer-host September-named FW5 ZIP"
 
 [J46]: https://gbatemp.net/threads/rapid-battery-drain-ez-flash-junior.620759/post-10529411 "Original JoepVK Junior component-face attachment 468185; post 26 on the same page corrects the initial marking interpretation"
+
+[J47]: http://web.archive.org/web/20200119035210id_/http://www.ezflash.cn/zip/juniorkernel20200112.zip "Actual early Junior response/decoded ZIP; FW3 K1.03 documentary label and version-specific readme scope"

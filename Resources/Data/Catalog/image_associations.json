@@ -1,7 +1,7 @@
 {
-  "reviewed_on": "2027-01-01",
+  "reviewed_on": "2027-01-02",
   "ledger": "Resources/Research/Claims/legacy_images.json",
-  "ledger_sha256": "c756d69d36d30f59bc825f8ebe266168f69a051302c510e82c5014f9cd7e599a",
+  "ledger_sha256": "16a3b435b6b9bfbd61bccad9aa91cbf4c8b02a4a6a3f26531181f3781848800c",
   "meaning": "Reviewed source-context associations; not extra product, component or variant qualification. Empty associations remain explicit.",
   "records": [
     {
@@ -716,6 +716,14 @@
       ],
       "accessory_ids": [],
       "association_scope": "Original reviewer explicitly names Deluxe white and pairs these shell-removed views. Parent 22200 only; not the EZPASS3 color bundle, another revision, an independent specimen count or fitted-memory-density qualification."
+    },
+    {
+      "image_id": "LEG-IMG-II-PSXPHILE-256-20130806",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Psxphile owner-presented PowerStar256Mb shell and one board face in one composition, independently inspected. ParentII20200 only; no first/secondPowerStar/A12 subgroup, complete pairedBOM, fitteddensity, charging/replacement or repair qualification."
     }
   ]
 }

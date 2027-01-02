@@ -182,6 +182,8 @@ Fixed onboard NOR. No SD, miniSD, microSD, SDHC or SDXC support. FAT32/exFAT and
 
 A rechargeable save-retention battery is described in preserved documentation. RTC is also present on II. [Preserved EZ-Flash II PowerStar FAQ](https://www.gameboy-advance.net/flash_card/manual/ez-flash-2-powerstar-7-faq.htm) **Do not replace a rechargeable cell with a non-rechargeable CR-series coin cell without confirming and addressing the charging circuit.** A matching diameter does not prove electrical compatibility.
 
+A separately identified [256Mb PowerStar owner reply](https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730955) presents the labelled front shell and one exposed board face in a [single photograph](http://i.imgur.com/6zXFcZZ.jpg). The visible marks include **ELITEMT / LP62S2048X** at U3 and **Panasonic / VL2020** on the tabbed cell. This is Psxphile's 256Mb unit, identified in his [earlier post](https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730589), rather than the thread starter's separate 1Gbit report. The opposite PCB face, complete part suffixes/densities, charging circuit and first/second PowerStar or A12 mapping remain unestablished. The discussion does not document a completed battery replacement; this photograph is not a universal cell or replacement prescription.
+
 <a id="20214"></a>
 ## [20214] Power Consumption
 
@@ -409,6 +411,8 @@ Start by cleaning accessible contacts with the console off and checking the shel
 - [Contemporary EZClient 3.08/3.09 changelogs, 2004-08-27](https://tweakers.net/downloads/7149/ezclient-309.html).
 - [Manufacturer download directory, browser listing checked 2026-12-30](https://www.ezflash.cn/download/).
 
+- [Psxphile's capacity-identified PowerStar photograph](https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730955) and [256Mb owner identification](https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730589): one board face and literal cell/component marks; no density, subgroup or completed-repair qualification.
+
 Evidence labels apply to the claim beside the citation. A manufacturer description reproduced by another site is preserved official material, not a newly tested result. Contemporary reviewer tests are attributed to the reviewer. Unsourced earlier guide claims were not carried forward as established facts.
 
 <a id="20247"></a>
@@ -425,3 +429,5 @@ Targeted embedded-manual photograph follow-up: **2026-12-30**. Original JPEG pix
 Targeted Chinese capacity/revision and finite manual-figure review: **2026-12-30**. Advertisements, manufacturer notices, captured icon semantics and observed screenshot text remain separately qualified.
 
 Targeted II capacity and retailer chronology follow-up: **2026-12-30**. The February retailer advertising bound remains distinct from the March manufacturer shipment report; 768 Mbit fitted SRAM is unresolved.
+
+Targeted capacity-labelled owner-photo recheck: **2027-01-02**. One unchanged 966 × 1000 photograph was independently inspected. The opposite face, full component suffixes, density and repair outcome remain unresolved.

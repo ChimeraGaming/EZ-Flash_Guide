@@ -4152,4 +4152,28 @@
     "access_method": "Actual category href followed; public web-reader text and ordinary HTTPS GET of the read-only salvaged forum mirror independently read. Received HTML 30147 bytes, SHA256 b7f83a9e013e89fd114280d2b2ba91f1147db93d036c94819232aee785f1360e. Mirror body, not authenticated original post HTML or a physical test by this guide.",
     "limitations": "One attributed report; no battery capacity/health, volume, exact board/part markings, client version or repeated trial supplied. The owner estimates roughly plus/minus ten minutes for his observation method. Capacities/names are reported labels, not a fitted-chip inventory. Do not equate unequal 256/512 capacities, infer exact mA or a causal low-voltage effect, generalize to all PowerStar variants, or join unrelated F2A/EZF-Advance reports."
   }
+,
+  {
+    "claim_id": "LEG-II-PSXPHILE-256-POWERSTAR-PHOTO-20130806",
+    "model": "EZ-Flash II",
+    "category": "Capacity-labelled component photograph",
+    "statement": "Psxphile presents a photograph containing a shell label reading EZ-Flash II Power Star / EZ-Cart / 256Mb and one exposed PCB face. The visible U3 package reads ELITEMT / LP62S2048X and the coin cell reads Panasonic / VL2020. The owner separately identifies his unit as the 256Mb model; this is distinct from the thread starter's 1Gbit report.",
+    "evidence_class": "Independently Verified",
+    "source_url": "https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730955",
+    "source_locator": "Psxphile post 10, post-4730955, actual current DOM datetime 2013-08-06T03:04:56+0100; post 7/post-4730589 identifies256Mb and has datetime 2013-08-05T22:03:51+0100. Actual full-size image anchor http://i.imgur.com/6zXFcZZ.jpg, received 966×1000 JPEG, 417338 bytes, SHA256 b7b25349ad63b666c0d0d89fd4e01aac448a91e03fd645b504c106007c08c352.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Complete canonical thread read through the public web reader and one ordinary HTTPS GET. Actual full-size image href retrieved once through its natural HTTP-to-HTTPS redirect and unchanged pixels independently inspected by separate reviewers. No thumbnail/size guess, enhancement or hardware operation.",
+    "limitations": "Owner-presented sample and literal photograph evidence only. The opposite PCB face, complete U3 suffix/lot, NOR parts, full board code, complete BOM, component density, exact camera/manufacture date, serial-bound identity, condition and charging circuit are not established. No first/second PowerStar or A12 subgroup mapping, FRAM/PSRAM absence, measured capacity, replacement qualification or production-wide cell inventory follows. The repair discussion records intention to replace the cell, not a completed repair. Photographer identity/reuse rights remain unknown.",
+    "supporting_sources": [
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730589",
+        "locator": "Psxphile identifies his PowerStar as 256Mb; separate from Bonny's 1Gbit post 1."
+      },
+      {
+        "url": "http://i.imgur.com/6zXFcZZ.jpg",
+        "locator": "Actual linked full-size image, 417338 bytes, SHA256 b7b25349ad63b666c0d0d89fd4e01aac448a91e03fd645b504c106007c08c352; unchanged pixels independently inspected."
+      }
+    ]
+  }
 ]

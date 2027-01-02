@@ -2365,4 +2365,45 @@
     "dimension_basis": "Encoded original JPEG SOF dimensions; source bytes unchanged.",
     "revision": "White Deluxe review sample; EZ414 / 2006.08 print, complete electrical revision map unestablished"
   }
+,
+  {
+    "image_id": "LEG-IMG-II-PSXPHILE-256-20130806",
+    "model": "EZ-Flash II",
+    "revision": "Owner-presented PowerStar 256Mb sample; no first/second-generation or A12 board mapping established",
+    "view": "Labelled front shell and one exposed battery-side PCB face in one photograph",
+    "source_page": "https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730955",
+    "source_locator": "Psxphile post 10/post-4730955, actual DOM2013-08-06T03:04:56+0100. His earlier post 7 identifies256Mb; the thread starter's separate 1Gbit report is not this image's capacity evidence.",
+    "direct_image_url": "http://i.imgur.com/6zXFcZZ.jpg",
+    "archive_image_url": null,
+    "caption": "The upper shell label visibly reads EZ-Flash II Power Star / EZ-Cart / 256Mb. The exposed lower board face shows U3 marked ELITEMT / LP62S2048X and a Panasonic VL2020 coin cell with metal tabs. The opposite board face and complete component suffixes are not shown or qualified.",
+    "attribution": "Posted by GBAtemp account Psxphile in his opened-cartridge reply. Photographer authorship/identity is not independently verified.",
+    "source_published_at": "2013-08-06",
+    "license_status": "Unknown. No explicit applicable photograph reuse grant established.",
+    "reuse_status": "Source link only. Unchanged original retained privately; no public raster rehosting or grant inferred.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "visual_status": "Unchanged original 966×1000 pixels independently inspected",
+    "visual_checked_on": "2027-01-02",
+    "bytes": 417338,
+    "dimensions": [
+      966,
+      1000
+    ],
+    "sha256": "b7b25349ad63b666c0d0d89fd4e01aac448a91e03fd645b504c106007c08c352",
+    "readable_markings": [
+      "EZ-Flash II",
+      "Power Star",
+      "EZ-Cart",
+      "256Mb",
+      "ELITEMT",
+      "LP62S2048X",
+      "Panasonic",
+      "VL2020"
+    ],
+    "limitations": "One owner-presented labelled composition and one PCB face, not an authenticated complete pair or a measured memory inventory. No full U3 suffix/density, NOR identification, first/second PowerStar/A12 assignment, cell charging/replacement qualification, health test or universal BOM is established. Current post datetime is not an authenticated camera/manufacture date. The source does not document a completed replacement outcome.",
+    "inspection_method": "Actual original anchor followed once; ordinary automatic HTTP-to-HTTPS redirect, complete byte count/SHA256 and JPEG dimensions recorded; unchanged pixels viewed locally and independently. No crop, rotation, sharpening, upscaling or image alteration.",
+    "model_ids": [
+      20200
+    ]
+  }
 ]

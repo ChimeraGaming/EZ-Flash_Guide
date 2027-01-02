@@ -3,7 +3,7 @@
 
 [Return to Index](../README.md#0000) | [Previous Section: firmware directory](Firmware.md) | [Next Section: storage](Directory_Structure.md) | [Related Guides: models](../Models/README.md)
 
-This index makes 108 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
+This index makes 110 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
 
 Observation IDs provide stable navigation locators; file comparisons use the separate full Archive SHA-256 recorded below.
 
@@ -2253,6 +2253,50 @@ The detailed ledger retains all 19 recorded member names and any per-member fing
 **Inspection:** Installed 7-Zip listed every member. Across the two archives, only two kernels, two English menu INIs and the ordinary English help were selectively extracted. Five selected member sizes/CRCs match listings. No archive payload executed.
 
 **Limit:** Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No accepted source-version range, transition/downgrade/recovery safety or exact first-publication date follows. Manifest observations do not establish absence of embedded routines. Only selected ordinary documents and kernel literal version metadata were inspected; other resources, plugins, settings/bookmark files and UI media were not extracted or played. The help text explicitly scopes itself to the older Plus/kernel 1.72 adaptation; it is not a fresh beta10 or Vi compatibility test. Equal selected menu INI bytes do not imply equal kernels or complete archives.
+
+### `ez5kernel080806.zip` (observation d7fec9611a0a)
+
+**Recorded target:** EZ-FLASH V / V Plus
+
+[Original address](http://www.ezflash.cn/zip/ez5kernel080806.zip) | [Recorded archive copy](http://web.archive.org/web/20150124180051id_/http://www.ezflash.cn/zip/ez5kernel080806.zip)
+
+**Recorded archive size:** 3,032,584 bytes.
+
+**Archive SHA-256:** `8bd8839752c98263a1b38006a88810d75499b8b8ab18356458bebec6e374f2b2`
+
+**Archive capture:** `20150124180051` (archive timestamp, not a release date).
+
+**Record checked:** 2027-01-02.
+
+**Observed container:** ZIP.
+
+**File highlights:** `ez5sys.bin`; `moonshl/Lang/English.ini`; `moonshl/moonshl.ini`.
+
+**Inspection:** Installed 7-Zip complete listing and three selected original-member CRC/hash checks; static help-title version and ordinary English settings/menu text only. No archive payload executed.
+
+**Limit:** Static original V/V Plus 1.86 artifact only, bound to the original 2008 maker listing; not a Vi qualification or an identification of the separately listed 1.86H archive. No accepted source-version range, safe transition/recovery, actual save/cheat/3in1 outcome or exact first publication follows. Other plugins/UI resources were not extracted or played.
+
+### `juniorkernel20200112.zip` (observation 808cc2dd44d0)
+
+**Recorded target:** EZ-FLASH Junior
+
+[Original address](http://www.ezflash.cn/zip/juniorkernel20200112.zip) | [Recorded archive copy](http://web.archive.org/web/20200119035210id_/http://www.ezflash.cn/zip/juniorkernel20200112.zip)
+
+**Recorded archive size:** 394,838 bytes.
+
+**Archive SHA-256:** `0e4ed62f8f58ef92dc90ce26c1866a4618bb6dd0892bbaad656b135827d8bac7`
+
+**Archive capture:** `20200119035210` (archive timestamp, not a release date).
+
+**Record checked:** 2027-01-02.
+
+**Observed container:** ZIP.
+
+**File highlights:** `ezgb.dat`; `Update_FW3.gb`; `readme.txt`; `Changelog.txt`; `更新履历.txt`; `使用前必读.txt`.
+
+**Inspection:** Six-member decoded ZIP inspected completely: kernel/updater fingerprints, four ordinary UTF-8 documents and only bounded candidate kernel-version strings. No archive payload executed. Raw HTTP gzip and decoded ZIP remain distinct identities of one artifact observation.
+
+**Limit:** Historical readme instructions do not establish an accepted source-version range, safe transitions/downgrades, uninterrupted or interrupted-write recovery, universal directory/media support, or equivalence to later FW4/FW5/FW6/public-private FW7. The 32 KB recommendation is package-specific and does not override the affected November 27 FW6 loading precautions. No K1.03 ASCII kernel label was found in the bounded candidate-label search; version pairing is documented by the shipped changelogs. Updater bytes were fingerprinted only, without implementation/UI/control-flow analysis or execution.
 
 <a id="0534"></a>
 ## [0534] Compare a download with a recorded package

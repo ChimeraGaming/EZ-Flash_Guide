@@ -248,6 +248,24 @@ Closed translucent EZ-Flash II PowerStar cartridge with EZ-Cart II / 512Mb label
 
 <!-- hardware-photo:LEG-IMG-II-512-MAKER-2004:end -->
 
+<!-- hardware-photo:LEG-IMG-II-PSXPHILE-256-20130806:start -->
+
+### Labelled front shell and one exposed battery-side PCB face in one photograph · LEG-IMG-II-PSXPHILE-256-20130806
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730955) · [Original image](http://i.imgur.com/6zXFcZZ.jpg)
+
+The upper shell label visibly reads EZ-Flash II Power Star / EZ-Cart / 256Mb. The exposed lower board face shows U3 marked ELITEMT / LP62S2048X and a Panasonic VL2020 coin cell with metal tabs. The opposite board face and complete component suffixes are not shown or qualified.
+
+**View/revision:** Owner-presented PowerStar 256Mb sample; no first/second-generation or A12 board mapping established.
+
+**Credit:** Posted by GBAtemp account Psxphile in his opened-cartridge reply. Photographer authorship/identity is not independently verified.. **Inspection:** Unchanged original 966×1000 pixels independently inspected
+
+**Limits:** One owner-presented labelled composition and one PCB face, not an authenticated complete pair or a measured memory inventory. No full U3 suffix/density, NOR identification, first/second PowerStar/A12 assignment, cell charging/replacement qualification, health test or universal BOM is established. Current post datetime is not an authenticated camera/manufacture date. The source does not document a completed replacement outcome.
+
+**Reuse:** Unknown. No explicit applicable photograph reuse grant established.
+
+<!-- hardware-photo:LEG-IMG-II-PSXPHILE-256-20130806:end -->
+
 <!-- hardware-photo:CAT-DSGB-EZPASS:start -->
 
 ### Accessory front in console context · CAT-DSGB-EZPASS

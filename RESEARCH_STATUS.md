@@ -106,6 +106,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [EZODE/LX16 photo and earlier-kernel follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16776) adds two unchanged, independently inspected source photographs and two original archive identities. Visible identifiers improve Rev.B context; complete MCP markings and same-unit pairing remain unestablished. **141 generic comparison cells remain.** [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_14.json).
 
+- The [PowerStar, early-package and Air project follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16777) adds a capacity-labelled owner PCB reference, two historical archive identities and a qualified profile of an already-linked community kernel. **All 2,520 comparison texts and 141 generic proof needs remain unchanged.** [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_15.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

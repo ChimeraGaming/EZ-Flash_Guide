@@ -206,7 +206,7 @@ The complete community ZIP is 559,272 bytes, SHA256 `0f35b39878952638103b450a5ba
 
 MicroSD reader, archive extractor and stock Air update package. No PC ROM patching client is needed for ordinary clean games.
 
-Optional Air-specific software has separate requirements. [TheMechanix's fix][fix] documents its own save-handling changes and FW5 prerequisite. [DSSMM Air](https://github.com/voluptuary/dssmm/releases/tag/v8.5.0-air) is experimental: physical installation, boot, saves, plugins, NOR timing and updating remain unverified. Read its [release and setup qualifications](../../Resources/Community/DSSMM.md#1530).
+Optional Air-specific software has separate requirements. [TheMechanix's Air Kernel Fix](../../Resources/Community/Air_Kernel_Fix.md#17301) documents FW5/K1.06 as its prerequisite and separate save formats. These are developer statements, with no independent hardware or rollback matrix. [DSSMM Air](https://github.com/voluptuary/dssmm/releases/tag/v8.5.0-air) is experimental: physical installation, boot, saves, plugins, NOR timing and updating remain unverified. Read its [release and setup qualifications](../../Resources/Community/DSSMM.md#1530).
 
 [Oxygen Beta 1](../../Resources/Community/Oxygen.md#17102) is a separate unofficial prerelease. The author reports one FW3/K1.04 test cartridge; its offered FW5/K1.06 build is physically untested. Check installed versions on stock HELP, not merely a card file, and retain its [pending-save and Prepare handoff](../../Resources/Community/Oxygen.md#17103) before returning to stock.
 

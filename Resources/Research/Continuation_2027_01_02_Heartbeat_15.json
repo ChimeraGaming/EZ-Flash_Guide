@@ -1,0 +1,381 @@
+{
+  "generated_at_utc": "2027-01-02T01:25:34+00:00",
+  "status": "passed",
+  "research_status": "Active. Complete fitted-memory/batch inventories, source/publication bounds, accepted transitions, repair and independent physical outcomes remain. Writer3 photographs deferred.",
+  "scope": "One capacity-labelled PowerStar source-photo reference, two actual earlier kernel archive observations and a deeper original-author Air Kernel Fix documentation profile. All2520 comparison texts unchanged; no physical/generic closure.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 339,
+      "modern": 203,
+      "ds_gb": 216,
+      "community_and_visuals": 84,
+      "torii": 19
+    },
+    "total_claims": 861,
+    "prior_claims_preserved": 856,
+    "new_claims": 5,
+    "package_counts": {
+      "legacy_packages": 32,
+      "modern_packages": 30,
+      "ds_gb_packages": 48
+    },
+    "total_acquisition_observations": 110,
+    "prior_acquisition_observations_preserved": 108,
+    "new_acquisition_observations": 2,
+    "new_model_history_projections": 3,
+    "prior_source_image_records_preserved": 257,
+    "source_image_records_now": 258,
+    "new_source_image_records": 1,
+    "prior_consolidated_image_records_preserved": 298,
+    "consolidated_image_records_now": 299,
+    "permission_recorded_originals_unchanged": 41,
+    "new_public_image_assets": 0,
+    "count_meaning": "Claims, acquisition observations, model projections, source-image records and display cells are not independent physical facts, unique releases or specimens."
+  },
+  "photograph": {
+    "image_id": "LEG-IMG-II-PSXPHILE-256-20130806",
+    "source_page": "https://gbatemp.net/threads/ez-flash-ii-power-star-some-questions-after-8-years.348703/post-4730955",
+    "direct_image_url": "http://i.imgur.com/6zXFcZZ.jpg",
+    "bytes": 417338,
+    "sha256": "b7b25349ad63b666c0d0d89fd4e01aac448a91e03fd645b504c106007c08c352",
+    "dimensions": [
+      966,
+      1000
+    ],
+    "readable_markings": [
+      "EZ-Flash II",
+      "Power Star",
+      "EZ-Cart",
+      "256Mb",
+      "ELITEMT",
+      "LP62S2048X",
+      "Panasonic",
+      "VL2020"
+    ],
+    "revision": "Owner-presented PowerStar 256Mb sample; no first/second-generation or A12 board mapping established",
+    "license_status": "Unknown. No explicit applicable photograph reuse grant established."
+  },
+  "photo_scope": {
+    "review": "Unchanged966x1000 JPEG independently viewed by root and two peer reviewers. Source presents Psxphile256Mb shell and one exposed board face, distinct from Bonny1Gbit report.",
+    "limits": "No complete U3 suffix/density, opposite face, fullBOM, electrical first/secondPowerStar/A12 mapping, charging circuit, replacement qualification or completed repair. Current DOM dates are not camera/manufacture dates.",
+    "credit_and_reuse": "Posted by Psxphile; photographer identity/reuse grant unknown. Source links only; unchanged original private, no public raster/PDF or permission-manifest addition."
+  },
+  "archives": [
+    {
+      "filename": "ez5kernel080806.zip",
+      "archive_bytes": 3032584,
+      "archive_sha256": "8bd8839752c98263a1b38006a88810d75499b8b8ab18356458bebec6e374f2b2",
+      "entries": 218,
+      "selected_members": [
+        {
+          "name": "ez5sys.bin",
+          "selected_record_name": "ez5sys.bin",
+          "bytes": 776256,
+          "crc32": "11d7a020",
+          "sha256": "5c627d23702b13cbd65b86ffbac5216982b59a54c1b1adae1eed405a15f3380a"
+        },
+        {
+          "name": "moonshl/Lang/English.ini",
+          "selected_record_name": "moonshl\\Lang\\English.ini",
+          "bytes": 1367,
+          "crc32": "b62cb823",
+          "sha256": "17a3bdbcd29461cacdccf3903efff6d6d30a61ed22b0dff414e8066b1d036e87"
+        },
+        {
+          "name": "moonshl/moonshl.ini",
+          "selected_record_name": "moonshl\\moonshl.ini",
+          "bytes": 14829,
+          "crc32": "9b1c6eb2",
+          "sha256": "03b44dcec741861c86b51a3d21d1c9977398170f34b8cc074aa0f381ccda4b9e"
+        }
+      ]
+    },
+    {
+      "filename": "juniorkernel20200112.zip",
+      "archive_bytes": 394838,
+      "archive_sha256": "0e4ed62f8f58ef92dc90ce26c1866a4618bb6dd0892bbaad656b135827d8bac7",
+      "entries": 6,
+      "selected_members": [
+        {
+          "name": "ezgb.dat",
+          "selected_record_name": "ezgb.dat",
+          "bytes": 557056,
+          "crc32": "51b4c817",
+          "sha256": "857f6a97cb11948aa808f2b25ef8b2afd427057d68f5cb567aaa79b8a0c13c3e"
+        },
+        {
+          "name": "更新履历.txt",
+          "selected_record_name": "更新履历.txt",
+          "bytes": 878,
+          "crc32": "131a8134",
+          "sha256": "406811e0eff68a7d326b24e60fc89a9e48a501ceb3974525d6f5f092f87cd6f4"
+        },
+        {
+          "name": "使用前必读.txt",
+          "selected_record_name": "使用前必读.txt",
+          "bytes": 982,
+          "crc32": "6d01edd1",
+          "sha256": "1741c83a28a4087c33dcaab7595204b22d1f5e15284becf6df2a0508e51cbe76"
+        },
+        {
+          "name": "readme.txt",
+          "selected_record_name": "readme.txt",
+          "bytes": 809,
+          "crc32": "7a518461",
+          "sha256": "6be2063dbbd95327040eef9a88597ef838575a4eebd4cde08e011084538fde70"
+        },
+        {
+          "name": "Update_FW3.gb",
+          "selected_record_name": "Update_FW3.gb",
+          "bytes": 182284,
+          "crc32": "d2f33ff3",
+          "sha256": "c85bd3b0ebcb4c04d69de2c5213ecc1ae25f13c8283af319a1a54f9eb89467fb"
+        },
+        {
+          "name": "Changelog.txt",
+          "selected_record_name": "Changelog.txt",
+          "bytes": 678,
+          "crc32": "4f60c1b6",
+          "sha256": "2032ee186ad3715887bd1ff2a149df0da38e3d1089bab710bea201fd6c2ed053"
+        }
+      ]
+    }
+  ],
+  "archive_scope": {
+    "transport": "V1.86 raw ZIP3032584bytes matches Content-Length/CDX/Memento. Junior raw gzip response394142bytes matches CDX/Memento; declared gzip Content-Encoding decodes to separate ZIP394838bytes. Initial first-reader metadata-only retention event is recorded separately; root independently retained matching original response. This is one Junior acquisition, not two versions.",
+    "Junior_raw_response_sha256": "033dbda842ccbbb43168ccc61b1e9f8a5d37918abefa23eb5cf4acffd092122d",
+    "Junior_decoded_ZIP_sha256": "0e4ed62f8f58ef92dc90ce26c1866a4618bb6dd0892bbaad656b135827d8bac7",
+    "members": "Complete manifests inventoried; nine selected original members independently length/CRC/SHA checked and UTF8 derivatives exact. Other1.86 media/plugins/resources not extracted or played.",
+    "documentation": "V/VPlus1.86 static Help label and settings/menu text do not qualify Vi/1.86H or runtime results. JuniorFW3/K1.03 is the shipped changelog label, not an observed kernel literal; historical32root/100folder/FAT32-32KB and FW0-retry wording do not override affectedFW6 precautions or prove source minimum/recovery.",
+    "qualification": "No program/updater/source build, hardware write, accepted transition, downgrade, physical recovery or exact first-publication outcome."
+  },
+  "community_documentation": {
+    "profile": "Resources/Community/Air_Kernel_Fix.md",
+    "novelty": "Deeper review of a project already linked by the Air model, not first discovery.",
+    "author": "TheMechanix",
+    "repository": "https://github.com/The-Mechanix/ezairkernel",
+    "commit": "50d4f0c54d0237aeec23cecbfd7ce00885b729e8",
+    "README_blob": "1cea6d64e2b6515b86cc4deac471e509b18e40d9",
+    "README_sha256": "20239ae7f1723d9e528b274f8ecc110c2ae56b7814c609375178135044352b38",
+    "required_baseline": "Author specifiesFW5/K1.06; no lower-FW range qualified.",
+    "save_claims": "Author describes checked replacement/pending flags/history and .sav/.ssv/.nsv families. Runtime, exact custom directories, conversion/state/RTC and stock-return handoff remain unestablished.",
+    "limits": "Complete five-post reader representation and exact pinned README/license bytes checked; reader text is not originalHTML. Empty checked GitHub releases collection does not exclude other distribution. No compiled payload/implementation/media fetched or source-build/physical test. OfficiallyDocumented classification means original community developer documentation, not manufacturer endorsement."
+  },
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_texts": 2520,
+    "generic_cells_replaced": 0,
+    "physical_questions_resolved": 0,
+    "all_generic_cells_keep_specific_proof_needs": true
+  },
+  "additional_avenues": [
+    {
+      "source": "AMIC-named LP62S2048 family PDF candidate",
+      "outcome": "Exact exposed PDF returned404. No original datasheet acquired; observed ELITEMT mark is not assigned another vendor density/equivalence from a search excerpt."
+    },
+    {
+      "source": "Focused EZ5C13 battery query",
+      "outcome": "Returned known contexts; strongest exact repair-thread reader failed and local receipt review identified the already recorded route. Stopped without another request or adopted physical claim."
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T01:17:37.140352+00:00",
+      "checks": {
+        "frozen": {
+          "frozen_files": 71,
+          "historical_reports": 24,
+          "baseline_head": "b898e75a835e57d7822358ebe842d8fc01b779db"
+        },
+        "evidence": {
+          "prior_claim_objects_preserved": 856,
+          "new_claims": 5,
+          "claim_counts": {
+            "legacy": 339,
+            "modern": 203,
+            "ds_gb": 216,
+            "community_and_visuals": 84,
+            "torii": 19
+          },
+          "total_claims": 861,
+          "prior_acquisition_observations_preserved": 108,
+          "new_acquisitions": 2,
+          "package_counts": {
+            "legacy_packages": 32,
+            "modern_packages": 30,
+            "ds_gb_packages": 48
+          },
+          "total_acquisitions": 110,
+          "prior_source_image_objects_preserved": 257,
+          "new_source_images": 1,
+          "source_image_counts": {
+            "legacy_images": 86,
+            "modern_images": 54,
+            "ds_gb_images": 99,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          }
+        },
+        "catalog": {
+          "all_catalog_inputs_exact_except_reviewed_image_association_metadata": true,
+          "firmware_rows_with_additive_history": 3,
+          "new_model_history_projections": 3,
+          "old_298_consolidated_images_preserved": true,
+          "new_source_only_image_projections": 1,
+          "new_public_rasters": 0,
+          "new_source_records": 10,
+          "old_source_records_with_only_approved_added_backlinks": 0,
+          "other_data_files_exact": 17
+        },
+        "assets_and_history": {
+          "assets_exact": 152,
+          "permission_manifests_exact": 7,
+          "photo_pdf_exact": true,
+          "old_log_byte_prefixes_preserved": true,
+          "appended_log_bytes": {
+            "Legacy": 3135,
+            "Modern": 3907,
+            "DS_GB": 4160,
+            "Community_and_Visual": 2496
+          },
+          "historical_reports_exact": 24
+        },
+        "fields": {
+          "comparison_texts_unchanged": 2520,
+          "generic_cells_with_preserved_proof_needs": 141,
+          "unresolved_wording_cells": 491,
+          "generic_or_physical_closures": 0,
+          "old_queue_and_per_cell_histories_preserved": true
+        },
+        "models_and_profile": {
+          "existing_Markdown_files_with_only_exact_approved_changes": 6,
+          "new_profile_files": 1,
+          "status_only_approved_addition": true
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T01:25:34.275182+00:00",
+      "scope": "Actual selected screenshots of a fresh production preview, not all pages/devices/themes.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "checks": [
+          {
+            "page": "Resources/Community/Air_Kernel_Fix/",
+            "theme": "dark",
+            "observed": "Profile title, author requirement, separate community qualification and identity table/source pin fit with clear spacing."
+          },
+          {
+            "page": "Models/GBA/2003_EZ-Flash_II/#20213",
+            "theme": "light",
+            "observed": "Complete new PowerStar photo paragraph, separate256Mb/1Gbit owners, visible marks and limits read cleanly beside retained rechargeable-cell precaution."
+          },
+          {
+            "page": "Docs/Firmware_Packages/#juniorkernel20200112zip-observation-808cc2dd44d0",
+            "theme": "light",
+            "observed": "Junior heading, original/archive links, decodedZIP394838byte size, fullSHA256, capture/checkdate and selectedfile names fit; adjacent1.86 ordinary-document/Vi limits readable."
+          }
+        ]
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "checks": [
+          {
+            "page": "Resources/Community/Air_Kernel_Fix/#17302",
+            "theme": "dark",
+            "observed": "Stacked identity/save-family tables, installed-version explanation and attributed save-claim paragraph wrap within content column."
+          },
+          {
+            "page": "Models/GB/2019_EZ-Flash_Junior/#21017",
+            "theme": "light",
+            "observed": "New early-package/history paragraph, inline member names/sizes and historical/currentFW6 limits wrap within the screen without overlap."
+          },
+          {
+            "page": "Hardware/Galleries/ez-flash-ii/#labelled-front-shell-and-one-exposed-battery-side-pcb-face-in-one-photograph-leg-img-ii-psxphile-256-20130806",
+            "theme": "light",
+            "observed": "Long source-image identifier wraps; original-page/image links, source-only status, visible-mark caption and subgroup limits are readable."
+          }
+        ]
+      },
+      "no_observed_document_horizontal_overflow": true,
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "temporary_preview_tabs_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 428,
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ],
+      "scope": "Fresh isolated Windows workflow-equivalent build/boundary. Actual UbuntuCI/live validation follows separately after commit."
+    },
+    "limit": "No physical test or exhaustive-research claim."
+  },
+  "hardware_json_sha256": "cf01d4b6d1f4451d14b2ec3f3b481f0c6b0e3ea29c7464d97d4036e660047a0f"
+}
