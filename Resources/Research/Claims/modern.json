@@ -2884,5 +2884,19 @@
       }
     ],
     "limitations": "No immutable package, HELP screen, installed source firmware, acceptance sequence or durability evidence is supplied. Rewriting/contact effects are confounded; no universal fix, safe transition, component diagnosis or repair procedure follows. No payload, image or hardware operation was acquired or performed."
+  },
+  {
+    "claim_id": "20800-048",
+    "model": "EZ-FLASH Air; manufacturer-linked Chinese FAQ",
+    "category": "Primary-document availability and identity",
+    "statement": "The maker-linked Air folder supplied air-cn.pdf, a seven-page FAQ headed EZ-FLASH Air 常见问题解答. The inspected original is 341,796 bytes with SHA256 bba9bd1a3435aa1d6902ce8ae385cc0a70bcca6a693c7c0d74ed71d8df2e6106. Its ordinary update/save guidance agrees with the retained English FAQ; it states no manual revision or publication date and adds no explicit accepted-source minimum, downgrade or later FW4/FW5 migration qualification.",
+    "evidence_class": "Officially Documented",
+    "source_url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d",
+    "source_locator": "Actual visible air-cn.pdf row, displayed 333.79 KB / 2025-07-29; received seven-page PDF. PDF pages 1/3/7: pending-save and first NOR game warnings; page 5: ezairkernel.bin, R, kernel-first installation, prompt for lower installed firmware, A confirmation and HELP; pages 6/7: Mode B. Original PDF creation/modification metadata D:20250717080759Z00'00'; visible title on page 1, with no stated revision/publication date.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Ordinary visible manufacturer-linked folder row and separate public Browser download action; preview sign-in was closed. The original PDF was acquired, copied unchanged, independently hashed and extracted locally; rendered PDF pages 1/3/5/6/7 were actually read. No account/client/purchase/bypass or guessed endpoint. No linked program, game, save or music payload was acquired, and no historical software or hardware operation was performed.",
+    "evidence_detail": "Manufacturer-linked document provenance. The raw PDF title/author metadata are blank. Generation metadata July 17, 2025 at 08:07:59 UTC and the July 29 folder-list date are distinct observations, not authenticated first-publication dates. Page 5 HELP is illustrative FW1/K1.00, not an installed cartridge or acquired updater test. The 640×480 board illustration on page 6 has the same decoded MuPDF image digest dba169ffd4daef669b4bca1d34ced488 as the retained English page 6.",
+    "limitations": "No immutable first-release identity, explicit minimum installed source version, 1.02 firmware pairing, safe downgrade/recovery matrix or later release-specific NOR migration is established. The manual does not supersede actually inspected FW4/K1.05 or FW5/K1.06 migration notes. English/Chinese agreement and their identical illustration are not independent physical corroboration or a new specimen, BOM or measurement. No redistribution grant is inferred; no public PDF/image asset or temporary signed/blob route is adopted."
   }
 ]

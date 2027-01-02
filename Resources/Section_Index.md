@@ -400,6 +400,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16372](Research/Legacy_Research_Log.md#16372) | Source-presented II 1Gb label and A11 board-print photographs | Resources/Research/Legacy_Research_Log.md |
 | [16373](Research/Legacy_Research_Log.md#16373) | Self-identified 2Gb owner's .sav save/restore report | Resources/Research/Legacy_Research_Log.md |
 | [16374](Research/Legacy_Research_Log.md#16374) | March 2006 maker packaging policy and identification limits | Resources/Research/Legacy_Research_Log.md |
+| [16375](Research/Legacy_Research_Log.md#16375) | Original-author provenance for III InstantSave filename | Resources/Research/Legacy_Research_Log.md |
 | [16400](Research/Modern_Research_Log.md#16400) | Modern GBA primary-source audit | Resources/Research/Modern_Research_Log.md |
 | [16401](Research/Modern_Research_Log.md#16401) | What was examined | Resources/Research/Modern_Research_Log.md |
 | [16402](Research/Modern_Research_Log.md#16402) | Recovered manufacturer publication records | Resources/Research/Modern_Research_Log.md |
@@ -481,6 +482,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16478](Research/Modern_Research_Log.md#16478) | An attributed OMEGA S71 replacement outcome | Resources/Research/Modern_Research_Log.md |
 | [16479](Research/Modern_Research_Log.md#16479) | Original-DE support outcome without an identified transition | Resources/Research/Modern_Research_Log.md |
 | [16480](Research/Modern_Research_Log.md#16480) | Air owner corrects an earlier FW3/K1.04 test | Resources/Research/Modern_Research_Log.md |
+| [16481](Research/Modern_Research_Log.md#16481) | Recovered Chinese Air FAQ and documentary limits | Resources/Research/Modern_Research_Log.md |
 | [16500](Research/DS_GB_Research_Log.md#16500) | DS and GB research log | Resources/Research/DS_GB_Research_Log.md |
 | [16501](Research/DS_GB_Research_Log.md#16501) | Scope and evidence handling | Resources/Research/DS_GB_Research_Log.md |
 | [16502](Research/DS_GB_Research_Log.md#16502) | Archive transport and actual capture discovery | Resources/Research/DS_GB_Research_Log.md |
@@ -674,6 +676,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16785](Research/Community_and_Visual_Research_Log.md#16785) | Packaging identification and conflicting historical save controls | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16786](Research/Community_and_Visual_Research_Log.md#16786) | Component family and original-V RTS source correction | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16787](Research/Community_and_Visual_Research_Log.md#16787) | English 1.72 quickstart and bounded documentary follow-up | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16788](Research/Community_and_Visual_Research_Log.md#16788) | Original FAQ provenance and recovered Chinese Air document | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |

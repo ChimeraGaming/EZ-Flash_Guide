@@ -1,0 +1,274 @@
+{
+  "generated_at_utc": "2027-01-02T17:25:08+00:00",
+  "status": "passed",
+  "research_status": "Active. Two original-document provenance observations strengthen source references. Physical, capacity, full-format and safe-transition proof needs remain open; Writer3 photography is deferred.",
+  "scope": "Original-author provenance for an existing III InstantSave filename distinction and actual identification/review of the maker-linked Chinese Air FAQ. No technical comparison value or hardware behavior changes.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 345,
+      "modern": 207,
+      "ds_gb": 221,
+      "community_and_visuals": 85,
+      "torii": 19
+    },
+    "total_claims": 877,
+    "prior_claims_preserved": 875,
+    "new_claims": 2,
+    "new_claims_by_class": {
+      "Officially Documented": 1,
+      "Community Reported": 1
+    },
+    "total_acquisition_observations": 112,
+    "new_software_archive_observations": 0,
+    "new_primary_manual_documents": 1,
+    "source_image_records": 260,
+    "consolidated_image_records": 301,
+    "new_source_image_records": 0,
+    "new_public_binary_or_image_assets": 0,
+    "meaning": "Two documentary provenance observations, not two new physical facts. The112 existing observations are the software/archive ledger; the newly inspected PDF identity is recorded in its source claim."
+  },
+  "sources": [
+    {
+      "url": "http://web.archive.org/web/20070228123519id_/http://ezflash.sosuke.com/viewtopic.php?t=173",
+      "author": "FAST6191, original edited community FAQ, post817/question17",
+      "locators": "Original HTML729–735 identifies romname.inv;185/193 author and opening time;795 last-edit notice.",
+      "access": "Read actual retained ISO-8859-1 body reached by normal redirects from an actual returned archive pair. No linked program, save/game data or media fetched.",
+      "received_bytes": 72189,
+      "received_sha256": "8d671d67e378037986bebc4b310403019bf91c0c38b82988608ff8ba3c82fb11",
+      "actual_capture_UTC": "2007-02-28T12:35:19Z",
+      "limits": "The opening April22,2005 time and44 edits throughJune8,2006 do not date each paragraph or bind a capacity/client/loader. Final-body digest is not matched to redirect-only CDX rows. Original-author provenance supports an already documented extension; encoding, length, folder and version/capacity matrix remain unspecified."
+    },
+    {
+      "url": "https://url42.ctfile.com/d/12804142-42098127-b9cf20?p=265679&folder_id=69454810&fk=2ee90d",
+      "publisher": "Maker-linked Chinese Air FAQ; visible title EZ-FLASH Air 常见问题解答",
+      "locators": "Actual air-cn.pdf row; seven-page PDF, pages1/3/7 save/mode context,5 ordinary kernel/embedded-firmware instructions and illustrative HELP,6/7 ModeB.",
+      "access": "Ordinary public Browser download after closing a separate sign-in preview. Original PDF retained unchanged, independently hashed, extracted and selected pages visually inspected. No account/client/purchase/bypass or signed-route publication.",
+      "received_bytes": 341796,
+      "received_sha256": "bba9bd1a3435aa1d6902ce8ae385cc0a70bcca6a693c7c0d74ed71d8df2e6106",
+      "document_generation_metadata": "2025-07-17T08:07:59Z",
+      "listing_date": "2025-07-29",
+      "limits": "No stated manual revision/publication date. Generation/listing dates are not first-publication or immutable launch proof. Illustrated FW1/K1.00 is not an installed-unit/updater test. Existing English guidance is corroborated without an explicit source minimum,1.02 pairing,downgrade/recovery or later NOR migration matrix. Same board illustration is not a new specimen or physical corroboration; no redistribution grant or public PDF/image asset."
+    }
+  ],
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 140,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_texts": 2520,
+    "whole_audit_bytes_preserved": true,
+    "new_audit_stages": 0,
+    "original_proof_queue_entries_preserved": 1202,
+    "physical_capacity_full_format_or_transition_questions_resolved": 0,
+    "remaining_proof_needed": "All existing fitted-component/capacity, version-qualified maintenance, complete binary-format and safe-transition requirements remain open. Display wording counts overlap and are not independent facts."
+  },
+  "additional_avenues": [
+    {
+      "source": "Actually linked Tips of EZPDA thread31",
+      "outcome": "Ordinary four-post body supplied existing one-Gbit-example save/launch context, not new capacity-specific proof or an identified Writer2 photograph. Initial redirect-index digest remains distinct from received final-body identity; no linked programs/images fetched."
+    },
+    {
+      "source": "Actually linked French EZPDA tutorial article10",
+      "outcome": "One bounded exact archive-index query returnedHTTP200/347bytes and only two archived404rows. No tutorial/error body or photo inspected, no variants/retry. This is not evidence of global source absence."
+    }
+  ],
+  "preservation_scope": "All 875 prior claim objects and serialized items, all 2520 comparison values and the complete audit/history, the original 1202 proof entries, 82 frozen inputs and 35 historical reports are preserved. Only two additive source references, two provenance claims, exact source-registry bookkeeping and appended research/status text change, with synchronized generated references. Catalog/hardware/firmware, package/image records, 152 assets, 7 permission manifests, the photo PDF and scripts/styles/workflow remain unchanged.",
+  "hardware_json_hash_mode": "utf8-lf-sha256-v1",
+  "hardware_json_sha256": "131788c8cecf5812fece25c173790ea4dde222f62b4eee86cb3bd467a128617e",
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T17:22:33.156862+00:00",
+      "checks": {
+        "frozen": {
+          "head": "dca6ad8cae60a28679794740655278551d4633f0",
+          "frozen_inputs": 82,
+          "historical_reports": 35
+        },
+        "evidence": {
+          "old_claim_objects_and_serialized_items_exact": 875,
+          "new_documentary_claims": 2,
+          "total_claims": 877,
+          "package_observations_exact": 112,
+          "source_images_exact": 260,
+          "all_other_evidence_ledgers_byte_exact": true
+        },
+        "data": {
+          "all_Catalog_hardware_firmware_and_comparison_inputs_byte_exact": true,
+          "old_sources": 1307,
+          "exact_new_sources": 1,
+          "exact_old_backlink_targets": 1,
+          "consolidated_image_objects_exact": 301
+        },
+        "markdown_and_code": {
+          "exact_raw_model_inverses": 2,
+          "model_categories_each": 47,
+          "sibling_Markdown_and_script_content_unchanged": true,
+          "status_exact_approved_inverse": true
+        },
+        "assets_logs_reports": {
+          "Assets_exact": 152,
+          "permissions_exact": 7,
+          "PDF_exact": true,
+          "historical_reports_exact": 35,
+          "old_log_prefixes_exact": true,
+          "appended_log_bytes": {
+            "Legacy": 2319,
+            "Modern": 2337,
+            "DS_GB": 0,
+            "Community_and_Visual": 4134
+          }
+        },
+        "fields": {
+          "comparison_cells_exact": 2520,
+          "audit_complete_bytes_and_history_exact": true,
+          "initial_proof_queue_exact": 1202,
+          "new_audit_stages": 0,
+          "generic_cells": 140,
+          "unresolved_wording_cells": 491,
+          "fully_resolved_physical_questions": 0
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T17:25:07.415803+00:00",
+      "scope": "Actual selected local candidate screenshots in the in-app browser, with the maintained initial clean-source build served locally. Both changed model sections inspected in both viewport/theme combinations; no claim of exhaustive full-site review.",
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "theme": "dark",
+        "checks": [
+          {
+            "page": "Models/GBA/2005_EZ-Flash_III/#20327",
+            "observed": "The new original-author citation wraps naturally beside the retained community and manual links. Filename labels, paragraph boundaries and the unchanged owner-report qualification are legible."
+          },
+          {
+            "page": "Models/GBA/2025_EZ-Flash_Air/#20846",
+            "observed": "The complete Chinese FAQ bullet is readable alongside the retained English and firmware source references. Date emphasis, code filename, links and explicit evidence limits remain distinct."
+          }
+        ]
+      },
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "theme": "light",
+        "checks": [
+          {
+            "page": "Models/GBA/2005_EZ-Flash_III/#20327",
+            "observed": "The new original-author citation wraps naturally beside the retained community and manual links. Filename labels, paragraph boundaries and the unchanged owner-report qualification are legible."
+          },
+          {
+            "page": "Models/GBA/2025_EZ-Flash_Air/#20846",
+            "observed": "The complete Chinese FAQ bullet is readable alongside the retained English and firmware source references. Date emphasis, code filename, links and explicit evidence limits remain distinct."
+          }
+        ]
+      },
+      "no_observed_document_horizontal_overflow": true,
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true,
+      "user_tab_untouched": true,
+      "interaction_limit": "An initial broad text click followed the retained community wiki link; the local page was reopened, then the intended non-link section heading was used to position each actual screenshot. The external wiki screenshot was excluded from the candidate assessment. No DOM mutation or substitute browser automation was used.",
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 441,
+      "checks": [
+        {
+          "label": "reviewed-text-tests",
+          "exit_code": 0,
+          "log": "clean-reviewed-text-tests.log"
+        },
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0,
+          "log": "clean-build_image_catalog.log"
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0,
+          "log": "clean-build_reference.log"
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0,
+          "log": "clean-build_firmware_packages.log"
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0,
+          "log": "clean-add_banners.log"
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0,
+          "log": "clean-build_plain_text.log"
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0,
+          "log": "clean-validate_guide.log"
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0,
+          "log": "clean-validate_hardware_catalog.log"
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0,
+          "log": "clean-workflow-evidence-and-hardware-pages.log"
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0,
+          "log": "clean-workflow-hardware-page-bodies.log"
+        },
+        {
+          "label": "site",
+          "exit_code": 0,
+          "log": "clean-site.log"
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0,
+          "log": "clean-publication-boundary.log"
+        }
+      ]
+    },
+    "comparison": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T17:22:23.279829+00:00",
+      "current_counts": {
+        "entries": 70,
+        "cells": 2520,
+        "cells_containing_unresolved_text": 491,
+        "generic_unknown_cells": 140,
+        "accessory_generic_unknown_cells": 0
+      },
+      "unchanged_renderer_cells": 2520,
+      "whole_canonical_audit_bytes_exact": true,
+      "canonical_audit_sha256": "c29c2194fe7d01c417158739e93ec19396b9beec7c7aedce9f1311148a60703c",
+      "new_audit_stage_or_timestamp": false,
+      "scope": "New historical-document notes do not change comparison values; preserve the entire previous partial-format assessment/history and its unresolved proof needs."
+    },
+    "scope": "Maintained structural, source, preservation and workflow-equivalent checks plus selected actual mobile/desktop rendering. Actual Ubuntu CI and live publication verification follow separately."
+  },
+  "publication_status": "Local source snapshot; publication is verified separately after the authorized commit."
+}

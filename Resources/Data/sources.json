@@ -2637,6 +2637,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-c65352abb419f627",
+    "url": "http://web.archive.org/web/20070228123519id_/http://ezflash.sosuke.com/viewtopic.php?t=173",
+    "referenced_by": [
+      "claim:LEG-III-SOSUKE-FAQ-PROVENANCE"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-f4aac2291327506d",
     "url": "http://web.archive.org/web/20070501191229/http://ezflash.sosuke.com:80/about13.html",
     "referenced_by": [
@@ -10988,6 +10996,7 @@
       "claim:20800-044",
       "claim:20800-045",
       "claim:20800-046",
+      "claim:20800-048",
       "claim:AIR-102-PUBLISHER-CONTAINER-20270101",
       "model-20800",
       "modern_packages:17",

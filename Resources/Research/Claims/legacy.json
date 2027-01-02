@@ -4241,5 +4241,19 @@
     "checked_on": "2027-01-02",
     "access_method": "Followed the actual article.asp?id=28 anchor in retained manufacturer Chinese article 33, line 132, and its already returned exact capture pair. Newly retrieved the previously uninspected main body through one normal HTTPS replay; one exact-capture CDX metadata request corroborated its digest. Publisher is the manufacturer-hosted EZ-FLASH Chinese site, with no individual byline.",
     "limitations": "Dated manufacturer packaging policy/marketing description, not an independently tested inventory of every retail box. The source does not authenticate a cartridge subtype, capacity, board generation, fitted parts, measured current, manufacture/release date or modern driver compatibility from a missing disc/sticker. Older dealer stock or seller-added media remain unqualified. The then-current range statement must not be retroactively assigned to all older hardware or transferred to later IV/future products; PowerStar wording supplies no universal component/BOM specification."
+  },
+  {
+    "claim_id": "LEG-III-SOSUKE-FAQ-PROVENANCE",
+    "model": "EZ-Flash III; edited historical community FAQ",
+    "category": "Original-author InstantSave filename documentation",
+    "statement": "FAST6191's original EZ3 FAQ identifies a romname.inv file as InstantSave data and warns that deleting it loses that state. The repeatedly edited first post supplies original-author provenance for an existing filename distinction, not a complete binary format or capacity/loader-specific test.",
+    "evidence_class": "Community Reported",
+    "source_url": "http://web.archive.org/web/20070228123519id_/http://ezflash.sosuke.com/viewtopic.php?t=173",
+    "source_locator": "FAST6191 post 817, question 17, original HTML lines 729–735; author/displayed post at lines 185/193 and last-edit notice at line 795. Actual February 28, 2007, 12:35:19 UTC capture/Memento; 72,189 received bytes, SHA256 8d671d67e378037986bebc4b310403019bf91c0c38b82988608ff8ba3c82fb11.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Read the unchanged original HTML retained in HB27 from one ordinary returned archive-capture replay, following the actual www.sosuke.com redirect to ezflash.sosuke.com. Strict ISO-8859-1 decoding; ordinary author/date/state-filename context only. No program, game, save, image or media payload acquired or executed.",
+    "evidence_detail": "Original attributed community documentation, not a maker manual, an independently reproduced cartridge test or independent engineering corroboration of a later wiki copy.",
+    "limitations": "The displayed opening time is April 22, 2005, 12:01 pm; the first post was edited 44 times through June 8, 2006, 3:09 am. No timezone is established for those displayed times, and neither dates this individual paragraph or an installed version. The February 2007 capture is separate. Received final-body SHA1/base32 is not asserted to match the redirect-only CDX row. Ordinary-save encoding, state encoding/length/folder, exact installed client/loader, capacity-specific export and fitted memory remain unestablished; no generic or physical question closes."
   }
 ]
