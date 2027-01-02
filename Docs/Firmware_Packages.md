@@ -3,7 +3,7 @@
 
 [Return to Index](../README.md#0000) | [Previous Section: firmware directory](Firmware.md) | [Next Section: storage](Directory_Structure.md) | [Related Guides: models](../Models/README.md)
 
-This index makes 106 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
+This index makes 108 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
 
 Observation IDs provide stable navigation locators; file comparisons use the separate full Archive SHA-256 recorded below.
 
@@ -2209,6 +2209,50 @@ The detailed ledger retains all 19 recorded member names and any per-member fing
 **Inspection:** Installed 7-Zip listed all members and extracted only two kernels, the ordinary OB7 changelog and two English menu INIs across the pair. All five selected member sizes/CRCs match listings. Static literal version labels only; no archive payload executed.
 
 **Limit:** Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No source-version minimum, accepted updater range, transition/downgrade/recovery safety or exact first-publication date follows. Manifest scope does not establish absence of embedded routines. The listed big-icon/homebrew changes do not establish that all earlier OB2 limitations were resolved; tentative recovery-tool wording does not qualify a hardware recovery.
+
+### `2.0RC6_9-18.rar` (observation 4a175d61e1ff)
+
+**Recorded target:** V/V Plus/Vi, historical kernel artifact
+
+[Original address](http://www.ezflash.cn/zip/2.0RC6_9-18.rar) | [Recorded archive copy](http://web.archive.org/web/20150114131334id_/http://www.ezflash.cn/zip/2.0RC6_9-18.rar)
+
+**Recorded archive size:** 938,477 bytes.
+
+**Archive SHA-256:** `44d157ec8b9845ce99281eed61e875fc76e62c44be458c0544bf77125e1a2025`
+
+**Archive capture:** `20150114131334` (archive timestamp, not a release date).
+
+**Record checked:** 2027-01-02.
+
+**Observed container:** RAR4.
+
+**File highlights:** `ez5sys.bin`; `EZ5Shell\language\English.ini`.
+
+**Inspection:** Installed 7-Zip listed every member. Across the two archives, only two kernels, two English menu INIs and the ordinary English help were selectively extracted. Five selected member sizes/CRCs match listings. No archive payload executed.
+
+**Limit:** Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No accepted source-version range, transition/downgrade/recovery safety or exact first-publication date follows. Manifest observations do not establish absence of embedded routines. Only selected ordinary documents and kernel literal version metadata were inspected; other resources, plugins, settings/bookmark files and UI media were not extracted or played.
+
+### `190ob10.zip` (observation 1f73ec6e4ac4)
+
+**Recorded target:** V/V Plus/Vi, historical kernel artifact
+
+[Original address](http://www.ezflash.cn/zip/190ob10.zip) | [Recorded archive copy](http://web.archive.org/web/20210227044929id_/http://www.ezflash.cn/zip/190ob10.zip)
+
+**Recorded archive size:** 3,082,666 bytes.
+
+**Archive SHA-256:** `03b202c18b69aada0b77e2add1f62a8ec3233d3ccd54f10dd76b20f56ccc0234`
+
+**Archive capture:** `20210227044929` (archive timestamp, not a release date).
+
+**Record checked:** 2027-01-02.
+
+**Observed container:** ZIP.
+
+**File highlights:** `ez5sys.bin`; `moonshl\help\english.txt`; `moonshl\Lang\English.ini`.
+
+**Inspection:** Installed 7-Zip listed every member. Across the two archives, only two kernels, two English menu INIs and the ordinary English help were selectively extracted. Five selected member sizes/CRCs match listings. No archive payload executed.
+
+**Limit:** Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No accepted source-version range, transition/downgrade/recovery safety or exact first-publication date follows. Manifest observations do not establish absence of embedded routines. Only selected ordinary documents and kernel literal version metadata were inspected; other resources, plugins, settings/bookmark files and UI media were not extracted or played. The help text explicitly scopes itself to the older Plus/kernel 1.72 adaptation; it is not a fresh beta10 or Vi compatibility test. Equal selected menu INI bytes do not imply equal kernels or complete archives.
 
 <a id="0534"></a>
 ## [0534] Compare a download with a recorded package

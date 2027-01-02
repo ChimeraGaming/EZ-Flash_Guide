@@ -2882,5 +2882,31 @@
   "checked_on": "2027-01-01",
   "access_method": "One normal raw replay of the actual retained capture/original pair; installed 7-Zip static listing and selected extraction, with byte counts/CRC verification and literal version inspection. No archive payload execution.",
   "limitations": "Kernel/log members October 26, 2011; capture January 14, 2015. Member timezone and first publication unestablished. Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No source-version minimum, accepted updater range, transition/downgrade/recovery safety or exact first-publication date follows. Manifest scope does not establish absence of embedded routines. The listed big-icon/homebrew changes do not establish that all earlier OB2 limitations were resolved; tentative recovery-tool wording does not qualify a hardware recovery."
+},
+{
+  "claim_id": "21500-052",
+  "model": "EZ-FLASH V / V Plus / Vi",
+  "category": "Historical kernel archive contents and literal version",
+  "statement": "The actual publisher 2.0RC6_9-18.rar capture is a RAR4 with 34 entries (28 files and 6 directories), root ez5sys.bin, EZ5Shell. Its kernel contains literal 2.0 RC6. No changelog is listed in this RC6 manifest.",
+  "evidence_class": "Independently Verified",
+  "source_url": "http://web.archive.org/web/20150114131334id_/http://www.ezflash.cn/zip/2.0RC6_9-18.rar",
+  "source_locator": "938477 raw bytes, SHA256 44d157ec8b9845ce99281eed61e875fc76e62c44be458c0544bf77125e1a2025; SHA1/base32 matches CDX LX3AR7ZOLBKCGFF2E57HSYFSS47Q6CWH. ez5sys.bin 460864 bytes, CRC32 66CE147F, SHA256 3cce147aee91ee706a05e995409d9548d5cbe5728c3c3bf46ccd01457d1d6673; literal 2.0 RC6 at byte offset 389460.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-02",
+  "access_method": "One normal raw replay of actual retained capture/original pair; installed 7-Zip static listing and selected extraction, byte counts/CRC checks, ordinary help scope and literal version metadata. No archive payload execution.",
+  "limitations": "Kernel member September 18, 2009; capture January 14, 2015. Member timezone and first publication unestablished. Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No accepted source-version range, transition/downgrade/recovery safety or exact first-publication date follows. Manifest observations do not establish absence of embedded routines. Only selected ordinary documents and kernel literal version metadata were inspected; other resources, plugins, settings/bookmark files and UI media were not extracted or played."
+},
+{
+  "claim_id": "21500-053",
+  "model": "EZ-FLASH V / V Plus / Vi",
+  "category": "Historical kernel archive contents and literal version",
+  "statement": "The actual publisher 190ob10.zip capture is a ZIP with 226 entries (214 files and 12 directories), root ez5sys.bin, moonshl. Its kernel contains literal 1.90 beta 10. The bundled English help explicitly identifies its older adaptation scope as EZ5 Plus/kernel 1.72, rather than a beta10-specific compatibility test.",
+  "evidence_class": "Independently Verified",
+  "source_url": "http://web.archive.org/web/20210227044929id_/http://www.ezflash.cn/zip/190ob10.zip",
+  "source_locator": "3082666 raw bytes, SHA256 03b202c18b69aada0b77e2add1f62a8ec3233d3ccd54f10dd76b20f56ccc0234; SHA1/base32 matches CDX KKQK6QIXG2TAFRCGQCIG3QQDTX4PCWPC. ez5sys.bin 776256 bytes, CRC32 B83296A1, SHA256 ad080dce4cbffb827c7e71e58a36ffc5585ee065802dba0eddb8f1111b09df13; literal 1.90 beta 10 at byte offset 448939. English help 16447 bytes, CRC32 531FDC0A, SHA256 5591efe9c10f351bac7ad6560f980152909c6d9b26ee1cb178800592d8f07b75; opening scope statement and save/3in1 backup headings.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-02",
+  "access_method": "One normal raw replay of actual retained capture/original pair; installed 7-Zip static listing and selected extraction, byte counts/CRC checks, ordinary help scope and literal version metadata. No archive payload execution.",
+  "limitations": "Kernel member March 18, 2009; English help member August 13, 2008; capture February 27, 2021. Member timezones and first publication unestablished. Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No accepted source-version range, transition/downgrade/recovery safety or exact first-publication date follows. Manifest observations do not establish absence of embedded routines. Only selected ordinary documents and kernel literal version metadata were inspected; other resources, plugins, settings/bookmark files and UI media were not extracted or played. The help text explicitly scopes itself to the older Plus/kernel 1.72 adaptation; it is not a fresh beta10 or Vi compatibility test. Equal selected menu INI bytes do not imply equal kernels or complete archives."
 }
 ]

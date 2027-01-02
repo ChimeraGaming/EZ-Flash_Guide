@@ -1669,6 +1669,30 @@ Generated from the original source ledgers and permission-backed local photo man
 
 **Limits:** An updater error screen, not a PCB photograph, component diagnosis or proved fault cause. Neither installed nor target K/FW version is displayed; FW3 belongs only to the owner's surrounding account. Exact normal attachment GET returned 403 and stopped; original bytes/hash were not acquired. No second image variant, enhancement, execution, update or hardware test.
 
+### ruten_ezode_lx16_logic_listing_20261128 · EZ-FLASH OMEGA Definitive Edition
+
+[Bare logic/MCP-side board held in a hand](https://www.ruten.com.tw/item/22648276847477/) · [Original image](https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Published by Ruten seller kid7ye (黑貓先生); photograph bears 闲鱼号：星际豆包数码达人 and the Xianyu logo. The photographer and relationship between the watermark account and listing seller are unverified.. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown. No image-specific reuse grant was established; seller publication and watermark are not a license.
+
+**Verification:** Original 800 × 600 pixels independently inspected. **Access date:** 2027-01-02.
+
+**Limits:** The listing groups this logic face with a battery/FRAM-side view, but no serial-bound same-unit pairing, chain of custody, unmodified condition, tested operation, stock inventory or production-wide BOM is established. U2 complete ordering/suffix, U4 part, full FPGA package/speed suffix, fitted-cell type and oscillator specifications remain unqualified. No capacity/allocation or replacement compatibility is inferred from partial marks.
+
+### ruten_de_fram_face_listing_20261128 · EZ-FLASH OMEGA Definitive Edition
+
+[Bare battery/FRAM-side board held in a hand](https://www.ruten.com.tw/item/22648276847477/) · [Original image](https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Published by Ruten seller kid7ye (黑貓先生); photograph bears 闲鱼号：星际豆包数码达人 and the Xianyu logo. The photographer/account relationship is unverified.. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown. No image-specific reuse grant was established.
+
+**Verification:** Original 800 × 600 pixels independently inspected. **Access date:** 2027-01-02.
+
+**Limits:** The same listing separately shows an EZODE/LX16 logic face. This grouping is useful source context, not a serial-identified same-unit pair or a per-batch fitted-part register. Do not assign this face alone to original-DE Rev.B or BLUE, infer a cell type/charging circuit, map accessible memory, claim working condition or recommend a replacement part.
+
 ### DSGB-IMG-001 · EZ-FLASH Junior
 
 [PCB front](https://github.com/daid/ezflashjr/blob/master/hardware/README.md) · [Original image](https://raw.githubusercontent.com/daid/ezflashjr/master/hardware/photos/front.jpg) · Publisher or community-hosted source; see posting account and credit below

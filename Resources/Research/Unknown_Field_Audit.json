@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-02T00:05:17+00:00",
+  "generated_at_utc": "2027-01-02T00:38:46+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -37,7 +37,7 @@
   "later_followup_cells": 519,
   "current_generic_cells_with_specific_proof_needs": 141,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "27270d384d3f7a2f83f24cd4ba0a609a456a534d82605496ebea7ba2e679b75e",
+  "current_hardware_json_sha256": "f566479f5dd9d2784a03e26d9af8847e98c07a43a1652303f1f1da32a28f5de5",
   "entries": [
     {
       "id": "model-20100",
@@ -26137,6 +26137,18 @@
         {
           "url": "https://www.beyondconsoles.tk/2022/03/ez-flash-omega-definitive-edition.html",
           "locator": "Original Rev.A review, introduction and Mode B section: GBA/DS host context, DS/DS Lite expansion modes and no half-length DS Lite version. These original sample observations are distinct from manufacturer feature equivalence."
+        },
+        {
+          "url": "https://www.ruten.com.tw/item/22648276847477/",
+          "locator": "Seller kid7ye groups two sample-board photographs; displayed November28 2026 listing time is not camera time. Same-unit identity, condition and reuse grant unestablished."
+        },
+        {
+          "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg",
+          "locator": "Original800x600 JPEG,67327bytes,SHA25619efe658b1a4de188dc55e75e7bf68e0f0f2969f4b4e18916a960e91c7f3d0a6: EZODE/SPARTAN-6/XC6SLX16 independently read; complete MCP ordering marks not adopted."
+        },
+        {
+          "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg",
+          "locator": "Companion800x600 JPEG,82443bytes,SHA256c1cd34e44c6fc8cd93393f98e03e36b0bd508a1e0a12dbc89ffcbfd44b0aea87: RAMTRON/FM28V100-TG visible; parent-DE listing context, not serial-bound Rev.B inventory."
         }
       ],
       "fields": [
@@ -26434,11 +26446,35 @@
         {
           "key": "limitations",
           "label": "Limitations",
-          "text": "The manufacturer identifies EZODE/LX16. A readable paired original Rev.B PCB with complete MCP marks/opposite face is still missing from inspected sources; batch-wide BOM and fitted-cell register remain Unknown.",
+          "text": "The manufacturer identifies EZODE/LX16; an independently inspected listing photo now shows those identifiers. Its companion FM28V100-TG face is not independently serial-bound to that board. Complete memory ordering marks, batch-wide BOM and fitted-cell register remain Unknown.",
           "parent_id": null,
           "text_changed": false,
           "generic_placeholder": false,
-          "changed_in_latest_followup": false
+          "changed_in_latest_followup": true,
+          "non_generic_display_followup_history": [
+            {
+              "stage_id": "continuation-2027-01-02-heartbeat14",
+              "classification": "Independently inspected visible identifiers and source context; complete components/unit pairing remain unresolved.",
+              "before": "The manufacturer identifies EZODE/LX16. A readable paired original Rev.B PCB with complete MCP marks/opposite face is still missing from inspected sources; batch-wide BOM and fitted-cell register remain Unknown.",
+              "after": "The manufacturer identifies EZODE/LX16; an independently inspected listing photo now shows those identifiers. Its companion FM28V100-TG face is not independently serial-bound to that board. Complete memory ordering marks, batch-wide BOM and fitted-cell register remain Unknown.",
+              "proofs": [
+                {
+                  "url": "https://www.ruten.com.tw/item/22648276847477/",
+                  "locator": "Seller kid7ye groups two sample-board photographs; displayed November28 2026 listing time is not camera time. Same-unit identity, condition and reuse grant unestablished."
+                },
+                {
+                  "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg",
+                  "locator": "Original800x600 JPEG,67327bytes,SHA25619efe658b1a4de188dc55e75e7bf68e0f0f2969f4b4e18916a960e91c7f3d0a6: EZODE/SPARTAN-6/XC6SLX16 independently read; complete MCP ordering marks not adopted."
+                },
+                {
+                  "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg",
+                  "locator": "Companion800x600 JPEG,82443bytes,SHA256c1cd34e44c6fc8cd93393f98e03e36b0bd508a1e0a12dbc89ffcbfd44b0aea87: RAMTRON/FM28V100-TG visible; parent-DE listing context, not serial-bound Rev.B inventory."
+                }
+              ],
+              "generic_question_resolved": false,
+              "physical_question_resolved": false
+            }
+          ]
         },
         {
           "key": "issues",
@@ -26482,12 +26518,36 @@
         {
           "key": "gaps",
           "label": "Documentation gaps",
-          "text": "An identified original EZODE/LX16 paired board with complete memory markings and opposite-face parts remains missing from inspected sources. Batch component/cell inventories, exact production chronology and universal update/recovery qualification remain unresolved.",
+          "text": "An inspected seller-listing photograph now identifies EZODE/XC6SLX16. Complete MCP marks, serial-bound opposite-face pairing and per-batch component/cell inventories remain unresolved; no universal update/recovery qualification.",
           "parent_id": null,
           "text_changed": true,
           "previous_display_text": "Unknown for this revision; see parent model.",
           "generic_placeholder": false,
-          "changed_in_latest_followup": false
+          "changed_in_latest_followup": true,
+          "non_generic_display_followup_history": [
+            {
+              "stage_id": "continuation-2027-01-02-heartbeat14",
+              "classification": "Independently inspected visible identifiers and source context; complete components/unit pairing remain unresolved.",
+              "before": "An identified original EZODE/LX16 paired board with complete memory markings and opposite-face parts remains missing from inspected sources. Batch component/cell inventories, exact production chronology and universal update/recovery qualification remain unresolved.",
+              "after": "An inspected seller-listing photograph now identifies EZODE/XC6SLX16. Complete MCP marks, serial-bound opposite-face pairing and per-batch component/cell inventories remain unresolved; no universal update/recovery qualification.",
+              "proofs": [
+                {
+                  "url": "https://www.ruten.com.tw/item/22648276847477/",
+                  "locator": "Seller kid7ye groups two sample-board photographs; displayed November28 2026 listing time is not camera time. Same-unit identity, condition and reuse grant unestablished."
+                },
+                {
+                  "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg",
+                  "locator": "Original800x600 JPEG,67327bytes,SHA25619efe658b1a4de188dc55e75e7bf68e0f0f2969f4b4e18916a960e91c7f3d0a6: EZODE/SPARTAN-6/XC6SLX16 independently read; complete MCP ordering marks not adopted."
+                },
+                {
+                  "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg",
+                  "locator": "Companion800x600 JPEG,82443bytes,SHA256c1cd34e44c6fc8cd93393f98e03e36b0bd508a1e0a12dbc89ffcbfd44b0aea87: RAMTRON/FM28V100-TG visible; parent-DE listing context, not serial-bound Rev.B inventory."
+                }
+              ],
+              "generic_question_resolved": false,
+              "physical_question_resolved": false
+            }
+          ]
         }
       ]
     },
@@ -88988,10 +89048,10 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "Two actual publisher RC18/OB7 archive observations add static version/member identities and narrowly attributed OB7 release notes. RC18 has no listed changelog; tentative OB7 recovery-tool wording is not recovery success. Earlier claim/package objects, comparison texts/source references, per-cell assessments and frozen proof queue remain unchanged. Fresh hardware-photo/component/maintenance avenues did not supply adoptable physical proof. No generic or physical question is closed.",
+  "latest_followup_scope": "An original-DE listing photograph now visibly identifies EZODE/XC6SLX16, while a companion photo reads RAMTRON/FM28V100-TG without serial-bound same-unit proof. Two qualified gap/limitation texts and source references acknowledge this new photographic evidence; no memory quantities or complete BOM are inferred. Two original RC6/beta10 archive observations also add static identities and older-help scope. Prior claims/images/packages, comparison assessments and frozen proof queue remain preserved. No generic comparison question or complete physical qualification is closed.",
   "latest_followup_cells": 0,
   "latest_followup_changed_display_cells": 0,
-  "latest_followup_other_display_changes": 0,
+  "latest_followup_other_display_changes": 2,
   "latest_followup_retained_generic_cells": 141,
   "latest_followup_count_meaning": "Changed display cells can contain partial documentary context with remaining proof needs; they are not independently resolved physical facts.",
   "followup_stage_history": [
@@ -89201,6 +89261,33 @@
       "nongeneric_display_changes": [],
       "approved_scope_sha256": "48d900ccb1c8b0d5f20f344efdee43783fe7d9444a6c2d5e60d01cb5638f7ac1",
       "scope": "Two actual publisher RC18/OB7 archive observations add static version/member identities and narrowly attributed OB7 release notes. RC18 has no listed changelog; tentative OB7 recovery-tool wording is not recovery success. Earlier claim/package objects, comparison texts/source references, per-cell assessments and frozen proof queue remain unchanged. Fresh hardware-photo/component/maintenance avenues did not supply adoptable physical proof. No generic or physical question is closed."
+    },
+    {
+      "stage_id": "continuation-2027-01-02-heartbeat14",
+      "baseline_generic_cells": 141,
+      "newly_assessed_generic_cells": 0,
+      "changed_display_cells": 0,
+      "retained_generic_cells": 141,
+      "other_display_changes": 2,
+      "fully_resolved_physical_questions": 0,
+      "nongeneric_display_changes": [
+        {
+          "entry_id": "revision-omega-de-rev-b",
+          "field": "gaps",
+          "before": "An identified original EZODE/LX16 paired board with complete memory markings and opposite-face parts remains missing from inspected sources. Batch component/cell inventories, exact production chronology and universal update/recovery qualification remain unresolved.",
+          "after": "An inspected seller-listing photograph now identifies EZODE/XC6SLX16. Complete MCP marks, serial-bound opposite-face pairing and per-batch component/cell inventories remain unresolved; no universal update/recovery qualification.",
+          "classification": "Independently inspected visible identifiers and source context; complete components/unit pairing remain unresolved."
+        },
+        {
+          "entry_id": "revision-omega-de-rev-b",
+          "field": "limitations",
+          "before": "The manufacturer identifies EZODE/LX16. A readable paired original Rev.B PCB with complete MCP marks/opposite face is still missing from inspected sources; batch-wide BOM and fitted-cell register remain Unknown.",
+          "after": "The manufacturer identifies EZODE/LX16; an independently inspected listing photo now shows those identifiers. Its companion FM28V100-TG face is not independently serial-bound to that board. Complete memory ordering marks, batch-wide BOM and fitted-cell register remain Unknown.",
+          "classification": "Independently inspected visible identifiers and source context; complete components/unit pairing remain unresolved."
+        }
+      ],
+      "approved_scope_sha256": "29d8b10cc98b8c3830944e807052945c1691b23420ebc9b173433638771b1f1e",
+      "scope": "An original-DE listing photograph now visibly identifies EZODE/XC6SLX16, while a companion photo reads RAMTRON/FM28V100-TG without serial-bound same-unit proof. Two qualified gap/limitation texts and source references acknowledge this new photographic evidence; no memory quantities or complete BOM are inferred. Two original RC6/beta10 archive observations also add static identities and older-help scope. Prior claims/images/packages, comparison assessments and frozen proof queue remain preserved. No generic comparison question or complete physical qualification is closed."
     }
   ],
   "latest_followup_baseline_generic_cells": 141

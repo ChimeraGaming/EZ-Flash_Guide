@@ -244,6 +244,42 @@ Contributor-linked annotated crop shows an EZODE board legend, partial Spartan-6
 
 <!-- hardware-photo:de_richb10169_ezode_annotated_preview:end -->
 
+<!-- hardware-photo:ruten_ezode_lx16_logic_listing_20261128:start -->
+
+### Bare logic/MCP-side board held in a hand · ruten_ezode_lx16_logic_listing_20261128
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://www.ruten.com.tw/item/22648276847477/) · [Original image](https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg)
+
+Watermarked seller-listing photograph: the bare board visibly reads EZODE and its central package reads SPARTAN-6 / XC6SLX16. The right-side package is labelled U2, but the complete MCP ordering mark is not confidently transcribed; U4 is too dark for a complete part identification.
+
+**View/revision:** Visible EZODE and XC6SLX16 identify original-DE Rev.B in conjunction with the manufacturer revision notice; complete FPGA suffix and MCP marks remain unestablished.
+
+**Credit:** Published by Ruten seller kid7ye (黑貓先生); photograph bears 闲鱼号：星际豆包数码达人 and the Xianyu logo. The photographer and relationship between the watermark account and listing seller are unverified.. **Inspection:** Original 800 × 600 pixels independently inspected
+
+**Limits:** The listing groups this logic face with a battery/FRAM-side view, but no serial-bound same-unit pairing, chain of custody, unmodified condition, tested operation, stock inventory or production-wide BOM is established. U2 complete ordering/suffix, U4 part, full FPGA package/speed suffix, fitted-cell type and oscillator specifications remain unqualified. No capacity/allocation or replacement compatibility is inferred from partial marks.
+
+**Reuse:** Unknown. No image-specific reuse grant was established; seller publication and watermark are not a license.
+
+<!-- hardware-photo:ruten_ezode_lx16_logic_listing_20261128:end -->
+
+<!-- hardware-photo:ruten_de_fram_face_listing_20261128:start -->
+
+### Bare battery/FRAM-side board held in a hand · ruten_de_fram_face_listing_20261128
+
+**Source-linked image; no local reuse permission established.** [Original source page](https://www.ruten.com.tw/item/22648276847477/) · [Original image](https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg)
+
+Companion watermarked listing photograph: the upper package visibly reads RAMTRON / FM28V100-TG. A coin cell in a holder, wired covered motor, microSD socket and edge switch are visible. The cell's complete type and small-component electrical specifications are not established.
+
+**View/revision:** Original-DE seller-listing context; this photograph itself does not expose the opposite EZODE/LX16 identifier, and same-unit pairing is not authenticated.
+
+**Credit:** Published by Ruten seller kid7ye (黑貓先生); photograph bears 闲鱼号：星际豆包数码达人 and the Xianyu logo. The photographer/account relationship is unverified.. **Inspection:** Original 800 × 600 pixels independently inspected
+
+**Limits:** The same listing separately shows an EZODE/LX16 logic face. This grouping is useful source context, not a serial-identified same-unit pair or a per-batch fitted-part register. Do not assign this face alone to original-DE Rev.B or BLUE, infer a cell type/charging circuit, map accessible memory, claim working condition or recommend a replacement part.
+
+**Reuse:** Unknown. No image-specific reuse grant was established.
+
+<!-- hardware-photo:ruten_de_fram_face_listing_20261128:end -->
+
 <!-- hardware-photo:REF-012:start -->
 
 ### PCB battery-side comparison · REF-012

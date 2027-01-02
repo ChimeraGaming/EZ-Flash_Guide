@@ -3613,6 +3613,18 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-098120b9cceed4c5",
+    "url": "http://web.archive.org/web/20150114131334id_/http://www.ezflash.cn/zip/2.0RC6_9-18.rar",
+    "referenced_by": [
+      "EZ-FLASH V",
+      "EZ-FLASH V Plus",
+      "EZ-FLASH Vi",
+      "claim:21500-052",
+      "ds_gb_packages:45"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-128dbd5b56355c33",
     "url": "http://web.archive.org/web/20150114140124/http://www.ezflash.cn/zip/ez5kernel080202.zip",
     "referenced_by": [
@@ -4580,6 +4592,18 @@
       "product-20700",
       "revision-omega-de-rev-a",
       "revision-omega-de-rev-b"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-5c5b22a7b09ed515",
+    "url": "http://web.archive.org/web/20210227044929id_/http://www.ezflash.cn/zip/190ob10.zip",
+    "referenced_by": [
+      "EZ-FLASH V",
+      "EZ-FLASH V Plus",
+      "EZ-FLASH Vi",
+      "claim:21500-053",
+      "ds_gb_packages:46"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -5716,6 +5740,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-e12f36bf9d2dc4aa",
+    "url": "http://www.ezflash.cn/zip/190ob10.zip",
+    "referenced_by": [
+      "ds_gb_packages:46"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-da73b53230e1a968",
     "url": "http://www.ezflash.cn/zip/2.0RC17.rar",
     "referenced_by": [
@@ -5736,6 +5768,14 @@
     "url": "http://www.ezflash.cn/zip/2.0RC20.rar",
     "referenced_by": [
       "ds_gb_packages:1"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-73e8e6902aa08cec",
+    "url": "http://www.ezflash.cn/zip/2.0RC6_9-18.rar",
+    "referenced_by": [
+      "ds_gb_packages:45"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -6354,6 +6394,26 @@
     "url": "http://www.winsunx.com:80/GBABACKUP/ez3manager20.zip",
     "referenced_by": [
       "legacy_packages:32"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-07505991232a7f78",
+    "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg",
+    "referenced_by": [
+      "claim:DE-EZODE-LX16-RUTEN-PHOTO-CONTEXT-20261128",
+      "revision-omega-de-rev-b",
+      "ruten_de_fram_face_listing_20261128"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-04d8eb145fdd4d54",
+    "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg",
+    "referenced_by": [
+      "claim:DE-EZODE-LX16-RUTEN-PHOTO-CONTEXT-20261128",
+      "revision-omega-de-rev-b",
+      "ruten_ezode_lx16_logic_listing_20261128"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -11143,6 +11203,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-91bbad1c5df6d461",
+    "url": "https://www.ezflash.cn/ez-flash-omega-definitive-edition-added-a-new-revision/",
+    "referenced_by": [
+      "claim:DE-EZODE-LX16-RUTEN-PHOTO-CONTEXT-20261128"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-c576393802c8420c",
     "url": "https://www.ezflash.cn/ez4quicktutorial.html",
     "referenced_by": [
@@ -12017,6 +12085,17 @@
     "url": "https://www.romulation.org/forum/threads/ez-flash-v-vi-new-kernel.46348",
     "referenced_by": [
       "claim:21500-045"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-e230003d062aa614",
+    "url": "https://www.ruten.com.tw/item/22648276847477/",
+    "referenced_by": [
+      "claim:DE-EZODE-LX16-RUTEN-PHOTO-CONTEXT-20261128",
+      "revision-omega-de-rev-b",
+      "ruten_de_fram_face_listing_20261128",
+      "ruten_ezode_lx16_logic_listing_20261128"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

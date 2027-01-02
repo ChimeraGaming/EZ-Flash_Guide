@@ -2779,5 +2779,32 @@
         "locator": "Actual exposed post 3 permalink; future intention only, not a completed replacement."
       }
     ]
+  },
+  {
+    "claim_id": "DE-EZODE-LX16-RUTEN-PHOTO-CONTEXT-20261128",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "category": "Photographic Revision Identification",
+    "statement": "An unchanged 800 × 600 photograph published in a Ruten listing visibly shows an EZODE board and SPARTAN-6 / XC6SLX16 on its central package, matching the manufacturer's original-DE Rev.B identifiers. A companion listing photograph visibly reads RAMTRON / FM28V100-TG. The listing groups the two faces but does not authenticate a serial-bound same-unit pair.",
+    "evidence_class": "Independently Verified",
+    "source_url": "https://www.ruten.com.tw/item/22648276847477/",
+    "source_locator": "Seller kid7ye / 黑貓先生; actual exposed photographs 22648276847477_989.jpg and _115.jpg, both 800 × 600. Displayed listing date November 28, 2026 08:20:13, timezone unverified; not a camera date or first-publication proof.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Ordinary source-browser page and original-image display, followed by browser-native export of already observed assets; second reviewer independently checked original byte hashes/dimensions and viewed unchanged pixels. Exact source-page/CDN GET403 observations remain separate; no retry/bypass or image alteration.",
+    "limitations": "Visible-marking/source-context evidence only. Complete FPGA package/speed suffix, U2 ordering/suffix, U4 marking, fitted-cell type, camera date, photographer identity, same-unit pairing, condition/health, accessible memory allocation, batch-wide BOM and replacement compatibility remain unestablished. The Xianyu watermark names a different account from the Ruten seller and is retained; no relationship or reuse grant is invented. This is not physical testing, a repair outcome or proof of retail stock/unmodified hardware.",
+    "supporting_sources": [
+      {
+        "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg",
+        "locator": "67,327 bytes, SHA256 19efe658b1a4de188dc55e75e7bf68e0f0f2969f4b4e18916a960e91c7f3d0a6; visible EZODE / SPARTAN-6 / XC6SLX16."
+      },
+      {
+        "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg",
+        "locator": "82,443 bytes, SHA256 c1cd34e44c6fc8cd93393f98e03e36b0bd508a1e0a12dbc89ffcbfd44b0aea87; visible RAMTRON / FM28V100-TG; opposite identifier not shown in this face."
+      },
+      {
+        "url": "https://www.ezflash.cn/ez-flash-omega-definitive-edition-added-a-new-revision/",
+        "locator": "Previously inspected manufacturer comparison establishes EZODE/LX16 as original-DE Rev.B, distinct from separate EZODE-B/BLUE. No fresh access claimed for this already verified reference."
+      }
+    ]
   }
 ]

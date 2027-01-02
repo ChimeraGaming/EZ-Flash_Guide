@@ -84,7 +84,7 @@ This is an identified distinction within the parent model. Missing attributes re
 
 **Manufacturing status:** The Chinese manufacturer BLUE warning describes original EZODE as already discontinued, observed December 30, 2026. Exact Rev.B last production, dealer stock and support-end dates remain unestablished; original-DE Kernel 1.06 remains listed.
 
-**Gaps:** An identified original EZODE/LX16 paired board with complete memory markings and opposite-face parts remains missing from inspected sources. Batch component/cell inventories, exact production chronology and universal update/recovery qualification remain unresolved.
+**Gaps:** An inspected seller-listing photograph now identifies EZODE/XC6SLX16. Complete MCP marks, serial-bound opposite-face pairing and per-batch component/cell inventories remain unresolved; no universal update/recovery qualification.
 
 **Entry type:** Hardware revision
 
@@ -100,13 +100,14 @@ This is an identified distinction within the parent model. Missing attributes re
 ## [42014] Photographic references
 
 - [Side-by-side PCB identification (official_de_revision_comparison)](http://web.archive.org/web/20260602225247id_/https://www.ezflash.cn/wp-content/uploads/2022/01/ezodeversion.jpg): Identify only visible markings and the documented revision. The image does not establish every production batch.
+- [Bare logic/MCP-side board held in a hand (ruten_ezode_lx16_logic_listing_20261128)](https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg): The listing groups this logic face with a battery/FRAM-side view, but no serial-bound same-unit pairing, chain of custody, unmodified condition, tested operation, stock inventory or production-wide BOM is established. U2 complete ordering/suffix, U4 part, full FPGA package/speed suffix, fitted-cell type and oscillator specifications remain unqualified. No capacity/allocation or replacement compatibility is inferred from partial marks.
 
 [Parent gallery](../Galleries/ez-flash-omega-de.md). A gallery includes other samples; use the image IDs assigned above for this entry.
 
 <a id="42015"></a>
 ## [42015] Limits and remaining questions
 
-The manufacturer identifies EZODE/LX16. A readable paired original Rev.B PCB with complete MCP marks/opposite face is still missing from inspected sources; batch-wide BOM and fitted-cell register remain Unknown.
+The manufacturer identifies EZODE/LX16; an independently inspected listing photo now shows those identifiers. Its companion FM28V100-TG face is not independently serial-bound to that board. Complete memory ordering marks, batch-wide BOM and fitted-cell register remain Unknown.
 
 <a id="42016"></a>
 ## [42016] Sources
@@ -119,4 +120,7 @@ The manufacturer identifies EZODE/LX16. A readable paired original Rev.B PCB wit
 - [Original-DE changelog: Firmware6 fixes graphics/freezes in a small batch of Rev.B; current firmware and other chip variants are separately qualified.](http://web.archive.org/web/20240304081419id_/https://www.ezflash.cn/download/)
 - [Original manufacturer Basic OMEGA features table: native GBA, emulated GB/GBC/NES, cheat/state/RTC, 256 Mbit PSRAM, 512 Mbit game NOR, FAT32/exFAT and 4-128 GB. The separate revision notice explicitly retains product features.](http://web.archive.org/web/20210111161856id_/https://www.ezflash.cn/product/ez-flash-omega-definitive-edition/)
 - [Original Rev.A review, introduction and Mode B section: GBA/DS host context, DS/DS Lite expansion modes and no half-length DS Lite version. These original sample observations are distinct from manufacturer feature equivalence.](https://www.beyondconsoles.tk/2022/03/ez-flash-omega-definitive-edition.html)
+- [Seller kid7ye groups two sample-board photographs; displayed November28 2026 listing time is not camera time. Same-unit identity, condition and reuse grant unestablished.](https://www.ruten.com.tw/item/22648276847477/)
+- [Original800x600 JPEG,67327bytes,SHA25619efe658b1a4de188dc55e75e7bf68e0f0f2969f4b4e18916a960e91c7f3d0a6: EZODE/SPARTAN-6/XC6SLX16 independently read; complete MCP ordering marks not adopted.](https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg)
+- [Companion800x600 JPEG,82443bytes,SHA256c1cd34e44c6fc8cd93393f98e03e36b0bd508a1e0a12dbc89ffcbfd44b0aea87: RAMTRON/FM28V100-TG visible; parent-DE listing context, not serial-bound Rev.B inventory.](https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg)
 

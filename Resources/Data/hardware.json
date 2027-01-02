@@ -2343,6 +2343,8 @@
         "beyondconsoles_de_2022_fram_side",
         "beyondconsoles_de_2022_fpga_side",
         "de_richb10169_ezode_annotated_preview",
+        "ruten_ezode_lx16_logic_listing_20261128",
+        "ruten_de_fram_face_listing_20261128",
         "REF-012",
         "REF-013",
         "CATIMG-MOD-002",
@@ -7068,7 +7070,8 @@
         "LX16 replaces Rev.A LX9; manufacturer retains features/kernel and changes embedded FPGA firmware."
       ],
       "image_ids": [
-        "official_de_revision_comparison"
+        "official_de_revision_comparison",
+        "ruten_ezode_lx16_logic_listing_20261128"
       ],
       "technical_overrides": {
         "identity": "Original EZODE/LX16 Rev.B, not separate EZODE-B/BLUE.",
@@ -7098,7 +7101,7 @@
         "sram": "Rev.B working-SRAM fitted part and capacity are not independently settled by a readable paired EZODE/LX16 board photograph. Do not copy the Rev.A sample 8 Mbit SRAM component value into a universal Rev.B BOM.",
         "issues": "The manufacturer documented FW6 fixing graphical glitches/freezes in a small batch of original Rev.B and later FW7 adding S98 020-suffix support. These are release-scoped statements, not evidence that every Rev.B is faulty or that a present fault has the same cause.",
         "manufacturing_status": "The Chinese manufacturer BLUE warning describes original EZODE as already discontinued, observed December 30, 2026. Exact Rev.B last production, dealer stock and support-end dates remain unestablished; original-DE Kernel 1.06 remains listed.",
-        "gaps": "An identified original EZODE/LX16 paired board with complete memory markings and opposite-face parts remains missing from inspected sources. Batch component/cell inventories, exact production chronology and universal update/recovery qualification remain unresolved.",
+        "gaps": "An inspected seller-listing photograph now identifies EZODE/XC6SLX16. Complete MCP marks, serial-bound opposite-face pairing and per-batch component/cell inventories remain unresolved; no universal update/recovery qualification.",
         "entry_type": "Hardware revision",
         "accessory_fit": "Parent product: EZ-FLASH OMEGA Definitive Edition",
         "save_backup_requirements": "Original-DE FRAM workflow. Finish pending Mode A backup before microSD copying or mode changes. Last-used Mode B LINK requires its documented explicit NOR save export.",
@@ -7107,7 +7110,7 @@
       },
       "firmware_scope": "Use original-DE ezkernelnew.bin and exact package revision guidance. BLUE ezbluekernel.bin is incompatible. Historical complete K1.03 updaters differ despite their common displayed kernel version.",
       "save_scope": "Original-DE FRAM workflow. Finish pending Mode A backup before microSD copying or mode changes. Last-used Mode B LINK requires its documented explicit NOR save export.",
-      "limitations": "The manufacturer identifies EZODE/LX16. A readable paired original Rev.B PCB with complete MCP marks/opposite face is still missing from inspected sources; batch-wide BOM and fitted-cell register remain Unknown.",
+      "limitations": "The manufacturer identifies EZODE/LX16; an independently inspected listing photo now shows those identifiers. Its companion FM28V100-TG face is not independently serial-bound to that board. Complete memory ordering marks, batch-wide BOM and fitted-cell register remain Unknown.",
       "sources": [
         {
           "url": "http://web.archive.org/web/20220524153950id_/https://www.ezflash.cn/ez-flash-omega-definitive-edition-added-a-new-revision/",
@@ -7140,6 +7143,18 @@
         {
           "url": "https://www.beyondconsoles.tk/2022/03/ez-flash-omega-definitive-edition.html",
           "locator": "Original Rev.A review, introduction and Mode B section: GBA/DS host context, DS/DS Lite expansion modes and no half-length DS Lite version. These original sample observations are distinct from manufacturer feature equivalence."
+        },
+        {
+          "url": "https://www.ruten.com.tw/item/22648276847477/",
+          "locator": "Seller kid7ye groups two sample-board photographs; displayed November28 2026 listing time is not camera time. Same-unit identity, condition and reuse grant unestablished."
+        },
+        {
+          "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg",
+          "locator": "Original800x600 JPEG,67327bytes,SHA25619efe658b1a4de188dc55e75e7bf68e0f0f2969f4b4e18916a960e91c7f3d0a6: EZODE/SPARTAN-6/XC6SLX16 independently read; complete MCP ordering marks not adopted."
+        },
+        {
+          "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg",
+          "locator": "Companion800x600 JPEG,82443bytes,SHA256c1cd34e44c6fc8cd93393f98e03e36b0bd508a1e0a12dbc89ffcbfd44b0aea87: RAMTRON/FM28V100-TG visible; parent-DE listing context, not serial-bound Rev.B inventory."
         }
       ],
       "catalog_id": "revision-omega-de-rev-b",
@@ -15221,6 +15236,95 @@
       "archive_url": null,
       "usage_permissions": "Unknown; no affirmative attachment reuse grant located. Source-link reference only, no public local asset.",
       "date_accessed": "2027-01-01"
+    },
+    {
+      "image_id": "ruten_ezode_lx16_logic_listing_20261128",
+      "model": "EZ-FLASH OMEGA Definitive Edition",
+      "revision": "Visible EZODE and XC6SLX16 identify original-DE Rev.B in conjunction with the manufacturer revision notice; complete FPGA suffix and MCP marks remain unestablished",
+      "view": "Bare logic/MCP-side board held in a hand",
+      "source_page": "https://www.ruten.com.tw/item/22648276847477/",
+      "source_locator": "Seller kid7ye / 黑貓先生 listing image 22648276847477_989.jpg; source-browser displayed listing date November 28, 2026 08:20:13, timezone unverified. Date is listing metadata, not camera time or an authenticated first publication.",
+      "direct_image_url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg",
+      "archive_image_url": null,
+      "caption": "Watermarked seller-listing photograph: the bare board visibly reads EZODE and its central package reads SPARTAN-6 / XC6SLX16. The right-side package is labelled U2, but the complete MCP ordering mark is not confidently transcribed; U4 is too dark for a complete part identification.",
+      "attribution": "Published by Ruten seller kid7ye (黑貓先生); photograph bears 闲鱼号：星际豆包数码达人 and the Xianyu logo. The photographer and relationship between the watermark account and listing seller are unverified.",
+      "source_published_at": "2026-11-28",
+      "license_status": "Unknown. No image-specific reuse grant was established; seller publication and watermark are not a license.",
+      "reuse_status": "Source link only. Private unchanged reference bytes retained; no public image rehosting or grant inferred.",
+      "source_access": "accessed",
+      "checked_on": "2027-01-02",
+      "visual_status": "Original 800 × 600 pixels independently inspected",
+      "visual_checked_on": "2027-01-02",
+      "bytes": 67327,
+      "dimensions": [
+        800,
+        600
+      ],
+      "sha256": "19efe658b1a4de188dc55e75e7bf68e0f0f2969f4b4e18916a960e91c7f3d0a6",
+      "readable_markings": [
+        "EZODE",
+        "SPARTAN-6",
+        "XC6SLX16"
+      ],
+      "related_image_id": "ruten_de_fram_face_listing_20261128",
+      "limitations": "The listing groups this logic face with a battery/FRAM-side view, but no serial-bound same-unit pairing, chain of custody, unmodified condition, tested operation, stock inventory or production-wide BOM is established. U2 complete ordering/suffix, U4 part, full FPGA package/speed suffix, fitted-cell type and oscillator specifications remain unqualified. No capacity/allocation or replacement compatibility is inferred from partial marks.",
+      "inspection_method": "An ordinary source browser exposed and displayed both exact CDN photographs after its passive page check cleared without manual intervention. Browser-native asset export preserved original bytes; a second reviewer independently verified byte count/hash/JPEG dimensions and viewed the unchanged originals. Earlier exact source-page and CDN GET403 results are retained separately. No retry, header/TLS workaround, enlargement, crop, rotation, enhancement or image alteration.",
+      "model_ids": [
+        20700
+      ],
+      "ledger": "Resources/Research/Claims/modern_images.json",
+      "image_url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg",
+      "copyright_holder": "Unknown; see original source and permission terms",
+      "photographer": "Published by Ruten seller kid7ye (黑貓先生); photograph bears 闲鱼号：星际豆包数码达人 and the Xianyu logo. The photographer and relationship between the watermark account and listing seller are unverified.",
+      "official_manufacturer": false,
+      "verification_status": "Original 800 × 600 pixels independently inspected",
+      "archive_url": null,
+      "usage_permissions": "Unknown. No image-specific reuse grant was established; seller publication and watermark are not a license.",
+      "date_accessed": "2027-01-02"
+    },
+    {
+      "image_id": "ruten_de_fram_face_listing_20261128",
+      "model": "EZ-FLASH OMEGA Definitive Edition",
+      "revision": "Original-DE seller-listing context; this photograph itself does not expose the opposite EZODE/LX16 identifier, and same-unit pairing is not authenticated",
+      "view": "Bare battery/FRAM-side board held in a hand",
+      "source_page": "https://www.ruten.com.tw/item/22648276847477/",
+      "source_locator": "Seller kid7ye / 黑貓先生 listing image 22648276847477_115.jpg; displayed listing date November 28, 2026 08:20:13, timezone unverified. No camera date established.",
+      "direct_image_url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg",
+      "archive_image_url": null,
+      "caption": "Companion watermarked listing photograph: the upper package visibly reads RAMTRON / FM28V100-TG. A coin cell in a holder, wired covered motor, microSD socket and edge switch are visible. The cell's complete type and small-component electrical specifications are not established.",
+      "attribution": "Published by Ruten seller kid7ye (黑貓先生); photograph bears 闲鱼号：星际豆包数码达人 and the Xianyu logo. The photographer/account relationship is unverified.",
+      "source_published_at": "2026-11-28",
+      "license_status": "Unknown. No image-specific reuse grant was established.",
+      "reuse_status": "Source link only. Private unchanged reference bytes retained; no public image rehosting or grant inferred.",
+      "source_access": "accessed",
+      "checked_on": "2027-01-02",
+      "visual_status": "Original 800 × 600 pixels independently inspected",
+      "visual_checked_on": "2027-01-02",
+      "bytes": 82443,
+      "dimensions": [
+        800,
+        600
+      ],
+      "sha256": "c1cd34e44c6fc8cd93393f98e03e36b0bd508a1e0a12dbc89ffcbfd44b0aea87",
+      "readable_markings": [
+        "RAMTRON",
+        "FM28V100-TG"
+      ],
+      "related_image_id": "ruten_ezode_lx16_logic_listing_20261128",
+      "limitations": "The same listing separately shows an EZODE/LX16 logic face. This grouping is useful source context, not a serial-identified same-unit pair or a per-batch fitted-part register. Do not assign this face alone to original-DE Rev.B or BLUE, infer a cell type/charging circuit, map accessible memory, claim working condition or recommend a replacement part.",
+      "inspection_method": "Exact source-browser-displayed photograph retained through browser-native asset export; second reviewer independently hash/dimension checked and viewed original pixels. No image alteration or manipulation. Separate direct CDN403 receipt retained; no bypass or retry.",
+      "model_ids": [
+        20700
+      ],
+      "ledger": "Resources/Research/Claims/modern_images.json",
+      "image_url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg",
+      "copyright_holder": "Unknown; see original source and permission terms",
+      "photographer": "Published by Ruten seller kid7ye (黑貓先生); photograph bears 闲鱼号：星际豆包数码达人 and the Xianyu logo. The photographer/account relationship is unverified.",
+      "official_manufacturer": false,
+      "verification_status": "Original 800 × 600 pixels independently inspected",
+      "archive_url": null,
+      "usage_permissions": "Unknown. No image-specific reuse grant was established.",
+      "date_accessed": "2027-01-02"
     },
     {
       "image_id": "DSGB-IMG-001",
@@ -23440,7 +23544,7 @@
       "installation": "Complete matched card kernel; internal updater requires exact hardware/readme",
       "known_issues": "No SDHC; NYE historical card/save issues; old bootloader",
       "recovery": "Matched kernel/card first; identified original V bootstrap transition only. No universal hardware unbrick verified.",
-      "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry. Later January 1, 2027 static inspection also recovered RC16 with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows. Further January 1, 2027 static inspection recovered RC18 original-host container with literal versions and original-member fingerprints; dates remain member/capture metadata and no transition/recovery qualification follows.",
+      "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry. Later January 1, 2027 static inspection also recovered RC16 with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows. Further January 1, 2027 static inspection recovered RC18 original-host container with literal versions and original-member fingerprints; dates remain member/capture metadata and no transition/recovery qualification follows. January 2, 2027 static inspection recovered RC6 and beta10 original-host containers with literal versions and original-member fingerprints; beta10 carries older Plus/kernel 1.72 help. Dates remain member/capture metadata and no transition/recovery qualification follows.",
       "verified": "2027-01-01",
       "status": "2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Original 2007/2008 manufacturer loader/kernel pairs statically fingerprinted. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Original maker-linked 1.33 one-member loader ZIP statically fingerprinted; required separate shell payload remains unacquired. Maker-linked January 2 manual documentation archive inspected separately from kernel releases; early filesystem/resource/save-path evidence remains version-scoped. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. Later January 1, 2027 follow-up statically inspected the original-host RC17 RAR4 capture with CDX/Memento matching, selected CRC/hash and literal version checks. Prior notice-only observations remain historical; no runtime/hardware qualification.",
       "package_history": [
@@ -23534,6 +23638,20 @@
           "filename": "2.0RC18.rar; ez5sys.bin",
           "source": "http://web.archive.org/web/20150114041041id_/http://www.ezflash.cn/zip/2.0RC18.rar",
           "scope": "No changelog is listed. Version identity is established by the static kernel literal, not an inferred change list. No .nds updater file or separate prerequisite README is listed in the manifest. Accepted source-version and transition safety remain unestablished."
+        },
+        {
+          "date": "Kernel member September 18, 2009; capture January 14, 2015. Member timezone and first publication unestablished.",
+          "kernel": "2.0 RC6, literal verified in archived artifact",
+          "filename": "2.0RC6_9-18.rar; ez5sys.bin",
+          "source": "http://web.archive.org/web/20150114131334id_/http://www.ezflash.cn/zip/2.0RC6_9-18.rar",
+          "scope": "No changelog is listed; English.ini is a shipped menu-label file, not a transition procedure. Resources: EZ5Shell/. No .nds updater file or dedicated prerequisite README is listed in the manifest. Accepted source-version and transition safety remain unestablished."
+        },
+        {
+          "date": "Kernel member March 18, 2009; English help member August 13, 2008; capture February 27, 2021. Member timezones and first publication unestablished.",
+          "kernel": "1.90 beta 10, literal verified in archived artifact",
+          "filename": "190ob10.zip; ez5sys.bin",
+          "source": "http://web.archive.org/web/20210227044929id_/http://www.ezflash.cn/zip/190ob10.zip",
+          "scope": "moonshl/help/english.txt explicitly identifies its own adaptation scope as EZ5 Plus and kernel 1.72. It documents SAVE and GBASAVE backup locations, but is carried-forward documentation rather than a new 1.90 runtime test or Vi-specific qualification. The selected English menu INI is byte-identical to the previously inspected 1.90OB11 menu INI, not whole-package equality. Resources: moonshl/. No .nds updater file or dedicated prerequisite README is listed in the manifest. Accepted source-version and transition safety remain unestablished."
         }
       ],
       "documentation_history": [
@@ -23560,7 +23678,7 @@
       "installation": "Complete matched card kernel only; original-V bootstrap and Vi internal updater are not V Plus procedures",
       "known_issues": "Wrong original-V updater or mixed kernel files",
       "recovery": "Matched kernel/card first; do not use original V bootstrap or Vi recovery tools. No universal hardware unbrick verified.",
-      "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry. Later January 1, 2027 static inspection also recovered RC16 with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows. Further January 1, 2027 static inspection recovered RC18 original-host container with literal versions and original-member fingerprints; dates remain member/capture metadata and no transition/recovery qualification follows.",
+      "archived_versions": "1.86 and 1.90OB11 shared family listings; 2.0RC20 final recovered branch. Vi 3.0/internal updaters are not applicable. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) lists 2.0RC17 for V/V Plus/old-firmware Vi. The captured RC17 package has since been inspected; see its separate package-history entry. Later January 1, 2027 static inspection also recovered RC16 with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows. Further January 1, 2027 static inspection recovered RC18 original-host container with literal versions and original-member fingerprints; dates remain member/capture metadata and no transition/recovery qualification follows. January 2, 2027 static inspection recovered RC6 and beta10 original-host containers with literal versions and original-member fingerprints; beta10 carries older Plus/kernel 1.72 help. Dates remain member/capture metadata and no transition/recovery qualification follows.",
       "verified": "2027-01-01",
       "status": "2.0RC20 manifest/payload and later branch listing checked; Vi-only packages are kept under the Vi history. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. Later January 1, 2027 follow-up statically inspected the original-host RC17 RAR4 capture with CDX/Memento matching, selected CRC/hash and literal version checks. Prior notice-only observations remain historical; no runtime/hardware qualification.",
       "package_history": [
@@ -23605,6 +23723,20 @@
           "filename": "2.0RC18.rar; ez5sys.bin",
           "source": "http://web.archive.org/web/20150114041041id_/http://www.ezflash.cn/zip/2.0RC18.rar",
           "scope": "No changelog is listed. Version identity is established by the static kernel literal, not an inferred change list. No .nds updater file or separate prerequisite README is listed in the manifest. Accepted source-version and transition safety remain unestablished."
+        },
+        {
+          "date": "Kernel member September 18, 2009; capture January 14, 2015. Member timezone and first publication unestablished.",
+          "kernel": "2.0 RC6, literal verified in archived artifact",
+          "filename": "2.0RC6_9-18.rar; ez5sys.bin",
+          "source": "http://web.archive.org/web/20150114131334id_/http://www.ezflash.cn/zip/2.0RC6_9-18.rar",
+          "scope": "No changelog is listed; English.ini is a shipped menu-label file, not a transition procedure. Resources: EZ5Shell/. No .nds updater file or dedicated prerequisite README is listed in the manifest. Accepted source-version and transition safety remain unestablished."
+        },
+        {
+          "date": "Kernel member March 18, 2009; English help member August 13, 2008; capture February 27, 2021. Member timezones and first publication unestablished.",
+          "kernel": "1.90 beta 10, literal verified in archived artifact",
+          "filename": "190ob10.zip; ez5sys.bin",
+          "source": "http://web.archive.org/web/20210227044929id_/http://www.ezflash.cn/zip/190ob10.zip",
+          "scope": "moonshl/help/english.txt explicitly identifies its own adaptation scope as EZ5 Plus and kernel 1.72. It documents SAVE and GBASAVE backup locations, but is carried-forward documentation rather than a new 1.90 runtime test or Vi-specific qualification. The selected English menu INI is byte-identical to the previously inspected 1.90OB11 menu INI, not whole-package equality. Resources: moonshl/. No .nds updater file or dedicated prerequisite README is listed in the manifest. Accepted source-version and transition safety remain unestablished."
         }
       ],
       "family": "ds_gb",
@@ -23622,7 +23754,7 @@
       "installation": "Record H/F/kernel; obey exact readme minimum; no firmware downgrade assurance or inferred intermediate-version ladder",
       "known_issues": "Kernel-name mismatch; 106A filename dependency/write-loop history; 108 white screens; stale 107 text in Unbricker 2.0",
       "recovery": "Vi-only DS/DSLite readme scope; 1.01 target 107 versus2.0 target 108; later directory requires 3.0OB8 for Vi host; no universal success",
-      "archived_versions": "Official 1.33/1.61/1.86 are V-family history; 1.90OB11 includes Vi; 1.86H excludes Vi; 2.0RC20 pre-v101 kernel branch; 3.0OB8 post-v101 kernel generation on H705/H805. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) pairs installed firmware[101] with 3.0OB2 and assigns old-firmware Vi to 2.0RC17. Both captured packages have since been inspected; their separate histories do not establish safe updater transitions. Later January 1, 2027 static inspection also recovered RC16 and the exact encoded-space OB4 container with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows. Further January 1, 2027 static inspection recovered RC18 and OB7 original-host containers with literal versions and original-member fingerprints; dates remain member/capture metadata and no transition/recovery qualification follows.",
+      "archived_versions": "Official 1.33/1.61/1.86 are V-family history; 1.90OB11 includes Vi; 1.86H excludes Vi; 2.0RC20 pre-v101 kernel branch; 3.0OB8 post-v101 kernel generation on H705/H805. A [manufacturer-hosted August 20, 2010 notice](http://web.archive.org/web/20100906174554id_/http://www.ezflash.cn:80/discuz/viewthread.php?tid=14461&extra=page%3D1) pairs installed firmware[101] with 3.0OB2 and assigns old-firmware Vi to 2.0RC17. Both captured packages have since been inspected; their separate histories do not establish safe updater transitions. Later January 1, 2027 static inspection also recovered RC16 and the exact encoded-space OB4 container with literal versions and original-member fingerprints; member/capture dates remain separate from first release and no transition qualification follows. Further January 1, 2027 static inspection recovered RC18 and OB7 original-host containers with literal versions and original-member fingerprints; dates remain member/capture metadata and no transition/recovery qualification follows. January 2, 2027 static inspection recovered RC6 and beta10 original-host containers with literal versions and original-member fingerprints; beta10 carries older Plus/kernel 1.72 help. Dates remain member/capture metadata and no transition/recovery qualification follows.",
       "verified": "2027-01-01",
       "status": "Original v5/v9/v15/v101/v103/v104/v105/106A and recovery payload/readmes inspected statically with 7-Zip; no execution. Historical 1.90OB11 ZIP manifest, member fingerprints and ordinary English help inspected December 30; no execution. Historical-branch notice separately rechecked January 1, 2027; earlier package inspections retain their own dates. Later January 1, 2027 follow-up statically inspected the original-host RC17/OB2 RAR4 captures with CDX/Memento matching, selected CRC/hash and literal version checks. Prior notice-only observations remain historical; no runtime/hardware qualification.",
       "package_history": [
@@ -23775,6 +23907,20 @@
           "filename": "3.0OB7.rar; ez5isys.bin",
           "source": "http://web.archive.org/web/20150114003413id_/http://www.ezflash.cn/zip/3.0OB7.rar",
           "scope": "The bundled notes report a seven-character missing-text fix in big-icon mode, ARGV support for homebrew and homebrew-boot changes. Their tentative named recovery-utility support statement is not a documented recovery result or procedure. These are release-note assertions, not reproduced runtime tests. No .nds updater file or separate prerequisite README is listed in the manifest. Accepted source-version and transition safety remain unestablished."
+        },
+        {
+          "date": "Kernel member September 18, 2009; capture January 14, 2015. Member timezone and first publication unestablished.",
+          "kernel": "2.0 RC6, literal verified in archived artifact",
+          "filename": "2.0RC6_9-18.rar; ez5sys.bin",
+          "source": "http://web.archive.org/web/20150114131334id_/http://www.ezflash.cn/zip/2.0RC6_9-18.rar",
+          "scope": "No changelog is listed; English.ini is a shipped menu-label file, not a transition procedure. Resources: EZ5Shell/. No .nds updater file or dedicated prerequisite README is listed in the manifest. Accepted source-version and transition safety remain unestablished."
+        },
+        {
+          "date": "Kernel member March 18, 2009; English help member August 13, 2008; capture February 27, 2021. Member timezones and first publication unestablished.",
+          "kernel": "1.90 beta 10, literal verified in archived artifact",
+          "filename": "190ob10.zip; ez5sys.bin",
+          "source": "http://web.archive.org/web/20210227044929id_/http://www.ezflash.cn/zip/190ob10.zip",
+          "scope": "moonshl/help/english.txt explicitly identifies its own adaptation scope as EZ5 Plus and kernel 1.72. It documents SAVE and GBASAVE backup locations, but is carried-forward documentation rather than a new 1.90 runtime test or Vi-specific qualification. The selected English menu INI is byte-identical to the previously inspected 1.90OB11 menu INI, not whole-package equality. Resources: moonshl/. No .nds updater file or dedicated prerequisite README is listed in the manifest. Accepted source-version and transition safety remain unestablished."
         }
       ],
       "family": "ds_gb",

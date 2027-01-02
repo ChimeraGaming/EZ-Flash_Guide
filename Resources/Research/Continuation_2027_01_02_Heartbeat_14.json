@@ -1,0 +1,378 @@
+{
+  "generated_at_utc": "2027-01-02T00:48:39+00:00",
+  "status": "passed",
+  "research_status": "Active; complete memory markings, authenticated unit pairing, batch inventories, firmware transitions and maintenance proof needs remain. Writer3 photographs deferred.",
+  "scope": "Independently inspected original-DE source photographs plus two actual publisher RC6/beta10 archive observations. Two qualified Rev.B gap/limitation texts change; no memory quantities or generic comparison closure.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 338,
+      "modern": 203,
+      "ds_gb": 214,
+      "community_and_visuals": 82,
+      "torii": 19
+    },
+    "total_claims": 856,
+    "prior_claims_preserved": 853,
+    "new_claims": 3,
+    "package_counts": {
+      "legacy_packages": 32,
+      "modern_packages": 30,
+      "ds_gb_packages": 46
+    },
+    "total_acquisition_observations": 108,
+    "prior_acquisition_observations_preserved": 106,
+    "new_acquisition_observations": 2,
+    "new_model_history_projections": 6,
+    "count_meaning": "Acquisitions, per-model projections, source-image records and display cells are not unique-release, physical-specimen or independent missing-fact totals.",
+    "prior_source_image_records_preserved": 255,
+    "source_image_records_now": 257,
+    "new_source_image_records": 2,
+    "prior_consolidated_image_records_preserved": 296,
+    "consolidated_image_records_now": 298,
+    "permission_recorded_originals_unchanged": 41,
+    "new_public_image_assets": 0
+  },
+  "photographs": [
+    {
+      "image_id": "ruten_ezode_lx16_logic_listing_20261128",
+      "source_page": "https://www.ruten.com.tw/item/22648276847477/",
+      "direct_image_url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg",
+      "bytes": 67327,
+      "sha256": "19efe658b1a4de188dc55e75e7bf68e0f0f2969f4b4e18916a960e91c7f3d0a6",
+      "dimensions": [
+        800,
+        600
+      ],
+      "readable_markings": [
+        "EZODE",
+        "SPARTAN-6",
+        "XC6SLX16"
+      ],
+      "revision": "Visible EZODE and XC6SLX16 identify original-DE Rev.B in conjunction with the manufacturer revision notice; complete FPGA suffix and MCP marks remain unestablished",
+      "license_status": "Unknown. No image-specific reuse grant was established; seller publication and watermark are not a license."
+    },
+    {
+      "image_id": "ruten_de_fram_face_listing_20261128",
+      "source_page": "https://www.ruten.com.tw/item/22648276847477/",
+      "direct_image_url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg",
+      "bytes": 82443,
+      "sha256": "c1cd34e44c6fc8cd93393f98e03e36b0bd508a1e0a12dbc89ffcbfd44b0aea87",
+      "dimensions": [
+        800,
+        600
+      ],
+      "readable_markings": [
+        "RAMTRON",
+        "FM28V100-TG"
+      ],
+      "revision": "Original-DE seller-listing context; this photograph itself does not expose the opposite EZODE/LX16 identifier, and same-unit pairing is not authenticated",
+      "license_status": "Unknown. No image-specific reuse grant was established."
+    }
+  ],
+  "photo_scope": {
+    "access": "Original listing and both800x600source JPEGs actually displayed in an ordinary public browser; automatic page check cleared without manual CAPTCHA/login/intervention. Documented asset export retained only the already-observed photos. Separate exact direct403 results remain recorded.",
+    "independent_review": "Root and independent reviewers checked unchanged JPEG identities/dimensions and pixels. Agreed visible marks:EZODE/SPARTAN-6/XC6SLX16 and RAMTRON/FM28V100-TG. No image alteration or watermark removal.",
+    "limits": "Complete U2/U4 ordering marks, full FPGA suffix, cell type, same-unit serial pairing, condition, accessible allocation, replacement compatibility, camera date and production-wide BOM remain unestablished. Conflicting partial memory-mark readings were not adopted. New photographs do not authenticate the earlier text-only S71PL sample report.",
+    "association": "Only the identified logic-face image is associated with the Rev.B variant; both photographs retain parent original-DE listing context. The companion face is not an independently confirmed Rev.B fitted-component inventory.",
+    "credit_and_reuse": "Ruten seller kid7ye/黑貓先生 displays images bearing a separate Xianyu-account watermark. Photographer/account relationships and reuse grant unverified; source links only, private unchanged reference bytes, no public image/PDF asset or permission-manifest change."
+  },
+  "archives": [
+    {
+      "archive": "190ob10.zip",
+      "format": "ZIP",
+      "bytes": 3082666,
+      "sha256": "03b202c18b69aada0b77e2add1f62a8ec3233d3ccd54f10dd76b20f56ccc0234",
+      "sha1_base32": "KKQK6QIXG2TAFRCGQCIG3QQDTX4PCWPC",
+      "capture": "20210227044929",
+      "original_url": "http://www.ezflash.cn/zip/190ob10.zip",
+      "archive_url": "http://web.archive.org/web/20210227044929id_/http://www.ezflash.cn/zip/190ob10.zip",
+      "entry_count": 226,
+      "file_count": 214,
+      "directory_count": 12,
+      "literal": "1.90 beta 10",
+      "literal_offset": 448939,
+      "transport": "Chunked; no Content-Length; size measured at EOF",
+      "selected_members": [
+        {
+          "member": "ez5sys.bin",
+          "bytes": 776256,
+          "crc32": "b83296a1",
+          "sha256": "ad080dce4cbffb827c7e71e58a36ffc5585ee065802dba0eddb8f1111b09df13"
+        },
+        {
+          "member": "moonshl\\help\\english.txt",
+          "bytes": 16447,
+          "crc32": "531fdc0a",
+          "sha256": "5591efe9c10f351bac7ad6560f980152909c6d9b26ee1cb178800592d8f07b75"
+        },
+        {
+          "member": "moonshl\\Lang\\English.ini",
+          "bytes": 1594,
+          "crc32": "7877d1d1",
+          "sha256": "6f71440caf9666d9fdfb27246b489ceda64e6851bc18954e9da5d8a2b60aefa4"
+        }
+      ]
+    },
+    {
+      "archive": "2.0RC6_9-18.rar",
+      "format": "RAR4",
+      "bytes": 938477,
+      "sha256": "44d157ec8b9845ce99281eed61e875fc76e62c44be458c0544bf77125e1a2025",
+      "sha1_base32": "LX3AR7ZOLBKCGFF2E57HSYFSS47Q6CWH",
+      "capture": "20150114131334",
+      "original_url": "http://www.ezflash.cn/zip/2.0RC6_9-18.rar",
+      "archive_url": "http://web.archive.org/web/20150114131334id_/http://www.ezflash.cn/zip/2.0RC6_9-18.rar",
+      "entry_count": 34,
+      "file_count": 28,
+      "directory_count": 6,
+      "literal": "2.0 RC6",
+      "literal_offset": 389460,
+      "transport": "Matching Content-Length",
+      "selected_members": [
+        {
+          "member": "ez5sys.bin",
+          "bytes": 460864,
+          "crc32": "66ce147f",
+          "sha256": "3cce147aee91ee706a05e995409d9548d5cbe5728c3c3bf46ccd01457d1d6673"
+        },
+        {
+          "member": "EZ5Shell\\language\\English.ini",
+          "bytes": 1844,
+          "crc32": "a6742552",
+          "sha256": "77b19429350424b2973bb9b3a3bb1ac3cec22cbc4fcee6a82c8a6c24e9a8e0c8"
+        }
+      ]
+    }
+  ],
+  "archive_scope": {
+    "transport": "One actual retained capture/original raw replay per archive. Raw SHA1/base32 matches CDX and Memento dates agree. RC6 has matching Content-Length; ZIP was chunked without one, measured at EOF.",
+    "members": "Five selected original kernel/help/menu files independently length/CRC/hash checked. Complete manifests inventoried; unrelated plugin/settings/bookmark/UI/media payloads not extracted or played.",
+    "documentation": "beta10 literal is static metadata; shipped English help explicitly retains older Plus/kernel1.72 adaptation. Equal selected menu INI bytes do not imply equal kernels/archives. No Vi runtime, accepted source-range, safe transition, downgrade/recovery, first-release or hardware qualification."
+  },
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "qualified_context_changes": 2,
+    "unchanged_texts": 2518,
+    "generic_cells_replaced": 0,
+    "complete_physical_qualifications_resolved": 0,
+    "all_generic_cells_keep_specific_proof_needs": true,
+    "memory_quantities_unchanged": true,
+    "meaning": "New visible identifiers are narrow photographic observations. They do not settle the tracked complete memory/BOM/unit questions."
+  },
+  "additional_avenues": [
+    {
+      "source": "https://bitbuilt.net/forums/threads/gba-flash-cart-256-mb-ez-flash-ii-for-game-boy-advance.2583/",
+      "outcome": "Fresh sale post and actual historical product link inspected. Three retained photographs show closed products only; advertised256Mb identity and unexpanded4M saver wording do not establish readable fitted parts or a capacity-specific SRAM value. No claim/cell replacement follows."
+    },
+    {
+      "source": "New Chinese Tieba owner-index lead",
+      "outcome": "Exact index GET403 supplied no original thread/image href or pixels; no variant guessed, retry or adopted technical fact."
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T00:41:21.315646+00:00",
+      "checks": {
+        "frozen": {
+          "frozen_files": 70,
+          "baseline_head": "624ea3dedd1cd7a8987861db141143ba1eec7f8c"
+        },
+        "evidence": {
+          "old_claim_objects_preserved": 853,
+          "new_claims": 3,
+          "claim_counts": {
+            "legacy": 338,
+            "modern": 203,
+            "ds_gb": 214,
+            "community_and_visuals": 82,
+            "torii": 19
+          },
+          "total_claims": 856,
+          "all_source_image_objects_preserved": 255,
+          "source_image_counts": {
+            "legacy_images": 85,
+            "modern_images": 54,
+            "ds_gb_images": 99,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          },
+          "prior_consolidated_registry_records_preserved": 296,
+          "consolidated_registry_records_now": 298,
+          "new_source_image_records": 2,
+          "new_public_rasters": 0,
+          "prior_package_observations_preserved": 106,
+          "new_package_observations": 2,
+          "package_observations_now": 108
+        },
+        "catalog": {
+          "data_files_exact_except_approved_firmware_photo_source_projections": 16,
+          "firmware_entries_with_additive_history": 3,
+          "new_model_history_projections": 6,
+          "all_106_prior_acquisition_projections_preserved": true,
+          "new_acquisition_projections": 2,
+          "new_source_only_image_projections": 2,
+          "all_296_prior_image_objects_preserved": true,
+          "old_licensed_UI_images_unchanged": true,
+          "new_source_records": 8,
+          "sources_with_added_backlinks": 0,
+          "changed_comparison_texts": 2,
+          "memory_quantities_unchanged": true
+        },
+        "assets_and_history": {
+          "assets_exact": 152,
+          "permission_manifests_exact": 7,
+          "permission_originals": 41,
+          "photo_pdf_exact": true,
+          "old_log_byte_prefixes_preserved": true,
+          "appended_log_bytes": {
+            "Legacy": 0,
+            "Modern": 3443,
+            "DS_GB": 2967,
+            "Community_and_Visual": 3744
+          },
+          "historical_reports_exact": 23
+        },
+        "fields": {
+          "comparison_cells": 2520,
+          "unchanged_texts": 2518,
+          "qualified_photo_context_changes": 2,
+          "generic_cells_with_preserved_proof_needs": 141,
+          "unresolved_wording_cells": 491,
+          "physical_questions_resolved": 0,
+          "old_1202_row_queue_preserved": true,
+          "old_per_cell_assessments_preserved": true
+        },
+        "models": {
+          "models_with_only_exact_approved_changes": 4,
+          "only_exact_reviewed_archive_and_maintenance_insertions": true
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T00:48:38.652800+00:00",
+      "scope": "Actual selected fresh production-preview screenshots; not every page/device/theme combination.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "checks": [
+          {
+            "page": "Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition/#section-20711-memory-specifications",
+            "theme": "dark",
+            "observed": "New photo-context paragraph, separate text-only memory report, source links and original sample table are readable with clear spacing. No memory quantity was newly inferred."
+          },
+          {
+            "page": "Hardware/Revisions/omega-de-rev-b/#section-42015-limits-and-remaining-questions",
+            "theme": "light",
+            "observed": "Qualified visible identifiers, unauthenticated unit pairing and complete-memory/BOM limitations fit cleanly beside source references."
+          },
+          {
+            "page": "Docs/Firmware_Packages/#section-20rc6_9-18rar-observation-4a175d61e1ff",
+            "theme": "light",
+            "observed": "RC6 target, links, complete checksum, measured size, capture, check date and file highlights are readable without overlap."
+          }
+        ]
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "checks": [
+          {
+            "page": "Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition/#section-20711-memory-specifications",
+            "theme": "dark",
+            "observed": "Complete new photo paragraph and adjacent text-only memory explanation wrap inside the content column."
+          },
+          {
+            "page": "Hardware/Galleries/ez-flash-omega-de/#bare-logicmcp-side-board-held-in-a-hand-ruten_ezode_lx16_logic_listing_20261128",
+            "themes": [
+              "dark",
+              "light"
+            ],
+            "observed": "Long image identifier wraps; source-only status, original-page/image links, visible-mark caption and revision caveat remain legible. No unlicensed raster is embedded."
+          },
+          {
+            "page": "Docs/Firmware_Packages/#section-190ob10zip-observation-1f73ec6e4ac4",
+            "theme": "light",
+            "observed": "beta10 target, original/archive links, size, capture and complete SHA-256 wrap within the viewport without overlap."
+          }
+        ]
+      },
+      "no_observed_document_horizontal_overflow": true,
+      "viewport_override_reset": true,
+      "original_theme_preserved": "dark",
+      "temporary_preview_tab_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 426,
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ],
+      "scope": "Fresh isolated Windows/MkDocs workflow-equivalent production build and boundary. Actual Ubuntu CI/live verification follows separately after commit."
+    },
+    "limit": "No cartridge test or exhaustive-research claim."
+  },
+  "hardware_json_sha256": "f566479f5dd9d2784a03e26d9af8847e98c07a43a1652303f1f1da32a28f5de5"
+}

@@ -159,6 +159,8 @@ The FRAM map has two 64 KiB banks that together hold a 128 KiB save. It does **n
 
 A later firsthand comparison reports `S71PL064JA0BAW07` on its older LX16 DE sample. The preserved Spansion A6 datasheet identifies `S71PL064JA0-07` as **64 Mbit NOR plus 16 Mbit pSRAM**, showing why the Rev.A sample's working-SRAM description must not be generalized to every replacement MCP. The board report supplies no PCB photographs, so its fitted part remains **Community Reported**. This working memory is distinct from the 1 Mbit FRAM save component. [Firsthand comparison, section 1.1][later-board-report], [component datasheet, pages 1-2 and 16][s71-datasheet].
 
+Newly inspected [seller-listing photographs][ruten-listing] visibly show **EZODE / SPARTAN-6 / XC6SLX16** on the [logic face][ruten-logic] and **RAMTRON / FM28V100-TG** on a [companion face][ruten-fram]. The listing groups these views but does not authenticate a serial-bound same-unit pair or the earlier text-only `S71PL064JA0BAW07` report. Complete S71/S98 markings, fitted-cell type, working condition and batch-wide parts remain unestablished.
+
 The datasheet's **Advance Information** ordering guide distinguishes order codes from printed BGA markings: the printed mark omits the leading `S` and packing-type designator. Its `BAW`/`07` row appears in a valid-combination list expressly described as planned configurations. This is component nomenclature, not proof of a fitted unit, production batch or replacement compatibility. [Spansion datasheet, printed pages 14 and 16][s71-datasheet].
 
 <a id="20712"></a>
@@ -448,6 +450,7 @@ In a separate [January 2025 report](https://gbatemp.net/threads/ez-flash-omega-d
 - [Original K1.03/FW4 listing][historical103fw4-listing] and [K1.03/FW5 both-revision qualification][historical103fw5-listing], with the actual [FW4][historical103fw4-package]/[FW5][historical103fw5-package] archives: different complete updater identities despite the repeated kernel version.
 - [Original K1.03 FW5/Rev.A and FW6/Rev.B qualification][historical103fw6-listing], with the [third actual K1.03 updater archive][historical103fw6-package]: matching publisher checksum and unchanged original manuals.
 - [Beyond Consoles review][review]: independently documented sample operation and separately inspected, full-resolution Rev.A board photographs. The publisher's March 15, 2022 article date is not a verified photograph-capture date; reuse rights remain unknown and the images are source-linked only.
+- [Ruten listing photographs][ruten-listing]: original-DE EZODE/LX16 identification context and a separately pictured FM28V100-TG face. Seller `kid7ye` / 黑貓先生 publishes photographs watermarked `闲鱼号：星际豆包数码达人`; photographer/account relationships and reuse rights are unknown, so images remain source links. The displayed November 28, 2026 listing date is not a camera date; timezone is unverified.
 - [Makho's power test][power]: whole-console measurements in the stated setup.
 - [Early report][early] and [GBAtemp news archive][announcement]: dated announcement evidence.
 - [GBASP revision comparison][bluehistory]: independent history; manufacturing motives remain commentary.
@@ -463,6 +466,8 @@ In a separate [January 2025 report](https://gbatemp.net/threads/ez-flash-omega-d
 Focused document recheck: **2027-01-01**, Spansion A6 ordering and package-marking notes on printed pages 14 and 16. Earlier board/software evidence retains its own dates; no cartridge was tested.
 
 Focused support-source recheck: **2027-01-01**, original January 2025 three-post DE discussion. The conditional dealer-replacement advice is separate from a confirmed repair or completed exchange.
+
+Focused photo recheck: **2027-01-02**, two unchanged 800 × 600 listing photographs independently inspected. EZODE/LX16 and the companion FRAM mark are readable; complete MCP parts and authenticated same-unit pairing remain open. No cartridge was tested.
 
 [Return to Index](../../README.md) | [Previous Section: Omega](2018_EZ-Flash_Omega.md) | [Next Section: Air](2025_EZ-Flash_Air.md)
 
@@ -529,3 +534,7 @@ Focused support-source recheck: **2027-01-01**, original January 2025 three-post
 
 [historical103fw6-listing]: http://web.archive.org/web/20240304081419id_/https://www.ezflash.cn/download/
 [historical103fw6-package]: http://web.archive.org/web/20220327212519id_/https://www.ezflash.cn/zip/omegade%20k1.03-fw6.zip
+
+[ruten-listing]: https://www.ruten.com.tw/item/22648276847477/
+[ruten-logic]: https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg
+[ruten-fram]: https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg

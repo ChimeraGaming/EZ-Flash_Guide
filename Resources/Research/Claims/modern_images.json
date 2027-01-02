@@ -1122,5 +1122,76 @@
       "status": "accessed in ordinary browser; separate direct GET 403",
       "method": "Actually loaded source inline image viewed in the ordinary parent-session browser. A separate exact normal attachment GET with default TLS/default headers failed once with 403; no retry, bypass or alternate-size URL."
     }
+  },
+  {
+    "image_id": "ruten_ezode_lx16_logic_listing_20261128",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "revision": "Visible EZODE and XC6SLX16 identify original-DE Rev.B in conjunction with the manufacturer revision notice; complete FPGA suffix and MCP marks remain unestablished",
+    "view": "Bare logic/MCP-side board held in a hand",
+    "source_page": "https://www.ruten.com.tw/item/22648276847477/",
+    "source_locator": "Seller kid7ye / 黑貓先生 listing image 22648276847477_989.jpg; source-browser displayed listing date November 28, 2026 08:20:13, timezone unverified. Date is listing metadata, not camera time or an authenticated first publication.",
+    "direct_image_url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg",
+    "archive_image_url": null,
+    "caption": "Watermarked seller-listing photograph: the bare board visibly reads EZODE and its central package reads SPARTAN-6 / XC6SLX16. The right-side package is labelled U2, but the complete MCP ordering mark is not confidently transcribed; U4 is too dark for a complete part identification.",
+    "attribution": "Published by Ruten seller kid7ye (黑貓先生); photograph bears 闲鱼号：星际豆包数码达人 and the Xianyu logo. The photographer and relationship between the watermark account and listing seller are unverified.",
+    "source_published_at": "2026-11-28",
+    "license_status": "Unknown. No image-specific reuse grant was established; seller publication and watermark are not a license.",
+    "reuse_status": "Source link only. Private unchanged reference bytes retained; no public image rehosting or grant inferred.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "visual_status": "Original 800 × 600 pixels independently inspected",
+    "visual_checked_on": "2027-01-02",
+    "bytes": 67327,
+    "dimensions": [
+      800,
+      600
+    ],
+    "sha256": "19efe658b1a4de188dc55e75e7bf68e0f0f2969f4b4e18916a960e91c7f3d0a6",
+    "readable_markings": [
+      "EZODE",
+      "SPARTAN-6",
+      "XC6SLX16"
+    ],
+    "related_image_id": "ruten_de_fram_face_listing_20261128",
+    "limitations": "The listing groups this logic face with a battery/FRAM-side view, but no serial-bound same-unit pairing, chain of custody, unmodified condition, tested operation, stock inventory or production-wide BOM is established. U2 complete ordering/suffix, U4 part, full FPGA package/speed suffix, fitted-cell type and oscillator specifications remain unqualified. No capacity/allocation or replacement compatibility is inferred from partial marks.",
+    "inspection_method": "An ordinary source browser exposed and displayed both exact CDN photographs after its passive page check cleared without manual intervention. Browser-native asset export preserved original bytes; a second reviewer independently verified byte count/hash/JPEG dimensions and viewed the unchanged originals. Earlier exact source-page and CDN GET403 results are retained separately. No retry, header/TLS workaround, enlargement, crop, rotation, enhancement or image alteration.",
+    "model_ids": [
+      20700
+    ]
+  },
+  {
+    "image_id": "ruten_de_fram_face_listing_20261128",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "revision": "Original-DE seller-listing context; this photograph itself does not expose the opposite EZODE/LX16 identifier, and same-unit pairing is not authenticated",
+    "view": "Bare battery/FRAM-side board held in a hand",
+    "source_page": "https://www.ruten.com.tw/item/22648276847477/",
+    "source_locator": "Seller kid7ye / 黑貓先生 listing image 22648276847477_115.jpg; displayed listing date November 28, 2026 08:20:13, timezone unverified. No camera date established.",
+    "direct_image_url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg",
+    "archive_image_url": null,
+    "caption": "Companion watermarked listing photograph: the upper package visibly reads RAMTRON / FM28V100-TG. A coin cell in a holder, wired covered motor, microSD socket and edge switch are visible. The cell's complete type and small-component electrical specifications are not established.",
+    "attribution": "Published by Ruten seller kid7ye (黑貓先生); photograph bears 闲鱼号：星际豆包数码达人 and the Xianyu logo. The photographer/account relationship is unverified.",
+    "source_published_at": "2026-11-28",
+    "license_status": "Unknown. No image-specific reuse grant was established.",
+    "reuse_status": "Source link only. Private unchanged reference bytes retained; no public image rehosting or grant inferred.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "visual_status": "Original 800 × 600 pixels independently inspected",
+    "visual_checked_on": "2027-01-02",
+    "bytes": 82443,
+    "dimensions": [
+      800,
+      600
+    ],
+    "sha256": "c1cd34e44c6fc8cd93393f98e03e36b0bd508a1e0a12dbc89ffcbfd44b0aea87",
+    "readable_markings": [
+      "RAMTRON",
+      "FM28V100-TG"
+    ],
+    "related_image_id": "ruten_ezode_lx16_logic_listing_20261128",
+    "limitations": "The same listing separately shows an EZODE/LX16 logic face. This grouping is useful source context, not a serial-identified same-unit pair or a per-batch fitted-part register. Do not assign this face alone to original-DE Rev.B or BLUE, infer a cell type/charging circuit, map accessible memory, claim working condition or recommend a replacement part.",
+    "inspection_method": "Exact source-browser-displayed photograph retained through browser-native asset export; second reviewer independently hash/dimension checked and viewed original pixels. No image alteration or manipulation. Separate direct CDN403 receipt retained; no bypass or retry.",
+    "model_ids": [
+      20700
+    ]
   }
 ]

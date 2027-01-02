@@ -2510,7 +2510,8 @@
       "LX16 replaces Rev.A LX9; manufacturer retains features/kernel and changes embedded FPGA firmware."
     ],
     "image_ids": [
-      "official_de_revision_comparison"
+      "official_de_revision_comparison",
+      "ruten_ezode_lx16_logic_listing_20261128"
     ],
     "technical_overrides": {
       "identity": "Original EZODE/LX16 Rev.B, not separate EZODE-B/BLUE.",
@@ -2540,7 +2541,7 @@
       "sram": "Rev.B working-SRAM fitted part and capacity are not independently settled by a readable paired EZODE/LX16 board photograph. Do not copy the Rev.A sample 8 Mbit SRAM component value into a universal Rev.B BOM.",
       "issues": "The manufacturer documented FW6 fixing graphical glitches/freezes in a small batch of original Rev.B and later FW7 adding S98 020-suffix support. These are release-scoped statements, not evidence that every Rev.B is faulty or that a present fault has the same cause.",
       "manufacturing_status": "The Chinese manufacturer BLUE warning describes original EZODE as already discontinued, observed December 30, 2026. Exact Rev.B last production, dealer stock and support-end dates remain unestablished; original-DE Kernel 1.06 remains listed.",
-      "gaps": "An identified original EZODE/LX16 paired board with complete memory markings and opposite-face parts remains missing from inspected sources. Batch component/cell inventories, exact production chronology and universal update/recovery qualification remain unresolved.",
+      "gaps": "An inspected seller-listing photograph now identifies EZODE/XC6SLX16. Complete MCP marks, serial-bound opposite-face pairing and per-batch component/cell inventories remain unresolved; no universal update/recovery qualification.",
       "entry_type": "Hardware revision",
       "accessory_fit": "Parent product: EZ-FLASH OMEGA Definitive Edition",
       "save_backup_requirements": "Original-DE FRAM workflow. Finish pending Mode A backup before microSD copying or mode changes. Last-used Mode B LINK requires its documented explicit NOR save export.",
@@ -2549,7 +2550,7 @@
     },
     "firmware_scope": "Use original-DE ezkernelnew.bin and exact package revision guidance. BLUE ezbluekernel.bin is incompatible. Historical complete K1.03 updaters differ despite their common displayed kernel version.",
     "save_scope": "Original-DE FRAM workflow. Finish pending Mode A backup before microSD copying or mode changes. Last-used Mode B LINK requires its documented explicit NOR save export.",
-    "limitations": "The manufacturer identifies EZODE/LX16. A readable paired original Rev.B PCB with complete MCP marks/opposite face is still missing from inspected sources; batch-wide BOM and fitted-cell register remain Unknown.",
+    "limitations": "The manufacturer identifies EZODE/LX16; an independently inspected listing photo now shows those identifiers. Its companion FM28V100-TG face is not independently serial-bound to that board. Complete memory ordering marks, batch-wide BOM and fitted-cell register remain Unknown.",
     "sources": [
       {
         "url": "http://web.archive.org/web/20220524153950id_/https://www.ezflash.cn/ez-flash-omega-definitive-edition-added-a-new-revision/",
@@ -2582,6 +2583,18 @@
       {
         "url": "https://www.beyondconsoles.tk/2022/03/ez-flash-omega-definitive-edition.html",
         "locator": "Original Rev.A review, introduction and Mode B section: GBA/DS host context, DS/DS Lite expansion modes and no half-length DS Lite version. These original sample observations are distinct from manufacturer feature equivalence."
+      },
+      {
+        "url": "https://www.ruten.com.tw/item/22648276847477/",
+        "locator": "Seller kid7ye groups two sample-board photographs; displayed November28 2026 listing time is not camera time. Same-unit identity, condition and reuse grant unestablished."
+      },
+      {
+        "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_989.jpg",
+        "locator": "Original800x600 JPEG,67327bytes,SHA25619efe658b1a4de188dc55e75e7bf68e0f0f2969f4b4e18916a960e91c7f3d0a6: EZODE/SPARTAN-6/XC6SLX16 independently read; complete MCP ordering marks not adopted."
+      },
+      {
+        "url": "https://a.rimg.com.tw/c1/0b7/3af/kid7ye/b/75/22648276847477_115.jpg",
+        "locator": "Companion800x600 JPEG,82443bytes,SHA256c1cd34e44c6fc8cd93393f98e03e36b0bd508a1e0a12dbc89ffcbfd44b0aea87: RAMTRON/FM28V100-TG visible; parent-DE listing context, not serial-bound Rev.B inventory."
       }
     ],
     "catalog_id": "revision-omega-de-rev-b",
