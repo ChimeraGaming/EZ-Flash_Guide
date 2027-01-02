@@ -1057,6 +1057,30 @@ Generated from the original source ledgers and permission-backed local photo man
 
 **Limits:** One owner-presented labelled composition and one PCB face, not an authenticated complete pair or a measured memory inventory. No full U3 suffix/density, NOR identification, first/second PowerStar/A12 assignment, cell charging/replacement qualification, health test or universal BOM is established. Current post datetime is not an authenticated camera/manufacture date. The source does not document a completed replacement outcome.
 
+### LEG-IMG-II-YAHOO-A11-FRONT-20231026 · EZ-Flash II
+
+[Closed front shells; upper EZ-Flash II label](https://auctions.yahoo.co.jp/jp/auction/n1111354937) · [Original image](https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/81dd3494fbcc5eab02ca389a4cd40b33dcb0ebf8/i-img783x1000-1698238070jkdfdr53678.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Seller-presented Yahoo Japan auction photographs; public seller name masked, individual photographer unestablished. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown. No explicit applicable photograph reuse grant established.
+
+**Verification:** Unchanged original pixels independently inspected. **Access date:** 2027-01-02.
+
+**Limits:** Front/rear association is presented by the listing, without a visible serial authentication or complete bare-board pair. No fitted memory density, full IC inventory, first/second PowerStar or A12 mapping, measured capacity, cell specification or manufacture date is established. Seller says writing equipment was unavailable and tests beyond boot were not performed. Literal label 1Gb and description 1GB remain distinct.
+
+### LEG-IMG-II-YAHOO-A11-REAR-20231026 · EZ-Flash II
+
+[Closed rear shells; upper EZ-Flash II board print](https://auctions.yahoo.co.jp/jp/auction/n1111354937) · [Original image](https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/81dd3494fbcc5eab02ca389a4cd40b33dcb0ebf8/i-img979x1200-16982380705lwmwi964253.jpg) · Publisher or community-hosted source; see posting account and credit below
+
+**Credit:** Seller-presented Yahoo Japan auction photographs; public seller name masked, individual photographer unestablished. **Copyright holder:** Unknown; see original source and permission terms.
+
+**Permissions:** Unknown. No explicit applicable photograph reuse grant established.
+
+**Verification:** Unchanged original pixels independently inspected. **Access date:** 2027-01-02.
+
+**Limits:** Front/rear association is presented by the listing, without a visible serial authentication or complete bare-board pair. No fitted memory density, full IC inventory, first/second PowerStar or A12 mapping, measured capacity, cell specification or manufacture date is established. Seller says writing equipment was unavailable and tests beyond boot were not performed. Literal label 1Gb and description 1GB remain distinct.
+
 ### image_air_1 · Air
 
 [Packaging and cartridge](http://web.archive.org/web/20250721144007id_/https://www.ezflash.cn/product/ez-flash-air/) · [Original image](https://www.ezflash.cn/wp-content/uploads/2025/07/air01.jpg) · Manufacturer-hosted source

@@ -114,6 +114,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [primary-source and save-support follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16780) adds earlier manufacturer provenance for existing reset instructions and a separately attributed original-DE update outcome. **All 2,520 comparison texts remain unchanged; 141 generic and 491 unresolved-wording cells retain their proof needs.** These are display counts, not independent physical questions. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_18.json).
 
+- The [II label and rear-print photo follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16781) adds two inspected original-source references showing a seller-presented **1Gb** label and **EZ A11 / 2004-03** print. Fitted parts, capacity and manufacturing date remain unverified. **All 2,520 comparison texts and 141 generic / 491 unresolved-wording cells retain their proof needs.** [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_19.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

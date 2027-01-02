@@ -6577,6 +6577,32 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-116d5a47e36999f4",
+    "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/81dd3494fbcc5eab02ca389a4cd40b33dcb0ebf8/i-img783x1000-1698238070jkdfdr53678.jpg",
+    "referenced_by": [
+      "LEG-IMG-II-YAHOO-A11-FRONT-20231026"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-a15a860c02906641",
+    "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/81dd3494fbcc5eab02ca389a4cd40b33dcb0ebf8/i-img979x1200-16982380705lwmwi964253.jpg",
+    "referenced_by": [
+      "LEG-IMG-II-YAHOO-A11-REAR-20231026"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-720dbe4ed198976f",
+    "url": "https://auctions.yahoo.co.jp/jp/auction/n1111354937",
+    "referenced_by": [
+      "LEG-IMG-II-YAHOO-A11-FRONT-20231026",
+      "LEG-IMG-II-YAHOO-A11-REAR-20231026",
+      "claim:LEG-II-YAHOO-A11-LABEL-PHOTO-20231026"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-1eb70a71c26b7421",
     "url": "https://bbs.newwise.com/thread-21468-1-1.html",
     "referenced_by": [

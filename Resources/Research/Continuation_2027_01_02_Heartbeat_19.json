@@ -1,0 +1,280 @@
+{
+  "generated_at_utc": "2027-01-02T03:27:24+00:00",
+  "status": "passed",
+  "research_status": "Active. Fitted memory and complete same-unit inventories, exact documentary/firmware bounds and qualified physical maintenance remain unresolved; Writer3 photographs deferred.",
+  "scope": "Literal identification of a seller-presented II1Gb label and EZ A11/2004-03 rear print from two original photographs. Closed-shell limits prevent a fitted-capacity, complete revision, manufacture-date or physical-test conclusion.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 342,
+      "modern": 205,
+      "ds_gb": 217,
+      "community_and_visuals": 85,
+      "torii": 19
+    },
+    "total_claims": 868,
+    "prior_claims_preserved": 867,
+    "new_claims": 1,
+    "package_counts": {
+      "legacy_packages": 32,
+      "modern_packages": 31,
+      "ds_gb_packages": 49
+    },
+    "total_acquisition_observations": 112,
+    "new_acquisition_observations": 0,
+    "source_image_counts": {
+      "legacy_images": 88,
+      "modern_images": 54,
+      "ds_gb_images": 99,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "source_image_records": 260,
+    "prior_source_image_records_preserved": 258,
+    "new_source_image_records": 2,
+    "consolidated_image_records": 301,
+    "permission_recorded_originals_unchanged": 41,
+    "new_public_image_or_binary_assets": 0,
+    "count_meaning": "Two photographs are not two independently authenticated units. Evidence records, label values and display cells are not measured densities, distinct releases or reproduced physical tests."
+  },
+  "II_photograph_reference": {
+    "source": "https://auctions.yahoo.co.jp/jp/auction/n1111354937",
+    "source_context": "Seller-presented Yahoo Japan auction; public seller name masked, individual photographer unestablished. Retained listing metadata schedule October26,2023,08:50:48–10:11:57 +09:00; not camera/manufacture time.",
+    "source_HTML_bytes": 111918,
+    "source_HTML_sha256": "aef5b091be62dcc936772447c82c53ad0859faff48f48b2ec3ca7c489349cba1",
+    "access": "Ordinary exact observed source and JPEG requests; unchanged originals independently viewed by three readers. Root independently checked the original HTML and both JPEG byte fingerprints without re-fetching.",
+    "photos": [
+      {
+        "view": "Upper closed EZ-Flash II front; lower FlashAdvance is distinct",
+        "width": 783,
+        "height": 1000,
+        "bytes": 612504,
+        "sha256": "3f2cd7b8f04728b0377cd123211435b2e62bd9c46fc5199b01ae97b14c87eeb6",
+        "markings": [
+          "EZ-Flash II",
+          "EZ-Cart",
+          "1Gb"
+        ]
+      },
+      {
+        "view": "Upper closed rear shell, literal board print; lower board is the distinct FlashAdvance",
+        "width": 979,
+        "height": 1200,
+        "bytes": 137624,
+        "sha256": "782522d7fbcf62d9fbf0ff26bac1ece6743eeb21faa7e87292964be1dd84588b",
+        "markings": [
+          "EZ A11",
+          "2004-03"
+        ]
+      }
+    ],
+    "limits": "Cart/title1Gb and description1GB are kept distinct. Seller states writing equipment unavailable and tests beyond boot not performed. No serial-authenticated bare-board pair, full IC mark, measured density/usable allocation, A12 identity, PowerStar subtype, manufacture/release day, completed save/write test or universal BOM follows. No new typed revision or capacity inheritance.",
+    "rights": "No applicable reuse grant established. Original source links and attribution only; original bytes retained privately, no public raster, local-only overlay or PDF change."
+  },
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_texts": 2520,
+    "generic_cells_replaced": 0,
+    "physical_questions_resolved": 0,
+    "all_generic_cells_keep_specific_proof_needs": true
+  },
+  "additional_avenues": [
+    {
+      "source": "https://github.com/ezflash-team/ezgbkernel",
+      "access": "GitHub connector returned original repository, branch and release metadata.",
+      "outcome": "Main still points to previously inspected5dc2758e5cdfce28ed0cbb1a3b2ac204ca585ec7; release collection returned empty. Tag endpoint was rejected by the connector as unsupported, not by the origin as absent. No code/header/binary fetched or matching1.07 source established in this bounded check; no global source-absence claim."
+    },
+    {
+      "source": "Retained original community2.06 post and prior exact mirror-query receipt",
+      "outcome": "Local fragment/link review exposed the already recorded Lycos2.06 href. The earlier exact query was empty; it was not repeated. No new maker notice, payload, version pairing or fresh untried download was established."
+    },
+    {
+      "source": "Focused C5/LX16 original-photo discovery",
+      "outcome": "Other selected searches/source-index lanes supplied no qualifying new fitted-part image. A fresh indexed shell thread was inaccessible to the reader and one ordinary GET403; no retries or alternative endpoint, image acquisition or component/absence inference. Exact source/author/rights remain unestablished for its unviewed photographs."
+    }
+  ],
+  "preservation_scope": "All earlier claim/image/artifact objects and serialized items, log prefixes, assets/permissions/PDF, 28 historical reports and comparison proof histories retained. Only II identification prose, one claim, two source-only image references and their reviewed generated projections/reporting change; production styling/search/theme preserved.",
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T03:27:01.813748+00:00",
+      "checks": {
+        "frozen": {
+          "head": "a13b51652eb17c05832abeea990a1c11ea54033b",
+          "frozen_inputs": 75,
+          "historical_reports": 28
+        },
+        "evidence": {
+          "old_claim_objects": 867,
+          "new_claims": 1,
+          "total_claims": 868,
+          "old_claim_serialized_items_exact": true,
+          "package_observations_exact": 112,
+          "old_source_images_serialized_exact": 258,
+          "new_source_photographs": 2,
+          "total_source_image_records": 260,
+          "unit_scope": "Two views of one seller-presented cartridge; not two independently authenticated specimens.",
+          "other_evidence_ledgers_byte_exact": true
+        },
+        "data": {
+          "unspecified_Data_Catalog_bytes_exact": true,
+          "approved_generated_files": [
+            "Resources/Data/hardware-ui.json",
+            "Resources/Data/hardware.json",
+            "Resources/Data/image-sources.json"
+          ],
+          "old_consolidated_image_objects_exact": 299,
+          "new_source_only_views": 2,
+          "consolidated_images": 301,
+          "parent_physical_and_technical_fields_exact": true,
+          "image_associations": {
+            "file": "Resources/Data/Catalog/image_associations.json",
+            "old_records_exact": 86,
+            "new_parent_only_associations": 2,
+            "reviewed_ledger_hash_matches": true
+          },
+          "old_source_records": 1296,
+          "new_source_records": 3,
+          "old_backlink_changes": 0
+        },
+        "markdown_and_code": {
+          "exact_raw_model_inverses": 1,
+          "model_categories_each": 47,
+          "sibling_Markdown_and_script_content_unchanged": true,
+          "status_exact_approved_inverse": true
+        },
+        "assets_logs_reports": {
+          "Assets_exact": 152,
+          "permissions_exact": 7,
+          "PDF_exact": true,
+          "historical_reports_exact": 28,
+          "old_log_prefixes_exact": true,
+          "appended_log_bytes": {
+            "Legacy": 2342,
+            "Modern": 0,
+            "DS_GB": 0,
+            "Community_and_Visual": 1868
+          }
+        },
+        "fields": {
+          "texts_unchanged": 2520,
+          "original_proof_queue_preserved": 1202,
+          "generic_proof_needs": 141,
+          "unresolved_wording": 491,
+          "physical_or_generic_closures": 0
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T03:27:23.873854+00:00",
+      "scope": "Actual selected polished fresh production-preview screenshots, not all pages/devices/themes. No third-party photo loaded.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "checks": [
+          {
+            "page": "Models/GBA/2003_EZ-Flash_II/#20206",
+            "theme": "light",
+            "observed": "Complete new paragraph and original-photo links are readable, preserve distinct 1Gb/1GB and closed-shell qualification, and fit the established left-navigation/section layout."
+          },
+          {
+            "page": "Hardware/Galleries/ez-flash-ii/",
+            "theme": "light",
+            "observed": "Two new source-reference cards sit in the established two-column layout. Headings wrap, original links and full credit text remain readable, and the corrected credit punctuation is visible. No raster or reuse grant is implied."
+          }
+        ]
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "checks": [
+          {
+            "page": "Models/GBA/2003_EZ-Flash_II/#20206",
+            "theme": "dark",
+            "observed": "Complete identification paragraph and both source-photo links wrap inside the viewport, retain the evidence limits, and remain separated from the next supported-console section."
+          },
+          {
+            "page": "Hardware/Galleries/ez-flash-ii/",
+            "theme": "dark",
+            "observed": "New rear-reference heading, link row, caption, revision and attribution wrap in the single-column layout without observed horizontal overflow."
+          }
+        ]
+      },
+      "no_observed_document_horizontal_overflow": true,
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 432,
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ],
+      "scope": "Fresh isolated Windows workflow-equivalent production build/boundary; actual Ubuntu CI/live verification follows separately after commit."
+    },
+    "limit": "No physical qualification or exhaustive-research claim."
+  },
+  "hardware_json_sha256": "fadd4e7ac96ef83d7339880822144c35a837623d5091007bf438e21c68fb6905"
+}

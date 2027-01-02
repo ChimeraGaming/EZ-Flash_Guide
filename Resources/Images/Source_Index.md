@@ -1428,6 +1428,44 @@ The upper shell label visibly reads EZ-Flash II Power Star / EZ-Cart / 256Mb. Th
 **Reuse:** Unknown. No explicit applicable photograph reuse grant established.
 
 
+### <a id="image-leg-img-ii-yahoo-a11-front-20231026"></a>EZ-Flash II: Closed front shells; upper EZ-Flash II label (`LEG-IMG-II-YAHOO-A11-FRONT-20231026`)
+
+[Source page](https://auctions.yahoo.co.jp/jp/auction/n1111354937), [image](https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/81dd3494fbcc5eab02ca389a4cd40b33dcb0ebf8/i-img783x1000-1698238070jkdfdr53678.jpg)
+
+**Credit:** Seller-presented Yahoo Japan auction photographs; public seller name masked, individual photographer unestablished
+
+The upper closed cartridge label reads EZ-Flash II / EZ-Cart / 1Gb. The lower FLASHADVANCE TURBO 128M Card is a separate cartridge and supplies no EZ-Flash component evidence.
+
+**Context:** Listing-presented 1Gb-labelled sample; EZ A11 / 2004-03 rear print, electrical subtype unestablished.
+
+**Image review:** Original pixels inspected on 2027-01-02.
+
+**Record checked:** 2027-01-02.
+
+**Limits:** Front/rear association is presented by the listing, without a visible serial authentication or complete bare-board pair. No fitted memory density, full IC inventory, first/second PowerStar or A12 mapping, measured capacity, cell specification or manufacture date is established. Seller says writing equipment was unavailable and tests beyond boot were not performed. Literal label 1Gb and description 1GB remain distinct.
+
+**Reuse:** Unknown. No explicit applicable photograph reuse grant established.
+
+
+### <a id="image-leg-img-ii-yahoo-a11-rear-20231026"></a>EZ-Flash II: Closed rear shells; upper EZ-Flash II board print (`LEG-IMG-II-YAHOO-A11-REAR-20231026`)
+
+[Source page](https://auctions.yahoo.co.jp/jp/auction/n1111354937), [image](https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/81dd3494fbcc5eab02ca389a4cd40b33dcb0ebf8/i-img979x1200-16982380705lwmwi964253.jpg)
+
+**Credit:** Seller-presented Yahoo Japan auction photographs; public seller name masked, individual photographer unestablished
+
+The upper cartridge board print is readable through the closed translucent shell as EZ A11 / 2004-03. Full IC markings are not legible. The lower board belongs to the separate FlashAdvance cartridge.
+
+**Context:** Listing-presented 1Gb-labelled sample; EZ A11 / 2004-03 rear print, electrical subtype unestablished.
+
+**Image review:** Original pixels inspected on 2027-01-02.
+
+**Record checked:** 2027-01-02.
+
+**Limits:** Front/rear association is presented by the listing, without a visible serial authentication or complete bare-board pair. No fitted memory density, full IC inventory, first/second PowerStar or A12 mapping, measured capacity, cell specification or manufacture date is established. Seller says writing equipment was unavailable and tests beyond boot were not performed. Literal label 1Gb and description 1GB remain distinct.
+
+**Reuse:** Unknown. No explicit applicable photograph reuse grant established.
+
+
 
 <a id="1558"></a>
 ## [1558] Modern GBA sources

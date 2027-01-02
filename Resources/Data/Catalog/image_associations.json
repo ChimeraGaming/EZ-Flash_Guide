@@ -1,7 +1,7 @@
 {
   "reviewed_on": "2027-01-02",
   "ledger": "Resources/Research/Claims/legacy_images.json",
-  "ledger_sha256": "16a3b435b6b9bfbd61bccad9aa91cbf4c8b02a4a6a3f26531181f3781848800c",
+  "ledger_sha256": "caa2e25d0c9f05b09dd334558bf5bafbe704f84746e74a9f921a40282edb7482",
   "meaning": "Reviewed source-context associations; not extra product, component or variant qualification. Empty associations remain explicit.",
   "records": [
     {
@@ -724,6 +724,22 @@
       ],
       "accessory_ids": [],
       "association_scope": "Psxphile owner-presented PowerStar256Mb shell and one board face in one composition, independently inspected. ParentII20200 only; no first/secondPowerStar/A12 subgroup, complete pairedBOM, fitteddensity, charging/replacement or repair qualification."
+    },
+    {
+      "image_id": "LEG-IMG-II-YAHOO-A11-FRONT-20231026",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Seller-presented EZ-Flash II closed-shell front/rear association; literal 1Gb label and EZ A11 / 2004-03 rear print independently inspected. Parent 20200 only; no PowerStar/A12 subtype, complete bare-board pair, fitted capacity, manufacture date or physical-test qualification. The lower FlashAdvance is a separate cartridge."
+    },
+    {
+      "image_id": "LEG-IMG-II-YAHOO-A11-REAR-20231026",
+      "model_ids": [
+        20200
+      ],
+      "accessory_ids": [],
+      "association_scope": "Seller-presented EZ-Flash II closed-shell front/rear association; literal 1Gb label and EZ A11 / 2004-03 rear print independently inspected. Parent 20200 only; no PowerStar/A12 subtype, complete bare-board pair, fitted capacity, manufacture date or physical-test qualification. The lower FlashAdvance is a separate cartridge."
     }
   ]
 }

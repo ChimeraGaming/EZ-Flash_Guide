@@ -130,6 +130,8 @@ SimonB's original PowerStar review includes a reverse-board photograph with **EZ
 
 The original August 9, 2004 manufacturer notice names an **A12** II circuit-board revision and says EZClient 3.07 fixes its misidentification as an I cartridge. This is a documented board designation; the notice does not map it to every capacity, chip or shell, and no matching A12 photograph was established here. [Original A12 notice](http://web.archive.org/web/20040810001239id_/http://www.ezflash.cn:80/shownewsc.asp?id=21).
 
+A [Yahoo Japan listing scheduled October 26, 2023](https://auctions.yahoo.co.jp/jp/auction/n1111354937) presents a cartridge labelled **EZ-Flash II / EZ-Cart / 1Gb** and a rear view with literal board print **EZ A11 / 2004-03** visible through the closed shell. The description instead writes **1GB** and says no writer was available, so tests beyond boot were not performed. These source-presented views are not a serial-authenticated bare-board pair: full chip markings, fitted density, an A12 or PowerStar subtype, and manufacture date remain unestablished. The lower FlashAdvance cartridge is a separate product. [Original front photograph](https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/81dd3494fbcc5eab02ca389a4cd40b33dcb0ebf8/i-img783x1000-1698238070jkdfdr53678.jpg); [original rear photograph](https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/81dd3494fbcc5eab02ca389a4cd40b33dcb0ebf8/i-img979x1200-16982380705lwmwi964253.jpg).
+
 <a id="20207"></a>
 ## [20207] Supported Consoles
 

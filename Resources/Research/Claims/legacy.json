@@ -4202,5 +4202,18 @@
     "checked_on": "2027-01-02",
     "access_method": "Actual source-exposed FAQ23 href acquired once during private preparation after the preceding publication. This pass re-read retained ordinary menu prose and unchanged original bytes without another network request; independent root verification was retained. Publisher credit EZ-Group / EZ-FLASH Official Site, no individual byline.",
     "limitations": "Undated generic answer; capture is not first publication or an exact hardware/client qualification. Earlier 2003 maker four-key-return instructions retain their historical scope; the exact change between those instructions and this FAQ is unestablished. Date/time menu text does not establish RTC hardware in original I or every cartridge. No save path/export/raw format, safe update/recovery, fitted density or physical test is established. Earlier CommunityReported evidence objects remain unchanged."
+  },
+  {
+    "claim_id": "LEG-II-YAHOO-A11-LABEL-PHOTO-20231026",
+    "model": "EZ-Flash II",
+    "category": "Capacity-label and PCB-print photograph",
+    "statement": "A Yahoo Japan auction presents a closed cartridge labelled EZ-Flash II / EZ-Cart / 1Gb and a rear photograph with literal board print EZ A11 / 2004-03. The listing associates the views; neither readable fitted-memory parts nor an authenticated A12 or PowerStar subtype is established.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://auctions.yahoo.co.jp/jp/auction/n1111354937",
+    "source_locator": "Listing n1111354937, title and description plus original images 1/2. Retained HTML __NEXT_DATA__ item title/startTime/endTime/description; actual schedule October 26, 2023, 08:50:48 to 10:11:57 +09:00. Listing HTML 111,918 bytes, SHA256 aef5b091be62dcc936772447c82c53ad0859faff48f48b2ec3ca7c489349cba1. Original front/rear JPEGs directly linked by the source.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Normal source reader and ordinary exact-URL GETs; unchanged originals independently viewed. Seller publicly masked; no photographer byline or applicable reuse grant established.",
+    "limitations": "Literal cart/title 1Gb differs from description 1GB; no measured usable capacity follows. Seller says no writing device was available and tests beyond boot were not performed. Views through closed shells are not a complete serial-authenticated bare-board pair; full IC markings, fitted density, A12 identity, first/second PowerStar mapping and a universal BOM remain unestablished. Printed 2004-03 is not an authenticated manufacture or release date. The lower FlashAdvance cartridge is a distinct third-party item. No new typed revision or comparison-field closure follows."
   }
 ]
