@@ -1,0 +1,273 @@
+{
+  "generated_at_utc": "2027-01-02T17:53:08+00:00",
+  "status": "passed",
+  "research_status": "Active. One attributed owner workflow adds normal-save transfer context. Exact formats, physical capacity, version-qualified maintenance and safe-transition proof needs remain open; Writer3 photography is deferred.",
+  "scope": "One additive OMEGA 20628 owner-report paragraph, one Community Reported claim and source/research bookkeeping. Technical comparison values, stock procedures and save-format mappings do not change.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 345,
+      "modern": 208,
+      "ds_gb": 221,
+      "community_and_visuals": 85,
+      "torii": 19
+    },
+    "total_claims": 878,
+    "prior_claims_preserved": 877,
+    "new_claims": 1,
+    "new_claims_by_class": {
+      "Community Reported": 1
+    },
+    "total_acquisition_observations": 112,
+    "new_software_archive_observations": 0,
+    "new_primary_manual_documents": 0,
+    "new_owner_workflow_observations": 1,
+    "source_image_records": 260,
+    "consolidated_image_records": 301,
+    "new_source_image_records": 0,
+    "private_source_photo_reviews": 1,
+    "new_public_binary_or_image_assets": 0,
+    "meaning": "One attributed owner outcome, not a verified binary format, general emulator compatibility, physical inventory or transition test. The private featured photograph supports exterior product context and is not a public image-ledger addition."
+  },
+  "sources": [
+    {
+      "url": "https://www.quickcaman.com/?p=8111",
+      "author": "akibyon",
+      "locators": "Original HTML238 displayed datetime,241–244 byline,253 filename/copy/reverse account;256–257 explicitly speculative or untested cable/DS paragraphs excluded.",
+      "access": "Original UTF8 HTML received by one ordinary exact HTTPS GET after a separate internal-reader failure; relevant passages independently reviewed. No game/save/program data acquired or executed.",
+      "received_bytes": 93864,
+      "received_sha256": "55e3e8bed5165625aae5baedafdcf5dac8de75e62454798cd9cac985037d1080",
+      "displayed_datetime": "2021-03-13T22:23:55+09:00",
+      "equivalent_UTC": "2021-03-13T13:23:55Z",
+      "limits": "Current mutable article and displayed date do not authenticate unchanged first-publication bytes. Same-game .srm to .sav rename/copy is reported successful; reverse is reported without equally detailed steps. Core/emulator build, kernel/firmware, exact files, lengths/encoding and durability remain unestablished. No state-format interchange or universal rename rule follows."
+    }
+  ],
+  "private_photo_review": {
+    "source_locator": "Actual featured JPEG in the same article",
+    "received_bytes": 578372,
+    "received_sha256": "af3885162ec24ff29f3208f2e0db8e2db18c744aa893c15d0476ed6321e669bd",
+    "dimensions": [
+      2560,
+      1440
+    ],
+    "actual_pixels_independently_viewed": true,
+    "scope": "OMEGA-style exterior and packaging context only; no visible PCB/revision or demonstrated transfer-unit pairing.",
+    "credit_and_rights": "Published by akibyon; photographer not separately credited and no reuse grant established. Original unchanged bytes remain private; no public asset, derivative or image-ledger adoption."
+  },
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 140,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_texts": 2520,
+    "whole_audit_bytes_preserved": true,
+    "new_audit_stages": 0,
+    "original_proof_queue_entries_preserved": 1202,
+    "physical_capacity_full_format_or_transition_questions_resolved": 0,
+    "remaining_proof_needed": "Keep all existing fitted-component/capacity, complete-format and version-qualified maintenance/transition requirements open. Display wording counts overlap and are not independent physical questions."
+  },
+  "additional_avenues": [
+    {
+      "source": "Controller-qualified USB writer discovery and preserved hardware tutorial",
+      "outcome": "Home-made DevaSys/ULA and already-cited cartridge context do not identify a Writer2 PCB or complete writer inventory. No linked image/program/driver payload was followed."
+    },
+    {
+      "source": "Actually exposed historical retailer-reference chain",
+      "outcome": "Received historical HTML and observed shop links did not supply qualifying EZ capacity, component or software proof. Early XGFlash context is a different product; empty bounded shop lookup is not global absence."
+    },
+    {
+      "source": "Focused German Junior battery/repair forum discovery",
+      "outcome": "Exact query returned no original document or photo to inspect. No author, date, physical intervention or source grant is inferred, and unresolved status is retained."
+    }
+  ],
+  "preservation_scope": "All 877 prior claim objects and serialized items, all 2520 comparison values and complete audit/history, the original 1202 proof entries, 83 frozen inputs and 36 historical reports are preserved. The one additive owner paragraph, one claim, one source record and appended research/status text have synchronized generated references. Technical Data/Catalog/hardware/firmware, package/image records, 152 assets, 7 permission manifests, photo PDF, scripts/styles/workflow and sibling model/community pages remain unchanged.",
+  "hardware_json_hash_mode": "utf8-lf-sha256-v1",
+  "hardware_json_sha256": "131788c8cecf5812fece25c173790ea4dde222f62b4eee86cb3bd467a128617e",
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T17:51:30.332969+00:00",
+      "checks": {
+        "frozen": {
+          "head": "7991e0b0295ccf96a97801144a3f7262d35993fe",
+          "frozen_inputs": 83,
+          "historical_reports": 36
+        },
+        "evidence": {
+          "old_claim_objects_and_serialized_items_exact": 877,
+          "new_documentary_claims": 1,
+          "total_claims": 878,
+          "package_observations_exact": 112,
+          "source_images_exact": 260,
+          "all_other_evidence_ledgers_byte_exact": true
+        },
+        "data": {
+          "all_Catalog_hardware_firmware_and_comparison_inputs_byte_exact": true,
+          "old_sources": 1308,
+          "exact_new_sources": 1,
+          "exact_old_backlink_targets": 0,
+          "consolidated_image_objects_exact": 301
+        },
+        "markdown_and_code": {
+          "exact_raw_model_inverses": 1,
+          "model_categories_each": 47,
+          "sibling_Markdown_and_script_content_unchanged": true,
+          "status_exact_approved_inverse": true
+        },
+        "assets_logs_reports": {
+          "Assets_exact": 152,
+          "permissions_exact": 7,
+          "PDF_exact": true,
+          "historical_reports_exact": 36,
+          "old_log_prefixes_exact": true,
+          "appended_log_bytes": {
+            "Legacy": 0,
+            "Modern": 1743,
+            "DS_GB": 0,
+            "Community_and_Visual": 3353
+          }
+        },
+        "fields": {
+          "comparison_cells_exact": 2520,
+          "audit_complete_bytes_and_history_exact": true,
+          "initial_proof_queue_exact": 1202,
+          "new_audit_stages": 0,
+          "generic_cells": 140,
+          "unresolved_wording_cells": 491,
+          "fully_resolved_physical_questions": 0
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T17:53:07.860167+00:00",
+      "scope": "Actual selected initial clean-source preview screenshots. The changed OMEGA20628 section was inspected in both viewport/theme combinations; no exhaustive full-site/device claim.",
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "theme": "dark",
+        "checks": [
+          {
+            "page": "Models/GBA/2018_EZ-Flash_Omega/#20628",
+            "observed": "The complete new owner-report paragraph wraps readably after the backup steps, with the source link and code filenames visible. Limits on versions, files and general renaming are distinct; the existing warning and following Cheat Support heading remain separate. The source href matches the inspected QuickcaMan article."
+          }
+        ]
+      },
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "theme": "light",
+        "checks": [
+          {
+            "page": "Models/GBA/2018_EZ-Flash_Omega/#20628",
+            "observed": "The complete new owner-report paragraph wraps readably after the backup steps, with the source link and code filenames visible. Limits on versions, files and general renaming are distinct; the existing warning and following Cheat Support heading remain separate. The source href matches the inspected QuickcaMan article."
+          }
+        ]
+      },
+      "no_observed_document_horizontal_overflow": true,
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "user_tab_untouched": true,
+      "limit": "Selected section/themes/viewports only. No cartridge/runtime, physical hardware, binary-format or firmware-transition qualification.",
+      "temporary_preview_tab_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 442,
+      "checks": [
+        {
+          "label": "reviewed-text-tests",
+          "exit_code": 0,
+          "log": "clean-reviewed-text-tests.log"
+        },
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0,
+          "log": "clean-build_image_catalog.log"
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0,
+          "log": "clean-build_reference.log"
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0,
+          "log": "clean-build_firmware_packages.log"
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0,
+          "log": "clean-add_banners.log"
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0,
+          "log": "clean-build_plain_text.log"
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0,
+          "log": "clean-validate_guide.log"
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0,
+          "log": "clean-validate_hardware_catalog.log"
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0,
+          "log": "clean-workflow-evidence-and-hardware-pages.log"
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0,
+          "log": "clean-workflow-hardware-page-bodies.log"
+        },
+        {
+          "label": "site",
+          "exit_code": 0,
+          "log": "clean-site.log"
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0,
+          "log": "clean-publication-boundary.log"
+        }
+      ]
+    },
+    "comparison": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T17:51:04.504858+00:00",
+      "current_counts": {
+        "entries": 70,
+        "cells": 2520,
+        "cells_containing_unresolved_text": 491,
+        "generic_unknown_cells": 140,
+        "accessory_generic_unknown_cells": 0
+      },
+      "unchanged_renderer_cells": 2520,
+      "whole_canonical_audit_bytes_exact": true,
+      "canonical_audit_sha256": "c29c2194fe7d01c417158739e93ec19396b9beec7c7aedce9f1311148a60703c",
+      "new_audit_stage_or_timestamp": false,
+      "scope": "New historical-document notes do not change comparison values; preserve the entire previous partial-format assessment/history and its unresolved proof needs."
+    },
+    "scope": "Maintained structural/source/preservation and workflow-equivalent checks plus selected actual mobile/desktop rendering. Actual Ubuntu CI and live publication follow separately."
+  },
+  "publication_status": "Reviewed source snapshot; actual CI and live publication are verified separately after the authorized commit."
+}

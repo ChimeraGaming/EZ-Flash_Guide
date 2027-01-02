@@ -2898,5 +2898,19 @@
     "access_method": "Ordinary visible manufacturer-linked folder row and separate public Browser download action; preview sign-in was closed. The original PDF was acquired, copied unchanged, independently hashed and extracted locally; rendered PDF pages 1/3/5/6/7 were actually read. No account/client/purchase/bypass or guessed endpoint. No linked program, game, save or music payload was acquired, and no historical software or hardware operation was performed.",
     "evidence_detail": "Manufacturer-linked document provenance. The raw PDF title/author metadata are blank. Generation metadata July 17, 2025 at 08:07:59 UTC and the July 29 folder-list date are distinct observations, not authenticated first-publication dates. Page 5 HELP is illustrative FW1/K1.00, not an installed cartridge or acquired updater test. The 640×480 board illustration on page 6 has the same decoded MuPDF image digest dba169ffd4daef669b4bca1d34ced488 as the retained English page 6.",
     "limitations": "No immutable first-release identity, explicit minimum installed source version, 1.02 firmware pairing, safe downgrade/recovery matrix or later release-specific NOR migration is established. The manual does not supersede actually inspected FW4/K1.05 or FW5/K1.06 migration notes. English/Chinese agreement and their identical illustration are not independent physical corroboration or a new specimen, BOM or measurement. No redistribution grant is inferred; no public PDF/image asset or temporary signed/blob route is adopted."
+  },
+  {
+    "claim_id": "OMEGA-AKIBYON-RG351P-SAVE-INTERCHANGE-20210313",
+    "model": "EZ-FLASH OMEGA; owner-reported save interchange",
+    "category": "Attributed filename-level save interchange",
+    "statement": "In a March 2021 OMEGA account, akibyon reports a same-game RG351P .srm save working after renaming it .sav and copying it to the root SAVER folder, and says the reverse also worked. This reports filename changes and an outcome, without establishing byte-identical formats or a general conversion rule.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://www.quickcaman.com/?p=8111",
+    "source_locator": "Original current UTF-8 article HTML: line 238 datetime 2021-03-13T22:23:55+09:00; lines 241–244 author akibyon; line 253 rename/copy/reverse report. Received 93,864 bytes, SHA256 55e3e8bed5165625aae5baedafdcf5dac8de75e62454798cd9cac985037d1080.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "One ordinary exact HTTPSGET returned the original article after an internal web-reader failure; normal TLS/redirect handling, no custom headers or bypass. The actual UTF-8 body and metadata were read. The source-exposed featured JPEG was separately retained unchanged and inspected only for product context; no game, save or software data was acquired or executed.",
+    "evidence_detail": "The author explicitly describes changing the extension and copying a file; no byte-level comparison, length/encoding measurement or conversion implementation is supplied. The article picture shows OMEGA-style packaging/cartridge and a DS Lite cover, without a readable PCB/revision or proof of which unit/files participated.",
+    "limitations": "The emulator/core, OMEGA kernel/firmware, exact tested files and durability are unestablished. The current mutable article body and its displayed timestamp do not authenticate unchanged first-publication bytes. Cable exchange and DS dual-slot comments are expressly speculative/untested and excluded. No universal rename/conversion compatibility, state-file interoperability, hardware/RTC measurement, accepted transition or physical repair follows. No image reuse grant or public asset is inferred."
   }
 ]

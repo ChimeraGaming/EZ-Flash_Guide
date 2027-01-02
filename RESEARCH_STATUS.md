@@ -130,6 +130,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [original FAQ and recovered Air document follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16788) adds original-author provenance for the existing III InstantSave filename distinction and identifies the inspected Chinese Air FAQ. All **2,520 comparison values and 140 generic / 491 unresolved-wording cells remain unchanged**; these document observations add no physical or safe-transition conclusion. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_28.json).
 
+- The [OMEGA normal-save transfer follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16789) adds a source-attributed owner report of same-game save interchange with an RG351P. All **2,520 comparison values and 140 generic / 491 unresolved-wording cells remain unchanged**; exact formats, versions and broader compatibility remain unqualified. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_29.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

@@ -483,6 +483,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16479](Research/Modern_Research_Log.md#16479) | Original-DE support outcome without an identified transition | Resources/Research/Modern_Research_Log.md |
 | [16480](Research/Modern_Research_Log.md#16480) | Air owner corrects an earlier FW3/K1.04 test | Resources/Research/Modern_Research_Log.md |
 | [16481](Research/Modern_Research_Log.md#16481) | Recovered Chinese Air FAQ and documentary limits | Resources/Research/Modern_Research_Log.md |
+| [16482](Research/Modern_Research_Log.md#16482) | Reported OMEGA save interchange and filename limits | Resources/Research/Modern_Research_Log.md |
 | [16500](Research/DS_GB_Research_Log.md#16500) | DS and GB research log | Resources/Research/DS_GB_Research_Log.md |
 | [16501](Research/DS_GB_Research_Log.md#16501) | Scope and evidence handling | Resources/Research/DS_GB_Research_Log.md |
 | [16502](Research/DS_GB_Research_Log.md#16502) | Archive transport and actual capture discovery | Resources/Research/DS_GB_Research_Log.md |
@@ -677,6 +678,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16786](Research/Community_and_Visual_Research_Log.md#16786) | Component family and original-V RTS source correction | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16787](Research/Community_and_Visual_Research_Log.md#16787) | English 1.72 quickstart and bounded documentary follow-up | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16788](Research/Community_and_Visual_Research_Log.md#16788) | Original FAQ provenance and recovered Chinese Air document | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16789](Research/Community_and_Visual_Research_Log.md#16789) | Attributed OMEGA normal-save interchange and remaining proof | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |

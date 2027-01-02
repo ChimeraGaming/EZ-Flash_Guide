@@ -289,6 +289,8 @@ These are code mappings, not proof every existing file should be resized. The lo
 
 Never truncate the only save or rename a state file as a conversion. See [Saves and Backups](../../Docs/Save.md) for transfer procedures.
 
+[akibyon's March 2021 OMEGA account](https://www.quickcaman.com/?p=8111) reports a same-game RG351P `.srm` save working after renaming it `.sav` and copying it into `/SAVER/`; the reverse transfer also reportedly worked. These are filename changes and an owner's outcome, not a verified byte-identical format or conversion. The emulator/core, OMEGA kernel/firmware, exact tested files and durability were not established, so this is not a general renaming rule.
+
 <a id="20629"></a>
 ## [20629] Cheat Support
 
