@@ -1,7 +1,8 @@
 {
   "reviewed_on": "2027-01-02",
   "ledger": "Resources/Research/Claims/legacy_images.json",
-  "ledger_sha256": "caa2e25d0c9f05b09dd334558bf5bafbe704f84746e74a9f921a40282edb7482",
+  "ledger_hash_mode": "utf8-lf-sha256-v1",
+  "ledger_sha256": "ce374b5317f1919ff529a130185b24c7da6d1e2cc15039d2f6b9add456b70ad3",
   "meaning": "Reviewed source-context associations; not extra product, component or variant qualification. Empty associations remain explicit.",
   "records": [
     {

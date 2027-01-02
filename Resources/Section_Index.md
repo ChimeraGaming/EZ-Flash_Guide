@@ -662,6 +662,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16779](Research/Community_and_Visual_Research_Log.md#16779) | Early deletion-workflow explanation and attributed maintenance outcome | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16780](Research/Community_and_Visual_Research_Log.md#16780) | Earlier reset-document provenance and a separate DE save-support outcome | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16781](Research/Community_and_Visual_Research_Log.md#16781) | II capacity-label and rear-print source photographs | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16782](Research/Community_and_Visual_Research_Log.md#16782) | Portable reviewed-source validation and retained research limits | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |

@@ -116,6 +116,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [II label and rear-print photo follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16781) adds two inspected original-source references showing a seller-presented **1Gb** label and **EZ A11 / 2004-03** print. Fitted parts, capacity and manufacturing date remain unverified. **All 2,520 comparison texts and 141 generic / 491 unresolved-wording cells retain their proof needs.** [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_19.json).
 
+- The [portable source-validation follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16782) makes reviewed text checks consistent across Windows and Linux while continuing to reject changed source content. New documentary and photo searches retain their exact evidence limits. **All 2,520 comparison texts and 141 generic / 491 unresolved-wording cells keep their proof needs.** [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_20.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

@@ -20,6 +20,10 @@ import re
 import runpy
 from urllib.parse import quote, unquote, urlsplit
 
+verify_reviewed_ledger = runpy.run_path(
+    str(Path(__file__).resolve().with_name('reviewed_text.py'))
+)['verify_reviewed_ledger']
+
 ROOT = Path(__file__).resolve().parents[1]
 FAMILIES = ('legacy', 'modern', 'ds_gb', 'additional')
 IMAGE_LEDGERS = ('legacy_images', 'modern_images', 'ds_gb_images', 'redux_image_candidates', 'community_images')
@@ -376,7 +380,23 @@ class Audit:
                 self.issue('record_type', f'{where}[{index}]', 'Expected an object.')
         return result
 
+    def reviewed_image_associations(self):
+        relative = 'Resources/Data/Catalog/image_associations.json'
+        review = self.json(relative, dict)
+        if review is None:
+            return
+        ledger = self.path(review.get('ledger'), relative + '.ledger')
+        if ledger is None:
+            return
+        try:
+            verify_reviewed_ledger(self.read(ledger), review)
+        except (OSError, TypeError, ValueError, UnicodeError) as error:
+            self.issue('association_ledger_hash', relative, str(error))
+        else:
+            self.source_checks['reviewed_text_ledger_bindings'] += 1
+
     def inputs(self):
+        self.reviewed_image_associations()
         try:
             comparison_fields = {key for key, _ in normative_contract()[1]}
         except (OSError, ValueError, TypeError, KeyError, SyntaxError) as error:

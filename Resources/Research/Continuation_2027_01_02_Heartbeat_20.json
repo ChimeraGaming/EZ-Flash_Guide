@@ -1,0 +1,258 @@
+{
+  "generated_at_utc": "2027-01-02T03:48:23+00:00",
+  "status": "passed",
+  "research_status": "Active. No generic or physical closure; exact documentary and same-unit hardware proof needs remain. Writer3 photographs deferred.",
+  "scope": "Portable reviewed-source validation with strict content sensitivity. Only CRLF/LF text encoding is equivalent; photograph/binary identities and all comparison values are unchanged.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 342,
+      "modern": 205,
+      "ds_gb": 217,
+      "community_and_visuals": 85,
+      "torii": 19
+    },
+    "total_claims": 868,
+    "new_claims": 0,
+    "package_counts": {
+      "legacy_packages": 32,
+      "modern_packages": 31,
+      "ds_gb_packages": 49
+    },
+    "total_acquisition_observations": 112,
+    "new_acquisition_observations": 0,
+    "source_image_counts": {
+      "legacy_images": 88,
+      "modern_images": 54,
+      "ds_gb_images": 99,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "source_image_records": 260,
+    "new_source_image_records": 0,
+    "consolidated_image_records": 301,
+    "new_public_binary_or_image_assets": 0,
+    "meaning": "Existing evidence records and display cells are not independent physical facts, distinct releases or reproduced hardware tests."
+  },
+  "reviewed_text_binding": {
+    "mode": "utf8-lf-sha256-v1",
+    "source_ledger": "Resources/Research/Claims/legacy_images.json",
+    "reviewed_ledger_sha256": "ce374b5317f1919ff529a130185b24c7da6d1e2cc15039d2f6b9add456b70ad3",
+    "unchanged_association_records": 88,
+    "original_fault": "Pre-existing Windows working-copy CRLF bytes and Git/Linux LF bytes had different raw hashes despite unchanged reviewed text. The full catalog gate failed across that boundary; prior no-Pillow validation did not exercise it.",
+    "contract": "Strict UTF-8; replace CRLF with LF only; reject remaining bare CR. Missing/unknown modes, changed content, whitespace, terminal newline, BOM, Unicode normalization and JSON reserialization are not silently accepted. Existing binary/photo/PDF/thumbnail SHA256 functions and original bytes are unchanged.",
+    "coverage": "The full catalog builder and ordinary no-Pillow hardware validator share the pure reviewed-ledger binding. Maintained standard-library regression tests are included in the publication workflow. Direct filepath import compatibility is retained.",
+    "historical_scope": "Older reports and raw-byte observations are preserved as historical receipts. Current comparison-audit hardware identity explicitly declares the LF-text mode; no raw-or-normalized fallback is used."
+  },
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_texts": 2520,
+    "generic_cells_replaced": 0,
+    "physical_questions_resolved": 0,
+    "original_proof_queue_entries_preserved": 1202
+  },
+  "additional_avenues": [
+    {
+      "source": "https://github.com/ez-flash/omega-kernel/issues/7",
+      "access": "Original public issue metadata and body through the connected GitHub reader; no source implementation or binary fetched.",
+      "outcome": "Community FW9 source request opened2021-08-24T02:31:20Z and closed2021-08-27T07:22:21Z; current account shown as ghost, advertised comments0. No K1.08 label, archive/checksum or maintainer response. Closure does not establish source publication or payload correspondence; missing K1.08/FW9 identity remains unresolved."
+    },
+    {
+      "source": "Internet Archive public collection metadata index",
+      "access": "One fresh observed-distribution-name metadata search; HTTP200,497bytes,numFound0/docs[].",
+      "outcome": "No new original III2.06 maker article or package and no attributable2.21 container. This finite collection-metadata result is not an internal-file search or archive-wide absence proof. Previously failed82/83 and knownmirror routes were not retried."
+    },
+    {
+      "source": "Capacity-identified III4Gbit source-first photo discovery and WikiTemp provenance navigation",
+      "access": "A bounded new image query supplied no qualifying matched board; the actual exposed history href failed in the reader and one ordinary exact GET returned403. No image acquired or unobserved pixels inferred.",
+      "outcome": "An unnamed video reference exposed no actual video URL. A discussion edit/redlink is not a surviving documentary source. Capacity-identified same-unit bare-board faces and complete marks remain needed."
+    },
+    {
+      "source": "https://api.github.com/repos/ezflash-team/ezgbkernel/git/refs/tags",
+      "access": "One supported Git-data namespace request through GitHub connector, distinct from earlier unsupported tags-collection method.",
+      "outcome": "GitHub API404 supplies no tag inventory or matching1.07 source, and no repository/global absence conclusion. No alternate ref spelling, code/header, updater or binary fetched."
+    }
+  ],
+  "preservation_scope": "All earlier evidence/artifact/image objects, source registry, typed hardware/firmware values, original assets/permissions/PDF, prior log bytes and29 historical reports retained. Only the explicit text-binding code/metadata, maintained tests/workflow, current audit metadata and scoped status/log/report/plaintext references change.",
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "focused_regression": {
+      "unittest_methods": 16,
+      "actual_no_pillow_LF_CRLF_mutation_cases": 3,
+      "direct_filepath_import": "passed"
+    },
+    "independent_LF_checkout": {
+      "status": "passed",
+      "scope": "Fresh private Git-filter-identity-verified LF source copy, standard-library tests and no-Pillow validator; distinct from later Ubuntu Actions."
+    },
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T03:45:26.528333+00:00",
+      "checks": {
+        "frozen": {
+          "head": "1cc32e6a9ef069c7818e09ca66db8287b498e19d",
+          "frozen_inputs": 76,
+          "historical_reports": 29
+        },
+        "evidence": {
+          "old_claim_objects_and_serialized_bytes_exact": 868,
+          "package_observations_exact": 112,
+          "source_image_records_exact": 260,
+          "all_evidence_ledgers_byte_exact": true,
+          "new_source_adoptions": 0
+        },
+        "data": {
+          "all_other_Data_Catalog_bytes_exact": true,
+          "old_association_records_exact": 88,
+          "consolidated_image_objects_and_order_exact": 301,
+          "binding_mode": "utf8-lf-sha256-v1",
+          "canonical_LF_ledger_sha256": "ce374b5317f1919ff529a130185b24c7da6d1e2cc15039d2f6b9add456b70ad3",
+          "source_registry_and_comparison_inputs_exact": true
+        },
+        "markdown_and_code": {
+          "approved_code_files": [
+            "scripts/build_hardware_catalog.py",
+            "scripts/reviewed_text.py",
+            "scripts/tests/test_reviewed_text.py",
+            "scripts/validate_hardware_catalog.py"
+          ],
+          "new_pure_helper_and_unittest_files": 2,
+          "existing_code_exact_inverse": 2,
+          "workflow_single_test_command_only": true,
+          "all_model_community_bodies_unchanged": true,
+          "status_exact_approved_inverse": true
+        },
+        "assets_logs_reports": {
+          "Assets_exact": 152,
+          "permissions_exact": 7,
+          "PDF_exact": true,
+          "historical_reports_exact": 29,
+          "old_log_prefixes_exact": true,
+          "appended_log_bytes": {
+            "Legacy": 0,
+            "Modern": 0,
+            "DS_GB": 0,
+            "Community_and_Visual": 2520
+          }
+        },
+        "fields": {
+          "texts_unchanged": 2520,
+          "original_proof_queue_preserved": 1202,
+          "generic_proof_needs": 141,
+          "unresolved_wording": 491,
+          "physical_or_generic_closures": 0
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T03:48:22.459724+00:00",
+      "scope": "Actual selected fresh production-preview screenshots and homepage search interaction; not all devices/pages/themes.",
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "page": "Resources/Research/Community_and_Visual_Research_Log/",
+        "theme": "dark",
+        "observed": "New16782 heading and complete first validation paragraphs wrap clearly inside the viewport, with readable emphasis and section spacing; no observed document horizontal overflow."
+      },
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "theme": "light",
+        "checks": [
+          {
+            "page": "/",
+            "observed": "Approved unboxed homepage retains its title, full-width search, hardware photographs, credits, sorting and navigation; no observed document horizontal overflow."
+          },
+          {
+            "page": "Resources/Research/Community_and_Visual_Research_Log/",
+            "observed": "Full source-request chronology, source link, exact evidence limits and unchanged-count paragraph remain readable in the established navigation/reading layout."
+          }
+        ]
+      },
+      "homepage_search": {
+        "query": "portable reviewed-source",
+        "matching_sections_observed": 12,
+        "first_result": "[16782] Portable reviewed-source validation and retained research limits",
+        "clicked_result_target": "Resources/Research/Community_and_Visual_Research_Log/#section-16782-portable-reviewed-source-validation-and-retained-research-limits",
+        "observed": "Actual search loaded and the new section was the first result; clicking reached its generated native anchor."
+      },
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 435,
+      "checks": [
+        {
+          "label": "reviewed-text-tests",
+          "exit_code": 0
+        },
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ]
+    },
+    "limit": "Documentation and functional validation, not firmware execution, component qualification or exhaustive research. Actual CI/live verification follows after commit."
+  },
+  "hardware_json_hash_mode": "utf8-lf-sha256-v1",
+  "hardware_json_sha256": "f5540d9e42a6b0bb36ce2390b3d9c9ef775e0ad03e0f94d0523725bed4d80914"
+}

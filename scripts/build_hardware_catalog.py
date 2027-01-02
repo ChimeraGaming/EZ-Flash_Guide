@@ -15,6 +15,8 @@ from pathlib import Path
 import re
 from urllib.parse import urlsplit, quote
 
+from reviewed_text import verify_reviewed_ledger
+
 from hardware_catalog import (ROOT, FAMILIES, FIELDS, KINDS, PLATFORMS, esc,
     read_json, load_inputs, local_photos, source_image_records, normalize_name,
     catalog_fragment, photo_html, photo_credit, web_path, choose_photo)
@@ -95,8 +97,7 @@ def make_images(models, variants, accessories, *, check=False):
     local = local_photos()
     aliases = {row['id']: {normalize_name(n) for n in [row['name'], *row.get('aliases', [])]} for row in models}
     association_review=read_json('Resources/Data/Catalog/image_associations.json')
-    if digest((ROOT/association_review['ledger']).read_bytes())!=association_review['ledger_sha256']:
-        raise ValueError('Reviewed image associations need a new source-ledger check')
+    verify_reviewed_ledger((ROOT/association_review['ledger']).read_bytes(), association_review)
     reviewed_associations={row['image_id']:row for row in association_review['records']}
     associations=defaultdict(set)
     for variant in variants:
