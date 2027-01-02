@@ -122,6 +122,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [Air owner correction](Resources/Research/Community_and_Visual_Research_Log.md#16784) records a later successful report on unchanged K1.04 after repeated NOR rewrites. Suspected contact trouble remains the author's hypothesis; no universal remedy or safe update transition follows. All **2,520 comparison values and 140 generic / 491 unresolved-wording cells remain unchanged**. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_22.json).
 
+- The [historical packaging and save-control follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16785) documents the maker's February 2006 disc/sticker policy and a conflicting restore shortcut inside its Chinese V Plus guide. These improve identification and source interpretation; **all 2,520 comparison values and 140 generic / 491 unresolved-wording cells remain unchanged**. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_24.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

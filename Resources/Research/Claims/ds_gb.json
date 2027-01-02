@@ -2947,5 +2947,19 @@
   "checked_on": "2027-01-02",
   "access_method": "One ordinary exact raw replay, retained before format validation; standard declared gzip decoding; ZIP header/filename metadata, six original-member fingerprints and four ordinary text documents. No firmware/UI implementation analysis or execution.",
   "limitations": "Updater member December 31, 2019; kernel January 3, 2020; documents January 3/4; actual January 6, 2020 capture. Member timezones and first-publication dates are unestablished. The FW2/K1.01 attribution is a shipped-document label, not a matched ASCII kernel version or hardware run. No K1.02 identity is inferred from the filename. Historical directory/media and prompt/HELP instructions do not establish an installed-source minimum, accepted update/downgrade range or interrupted-write recovery. The 32 KB cluster instruction does not override affected November 27 FW6 loading precautions. Six __MACOSX/._ entries are sidecar-named metadata whose bodies were not extracted. Only six normal kernel/updater/text members were selected; updater bytes were fingerprinted without implementation/UI/control-flow analysis or execution. ZIP name bytes were not rewritten; legacy CP437 default names and strict UTF-8 interpretations are separate metadata views because UTF-8 flags are unset."
+},
+{
+  "claim_id": "21400-010",
+  "model": "EZ-FLASH V Plus; historical V/Plus documentation",
+  "category": "Version-scoped documentation discrepancy",
+  "statement": "A manufacturer-hosted Chinese usage page explicitly credits an EZ-FLASH-Wiki adaptation for EZ5 Plus/kernel 1.72. Its save-restoration subsection prints R+X, while the same page's final 3in1 hotkey list prints R+Y for loading. This is an internal historical-document conflict, not a newly verified restore control.",
+  "evidence_class": "Officially Documented",
+  "source_url": "https://web.archive.org/web/20081227085728id_/http://www.ezflash.cn/faq-c.htm",
+  "source_locator": "GB18030 original HTML: intro lines 46–48; Writing_GBA_save_games_to_the_EZ-Flash_V_Triple-pack lines 438–446; Keys_for_Triple-pack lines 470–476. Actual December 27, 2008 Memento; 24,412 received bytes, SHA256 96416b9b7a4220cc5028459acfb351209a221fdd8441750f70b5dea9bef6842d; SHA1/base32 matches retained CDX 2HXZYRPLVHYWRQ4K7JBLZCKU7B2V2Q3R.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-02",
+  "access_method": "One ordinary exact replay of an actual retained CDX capture/original pair; the requested December 12 replay redirected normally to December 27. Original received bytes retained and strictly decoded as declared GB18030. Selected ordinary usage passages read; no program or hardware execution.",
+  "evidence_detail": "Manufacturer-hosted wiki-derived public-use documentation, not an independent engineering measurement or verified original corporate authorship.",
+  "limitations": "The separately inspected 1.86/1.90 shipped help labels remain version-specific evidence and are not changed. No universal chosen control, installed-source minimum, accepted updater/recovery path, Vi H705/H805 map, fitted parts/capacity or current runtime qualification follows. Main-body publication date and exact first publication are unknown; requested/received archive dates and the 1.72 adaptation label remain distinct. Referenced images were uninspected in this pass; no image-absence claim. No payload, media or image was acquired."
 }
 ]

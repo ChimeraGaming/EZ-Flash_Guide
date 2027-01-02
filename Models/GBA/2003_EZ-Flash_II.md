@@ -112,6 +112,8 @@ The March 10, 2004 client announcement specifically requires **driver 1.50 for t
 
 A [NewWise contribution credited to Wonder_W](https://bbs.newwise.com/thread-21468-1-1.html) calls the owner's unit **`ez2ps256第二版`**. This preserves the contributor's second-version wording; the compact **256** token is not an expanded capacity unit or measurement. No label/PCB photograph confirms the maker-defined second type or its capacity range, so the capacity question remains unresolved. The compiled first-post header does not date this individual contribution. [Source limits](../../Resources/Research/Legacy_Research_Log.md#16364).
 
+The [manufacturer's March 11, 2006 packaging notice](https://web.archive.org/web/20060514203906id_/http://www.ezflash.cn:80/cn/article.asp?id=28) says driver CDs had been omitted since February 2006 and new factory packs instead included a website-download reminder card. It also says the PowerStar star-shaped box sticker was removed by default because the then-current EZ range used PowerStar technology. This dated policy does not authenticate an II board or PowerStar subtype from a missing disc/sticker, date an individual cartridge, or specify fitted parts or measured power. It does not qualify older dealer stock or later hardware.
+
 <a id="20205"></a>
 ## [20205] Cartridge Identification
 

@@ -4228,5 +4228,18 @@
     "checked_on": "2027-01-02",
     "access_method": "Actual exact-URL CDX returned capture 20140917145934. Normal HTTPS replay received 45,378 bytes, SHA256 e601ce991c022dd8e270e200f4f8b2ce3abc5f195992121c7bb47c946e7479fd; received SHA1/base32 XLBPMSJJ4FI5TZYB6NSWUOW6JWFUZRR6 matches actual CDX and Memento. Current normal reader/direct 403 failure is separate. No save/game/program payload or image acquired.",
     "limitations": "Owner self-identification is not measured capacity or an authenticated PCB. Initial posts describe unresolved retained-data/region behavior; the later sentence gives no verified PC export, external backup destination, ordinary-versus-state classification, encoding/header, byte size, folder or numbered-slot format. Suggested 2.08 is not a confirmed installed version, and reply 3 numerical SRAM language is not adopted as fitted 2Gb hardware evidence. No universal backup, recovery, formatting, charge or update procedure follows."
+  },
+  {
+    "claim_id": "LEG-MAKER-PACKAGING-POLICY-20060311",
+    "model": "EZ-FLASH then-current product range, March 2006",
+    "category": "Historical packaging identification",
+    "statement": "A March 11, 2006 manufacturer notice says that since February 2006 EZ packages omit driver CDs and new factory packages include a website-download reminder card. It also says the PowerStar star-shaped box sticker was removed by default because the then-current EZ range used PowerStar technology.",
+    "evidence_class": "Officially Documented",
+    "source_url": "https://web.archive.org/web/20060514203906id_/http://www.ezflash.cn:80/cn/article.asp?id=28",
+    "source_locator": "Original UTF-8 HTML title at line 58, displayed 2006-03-11 17:36 at line 60, complete main body at line 71. Actual capture 20060514203906; 8,568 bytes, SHA256 b239ffe52a751431bd033e4fffa4e4fedff157820661c36ed01b4939b37f48bb; received SHA1/base32 DBGECEP4QZUZJ3OH3KPCOLJ7UZRBVVCL matches the actual CDX row and Memento.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Followed the actual article.asp?id=28 anchor in retained manufacturer Chinese article 33, line 132, and its already returned exact capture pair. Newly retrieved the previously uninspected main body through one normal HTTPS replay; one exact-capture CDX metadata request corroborated its digest. Publisher is the manufacturer-hosted EZ-FLASH Chinese site, with no individual byline.",
+    "limitations": "Dated manufacturer packaging policy/marketing description, not an independently tested inventory of every retail box. The source does not authenticate a cartridge subtype, capacity, board generation, fitted parts, measured current, manufacture/release date or modern driver compatibility from a missing disc/sticker. Older dealer stock or seller-added media remain unqualified. The then-current range statement must not be retroactively assigned to all older hardware or transferred to later IV/future products; PowerStar wording supplies no universal component/BOM specification."
   }
 ]

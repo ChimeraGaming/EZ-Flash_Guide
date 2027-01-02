@@ -399,6 +399,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16371](Research/Legacy_Research_Log.md#16371) | Earlier maker-source provenance for existing EZLoader reset instructions | Resources/Research/Legacy_Research_Log.md |
 | [16372](Research/Legacy_Research_Log.md#16372) | Source-presented II 1Gb label and A11 board-print photographs | Resources/Research/Legacy_Research_Log.md |
 | [16373](Research/Legacy_Research_Log.md#16373) | Self-identified 2Gb owner's .sav save/restore report | Resources/Research/Legacy_Research_Log.md |
+| [16374](Research/Legacy_Research_Log.md#16374) | March 2006 maker packaging policy and identification limits | Resources/Research/Legacy_Research_Log.md |
 | [16400](Research/Modern_Research_Log.md#16400) | Modern GBA primary-source audit | Resources/Research/Modern_Research_Log.md |
 | [16401](Research/Modern_Research_Log.md#16401) | What was examined | Resources/Research/Modern_Research_Log.md |
 | [16402](Research/Modern_Research_Log.md#16402) | Recovered manufacturer publication records | Resources/Research/Modern_Research_Log.md |
@@ -547,6 +548,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16564](Research/DS_GB_Research_Log.md#16564) | Actual RC6 and beta10 archives, resource trees and carried-forward help | Resources/Research/DS_GB_Research_Log.md |
 | [16565](Research/DS_GB_Research_Log.md#16565) | Original V/V Plus 1.86 and early Junior FW3 documentation packages | Resources/Research/DS_GB_Research_Log.md |
 | [16566](Research/DS_GB_Research_Log.md#16566) | Earlier Junior package, FW2/K1.01 labels and filename encoding | Resources/Research/DS_GB_Research_Log.md |
+| [16567](Research/DS_GB_Research_Log.md#16567) | Historical Plus 1.72 FAQ and conflicting restore labels | Resources/Research/DS_GB_Research_Log.md |
 | [16600](Community/EZFlash_II_Writer.md#16600) | EZ-Flash II Writer by tinaut1986 | Resources/Community/EZFlash_II_Writer.md |
 | [16601](Community/EZFlash_II_Writer.md#16601) | Original project and release record | Resources/Community/EZFlash_II_Writer.md |
 | [16602](Community/EZFlash_II_Writer.md#16602) | Exact compatibility and test boundaries | Resources/Community/EZFlash_II_Writer.md |
@@ -667,6 +669,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16782](Research/Community_and_Visual_Research_Log.md#16782) | Portable reviewed-source validation and retained research limits | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16783](Research/Community_and_Visual_Research_Log.md#16783) | A 2Gb owner's save-file report and remaining format limits | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16784](Research/Community_and_Visual_Research_Log.md#16784) | An Air test correction and unresolved maintenance evidence | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16785](Research/Community_and_Visual_Research_Log.md#16785) | Packaging identification and conflicting historical save controls | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |

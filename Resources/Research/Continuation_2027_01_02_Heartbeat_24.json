@@ -1,0 +1,257 @@
+{
+  "generated_at_utc": "2027-01-02T05:48:31+00:00",
+  "status": "passed",
+  "research_status": "Active. Two historical documents improve packaging identification and save-control source interpretation. Comparison values and unresolved proof needs remain unchanged. Writer3 photographs deferred.",
+  "scope": "Maker March2006 packaging policy and an internal R+X/R+Y conflict in its wiki-derived Plus1.72 Chinese guide. No hardware subtype, fitted capacity, measured power, universal control or accepted firmware transition follows.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 344,
+      "modern": 206,
+      "ds_gb": 218,
+      "community_and_visuals": 85,
+      "torii": 19
+    },
+    "total_claims": 872,
+    "prior_claims_preserved": 870,
+    "new_claims": 2,
+    "new_claim_class": "Officially Documented",
+    "package_counts": {
+      "legacy_packages": 32,
+      "modern_packages": 31,
+      "ds_gb_packages": 49
+    },
+    "total_acquisition_observations": 112,
+    "new_acquisition_observations": 0,
+    "source_image_counts": {
+      "legacy_images": 88,
+      "modern_images": 54,
+      "ds_gb_images": 99,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "source_image_records": 260,
+    "new_source_image_records": 0,
+    "consolidated_image_records": 301,
+    "new_public_binary_or_image_assets": 0,
+    "meaning": "Two documentary findings, not independent physical tests, new releases or universal instructions."
+  },
+  "sources": [
+    {
+      "url": "https://web.archive.org/web/20060514203906id_/http://www.ezflash.cn:80/cn/article.asp?id=28",
+      "publisher": "Manufacturer-hosted EZ-FLASH Chinese site; no individual byline",
+      "locators": "UTF-8 HTML title58, displayed2006-03-11 17:36 at60, mainbody71.",
+      "access": "Actual retained article33 anchor and capture pair; one ordinary exact replay and exact-capture CDX corroboration. Root/modern independently reviewed returned main body.",
+      "received_bytes": 8568,
+      "received_sha256": "b239ffe52a751431bd033e4fffa4e4fedff157820661c36ed01b4939b37f48bb",
+      "received_SHA1_matches_CDX": "DBGECEP4QZUZJ3OH3KPCOLJ7UZRBVVCL",
+      "actual_capture_UTC": "2006-05-14T20:39:06Z",
+      "limits": "Printed timestamp timezone/immutable first publication unknown. February policy concerns packaging and then-current marketing, not first PowerStar release, every stock box, exact II subtype, physical BOM, manufacture date, measured power or later IV products."
+    },
+    {
+      "url": "https://web.archive.org/web/20081227085728id_/http://www.ezflash.cn/faq-c.htm",
+      "publisher": "Manufacturer-hosted wiki-derived Chinese usage documentation, not independently established original corporate/manual authorship",
+      "locators": "GB18030 intro46; restore438–446; finalhotkeys470–476.",
+      "access": "One actual retained December12 capture/original replay redirected normally to received December27/Memento. Root independently decoded/read returned original bytes.",
+      "received_bytes": 24412,
+      "received_sha256": "96416b9b7a4220cc5028459acfb351209a221fdd8441750f70b5dea9bef6842d",
+      "received_SHA1_matches_retained_December12_CDX": "2HXZYRPLVHYWRQ4K7JBLZCKU7B2V2Q3R",
+      "actual_capture_UTC": "2008-12-27T08:57:28Z",
+      "finding": "Restore subsection printsR+X; samepage finaltable printsR+Y for loading andR+X for backup.",
+      "limits": "Plus1.72 adaptation label, serverlastmodified/capture and firstpublication are separate. Internal conflict is not an executed restore test. Existing1.86/1.90 shipped-help evidence and1.61FAT16 update condition remain unchanged. No universal chosen control, accepted source/target, ViHELP mapping, full parts/capacity or reuse licence follows; referenced images not inspected."
+    }
+  ],
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 140,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_texts": 2520,
+    "whole_audit_bytes_preserved": true,
+    "new_audit_stages": 0,
+    "physical_capacity_full_format_or_transition_questions_resolved": 0,
+    "original_proof_queue_entries_preserved": 1202,
+    "remaining_proof_needed": "Existing component/capacity, maintenance, exact software and binary-format requirements remain open; no display wording changes in this pass."
+  },
+  "additional_avenues": [
+    {
+      "source": "Retained OMEGA maker/retailer release-body and actual quick-start href",
+      "outcome": "Known July2021/current package hrefs supplied no distinct K1.08/FW9 target. Actual retailer quick-start20698UTF-8 HTML bytes/SHA256b5a9174c2efe3bd387a8ed8fde341d754c75614632d1b38ae4e0c1ffbd82d9d6 contain current mixed-model advice, not missing historical package/checksum/source-minimum/recovery evidence. Shipment claims not generalized."
+    },
+    {
+      "source": "Observed GBAdev original EZ-Flash_USB comparison href",
+      "outcome": "Normal reader failed; one currentGET404; exact original-path archive query returnedempty. No target body, image or component evidence. This bounded result does not establish global source absence."
+    },
+    {
+      "source": "Known small PowerStar reverse-image lexical-stem index discovery",
+      "outcome": "One bounded archive prefix request timedout after30seconds; no retry or guessed fullsizeimage download. Existing190px source and its component limits remain unchanged."
+    }
+  ],
+  "preservation_scope": "All870 old claim objects/serializeditems, all2520 comparison values and whole audit/history, Data/Catalog except2 exactly reviewed new source records, images/artifacts/assets/permissions/PDF, scripts/styles/workflow, old logbytes and32 historical reports retained. Two additive model notes, two claims, append-only reporting and associated generated references only.",
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T05:46:51.953939+00:00",
+      "checks": {
+        "frozen": {
+          "head": "aa8b7614b898cdc7c0b6440173ce7f51960bfc36",
+          "frozen_inputs": 79,
+          "historical_reports": 32
+        },
+        "evidence": {
+          "old_claim_objects_and_serialized_items_exact": 870,
+          "new_documentary_claims": 2,
+          "total_claims": 872,
+          "package_observations_exact": 112,
+          "source_images_exact": 260,
+          "all_other_evidence_ledgers_byte_exact": true
+        },
+        "data": {
+          "all_Catalog_hardware_firmware_and_comparison_inputs_byte_exact": true,
+          "old_sources": 1303,
+          "exact_new_sources": 2,
+          "exact_old_backlink_targets": 0,
+          "consolidated_image_objects_exact": 301
+        },
+        "markdown_and_code": {
+          "exact_raw_model_inverses": 2,
+          "model_categories_each": 47,
+          "sibling_Markdown_and_script_content_unchanged": true,
+          "status_exact_approved_inverse": true
+        },
+        "assets_logs_reports": {
+          "Assets_exact": 152,
+          "permissions_exact": 7,
+          "PDF_exact": true,
+          "historical_reports_exact": 32,
+          "old_log_prefixes_exact": true,
+          "appended_log_bytes": {
+            "Legacy": 2229,
+            "Modern": 0,
+            "DS_GB": 1796,
+            "Community_and_Visual": 3020
+          }
+        },
+        "fields": {
+          "comparison_cells_exact": 2520,
+          "audit_complete_bytes_and_history_exact": true,
+          "initial_proof_queue_exact": 1202,
+          "new_audit_stages": 0,
+          "generic_cells": 140,
+          "unresolved_wording_cells": 491,
+          "fully_resolved_physical_questions": 0
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T05:48:31.317255+00:00",
+      "scope": "Actual selected fresh production-preview screenshots of both changed model paragraphs; not every device/page/theme.",
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "theme": "dark",
+        "checks": [
+          {
+            "page": "Models/GBA/2003_EZ-Flash_II/#20204",
+            "observed": "Complete packaging-policy paragraph and source link fit the reading column, with February policy versus March notice and subtype/parts/power limits readable. Adjacent revision context and following Cartridge Identification heading remain distinct."
+          },
+          {
+            "page": "Models/GBA_NDS/2008_EZ-Flash_V_Plus/#21428",
+            "observed": "Complete new historical-source paragraph and FAQ link fit. Bold Plus1.72 and conflictingR+X/R+Y remain clear beside unchanged backup/restoration prose and following Cheat Support heading."
+          }
+        ]
+      },
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "theme": "light",
+        "checks": [
+          {
+            "page": "Models/GBA/2003_EZ-Flash_II/#20204",
+            "observed": "Complete packaging-policy paragraph and source link fit the reading column, with February policy versus March notice and subtype/parts/power limits readable. Adjacent revision context and following Cartridge Identification heading remain distinct."
+          },
+          {
+            "page": "Models/GBA_NDS/2008_EZ-Flash_V_Plus/#21428",
+            "observed": "Complete new historical-source paragraph and FAQ link fit. Bold Plus1.72 and conflictingR+X/R+Y remain clear beside unchanged backup/restoration prose and following Cheat Support heading."
+          }
+        ]
+      },
+      "no_observed_document_horizontal_overflow": true,
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 438,
+      "checks": [
+        {
+          "label": "reviewed-text-tests",
+          "exit_code": 0
+        },
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ]
+    },
+    "scope": "Fresh isolated workflow-equivalent production build and selected actual rendering; actual Ubuntu CI and live verification follow after commit. No physical qualification or exhaustive research claim."
+  },
+  "hardware_json_hash_mode": "utf8-lf-sha256-v1",
+  "hardware_json_sha256": "2a933f04a5b79698d5f9fed081050a74b10c796d7419b1810a3165f7d7241b31"
+}

@@ -10997,10 +10997,26 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-9877992cce72a20b",
+    "url": "https://web.archive.org/web/20060514203906id_/http://www.ezflash.cn:80/cn/article.asp?id=28",
+    "referenced_by": [
+      "claim:LEG-MAKER-PACKAGING-POLICY-20060311"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-6e2695f42acd5571",
     "url": "https://web.archive.org/web/20071012062303/http://ezflash.sosuke.com/files/sdkv1.1.zip",
     "referenced_by": [
       "claim:LEG-SDK-2022-LINK"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-9e4290a90433e88d",
+    "url": "https://web.archive.org/web/20081227085728id_/http://www.ezflash.cn/faq-c.htm",
+    "referenced_by": [
+      "claim:21400-010"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
