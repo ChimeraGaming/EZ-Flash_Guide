@@ -313,6 +313,8 @@ The original manufacturer comparison captured February 7, 2005 marks **Instant S
 
 Optional EZClient-patched reset is documented by the [contemporary I/II FAQ](http://web.archive.org/web/20060623170006/http://www.sosuke.com:80/ezflash/wiki/index.php/EZFlash_II_FAQ): **R+A+B+Select+Start** returns to EZLoader; **A+B+Select+Start** resets the game. These combinations apply only when the corresponding patch is installed and working. The original May 2003 manufacturer note instead describes four-key loader return on newer I hardware, limited to games that support it. Match the installed hardware/client documentation rather than applying one historical key combination to every I unit. [Original newer-I reset description](http://web.archive.org/web/20030612180945id_/http://ezflash.cn:80/ReadNews.asp?NewsID=244&BigClassName=EZ%b6%af%cc%ac&SmallClassName=%bf%aa%b7%a2%bd%f8%d5%b9&SpecialID=0). BOMA is an alternative historical reset patch with its own compatibility limits. Try an unmodified launch while diagnosing crashes or link problems.
 
+The [manufacturer FAQ preserved on April 6, 2004](http://web.archive.org/web/20040406191842id_/http://www.ezflash.cn:80/showfaqe.asp?id=23) independently records the five-key loader return and four-key game reset described by the later community FAQ. This strengthens their documentary provenance; the undated answer does not identify the exact client/hardware transition from the earlier four-key maker instructions.
+
 <a id="20134"></a>
 ## [20134] Sleep Mode Support
 

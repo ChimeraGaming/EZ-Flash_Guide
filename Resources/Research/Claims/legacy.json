@@ -4189,5 +4189,18 @@
     "checked_on": "2027-01-02",
     "access_method": "Followed the actual FAQ9 link in retained maker FAQ-index HTML. One bounded exact archive-index query and the earliest actually returned successful HTML replay were read. Independent reviewer verified unchanged bytes, GB18030 main Q/A, archive digest and capture headers. No software or hardware operation.",
     "limitations": "The FAQ body is undated and does not enumerate individual cartridge models/capacities/PCB revisions or an exact client version. It supplies 2004 I/II-era documentary context, not a universal statement about all later clients or flash devices. It gives no exact deletion order, required rebuild algorithm, ROM/save erase granularity, save-file path/format, fitted component/density, driver/update pairing or recovery prescription. The sidebar's software labels are not an explicit version qualification for this answer. Capture time is an archive bound, not first publication. No erase, write or runtime test was performed."
+  },
+  {
+    "claim_id": "LEG-I-II-FAQ23-PRIMARY-PROVENANCE-20040406",
+    "model": "EZ-Flash I / II historical client documentation",
+    "category": "Historical primary-source corroboration",
+    "statement": "The manufacturer-hosted EZLoader FAQ captured April 6, 2004 already contains the reset-control distinction later recorded from the 2006 community FAQ in LEG-I-II-004/005. This provides earlier primary-source provenance for existing instructions, not an additional feature.",
+    "evidence_class": "Officially Documented",
+    "source_url": "http://web.archive.org/web/20040406191842id_/http://www.ezflash.cn:80/showfaqe.asp?id=23",
+    "source_locator": "Main question at original HTML line 145; ordinary menu answer from line 149. Actual capture 20040406191842; 12,817 bytes; SHA256 198eebf1bce30f1699de6fde6b690ca1867ba11829eb28701a1f5d5e051d7fc9; SHA1/base32 NN4ECVKMZYMOVHW6SKCVWYBXW5RLCHZS matches actual CDX and Memento.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Actual source-exposed FAQ23 href acquired once during private preparation after the preceding publication. This pass re-read retained ordinary menu prose and unchanged original bytes without another network request; independent root verification was retained. Publisher credit EZ-Group / EZ-FLASH Official Site, no individual byline.",
+    "limitations": "Undated generic answer; capture is not first publication or an exact hardware/client qualification. Earlier 2003 maker four-key-return instructions retain their historical scope; the exact change between those instructions and this FAQ is unestablished. Date/time menu text does not establish RTC hardware in original I or every cartridge. No save path/export/raw format, safe update/recovery, fitted density or physical test is established. Earlier CommunityReported evidence objects remain unchanged."
   }
 ]

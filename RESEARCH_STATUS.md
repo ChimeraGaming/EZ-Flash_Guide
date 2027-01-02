@@ -112,6 +112,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [historical workflow and repair-outcome follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16779) adds an actual early manufacturer deletion FAQ and a separately attributed original-OMEGA replacement outcome. **All 2,520 comparison texts and 141 generic / 491 unresolved-wording proof needs remain unchanged.** [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_17.json).
 
+- The [primary-source and save-support follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16780) adds earlier manufacturer provenance for existing reset instructions and a separately attributed original-DE update outcome. **All 2,520 comparison texts remain unchanged; 141 generic and 491 unresolved-wording cells retain their proof needs.** These are display counts, not independent physical questions. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_18.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

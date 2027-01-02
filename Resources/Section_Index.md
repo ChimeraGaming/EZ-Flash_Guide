@@ -396,6 +396,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16368](Research/Legacy_Research_Log.md#16368) | Attributed PowerStar runtime comparison | Resources/Research/Legacy_Research_Log.md |
 | [16369](Research/Legacy_Research_Log.md#16369) | Capacity-labelled PowerStar owner component photograph | Resources/Research/Legacy_Research_Log.md |
 | [16370](Research/Legacy_Research_Log.md#16370) | Original maker FAQ on contiguous cartridge storage | Resources/Research/Legacy_Research_Log.md |
+| [16371](Research/Legacy_Research_Log.md#16371) | Earlier maker-source provenance for existing EZLoader reset instructions | Resources/Research/Legacy_Research_Log.md |
 | [16400](Research/Modern_Research_Log.md#16400) | Modern GBA primary-source audit | Resources/Research/Modern_Research_Log.md |
 | [16401](Research/Modern_Research_Log.md#16401) | What was examined | Resources/Research/Modern_Research_Log.md |
 | [16402](Research/Modern_Research_Log.md#16402) | Recovered manufacturer publication records | Resources/Research/Modern_Research_Log.md |
@@ -475,6 +476,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16476](Research/Modern_Research_Log.md#16476) | Deeper Air Kernel Fix prerequisite and save-document review | Resources/Research/Modern_Research_Log.md |
 | [16477](Research/Modern_Research_Log.md#16477) | Pinned Air Kernel Fix file identity after the documentary checkpoint | Resources/Research/Modern_Research_Log.md |
 | [16478](Research/Modern_Research_Log.md#16478) | An attributed OMEGA S71 replacement outcome | Resources/Research/Modern_Research_Log.md |
+| [16479](Research/Modern_Research_Log.md#16479) | Original-DE support outcome without an identified transition | Resources/Research/Modern_Research_Log.md |
 | [16500](Research/DS_GB_Research_Log.md#16500) | DS and GB research log | Resources/Research/DS_GB_Research_Log.md |
 | [16501](Research/DS_GB_Research_Log.md#16501) | Scope and evidence handling | Resources/Research/DS_GB_Research_Log.md |
 | [16502](Research/DS_GB_Research_Log.md#16502) | Archive transport and actual capture discovery | Resources/Research/DS_GB_Research_Log.md |
@@ -657,6 +659,7 @@ Generated from canonical active Markdown headings. Search a bracketed number wit
 | [16777](Research/Community_and_Visual_Research_Log.md#16777) | Capacity-labelled PowerStar photo, early kernel identities and Air project documentation | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16778](Research/Community_and_Visual_Research_Log.md#16778) | Earlier Junior package and pinned community-kernel file identity | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16779](Research/Community_and_Visual_Research_Log.md#16779) | Early deletion-workflow explanation and attributed maintenance outcome | Resources/Research/Community_and_Visual_Research_Log.md |
+| [16780](Research/Community_and_Visual_Research_Log.md#16780) | Earlier reset-document provenance and a separate DE save-support outcome | Resources/Research/Community_and_Visual_Research_Log.md |
 | [16800](Images/Source_Index.md#16800) | Redux historical exterior sources | Resources/Images/Source_Index.md |
 | [16801](Images/Source_Index.md#16801) | Community interface sources | Resources/Images/Source_Index.md |
 | [16900](Community/Torii.md#16900) | Torii for the original Omega Definitive Edition | Resources/Community/Torii.md |

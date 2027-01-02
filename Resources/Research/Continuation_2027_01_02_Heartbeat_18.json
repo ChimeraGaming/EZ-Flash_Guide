@@ -1,0 +1,240 @@
+{
+  "generated_at_utc": "2027-01-02T02:47:17+00:00",
+  "status": "passed",
+  "research_status": "Active. Fitted components and same-unit inventories, exact client/firmware transitions, documentary bounds and qualified physical maintenance remain unresolved; Writer3 photographs deferred.",
+  "scope": "Earlier primary-document provenance for already recorded I/II reset instructions, plus a separate attributed original-DE save-support outcome. No new feature, artifact, image, fitted-capacity or comparison-value claim.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 341,
+      "modern": 205,
+      "ds_gb": 217,
+      "community_and_visuals": 85,
+      "torii": 19
+    },
+    "total_claims": 867,
+    "prior_claims_preserved": 865,
+    "new_evidence_records": 2,
+    "new_feature_claims": 0,
+    "package_counts": {
+      "legacy_packages": 32,
+      "modern_packages": 31,
+      "ds_gb_packages": 49
+    },
+    "total_acquisition_observations": 112,
+    "new_acquisition_observations": 0,
+    "source_image_records_unchanged": 258,
+    "consolidated_image_records_unchanged": 299,
+    "permission_recorded_originals_unchanged": 41,
+    "new_public_image_or_binary_assets": 0,
+    "count_meaning": "Evidence records, acquisition observations and display cells are not independent physical facts, unique releases, newly discovered features or reproduced hardware outcomes."
+  },
+  "primary_FAQ_provenance": {
+    "source": "http://web.archive.org/web/20040406191842id_/http://www.ezflash.cn:80/showfaqe.asp?id=23",
+    "publisher": "EZ-Group / EZ-FLASH Official Site; no individual byline",
+    "capture": "20040406191842",
+    "bytes": 12817,
+    "sha256": "198eebf1bce30f1699de6fde6b690ca1867ba11829eb28701a1f5d5e051d7fc9",
+    "sha1_base32_matches_CDX": "NN4ECVKMZYMOVHW6SKCVWYBXW5RLCHZS",
+    "memento_matches_actual_capture": true,
+    "access": "One actual observed-link acquisition during prior private preparation; this pass re-read retained main prose and unchanged bytes without refetching. Independent original-byte/main-answer review retained.",
+    "finding": "Manufacturer-hosted material preserved by April 2004 already corroborates the reset distinction later documented from a community FAQ. The new record improves primary provenance, not capability coverage.",
+    "limits": "Earlier 2003 four-key maker instructions and the older Community Reported claim objects remain intact. This answer is undated and does not identify the exact client/hardware change, first publication, every compatible revision, save path/export/raw format, RTC hardware, update/recovery safety or physical behavior."
+  },
+  "reported_DE_support_outcome": {
+    "source": "https://gbatemp.net/threads/ez-flash-definitive-ed-m-l-and-other-eeprom-64k-games-not-saving.604005/",
+    "locators": [
+      "Kirtide post16/post-9721863",
+      "EZ-Flash2 post17/post-9722956",
+      "Kirtide post18/post-9722996"
+    ],
+    "displayed_dates": "January 19–20, 2022; UTC instants uninspected",
+    "access": "Complete relevant canonical post bodies independently read through ordinary public web reader; exact permalink-reader failures are separately retained. No linked game/save/image/software payload acquired.",
+    "finding": "Kirtide reports immediate success after manufacturer advice to use its latest software. This owner is distinct from the earlier Shift case.",
+    "limits": "Installed/applied version numbers, immutable container identity, board revision, full component inventory, detailed intervention and durability remain unestablished. The mutable latest-download page and Shift's earlier K1.03/FW4 directions do not identify this owner's transition or qualify a universal remedy, rework diagnosis or upgrade/downgrade ladder."
+  },
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_texts": 2520,
+    "generic_cells_replaced": 0,
+    "physical_questions_resolved": 0,
+    "all_generic_cells_keep_specific_proof_needs": true
+  },
+  "additional_avenues": [
+    {
+      "source": "Retained original Chinese maker A12 client-fix notice and fresh A12/768-Mbit searches",
+      "outcome": "Actual old notice was re-read locally; its main article supplies client recognition text and an unrequested software href, without a hardware photograph. Searches exposed no qualifying same-unit A12/768-Mbit component pair. Previously failed routes were not repeated, and indexed software/USB troubleshooting was not adopted as physical proof."
+    },
+    {
+      "source": "ELITEMT LP62S2048X exact-document and brand-identity avenue",
+      "outcome": "Searches expose AMIC-authored family documents, later selectors and reseller/brand associations, without authenticating a matching ELITEMT specification or full fitted suffix. Known failed PDF routes were not retried. No cross-brand density/equivalence, absence of other memories, charging or replacement conclusion adopted."
+    },
+    {
+      "source": "http://higurashi.asablo.jp/blog/2009/01/08/4046819",
+      "access": "Actual current HTML, HTTP 200, 46,972 bytes; source byline にゅーひぐらし; posted label 2009/01/08 00:24:42 with unstated timezone.",
+      "outcome": "Owner arrival/accessory article, not an identified board teardown. The back caption concerns the card reader. A linked current review returned 404 and one bounded exact archive query returned no rows; one exposed product image failed DNS before HTTP. No pixels, PCB/part/HELP pairing or absence inference.",
+      "limits": "Current body is not authenticated as unchanged historical bytes. No reuse grant or new public image; original source/date/access limits retained."
+    }
+  ],
+  "preservation_scope": "All earlier evidence objects/serialized items, source images, log prefixes, assets/permissions/PDF, 27 historical reports and comparison proofs retained. Only additive I/II/DE notes, two bounded evidence records and current reporting/projections change; styling/search/theme preserved.",
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T02:46:52.991659+00:00",
+      "checks": {
+        "frozen": {
+          "head": "16c0a8e128bf15b534aeb1e566f7f37013554a90",
+          "frozen_inputs": 74,
+          "historical_reports": 27
+        },
+        "evidence": {
+          "old_claim_objects": 865,
+          "new_claims": 2,
+          "total_claims": 867,
+          "old_claim_serialized_items_exact": true,
+          "package_observations_exact": 112,
+          "source_images_exact": 258,
+          "other_evidence_ledgers_byte_exact": true
+        },
+        "data": {
+          "all_other_Data_Catalog_bytes_exact": true,
+          "old_source_records": 1291,
+          "new_source_records": 5,
+          "old_backlink_changes": 0
+        },
+        "markdown_and_code": {
+          "exact_raw_model_inverses": 3,
+          "model_categories_each": 47,
+          "sibling_Markdown_and_script_content_unchanged": true,
+          "status_exact_approved_inverse": true
+        },
+        "assets_logs_reports": {
+          "Assets_exact": 152,
+          "permissions_exact": 7,
+          "PDF_exact": true,
+          "historical_reports_exact": 27,
+          "old_log_prefixes_exact": true,
+          "appended_log_bytes": {
+            "Legacy": 1726,
+            "Modern": 1234,
+            "DS_GB": 0,
+            "Community_and_Visual": 1802
+          }
+        },
+        "fields": {
+          "texts_unchanged": 2520,
+          "original_proof_queue_preserved": 1202,
+          "generic_proof_needs": 141,
+          "unresolved_wording": 491,
+          "physical_or_generic_closures": 0
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T02:47:17.067733+00:00",
+      "scope": "Actual selected fresh production-preview screenshots; not all devices/pages/themes.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "checks": [
+          {
+            "page": "Models/GBA/2002_EZ-Flash_I/#20133",
+            "theme": "light",
+            "observed": "New primary-source paragraph and complete source link are readable below retained five-/four-key distinction and earlier manufacturer context. Existing left navigation, heading separation and paragraph width remain clear."
+          }
+        ]
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "checks": [
+          {
+            "page": "Models/GBA/2021_EZ-Flash_Omega_Definitive_Edition/#20742",
+            "theme": "dark",
+            "observed": "Complete Kirtide paragraph wraps source links and retains mutable-download, unknown versions/container/durability and separate-owner boundaries. It is separated from earlier troubleshooting and physical repairs."
+          },
+          {
+            "page": "Models/GBA/2003_EZ-Flash_II/#20233",
+            "theme": "light",
+            "observed": "Complete new primary-source paragraph fits under the earlier historical instruction difference, with readable link and exact-transition qualification."
+          }
+        ]
+      },
+      "no_observed_document_horizontal_overflow": true,
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 431,
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ],
+      "scope": "Fresh isolated Windows workflow-equivalent production build/boundary; actual Ubuntu CI/live validation follows separately after commit."
+    },
+    "limit": "No physical qualification or exhaustive-research claim."
+  },
+  "hardware_json_sha256": "83e7e7e6322d82a96f80b979f1af4bd76f33d002e25c527444d60aaf4d444879"
+}

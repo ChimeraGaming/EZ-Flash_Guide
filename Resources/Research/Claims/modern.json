@@ -2831,5 +2831,35 @@
         "access": "accessed"
       }
     ]
+  },
+  {
+    "claim_id": "DE-KIRTIDE-UPDATE-OUTCOME-20220120",
+    "model": "EZ-FLASH OMEGA Definitive Edition",
+    "category": "Reported Maintenance Outcome",
+    "statement": "In an original-DE support thread, Kirtide reports selective save failures on January 19, 2022. After EZ-Flash2 directs them to the official latest kernel/firmware download on January 20, the same owner reports immediate success. This is an attributed outcome, not an identified version transition.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://gbatemp.net/threads/ez-flash-definitive-ed-m-l-and-other-eeprom-64k-games-not-saving.604005/post-9722996",
+    "source_locator": "Kirtide posts 16 and 18/post-9721863 and post-9722996; EZ-Flash2 post 17/post-9722956. Displayed January 19-20, 2022; exact UTC posting instants uninspected.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Complete relevant original bodies on the ordinary public web-reader canonical thread. Exact permalink reader failures remain separate; no binary or image acquired.",
+    "limitations": "Neither installed-source version nor applied kernel/firmware numbers, immutable package identity, revision, full fitted parts or long-term outcome is supplied. The earlier K1.03/FW4 directions address Shift's separate December case, not this owner. A mutable latest-download link does not identify historical bytes. No component diagnosis, validated rework, universal remedy or accepted upgrade/downgrade matrix follows.",
+    "supporting_sources": [
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-definitive-ed-m-l-and-other-eeprom-64k-games-not-saving.604005/post-9721863",
+        "locator": "Kirtide's earlier symptom report, including multiple hosts.",
+        "access": "accessed"
+      },
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-definitive-ed-m-l-and-other-eeprom-64k-games-not-saving.604005/post-9722956",
+        "locator": "Manufacturer support account directs the owner to its latest-download page, without identifying immutable bytes.",
+        "access": "accessed"
+      },
+      {
+        "url": "https://gbatemp.net/threads/ez-flash-definitive-ed-m-l-and-other-eeprom-64k-games-not-saving.604005/",
+        "locator": "Actually accessed canonical thread; complete original bodies for Kirtide posts 16 and 18 and EZ-Flash2 post 17 read here. Exact post-permalink reader failures remain separate.",
+        "access": "accessed"
+      }
+    ]
   }
 ]

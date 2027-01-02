@@ -412,6 +412,8 @@ Back up before filesystem repair or formatting. Persistent failure across known-
 
 An [author-dated August 2023 account by BG6TNB](https://bg6tnb.github.io/gba-follow-up.html) describes failures that persisted after software/card changes and dealer replacement of the DE, while another refurbished GBA reportedly ran the games successfully. Exact cartridge revision, software versions and a controlled test matrix are unspecified. This supports an attributed alternate-console troubleshooting example, not a failed DE part or a qualified cartridge repair.
 
+In [Kirtide's January 2022 account](https://gbatemp.net/threads/ez-flash-definitive-ed-m-l-and-other-eeprom-64k-games-not-saving.604005/post-9721863), selective save failures were [reported resolved](https://gbatemp.net/threads/ez-flash-definitive-ed-m-l-and-other-eeprom-64k-games-not-saving.604005/post-9722996) after [manufacturer update advice](https://gbatemp.net/threads/ez-flash-definitive-ed-m-l-and-other-eeprom-64k-games-not-saving.604005/post-9722956). The mutable latest-download link identifies neither installed/applied versions nor a container; durability and a safe transition ladder are unestablished. The thread's earlier K1.03/FW4 directions concern a separate owner.
+
 <a id="20743"></a>
 ## [20743] Hardware Repairs
 

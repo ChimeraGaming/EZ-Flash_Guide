@@ -1498,6 +1498,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-d665b2859184d286",
+    "url": "http://web.archive.org/web/20040406191842id_/http://www.ezflash.cn:80/showfaqe.asp?id=23",
+    "referenced_by": [
+      "claim:LEG-I-II-FAQ23-PRIMARY-PROVENANCE-20040406"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-831614b3e161fb4f",
     "url": "http://web.archive.org/web/20040406204124id_/http://www.ezflash.cn:80/shownewse.asp?id=5",
     "referenced_by": [
@@ -8256,6 +8264,38 @@
       "claim:20800-047",
       "claim:AIR-102-PUBLISHER-CONTAINER-20270101",
       "modern_packages:18"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-ffd7b6096c72c610",
+    "url": "https://gbatemp.net/threads/ez-flash-definitive-ed-m-l-and-other-eeprom-64k-games-not-saving.604005/",
+    "referenced_by": [
+      "claim:DE-KIRTIDE-UPDATE-OUTCOME-20220120"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-700628eab0bf40d0",
+    "url": "https://gbatemp.net/threads/ez-flash-definitive-ed-m-l-and-other-eeprom-64k-games-not-saving.604005/post-9721863",
+    "referenced_by": [
+      "claim:DE-KIRTIDE-UPDATE-OUTCOME-20220120"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-72137eec922abc33",
+    "url": "https://gbatemp.net/threads/ez-flash-definitive-ed-m-l-and-other-eeprom-64k-games-not-saving.604005/post-9722956",
+    "referenced_by": [
+      "claim:DE-KIRTIDE-UPDATE-OUTCOME-20220120"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-322d562ed7b60d20",
+    "url": "https://gbatemp.net/threads/ez-flash-definitive-ed-m-l-and-other-eeprom-64k-games-not-saving.604005/post-9722996",
+    "referenced_by": [
+      "claim:DE-KIRTIDE-UPDATE-OUTCOME-20220120"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
