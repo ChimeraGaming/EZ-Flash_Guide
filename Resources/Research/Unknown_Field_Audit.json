@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T23:40:50+00:00",
+  "generated_at_utc": "2027-01-02T00:05:17+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -37,7 +37,7 @@
   "later_followup_cells": 519,
   "current_generic_cells_with_specific_proof_needs": 141,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "6020962c390012cb90f0cd41ee96553011a1a73b6b1675c5e55426e5e19dc01d",
+  "current_hardware_json_sha256": "27270d384d3f7a2f83f24cd4ba0a609a456a534d82605496ebea7ba2e679b75e",
   "entries": [
     {
       "id": "model-20100",
@@ -88988,7 +88988,7 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "Two actual publisher RC16/encoded-space OB4 archive observations add original member identities, version labels and bounded documentary history. One original-DE support-account response supplies conditional dealer-replacement advice, not a completed repair or verified BGA fault. Old claim/package objects, all comparison texts/source references, earlier per-cell assessments and frozen proof queue remain unchanged. No generic or physical question is closed.",
+  "latest_followup_scope": "Two actual publisher RC18/OB7 archive observations add static version/member identities and narrowly attributed OB7 release notes. RC18 has no listed changelog; tentative OB7 recovery-tool wording is not recovery success. Earlier claim/package objects, comparison texts/source references, per-cell assessments and frozen proof queue remain unchanged. Fresh hardware-photo/component/maintenance avenues did not supply adoptable physical proof. No generic or physical question is closed.",
   "latest_followup_cells": 0,
   "latest_followup_changed_display_cells": 0,
   "latest_followup_other_display_changes": 0,
@@ -89189,6 +89189,18 @@
       "nongeneric_display_changes": [],
       "approved_scope_sha256": "82a167e4b236210c6b4a2d27b8c6ca9b4f41e781b3e5bcd75d219f115766ecbb",
       "scope": "Two actual publisher RC16/encoded-space OB4 archive observations add original member identities, version labels and bounded documentary history. One original-DE support-account response supplies conditional dealer-replacement advice, not a completed repair or verified BGA fault. Old claim/package objects, all comparison texts/source references, earlier per-cell assessments and frozen proof queue remain unchanged. No generic or physical question is closed."
+    },
+    {
+      "stage_id": "continuation-2027-01-01-heartbeat13",
+      "baseline_generic_cells": 141,
+      "newly_assessed_generic_cells": 0,
+      "changed_display_cells": 0,
+      "retained_generic_cells": 141,
+      "other_display_changes": 0,
+      "fully_resolved_physical_questions": 0,
+      "nongeneric_display_changes": [],
+      "approved_scope_sha256": "48d900ccb1c8b0d5f20f344efdee43783fe7d9444a6c2d5e60d01cb5638f7ac1",
+      "scope": "Two actual publisher RC18/OB7 archive observations add static version/member identities and narrowly attributed OB7 release notes. RC18 has no listed changelog; tentative OB7 recovery-tool wording is not recovery success. Earlier claim/package objects, comparison texts/source references, per-cell assessments and frozen proof queue remain unchanged. Fresh hardware-photo/component/maintenance avenues did not supply adoptable physical proof. No generic or physical question is closed."
     }
   ],
   "latest_followup_baseline_generic_cells": 141

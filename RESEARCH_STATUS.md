@@ -102,6 +102,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [RC16/OB4 and support-response follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16774) adds two inspected historical archive identities and a conditional original-DE dealer-replacement response. **141 generic comparison cells remain.** The ledger records **104 package acquisitions**, not a count of unique releases. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_12.json).
 
+- The [RC18/OB7 and board-photo follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16775) adds two inspected historical archive identities and version-scoped OB7 notes. The newly found V/V Plus photo links supplied no actual pixels or component proof. **141 generic comparison cells remain.** The ledger records **106 package acquisitions**, not unique releases. [Focused checkpoint](Resources/Research/Continuation_2027_01_01_Heartbeat_13.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

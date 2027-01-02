@@ -2856,5 +2856,31 @@
   "checked_on": "2027-01-01",
   "access_method": "One normal raw replay of the actual retained capture/original pair; installed 7-Zip static listing and selected extraction, with byte counts/CRC verification and literal version inspection. No archive payload execution.",
   "limitations": "Kernel/log members December 24, 2010; capture October 6, 2014. Member timezone and first publication unestablished. Bundled notes are documentary reports, not reproduced game compatibility. No separate .nds updater file or prerequisite README is listed, which does not establish absence of embedded routines. No accepted firmware range or safe transition/recovery is inferred. Encoded-space URL retained exactly; earlier OB2 issue omission is not a resolution claim."
+},
+{
+  "claim_id": "21500-050",
+  "model": "EZ-FLASH V / V Plus / Vi",
+  "category": "Historical kernel archive contents and literal version",
+  "statement": "The actual publisher 2.0RC18.rar capture is a RAR4 with 51 entries (44 files and 7 directories), root ez5sys.bin, EZ5Shell. Its kernel contains literal 2.0 RC18. No changelog or dedicated prerequisite README is listed in its manifest.",
+  "evidence_class": "Independently Verified",
+  "source_url": "http://web.archive.org/web/20150114041041id_/http://www.ezflash.cn/zip/2.0RC18.rar",
+  "source_locator": "1504011 raw bytes, SHA256 c7f7cf9e4f73c5c5c13dd1b839b0535c04f3f924300befd8af2d3e779454ea6a; SHA1/base32 matches CDX IUCLMBHCTNM3F4MJEESRKMGPP5YFX6JX. ez5sys.bin 487488 bytes, CRC32 72B4A78E, SHA256 c731a4ade02ca7a2aa14c42c21cd63187ddfcd13abcfa40797d1305cb7d6621d; literal 2.0 RC18 at byte offset 396924.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-01",
+  "access_method": "One normal raw replay of the actual retained capture/original pair; installed 7-Zip static listing and selected extraction, with byte counts/CRC verification and literal version inspection. No archive payload execution.",
+  "limitations": "Kernel member November 4, 2010; capture January 14, 2015. Member timezone and first publication unestablished. Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No source-version minimum, accepted updater range, transition/downgrade/recovery safety or exact first-publication date follows. Manifest scope does not establish absence of embedded routines."
+},
+{
+  "claim_id": "21500-051",
+  "model": "EZ-FLASH Vi",
+  "category": "Historical kernel archive contents and literal version",
+  "statement": "The actual publisher 3.0OB7.rar capture is a RAR4 with 60 entries (53 files and 7 directories), root changelogs.txt, ez5isys.bin, EZ5Shell. Its kernel contains literal 3.0 OB7. The bundled changelog reports the big-icon seven-character missing-text fix and ARGV/homebrew-boot changes.",
+  "evidence_class": "Independently Verified",
+  "source_url": "http://web.archive.org/web/20150114003413id_/http://www.ezflash.cn/zip/3.0OB7.rar",
+  "source_locator": "3984673 raw bytes, SHA256 ab8e516e8c84f4a66cbf270a761fb29f052b00a73f569484f34fe113c7b1bc50; SHA1/base32 matches CDX MNDCSDLYQHR4SLEO4BPK3PFWNVOO6NBF. ez5isys.bin 485952 bytes, CRC32 2BA081E8, SHA256 9cb3fe8e88ec68d6263992b38fb53bd490af592ab08536d780bb42911390c8b3; literal 3.0 OB7 at byte offset 402805. changelogs.txt 757 bytes, CRC32 A06DA9F1, SHA256 11875a523536d9e5c34040a205b1aa7b32d2ab38fecfe44b32d4464684d613e9.",
+  "source_access": "accessed",
+  "checked_on": "2027-01-01",
+  "access_method": "One normal raw replay of the actual retained capture/original pair; installed 7-Zip static listing and selected extraction, with byte counts/CRC verification and literal version inspection. No archive payload execution.",
+  "limitations": "Kernel/log members October 26, 2011; capture January 14, 2015. Member timezone and first publication unestablished. Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No source-version minimum, accepted updater range, transition/downgrade/recovery safety or exact first-publication date follows. Manifest scope does not establish absence of embedded routines. The listed big-icon/homebrew changes do not establish that all earlier OB2 limitations were resolved; tentative recovery-tool wording does not qualify a hardware recovery."
 }
 ]

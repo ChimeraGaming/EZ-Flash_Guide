@@ -1,0 +1,318 @@
+{
+  "generated_at_utc": "2027-01-02T00:09:13+00:00",
+  "status": "passed",
+  "research_status": "Active; fitted-part, save-format, firmware-transition and completed-maintenance proof needs remain. Writer3 photographs deferred.",
+  "scope": "Two actual publisher RC18/OB7 archive observations and bounded fresh hardware/documentary avenues. No firmware execution, hardware test or comparison-field closure.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 338,
+      "modern": 202,
+      "ds_gb": 212,
+      "community_and_visuals": 82,
+      "torii": 19
+    },
+    "total_claims": 853,
+    "prior_claims_preserved": 851,
+    "new_claims": 2,
+    "package_counts": {
+      "legacy_packages": 32,
+      "modern_packages": 30,
+      "ds_gb_packages": 44
+    },
+    "total_acquisition_observations": 106,
+    "prior_acquisition_observations_preserved": 104,
+    "new_acquisition_observations": 2,
+    "count_meaning": "Acquisitions, per-model history projections and display cells are not counts of unique releases or independent physical questions.",
+    "source_image_records_unchanged": 255,
+    "consolidated_image_records_unchanged": 296,
+    "permission_recorded_originals_unchanged": 41,
+    "new_source_image_records": 0,
+    "new_public_assets": 0
+  },
+  "archives": [
+    {
+      "archive": "2.0RC18.rar",
+      "bytes": 1504011,
+      "sha256": "c7f7cf9e4f73c5c5c13dd1b839b0535c04f3f924300befd8af2d3e779454ea6a",
+      "sha1_base32": "IUCLMBHCTNM3F4MJEESRKMGPP5YFX6JX",
+      "capture": "20150114041041",
+      "original_url": "http://www.ezflash.cn/zip/2.0RC18.rar",
+      "archive_url": "http://web.archive.org/web/20150114041041id_/http://www.ezflash.cn/zip/2.0RC18.rar",
+      "file_count": 44,
+      "entry_count": 51,
+      "literal": "2.0 RC18",
+      "literal_offset": 396924,
+      "selected_members": [
+        {
+          "member": "ez5sys.bin",
+          "bytes": 487488,
+          "crc32": "72b4a78e",
+          "sha256": "c731a4ade02ca7a2aa14c42c21cd63187ddfcd13abcfa40797d1305cb7d6621d"
+        },
+        {
+          "member": "EZ5Shell\\language\\English.ini",
+          "bytes": 1931,
+          "crc32": "54c8fe43",
+          "sha256": "36cdb67811873d5a43b8760a1cfec09249bf12e5ca21df8394ed6baa9d60cc8e"
+        }
+      ]
+    },
+    {
+      "archive": "3.0OB7.rar",
+      "bytes": 3984673,
+      "sha256": "ab8e516e8c84f4a66cbf270a761fb29f052b00a73f569484f34fe113c7b1bc50",
+      "sha1_base32": "MNDCSDLYQHR4SLEO4BPK3PFWNVOO6NBF",
+      "capture": "20150114003413",
+      "original_url": "http://www.ezflash.cn/zip/3.0OB7.rar",
+      "archive_url": "http://web.archive.org/web/20150114003413id_/http://www.ezflash.cn/zip/3.0OB7.rar",
+      "file_count": 53,
+      "entry_count": 60,
+      "literal": "3.0 OB7",
+      "literal_offset": 402805,
+      "selected_members": [
+        {
+          "member": "changelogs.txt",
+          "bytes": 757,
+          "crc32": "a06da9f1",
+          "sha256": "11875a523536d9e5c34040a205b1aa7b32d2ab38fecfe44b32d4464684d613e9"
+        },
+        {
+          "member": "ez5isys.bin",
+          "bytes": 485952,
+          "crc32": "2ba081e8",
+          "sha256": "9cb3fe8e88ec68d6263992b38fb53bd490af592ab08536d780bb42911390c8b3"
+        },
+        {
+          "member": "EZ5Shell\\language\\English.ini",
+          "bytes": 2007,
+          "crc32": "07d9fa64",
+          "sha256": "b45eedf72abece2ffb19ff854e229becc6cc3cde013d4c277c14f8b396594d8f"
+        }
+      ]
+    }
+  ],
+  "inspection_scope": {
+    "access": "One ordinary raw replay per actual retained capture/original pair; received SHA1/base32 matches CDX, response lengths match and Memento dates agree.",
+    "selected_members": "Five original kernels/ordinary note/menu INIs independently length/CRC/hash checked. Fixed version literals independently read. Full manifests retained; unrelated resources inventoried, not fully extracted/CRC-tested. New decoded UTF8 derivatives preserve decoded newline characters exactly.",
+    "documentary_notes": "RC18 has no listed changelog. OB7 notes report a seven-character big-icon missing-text fix and ARGV/homebrew-boot changes. Tentative recovery-tool support wording is not a completed recovery or qualified procedure. These are publisher statements, not reproduced runtime results or all-OB2 issue closure.",
+    "limits": "No listed .nds updater file or dedicated prerequisite README is a manifest observation, not absence of an embedded routine. No accepted-source/safe-transition, downgrade/recovery, exact first publication, earlier-container equality or universal hardware qualification. Fingerprints are not publisher signatures."
+  },
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 141,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_comparison_texts": 2520,
+    "generic_cells_replaced": 0,
+    "physical_questions_resolved": 0,
+    "all_generic_cells_keep_specific_proof_needs": true
+  },
+  "additional_avenues": [
+    {
+      "source": "https://www.elotrolado.net/hilo_review-ez-flash-v-2_950832_s250#p1713457470",
+      "author": "kinkon",
+      "date_scope": "Displayed September23 2008 00:23; current HTML datetime2008-09-22T22:23:10+00:00, not authenticated camera time or immutable first post.",
+      "access": "Actual thread HTML147352 bytes, SHA256d2136b0c559457eac10e409180a03d3a7b8a801920046b2411e2aa13d708becb. Exact thumbnail transport failures, outer-page404s and four empty exact CDX queries supplied no image pixels. One exact-filename query returned no result.",
+      "outcome": "No inspected photograph, component fact or new image. Author guesses and captions do not identify fitted parts. No TLS exception, URL/host variant or retry. Exact endpoint failures do not prove worldwide absence."
+    },
+    {
+      "source": "Flash Support Group AF9710 device-list discovery for candidate MB84VZ128D",
+      "access": "Indexed-only table lead; two actually exposed publisher PDFs returned404 and one bounded exact archive query returned no rows. No PDF body or pixels inspected.",
+      "outcome": "No adopted organization/density/stack or fitted-part identification. Programmer-vendor support classification would remain separate from manufacturer stack documentation or cartridge proof."
+    },
+    {
+      "source": "https://joevg.dev/guides/omega-definitive-edition/",
+      "outcome": "Read guide repeats known identifiers/notice; no original paired LX16 board or new component evidence."
+    },
+    {
+      "source": "https://goodboygalaxy.itch.io/goodboy-galaxy-gba/comments?before=55",
+      "access": "One exact original developer-comments body received,241482 bytes,SHA256825d985147a8688336cfd4c21450442069da0f68703f236b0ac972c5f53b073d. No game/save/media acquired.",
+      "outcome": "Actual comments separate a Miyoo Mini corrupted-download outcome from Omega/GBA/Micro compatibility and DE rumble remarks. No cartridge repair/component claim follows."
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T00:06:10.374925+00:00",
+      "checks": {
+        "frozen": {
+          "frozen_files": 69,
+          "baseline_head": "9152455a78d26445096b04516b93f39114ffb597"
+        },
+        "evidence": {
+          "old_claim_objects_preserved": 851,
+          "new_claims": 2,
+          "claim_counts": {
+            "legacy": 338,
+            "modern": 202,
+            "ds_gb": 212,
+            "community_and_visuals": 82,
+            "torii": 19
+          },
+          "total_claims": 853,
+          "all_source_image_objects_preserved": 255,
+          "source_image_counts": {
+            "legacy_images": 85,
+            "modern_images": 52,
+            "ds_gb_images": 99,
+            "redux_image_candidates": 11,
+            "community_images": 8
+          },
+          "consolidated_registry_records_unchanged": 296,
+          "new_public_rasters": 0,
+          "prior_package_observations_preserved": 104,
+          "new_package_observations": 2,
+          "package_observations_now": 106
+        },
+        "catalog": {
+          "data_files_exact_except_approved_firmware_package_source_projections": 20,
+          "firmware_entries_with_approved_context": 3,
+          "all_prior_package_history_objects_preserved": true,
+          "all_104_prior_acquisition_projections_preserved": true,
+          "new_acquisition_projections": 2,
+          "prior_source_records": 1260,
+          "new_source_records": 4,
+          "sources_with_added_backlinks": 0,
+          "all_catalog_and_hardware_comparison_values_preserved": true
+        },
+        "assets_and_history": {
+          "assets_exact": 152,
+          "permission_manifests_exact": 7,
+          "permission_originals": 41,
+          "photo_pdf_exact": true,
+          "old_log_byte_prefixes_preserved": true,
+          "appended_log_bytes": {
+            "Legacy": 0,
+            "Modern": 0,
+            "DS_GB": 2628,
+            "Community_and_Visual": 3023
+          },
+          "historical_reports_exact": 22
+        },
+        "fields": {
+          "comparison_cells": 2520,
+          "unchanged_texts": 2520,
+          "qualified_release_context_changes": 0,
+          "generic_cells_with_preserved_proof_needs": 141,
+          "unresolved_wording_cells": 491,
+          "physical_questions_resolved": 0,
+          "old_1202_row_queue_preserved": true,
+          "old_per_cell_assessments_preserved": true
+        },
+        "models": {
+          "models_with_only_exact_approved_changes": 3,
+          "only_exact_reviewed_archive_and_maintenance_insertions": true
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T00:09:13.740241+00:00",
+      "scope": "Actual selected fresh production-preview screenshots, not every page/device/theme combination.",
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "checks": [
+          {
+            "page": "Models/GBA_NDS/2009_EZ-Flash_Vi/#21517",
+            "theme": "dark",
+            "observed": "Complete separate RC18/OB7 paragraphs, filenames, literal labels, dates, limited recovery wording and links have clear spacing."
+          },
+          {
+            "page": "Docs/Firmware_Packages/#section-30ob7rar-observation-e83bc76943ca",
+            "theme": "light",
+            "observed": "OB7 heading/target, original/archive links, complete checksum, actual size/capture and selected-file highlights fit without overlap."
+          }
+        ]
+      },
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "checks": [
+          {
+            "page": "Models/GBA_NDS/2009_EZ-Flash_Vi/#21517",
+            "theme": "dark",
+            "observed": "Both complete new paragraphs, source links and tentative-recovery/transition limits wrap within the content column, with no overlap."
+          },
+          {
+            "page": "Docs/Firmware_Packages/#section-20rc18rar-observation-2176cb6eaa56",
+            "theme": "light",
+            "observed": "RC18 heading/target, links, complete checksum, actual size/capture fit within the page."
+          }
+        ]
+      },
+      "no_observed_document_horizontal_overflow": true,
+      "viewport_override_reset": true,
+      "original_theme_preserved": "dark",
+      "temporary_preview_tab_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 425,
+      "checks": [
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ],
+      "scope": "Fresh isolated Windows/MkDocs workflow-equivalent production build and boundary; actual Ubuntu CI/live checks follow separately after commit."
+    },
+    "limit": "No cartridge test or exhaustive-research claim."
+  },
+  "hardware_json_sha256": "27270d384d3f7a2f83f24cd4ba0a609a456a534d82605496ebea7ba2e679b75e"
+}

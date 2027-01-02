@@ -215,6 +215,10 @@ A later January 1, 2027 static follow-up recovered the original-host **RC16.rar*
 
 The actual **space-named 3.0 OB4.rar** has **60 entries (53 files/seven directories)**, root `ez5isys.bin` (472,640 bytes), `logs.txt` and `EZ5Shell/`. Its kernel contains **3.0 OB4**. The log lists title fixes; it does not establish that earlier OB2 issues are resolved. The encoded-space publisher URL is preserved. December 24, 2010 member dates and the October 2014 capture are not first-release proof. No `.nds` updater file or separate prerequisite README is listed. Accepted source-version and transition safety remain unestablished. [Inspected space-named OB4 archive][V63].
 
+The inspected **2.0RC18.rar** contains **51 entries (44 files/seven directories)**, root `ez5sys.bin` (487,488 bytes) and `EZ5Shell/`. The kernel contains **2.0 RC18**; the manifest lists no changelog or separate prerequisite README. Its November 4, 2010 kernel member date and January 2015 capture do not establish first publication or a safe update path. [Inspected RC18 archive][V64].
+
+The inspected **3.0OB7.rar** has **60 entries (53 files/seven directories)**, root `ez5isys.bin` (485,952 bytes), `changelogs.txt` and `EZ5Shell/`; the kernel contains **3.0 OB7**. The bundled notes report a seven-character missing-text fix in big-icon mode and ARGV/homebrew-boot changes. Their tentative recovery-tool support wording does not establish a completed recovery or procedure. October 26, 2011 member dates and the January 2015 capture are not first-release proof. No `.nds` updater file or separate prerequisite README is listed. Accepted source-version and transition safety remain unestablished. [Inspected OB7 archive][V65].
+
 <a id="21518"></a>
 ## [21518] Official Downloads
 
@@ -421,6 +425,7 @@ Inspect dry contacts, shell fit and the microSD connector with power off. No uni
 - [Actual yuye PCB photographs in FAST6191's review][V34], [separate component text report][V11] and [contemporary transition support][V30]
 - [Preserved version-scoped V guide][V3], [Vi guide][V12], [community archive/bootloader warning][V6], [GBASP V operation review][V7] and [historical index][V13]
 
+- [Actual RC18 archive][V64] and [actual OB7 archive][V65]: static literal versions, complete manifests and narrowly attributed ordinary documentation
 Archived primary pages and package manifests supersede unsupported generic filename/update assumptions. A package member timestamp is not automatically its first release date. The preserved V guide explicitly covers 1.60-1.90OB11, so later save paths remain version-scoped. No cartridge was tested for this guide. See the [claim ledger](../../Resources/Research/Claims/ds_gb.json) and [research log](../../Resources/Research/DS_GB_Research_Log.md). Credits: EZ-FLASH, Moonlight, FAST6191, ccosmos, GBASP and the cited original reviewers/wiki contributors.
 
 <a id="21547"></a>
@@ -437,6 +442,8 @@ January 1, 2027 source follow-up: the historical RC17/OB2 support announcement w
 Later January 1, 2027 follow-up statically inspected the RC17/OB2 archives and selected text/version metadata. Prior notice-only observations remain dated history; no historical software or cartridge was executed.
 
 Later January 1, 2027 static follow-up checked the original RC16/space-named OB4 archives, selected original text and literal versions; no runtime or hardware qualification.
+
+Further January 1, 2027 static inspection checked the original RC18 and OB7 archives, selected ordinary text and literal versions; no runtime or hardware qualification.
 
 [V1]: https://gbatemp.net/threads/new-ds-flash-kit-ez-flash-v.40536/ "Original 2006 EZ V announcement quoting the team"
 [V2]: https://gbatemp.net/threads/ez-flash-v-new-year-edition.69827/ "EZ V New Year Edition contemporary announcement"
@@ -513,3 +520,6 @@ Later January 1, 2027 static follow-up checked the original RC16/space-named OB4
 
 [V62]: http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar "Actual original-host RC16 RAR4, static member/version inspection and scoped soft-reset notes"
 [V63]: http://web.archive.org/web/20141006040241id_/http://www.ezflash.cn/zip/3.0%20OB4.rar "Actual encoded-space original-host OB4 RAR4; static member/version/log scope only"
+
+[V64]: http://web.archive.org/web/20150114041041id_/http://www.ezflash.cn/zip/2.0RC18.rar "Actual original-host RC18 RAR4; static kernel literal and ordinary manifest scope"
+[V65]: http://web.archive.org/web/20150114003413id_/http://www.ezflash.cn/zip/3.0OB7.rar "Actual original-host OB7 RAR4; static version and attributed big-icon/homebrew notes"

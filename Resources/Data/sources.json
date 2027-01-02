@@ -3557,6 +3557,16 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-b7b8674978684925",
+    "url": "http://web.archive.org/web/20150114003413id_/http://www.ezflash.cn/zip/3.0OB7.rar",
+    "referenced_by": [
+      "EZ-FLASH Vi",
+      "claim:21500-051",
+      "ds_gb_packages:44"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-21a9bdaab68b57cc",
     "url": "http://web.archive.org/web/20150114003418/http://www.ezflash.cn/zip/ez5iunbricker1.01.rar",
     "referenced_by": [
@@ -3565,6 +3575,18 @@
       "claim:21500-029",
       "ds_gb_packages:19",
       "model-21500"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-c242d6f84e7c4554",
+    "url": "http://web.archive.org/web/20150114041041id_/http://www.ezflash.cn/zip/2.0RC18.rar",
+    "referenced_by": [
+      "EZ-FLASH V",
+      "EZ-FLASH V Plus",
+      "EZ-FLASH Vi",
+      "claim:21500-050",
+      "ds_gb_packages:43"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
@@ -5702,6 +5724,14 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-bcad6fbe9ccb6e90",
+    "url": "http://www.ezflash.cn/zip/2.0RC18.rar",
+    "referenced_by": [
+      "ds_gb_packages:43"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-2e06dc4a08dafc0e",
     "url": "http://www.ezflash.cn/zip/2.0RC20.rar",
     "referenced_by": [
@@ -5738,6 +5768,14 @@
     "url": "http://www.ezflash.cn/zip/3.0OB2.rar",
     "referenced_by": [
       "ds_gb_packages:40"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
+    "source_id": "SRC-f552fe28dbcd7016",
+    "url": "http://www.ezflash.cn/zip/3.0OB7.rar",
+    "referenced_by": [
+      "ds_gb_packages:44"
     ],
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },

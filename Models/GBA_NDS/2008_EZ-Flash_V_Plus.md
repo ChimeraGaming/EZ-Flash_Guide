@@ -178,6 +178,8 @@ A manufacturer-hosted support post by **听风** (displayed supermoderator), dat
 
 A later January 1, 2027 static follow-up recovered the original-host **RC16.rar**: **51 entries (44 files/seven directories)**, root `ez5sys.bin` (479,296 bytes), `RC16logs.txt` and `EZ5Shell/`. The kernel contains **2.0 RC16**. The cumulative notes report fixes for **some soft-reset issues** and retain RC15 history; this is not a universal reset result. April 30, 2010 member dates and the February 2012 capture do not establish first publication or a safe update path. [Inspected RC16 archive][V37].
 
+The inspected **2.0RC18.rar** contains **51 entries (44 files/seven directories)**, root `ez5sys.bin` (487,488 bytes) and `EZ5Shell/`. The kernel contains **2.0 RC18**; the manifest lists no changelog or separate prerequisite README. Its November 4, 2010 kernel member date and January 2015 capture do not establish first publication or a safe update path. [Inspected RC18 archive][V38].
+
 <a id="21418"></a>
 ## [21418] Official Downloads
 
@@ -368,6 +370,7 @@ Inspect dry contacts, shell fit and the microSD connector with power off. No uni
 - [Official Vi announcement][V29], [contemporary transition support][V30], [2010 component text report][V11]
 - [Preserved version-scoped V guide][V3], [Vi guide][V12], [community archive/bootloader warning][V6], [GBASP V operation review][V7] and [historical index][V13]
 
+- [Actual RC18 archive][V38]: static literal versions, complete manifests and narrowly attributed ordinary documentation
 Archived primary pages and package manifests supersede unsupported generic filename/update assumptions. A package member timestamp is not automatically its first release date. The preserved V guide explicitly covers 1.60-1.90OB11, so later save paths remain version-scoped. No cartridge was tested for this guide. See the [claim ledger](../../Resources/Research/Claims/ds_gb.json) and [research log](../../Resources/Research/DS_GB_Research_Log.md). Credits: EZ-FLASH, Moonlight, FAST6191, ccosmos, GBASP and the cited original reviewers/wiki contributors.
 
 <a id="21447"></a>
@@ -380,6 +383,8 @@ January 1, 2027 source follow-up: the historical RC17/OB2 support announcement w
 Later January 1, 2027 follow-up statically inspected the RC17 archive and selected text/version metadata. Prior notice-only observations remain dated history; no historical software or cartridge was executed.
 
 Later January 1, 2027 static follow-up checked the original RC16 archive, selected original text and literal versions; no runtime or hardware qualification.
+
+Further January 1, 2027 static inspection checked the original RC18 archive, selected ordinary text and literal versions; no runtime or hardware qualification.
 
 [V1]: https://gbatemp.net/threads/new-ds-flash-kit-ez-flash-v.40536/ "Original 2006 EZ V announcement quoting the team"
 [V2]: https://gbatemp.net/threads/ez-flash-v-new-year-edition.69827/ "EZ V New Year Edition contemporary announcement"
@@ -425,3 +430,5 @@ Later January 1, 2027 static follow-up checked the original RC16 archive, select
 [V36]: http://web.archive.org/web/20150114041334id_/http://www.ezflash.cn/zip/2.0RC17.rar "Actual original-host RC17 RAR4; static manifest, root kernel and cumulative notes inspected"
 
 [V37]: http://web.archive.org/web/20120205223717id_/http://www.ezflash.cn/zip/RC16.rar "Actual original-host RC16 RAR4, static member/version inspection and scoped soft-reset notes"
+
+[V38]: http://web.archive.org/web/20150114041041id_/http://www.ezflash.cn/zip/2.0RC18.rar "Actual original-host RC18 RAR4; static kernel literal and ordinary manifest scope"

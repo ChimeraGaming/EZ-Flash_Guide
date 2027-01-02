@@ -3,7 +3,7 @@
 
 [Return to Index](../README.md#0000) | [Previous Section: firmware directory](Firmware.md) | [Next Section: storage](Directory_Structure.md) | [Related Guides: models](../Models/README.md)
 
-This index makes 104 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
+This index makes 106 recorded package observations readable beside their original links. It covers retrieved archives and selected contents, not every release ever published. Repeated filenames can represent different captures or changed bytes. Some records are supporting manuals or source bundles; the total is not a count of installable kernels. Individual entries retain their inspection dates.
 
 Observation IDs provide stable navigation locators; file comparisons use the separate full Archive SHA-256 recorded below.
 
@@ -2165,6 +2165,50 @@ The detailed ledger retains all 19 recorded member names and any per-member fing
 **Inspection:** Installed 7-Zip listed all members and extracted only the kernel, ordinary log and English menu INI. All six selected member sizes/CRCs across both archives match listings. Static literal version labels only; no archive payload executed.
 
 **Limit:** Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No source-version minimum, accepted updater range, transition/downgrade/recovery safety or exact first-publication date follows. The actual encoded-space original URL is preserved; no equality with a nonspace URL/container is assumed. Logs omission does not close earlier known issues.
+
+### `2.0RC18.rar` (observation 2176cb6eaa56)
+
+**Recorded target:** V/V Plus/Vi, historical 2.0 kernel artifact
+
+[Original address](http://www.ezflash.cn/zip/2.0RC18.rar) | [Recorded archive copy](http://web.archive.org/web/20150114041041id_/http://www.ezflash.cn/zip/2.0RC18.rar)
+
+**Recorded archive size:** 1,504,011 bytes.
+
+**Archive SHA-256:** `c7f7cf9e4f73c5c5c13dd1b839b0535c04f3f924300befd8af2d3e779454ea6a`
+
+**Archive capture:** `20150114041041` (archive timestamp, not a release date).
+
+**Record checked:** 2027-01-01.
+
+**Observed container:** RAR4.
+
+**File highlights:** `ez5sys.bin`; `EZ5Shell\language\English.ini`.
+
+**Inspection:** Installed 7-Zip listed all members and extracted only two kernels, the ordinary OB7 changelog and two English menu INIs across the pair. All five selected member sizes/CRCs match listings. Static literal version labels only; no archive payload executed.
+
+**Limit:** Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No source-version minimum, accepted updater range, transition/downgrade/recovery safety or exact first-publication date follows. Manifest scope does not establish absence of embedded routines.
+
+### `3.0OB7.rar` (observation e83bc76943ca)
+
+**Recorded target:** Vi, historical 3.0 kernel artifact
+
+[Original address](http://www.ezflash.cn/zip/3.0OB7.rar) | [Recorded archive copy](http://web.archive.org/web/20150114003413id_/http://www.ezflash.cn/zip/3.0OB7.rar)
+
+**Recorded archive size:** 3,984,673 bytes.
+
+**Archive SHA-256:** `ab8e516e8c84f4a66cbf270a761fb29f052b00a73f569484f34fe113c7b1bc50`
+
+**Archive capture:** `20150114003413` (archive timestamp, not a release date).
+
+**Record checked:** 2027-01-01.
+
+**Observed container:** RAR4.
+
+**File highlights:** `ez5isys.bin`; `changelogs.txt`; `EZ5Shell\language\English.ini`.
+
+**Inspection:** Installed 7-Zip listed all members and extracted only two kernels, the ordinary OB7 changelog and two English menu INIs across the pair. All five selected member sizes/CRCs match listings. Static literal version labels only; no archive payload executed.
+
+**Limit:** Actual archived-container observation, not hardware/runtime qualification or a new highest kernel. No source-version minimum, accepted updater range, transition/downgrade/recovery safety or exact first-publication date follows. Manifest scope does not establish absence of embedded routines. The listed big-icon/homebrew changes do not establish that all earlier OB2 limitations were resolved; tentative recovery-tool wording does not qualify a hardware recovery.
 
 <a id="0534"></a>
 ## [0534] Compare a download with a recorded package
