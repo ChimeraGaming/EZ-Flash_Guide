@@ -4215,5 +4215,18 @@
     "checked_on": "2027-01-02",
     "access_method": "Normal source reader and ordinary exact-URL GETs; unchanged originals independently viewed. Seller publicly masked; no photographer byline or applicable reuse grant established.",
     "limitations": "Literal cart/title 1Gb differs from description 1GB; no measured usable capacity follows. Seller says no writing device was available and tests beyond boot were not performed. Views through closed shells are not a complete serial-authenticated bare-board pair; full IC markings, fitted density, A12 identity, first/second PowerStar mapping and a universal BOM remain unestablished. Printed 2004-03 is not an authenticated manufacture or release date. The lower FlashAdvance cartridge is a distinct third-party item. No new typed revision or comparison-field closure follows."
+  },
+  {
+    "claim_id": "LEG-III-2G-OWNER-SAV-20070808",
+    "model": "EZ-Flash III, self-identified 2Gb owner",
+    "category": "Owner-reported save filename context",
+    "statement": "In a 2007 thread, akbar_k self-identifies an EZ3 2Gb from Jandaman and later reports saving/restoring .sav files successfully. This supports an attributed filename-extension/use report only; raw encoding, byte length, file location, state format and exact installed client/loader remain unverified.",
+    "evidence_class": "Community Reported",
+    "source_url": "https://web.archive.org/web/20140917145934id_/http://gbatemp.net/threads/where-does-ez3-store-game-saves.57214/",
+    "source_locator": "Post 1/729958, displayed August 7, 2007 (raw main-body line 460), identifies 2Gb/Jandaman and asks about retained progress after formatting with no saver files. Post 4/730690, displayed August 8, 2007 (line 1135), reports save/restore of .sav files. Post 5/730723 (line 1363) asks the manager version and suggests 2.08; no owner confirmation follows. All five main posts read; display-time timezone unestablished.",
+    "source_access": "accessed",
+    "checked_on": "2027-01-02",
+    "access_method": "Actual exact-URL CDX returned capture 20140917145934. Normal HTTPS replay received 45,378 bytes, SHA256 e601ce991c022dd8e270e200f4f8b2ce3abc5f195992121c7bb47c946e7479fd; received SHA1/base32 XLBPMSJJ4FI5TZYB6NSWUOW6JWFUZRR6 matches actual CDX and Memento. Current normal reader/direct 403 failure is separate. No save/game/program payload or image acquired.",
+    "limitations": "Owner self-identification is not measured capacity or an authenticated PCB. Initial posts describe unresolved retained-data/region behavior; the later sentence gives no verified PC export, external backup destination, ordinary-versus-state classification, encoding/header, byte size, folder or numbered-slot format. Suggested 2.08 is not a confirmed installed version, and reply 3 numerical SRAM language is not adopted as fitted 2Gb hardware evidence. No universal backup, recovery, formatting, charge or update procedure follows."
   }
 ]

@@ -118,6 +118,8 @@ The [community and visual research log](Resources/Research/Community_and_Visual_
 
 - The [portable source-validation follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16782) makes reviewed text checks consistent across Windows and Linux while continuing to reject changed source content. New documentary and photo searches retain their exact evidence limits. **All 2,520 comparison texts and 141 generic / 491 unresolved-wording cells keep their proof needs.** [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_20.json).
 
+- The [2Gb owner save-file follow-up](Resources/Research/Community_and_Visual_Research_Log.md#16783) adds a capacity-scoped report of saving/restoring `.sav` files. Exact encoding, size, location, state formats and installed software remain unverified. One generic fallback gains qualified documentary context: **140 generic / 491 unresolved-wording comparison cells remain**, with no complete-format or physical closure. [Focused checkpoint](Resources/Research/Continuation_2027_01_02_Heartbeat_21.json).
+
 <a id="1636"></a>
 ## [1636] Open questions and evidence needed
 

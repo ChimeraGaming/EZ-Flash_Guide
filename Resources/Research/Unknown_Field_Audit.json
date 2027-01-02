@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-02T03:42:32+00:00",
+  "generated_at_utc": "2027-01-02T04:18:08+00:00",
   "status": "Complete display inventory with every checkpoint cell individually assessed; remaining proof needs are explicit.",
   "scope": "All 70 catalog entries and 2,520 comparison cells. The separate frozen proof queue covers all 1,202 baseline cells containing unresolved wording, including 287 already qualified statements.",
   "before_counts": {
@@ -13,7 +13,7 @@
     "entries": 70,
     "cells": 2520,
     "cells_containing_unresolved_text": 491,
-    "generic_unknown_cells": 141,
+    "generic_unknown_cells": 140,
     "accessory_generic_unknown_cells": 0
   },
   "generic_placeholders_replaced": 771,
@@ -35,9 +35,9 @@
   },
   "later_followup_scope": "All 519 generic cells after the initial source pass were assessed individually. Applied documentary context and exact remaining evidence requirements are attached to the matching current fields, with source references and no private cache paths.",
   "later_followup_cells": 519,
-  "current_generic_cells_with_specific_proof_needs": 141,
+  "current_generic_cells_with_specific_proof_needs": 140,
   "baseline_sha256": "c4c9ca109a50f7c764adf7d04cad258f7cc943e7e632bd583bd7c94eb57eb05f",
-  "current_hardware_json_sha256": "f5540d9e42a6b0bb36ce2390b3d9c9ef775e0ad03e0f94d0523725bed4d80914",
+  "current_hardware_json_sha256": "2a933f04a5b79698d5f9fed081050a74b10c796d7419b1810a3165f7d7241b31",
   "entries": [
     {
       "id": "model-20100",
@@ -18281,6 +18281,10 @@
         {
           "url": "http://web.archive.org/web/20050810081817id_/http://www.ezflash.cn:80/shownewse.asp?id=73",
           "locator": "Full English EZ3 2Gb out notice: main title/date 2005-7-6 10:35:48 and body advertising EZ-DISK 2Gbits(256Mbytes). Compression claim is not fitted capacity; inconsistent EZ2 dealer line is preserved. Actual August 10, 2005 capture, received body matches CDX."
+        },
+        {
+          "url": "https://web.archive.org/web/20140917145934id_/http://gbatemp.net/threads/where-does-ez3-store-game-saves.57214/",
+          "locator": "akbar_k posts 1/729958 and 4/730690, displayed August 7–8, 2007, identify EZ3 2Gb from Jandaman and report .sav save/restore. Post 5/730723 asks the installed manager version without a retained answer. All five original bodies read in the September 17, 2014 capture. Owner report only; raw encoding/length/location, state format, PC-export destination and exact client/loader remain unestablished."
         }
       ],
       "fields": [
@@ -19179,43 +19183,37 @@
         {
           "key": "save_format",
           "label": "Save format",
-          "text": "Unknown for this revision; see parent model.",
-          "parent_id": 20300,
-          "text_changed": false,
-          "generic_placeholder": true,
+          "text": "Owner-reported .sav save/restore on an EZ3 2Gb from Jandaman (akbar_k, displayed August 8, 2007). Exact manager/loader, folder, byte size, encoding and numbered/instant-save formats remain Unknown.",
+          "parent_id": null,
+          "text_changed": true,
+          "generic_placeholder": false,
           "followup_assessment": {
             "assessment": "remaining_scoped_proof_need",
             "proof_group": "documentary_workflow_or_identification",
             "proof_needed": "Need capacity/PCB/client-specific export documentation or artifact metadata. Generic III manual formats and other-capacity reviews are family context, not validation of exact wrappers, lengths or state formats.",
             "source_references": []
           },
-          "changed_in_latest_followup": false,
+          "changed_in_latest_followup": true,
           "latest_followup_assessment": {
-            "status": "unresolved_documentary_scope",
+            "status": "partial_documentary_context",
             "kind": "documentary_workflow_or_identification",
+            "assessment_id": "continuation-2027-01-02-heartbeat21",
+            "assessment_outcome": "source_qualified_partial_documentary_context",
+            "applied": true,
+            "entry_id": "revision-ez-flash-iii-2-gbit",
+            "field": "save_format",
+            "evidence_class": "Community Reported",
+            "proof_needed": "Exact manager/loader version and export/import workflow, folder, byte lengths/encoding/wrappers and numbered/instant-save formats for the identified 2G unit remain unestablished. A plain .sav extension alone is not a binary format definition.",
+            "generic_display_placeholder_replaced": true,
+            "generic_question_fully_resolved": false,
+            "physical_question_resolved": false,
+            "full_format_specification_resolved": false,
             "proofs": [
               {
-                "url": "https://gbatemp.net/threads/ez-flash-iii-1gbit-review.24569/",
-                "locator": "Opium, March 13, 2005, reviewed 1 Gbit III architecture and GBA operation.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
-              },
-              {
-                "url": "https://dsdatabase.org/ezflashiii.html",
-                "locator": "PharaohsVizier, December 25, 2007, reviewed 8 Gbit kit; packaging lists 1/2/4/8 Gbit options.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
-              },
-              {
-                "url": "https://wiki.gbatemp.net/wiki/EZ-Flash_III",
-                "locator": "Community revision notes including EZ395 2005.12; not a factory revision register.",
-                "review_scope": "Actual named-entry source boundary reviewed; stronger field claim not established."
+                "url": "https://web.archive.org/web/20140917145934id_/http://gbatemp.net/threads/where-does-ez3-store-game-saves.57214/",
+                "locator": "akbar_k posts 1/729958 and 4/730690, displayed August 7–8, 2007, identify EZ3 2Gb from Jandaman and report .sav save/restore. Post 5/730723 asks the installed manager version without a retained answer. All five original bodies read in the September 17, 2014 capture. Owner report only; raw encoding/length/location, state format, PC-export destination and exact client/loader remain unestablished."
               }
-            ],
-            "source_group": "legacy",
-            "assessment_pass": "Remaining 188 comparison cells, December 31, 2026",
-            "assessment_id": "remaining-188-2026-12-31",
-            "applied": false,
-            "assessment_outcome": "generic_value_retained",
-            "proof_needed": "Need actual 2G/loader-scoped ordinary-save and state metadata, wrapper/slot documentation or labelled UI example. 1G .sav/.s01–.s99 documentation is retained only as family background."
+            ]
           },
           "followup_assessment_history": [
             {
@@ -19268,6 +19266,27 @@
               "applied": false,
               "assessment_outcome": "generic_value_retained",
               "proof_needed": "Need actual 2G/loader-scoped ordinary-save and state metadata, wrapper/slot documentation or labelled UI example. 1G .sav/.s01–.s99 documentation is retained only as family background."
+            },
+            {
+              "status": "partial_documentary_context",
+              "kind": "documentary_workflow_or_identification",
+              "assessment_id": "continuation-2027-01-02-heartbeat21",
+              "assessment_outcome": "source_qualified_partial_documentary_context",
+              "applied": true,
+              "entry_id": "revision-ez-flash-iii-2-gbit",
+              "field": "save_format",
+              "evidence_class": "Community Reported",
+              "proof_needed": "Exact manager/loader version and export/import workflow, folder, byte lengths/encoding/wrappers and numbered/instant-save formats for the identified 2G unit remain unestablished. A plain .sav extension alone is not a binary format definition.",
+              "generic_display_placeholder_replaced": true,
+              "generic_question_fully_resolved": false,
+              "physical_question_resolved": false,
+              "full_format_specification_resolved": false,
+              "proofs": [
+                {
+                  "url": "https://web.archive.org/web/20140917145934id_/http://gbatemp.net/threads/where-does-ez3-store-game-saves.57214/",
+                  "locator": "akbar_k posts 1/729958 and 4/730690, displayed August 7–8, 2007, identify EZ3 2Gb from Jandaman and report .sav save/restore. Post 5/730723 asks the installed manager version without a retained answer. All five original bodies read in the September 17, 2014 capture. Owner report only; raw encoding/length/location, state format, PC-export destination and exact client/loader remain unestablished."
+                }
+              ]
             }
           ]
         },
@@ -89048,11 +89067,11 @@
     "No universal parent inheritance, zero-memory inference, undocumented firmware number or exact Writer3 image identity is introduced.",
     "No historical executable/driver/updater, hardware write or source implementation was executed or inspected for this inventory."
   ],
-  "latest_followup_scope": "Maintenance validation only: explicit UTF-8/LF text binding for the reviewed source ledger and current hardware audit metadata. Only CRLF/LF are equivalent; content changes still fail. All 2,520 comparison values and existing physical/documentary proof needs remain exact; no generic or physical closure.",
-  "latest_followup_cells": 0,
-  "latest_followup_changed_display_cells": 0,
+  "latest_followup_scope": "One source-qualified partial documentary context replaces the generic III2G save-format display: an identified owner reports .sav save/restore. Exact manager/loader, folder, byte lengths/encoding and numbered/instant-save formats remain unknown. One display replacement, zero fully resolved physical or complete-format questions; all earlier proof history and the initial1202 queue remain intact.",
+  "latest_followup_cells": 1,
+  "latest_followup_changed_display_cells": 1,
   "latest_followup_other_display_changes": 0,
-  "latest_followup_retained_generic_cells": 141,
+  "latest_followup_retained_generic_cells": 140,
   "latest_followup_count_meaning": "Changed display cells can contain partial documentary context with remaining proof needs; they are not independently resolved physical facts.",
   "followup_stage_history": [
     {
@@ -89360,6 +89379,20 @@
       "nongeneric_display_changes": [],
       "approved_scope_sha256": "55c72944879fef9f1e47553fe86d8f981f54e9133718882db6101f899b68d3bd",
       "scope": "Maintenance validation only: explicit UTF-8/LF text binding for the reviewed source ledger and current hardware audit metadata. Only CRLF/LF are equivalent; content changes still fail. All 2,520 comparison values and existing physical/documentary proof needs remain exact; no generic or physical closure."
+    },
+    {
+      "stage_id": "continuation-2027-01-02-heartbeat21",
+      "baseline_generic_cells": 141,
+      "newly_assessed_generic_cells": 1,
+      "changed_display_cells": 1,
+      "retained_generic_cells": 140,
+      "other_display_changes": 0,
+      "fully_resolved_physical_questions": 0,
+      "fully_resolved_format_questions": 0,
+      "partial_documentary_context_cells": 1,
+      "nongeneric_display_changes": [],
+      "approved_scope_sha256": "bae35b56becad6c239b2ea07fa35874d07038fee5ce8cf5eb0669216fe5b0c65",
+      "scope": "One source-qualified partial documentary context replaces the generic III2G save-format display: an identified owner reports .sav save/restore. Exact manager/loader, folder, byte lengths/encoding and numbered/instant-save formats remain unknown. One display replacement, zero fully resolved physical or complete-format questions; all earlier proof history and the initial1202 queue remain intact."
     }
   ],
   "latest_followup_baseline_generic_cells": 141,

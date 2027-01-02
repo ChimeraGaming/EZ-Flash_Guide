@@ -10981,6 +10981,15 @@
     "verification": "Consult the claim, image or package record for actual access and inspection scope."
   },
   {
+    "source_id": "SRC-6e80d80e842c913e",
+    "url": "https://web.archive.org/web/20140917145934id_/http://gbatemp.net/threads/where-does-ez3-store-game-saves.57214/",
+    "referenced_by": [
+      "claim:LEG-III-2G-OWNER-SAV-20070808",
+      "revision-ez-flash-iii-2-gbit"
+    ],
+    "verification": "Consult the claim, image or package record for actual access and inspection scope."
+  },
+  {
     "source_id": "SRC-ae675f14b2a6a1e0",
     "url": "https://web.archive.org/web/20160613031830id_/http://i142.photobucket.com/albums/r98/PharaohsVizier/IMG_1252FIXED.jpg",
     "referenced_by": [

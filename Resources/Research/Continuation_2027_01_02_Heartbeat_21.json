@@ -1,0 +1,252 @@
+{
+  "generated_at_utc": "2027-01-02T04:21:40+00:00",
+  "status": "passed",
+  "research_status": "Active. A generic display fallback gains partial owner-attributed filename context; exact binary format and physical questions remain unresolved. Writer3 photographs deferred.",
+  "scope": "Self-identified EZ3 2Gb owner reports saving/restoring .sav files. No encoding, size, path, state format, exact installed manager/loader, physical memory or universal backup/update behavior is established.",
+  "evidence": {
+    "claim_counts": {
+      "legacy": 343,
+      "modern": 205,
+      "ds_gb": 217,
+      "community_and_visuals": 85,
+      "torii": 19
+    },
+    "total_claims": 869,
+    "prior_claims_preserved": 868,
+    "new_claims": 1,
+    "package_counts": {
+      "legacy_packages": 32,
+      "modern_packages": 31,
+      "ds_gb_packages": 49
+    },
+    "total_acquisition_observations": 112,
+    "new_acquisition_observations": 0,
+    "source_image_counts": {
+      "legacy_images": 88,
+      "modern_images": 54,
+      "ds_gb_images": 99,
+      "redux_image_candidates": 11,
+      "community_images": 8
+    },
+    "source_image_records": 260,
+    "new_source_image_records": 0,
+    "consolidated_image_records": 301,
+    "new_public_binary_or_image_assets": 0,
+    "meaning": "One source-qualified observation, not a new verified binary format, independent physical test or distinct firmware release."
+  },
+  "source": {
+    "url": "https://web.archive.org/web/20140917145934id_/http://gbatemp.net/threads/where-does-ez3-store-game-saves.57214/",
+    "author": "akbar_k; public source account, not independently authenticated hardware ownership",
+    "locators": "Captured post1/729958 identifies EZ3 2Gb/Jandaman; post4/730690 reports .sav save/restore. Reply5/730723 asks manager version and suggests2.08; no owner answer in the five captured posts.",
+    "display_dates": "August7–8,2007; displayed hour timezone unestablished. Actual replay capture2014-09-17T14:59:34Z, not a publication/manufacture date.",
+    "access": "Normally retrieved actual returned exact HTTPS archive replay; earlier current-reader/direct403 attempts remain failed. Root and DS independently read the same original entity; no source/payload execution.",
+    "received_HTML_bytes": 45378,
+    "received_HTML_sha256": "e601ce991c022dd8e270e200f4f8b2ce3abc5f195992121c7bb47c946e7479fd",
+    "received_SHA1_base32_matches_CDX": "XLBPMSJJ4FI5TZYB6NSWUOW6JWFUZRR6",
+    "captured_post_bodies_read": 5,
+    "limits": "Initial retained-progress/region questions remain unresolved context. A .sav extension/use report is not a wrapper/encoding definition or verified PC export/backup destination. No ordinary-versus-state classification, bytes/folder, installed version, measured capacity, PCB or fitted2Mbit SRAM proof. A suggested2.08 is not an accepted transition or confirmed installed version."
+  },
+  "comparison_cells": {
+    "current_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 140,
+      "accessory_generic_unknown_cells": 0
+    },
+    "expected_final_counts": {
+      "entries": 70,
+      "cells": 2520,
+      "cells_containing_unresolved_text": 491,
+      "generic_unknown_cells": 140,
+      "accessory_generic_unknown_cells": 0
+    },
+    "unchanged_texts": 2519,
+    "generic_fallbacks_replaced_with_partial_context": 1,
+    "full_format_questions_resolved": 0,
+    "physical_questions_resolved": 0,
+    "original_proof_queue_entries_preserved": 1202,
+    "remaining_proof_needed": "Exact capacity/loader-scoped encoding/wrapper, length, file location, workflow, installed client and numbered/instant-save formats remain unestablished."
+  },
+  "additional_avenues": [
+    {
+      "source": "C5 credited-photographer source-origin query",
+      "outcome": "A fresh Atrius/3in1 origin query yielded the existing identification-guide credit only, not an original new complete-part gallery. No photo retrieved, code/cell/capacity transfer or absence inference."
+    },
+    {
+      "source": "Retained Faelivrin V Plus first-post source anchors",
+      "outcome": "The actual adjacent img0063b.jpg href was previously unrequested. One ordinary exact GET failed default TLS verification and the exact CDX query returned empty; no retry/workaround/pixels. img0064.jpg and kinkon photo pair were already closed. Source context is exterior shell/label/contact discussion, not a teardown."
+    },
+    {
+      "source": "Retained DSDatabase Writer II original photographs and body",
+      "outcome": "Source-attributed specimen context and original pixels were re-read locally without new requests; existing published source cards already carry these bounds. No new readable underside/type mark or original photograph identified, and no duplicate image record or new reuse grant added."
+    }
+  ],
+  "preservation_scope": "All earlier claim objects/serialized items, images/artifacts, original assets/permissions/PDF, source code/workflow, old log bytes and30 historical reports retained. Only one qualified capacity-specific Catalog field/source, III note, one claim and associated generated references/audit/reporting change.",
+  "validation": {
+    "status": "passed",
+    "guide_errors": [],
+    "hardware_errors": [],
+    "claim_schema_passed": true,
+    "preservation": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T04:20:15.009224+00:00",
+      "checks": {
+        "frozen": {
+          "head": "80f7a7a4e98b25bab114667f47127bc836a3b19e",
+          "frozen_inputs": 77,
+          "historical_reports": 30
+        },
+        "evidence": {
+          "old_claim_objects_and_serialized_items_exact": 868,
+          "new_owner_claim": 1,
+          "total_claims": 869,
+          "acquisition_observations_exact": 112,
+          "source_images_exact": 260,
+          "all_other_evidence_ledgers_byte_exact": true
+        },
+        "data": {
+          "typed_save_format_only": "ez-flash-iii-2-gbit",
+          "raw_Catalog_inverse_exact": true,
+          "generated_hardware_UI_exact_projection": true,
+          "revision_list_mirror_exact_projection": 42,
+          "all_other_Data_bytes_exact": true,
+          "consolidated_image_objects_exact": 301,
+          "old_sources": 1299,
+          "new_sources": 1,
+          "approved_old_backlink_targets": 0,
+          "no_component_or_capacity_change": true
+        },
+        "markdown_and_code": {
+          "exact_raw_model_inverses": 1,
+          "model_categories_each": 47,
+          "sibling_Markdown_and_script_content_unchanged": true,
+          "status_exact_approved_inverse": true
+        },
+        "assets_logs_reports": {
+          "Assets_exact": 152,
+          "permissions_exact": 7,
+          "PDF_exact": true,
+          "historical_reports_exact": 30,
+          "old_log_prefixes_exact": true,
+          "appended_log_bytes": {
+            "Legacy": 2464,
+            "Modern": 0,
+            "DS_GB": 0,
+            "Community_and_Visual": 2318
+          }
+        },
+        "fields": {
+          "unchanged_comparison_cells": 2519,
+          "qualified_documentary_display_replacements": 1,
+          "generic_remaining": 140,
+          "unresolved_wording": 491,
+          "original_proof_queue_exact": 1202,
+          "all_old_per_cell_and_stage_histories_preserved": true,
+          "physical_or_complete_format_questions_resolved": 0
+        }
+      },
+      "errors": []
+    },
+    "selected_rendering": {
+      "status": "passed",
+      "checked_at_utc": "2027-01-02T04:21:39.959811+00:00",
+      "scope": "Actual selected fresh production-preview screenshots, including the changed comparison cell; not all devices/pages/themes.",
+      "phone": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "document_width": 375,
+        "checks": [
+          {
+            "page": "Hardware/Revisions/ez-flash-iii-2-gbit/",
+            "theme": "dark",
+            "observed": "Complete new Save format paragraph wraps clearly, retains exact owner attribution and all remaining manager/encoding/size/state limits, separated from adjacent save-location/backup information."
+          },
+          {
+            "page": "Models/GBA/2005_EZ-Flash_III/#20327",
+            "theme": "dark",
+            "observed": "New capacity-scoped owner paragraph and both post links are readable below the retained family format paragraph. The unknown installed-version and unverified export/format boundaries remain clear."
+          },
+          {
+            "page": "Hardware/Compare/?models=revision-ez-flash-iii-2-gbit,revision-ez-flash-iii-8-gbit",
+            "theme": "light",
+            "observed": "The Save format row stacks into labelled2G and8G entries on the phone. Both complete values fit and remain distinct; no observed document horizontal overflow."
+          }
+        ]
+      },
+      "desktop": {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "document_width": 1265,
+        "page": "Hardware/Compare/?models=revision-ez-flash-iii-2-gbit,revision-ez-flash-iii-8-gbit",
+        "theme": "light",
+        "observed": "Changed2G Save format cell fits the established comparison table beside separate8G evidence; readable paragraph widths and row separation, no observed document horizontal overflow."
+      },
+      "original_theme_preserved": "dark",
+      "viewport_override_reset": true,
+      "temporary_preview_tab_closed": true,
+      "assets_and_theme_styles_unchanged": true
+    },
+    "fresh_build": {
+      "status": "passed",
+      "source_files": 436,
+      "checks": [
+        {
+          "label": "reviewed-text-tests",
+          "exit_code": 0
+        },
+        {
+          "label": "build_image_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "build_reference",
+          "exit_code": 0
+        },
+        {
+          "label": "build_firmware_packages",
+          "exit_code": 0
+        },
+        {
+          "label": "add_banners",
+          "exit_code": 0
+        },
+        {
+          "label": "build_plain_text",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_guide",
+          "exit_code": 0
+        },
+        {
+          "label": "validate_hardware_catalog",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-evidence-and-hardware-pages",
+          "exit_code": 0
+        },
+        {
+          "label": "workflow-hardware-page-bodies",
+          "exit_code": 0
+        },
+        {
+          "label": "site",
+          "exit_code": 0
+        },
+        {
+          "label": "publication-boundary",
+          "exit_code": 0
+        }
+      ]
+    },
+    "scope": "Fresh isolated workflow-equivalent production build and selected actual rendering; actual Ubuntu CI and live verification follow after commit. No physical/format qualification or exhaustive research claim."
+  },
+  "hardware_json_hash_mode": "utf8-lf-sha256-v1",
+  "hardware_json_sha256": "2a933f04a5b79698d5f9fed081050a74b10c796d7419b1810a3165f7d7241b31"
+}

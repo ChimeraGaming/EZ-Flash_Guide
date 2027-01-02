@@ -6254,6 +6254,7 @@
         "issues": "Tac 21 identifies a 2 Gbit III in the October 2015 thread and reports detection, save/clock and EZ-Manager 2.22/2.08 formatting failures. This is one previously repaired owner unit; no universal defect, safe battery procedure or recommendation to format/change versions follows.",
         "nor": "Retailer-advertised EZ3-2G configuration: a 256 Mbit (32 MiB) \"standard flash\" region, plus separately advertised 32 Mbit (4 MiB) loader flash. The page does not identify NOR technology, a fitted part or the exact usable layout; the physical NOR specification remains unverified.",
         "save_location": "For its EZ3-2G listing, the retailer describes SMS save copies held within on-cart EZ-Disk, selectable before game launch and deletable on GBA. No ordinary-save folder name, numbered-slot/state path or pending-save export order is given. This is advertised workflow context, not a verified same-unit backup.",
+        "save_format": "Owner-reported .sav save/restore on an EZ3 2Gb from Jandaman (akbar_k, displayed August 8, 2007). Exact manager/loader, folder, byte size, encoding and numbered/instant-save formats remain Unknown.",
         "entry_type": "Capacity variant",
         "accessory_fit": "Parent product: EZ-Flash III",
         "save_backup_requirements": "Finish pending SRAM-to-NAND backup before manager export. Preserve normal/numbered/state data, including root-level state examples. NAND size does not enlarge PSRAM.",
@@ -6314,6 +6315,10 @@
         {
           "url": "http://web.archive.org/web/20050810081817id_/http://www.ezflash.cn:80/shownewse.asp?id=73",
           "locator": "Full English EZ3 2Gb out notice: main title/date 2005-7-6 10:35:48 and body advertising EZ-DISK 2Gbits(256Mbytes). Compression claim is not fitted capacity; inconsistent EZ2 dealer line is preserved. Actual August 10, 2005 capture, received body matches CDX."
+        },
+        {
+          "url": "https://web.archive.org/web/20140917145934id_/http://gbatemp.net/threads/where-does-ez3-store-game-saves.57214/",
+          "locator": "akbar_k posts 1/729958 and 4/730690, displayed August 7–8, 2007, identify EZ3 2Gb from Jandaman and report .sav save/restore. Post 5/730723 asks the installed manager version without a retained answer. All five original bodies read in the September 17, 2014 capture. Owner report only; raw encoding/length/location, state format, PC-export destination and exact client/loader remain unestablished."
         }
       ],
       "catalog_id": "revision-ez-flash-iii-2-gbit",

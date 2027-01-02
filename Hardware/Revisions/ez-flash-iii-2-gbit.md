@@ -66,6 +66,8 @@ This is an identified distinction within the parent model. Missing attributes re
 
 **Save location:** For its EZ3-2G listing, the retailer describes SMS save copies held within on-cart EZ-Disk, selectable before game launch and deletable on GBA. No ordinary-save folder name, numbered-slot/state path or pending-save export order is given. This is advertised workflow context, not a verified same-unit backup.
 
+**Save format:** Owner-reported .sav save/restore on an EZ3 2Gb from Jandaman (akbar_k, displayed August 8, 2007). Exact manager/loader, folder, byte size, encoding and numbered/instant-save formats remain Unknown.
+
 **Entry type:** Capacity variant
 
 **Accessory fit:** Parent product: EZ-Flash III
@@ -101,4 +103,5 @@ Capacity labels are not four proven electrical generations. Current images do no
 - [Kick Trading, explicit EZ-Flash III (2G) Flash Set [EZ3-2G], captured October 23, 2005. Product Information advertises 256 Mbit standard flash; the loader feature separately advertises 32 Mbit flash. Feature Details / SMS describes save copies within EZ-Disk, with no folder or extension. Retailer advertisement, not fitted NOR identification or completed backup. Its displayed July 18 catalog-addition date is not a verified first sale.](http://web.archive.org/web/20051023080909id_/http://www.kicktrading.ca:80/product_info.php?cPath=24&products_id=38)
 - [Original Chinese maker index, same table row links EZ3 2Gb 上市 to shownewsc.asp?id=72 and displays 2005-7-6 10:28:09. Retained gb18030 bytes independently re-read; index title/date, not full notice or first retail sale.](http://web.archive.org/web/20050901002800id_/http://www.ezflash.cn:80/newsc.asp)
 - [Full English EZ3 2Gb out notice: main title/date 2005-7-6 10:35:48 and body advertising EZ-DISK 2Gbits(256Mbytes). Compression claim is not fitted capacity; inconsistent EZ2 dealer line is preserved. Actual August 10, 2005 capture, received body matches CDX.](http://web.archive.org/web/20050810081817id_/http://www.ezflash.cn:80/shownewse.asp?id=73)
+- [akbar_k posts 1/729958 and 4/730690, displayed August 7–8, 2007, identify EZ3 2Gb from Jandaman and report .sav save/restore. Post 5/730723 asks the installed manager version without a retained answer. All five original bodies read in the September 17, 2014 capture. Owner report only; raw encoding/length/location, state format, PC-export destination and exact client/loader remain unestablished.](https://web.archive.org/web/20140917145934id_/http://gbatemp.net/threads/where-does-ez3-store-game-saves.57214/)
 
